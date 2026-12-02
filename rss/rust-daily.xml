@@ -4,7 +4,7 @@
         <title>GitHub Trending Today for rust - Rust Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for rust.</description>
-        <lastBuildDate>Tue, 01 Dec 2026 00:04:54 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 00:04:53 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
@@ -13,15 +13,15 @@
             <title><![CDATA[janhq/jan]]></title>
             <link>https://github.com/janhq/jan</link>
             <guid>https://github.com/janhq/jan</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:54 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:53 GMT</pubDate>
             <description><![CDATA[Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/janhq/jan">janhq/jan</a></h1>
             <p>Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.</p>
             <p>Language: Rust</p>
-            <p>Stars: 46,307</p>
-            <p>Forks: 3,298</p>
-            <p>Stars today: 27 stars today</p>
+            <p>Stars: 46,326</p>
+            <p>Forks: 3,303</p>
+            <p>Stars today: 23 stars today</p>
             <h2>README</h2><pre># Jan - Open-source ChatGPT replacement
 
 &lt;img width=&quot;2048&quot; height=&quot;280&quot; alt=&quot;github jan banner&quot; src=&quot;https://github.com/user-attachments/assets/f3f87889-c133-433b-b250-236218150d3f&quot; /&gt;
@@ -231,18 +231,180 @@ Built on the shoulders of giants:
             <category>Rust</category>
         </item>
         <item>
+            <title><![CDATA[oxc-project/tsrs]]></title>
+            <link>https://github.com/oxc-project/tsrs</link>
+            <guid>https://github.com/oxc-project/tsrs</guid>
+            <pubDate>Wed, 02 Dec 2026 00:04:52 GMT</pubDate>
+            <description><![CDATA[Rust port of the TypeScript 7 type checker]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/oxc-project/tsrs">oxc-project/tsrs</a></h1>
+            <p>Rust port of the TypeScript 7 type checker</p>
+            <p>Language: Rust</p>
+            <p>Stars: 3,512</p>
+            <p>Forks: 87</p>
+            <p>Stars today: 19 stars today</p>
+            <h2>README</h2><pre># `tsrs`
+
+[![npm](https://img.shields.io/npm/v/tsrs)](https://www.npmjs.com/package/tsrs)
+[![license](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/oxc-project/tsrs/blob/main/LICENSE)
+
+`tsrs` is a drop-in replacement for the TypeScript 7 compiler and language server, written in Rust.
+Our goal is 100% conformance, with much lower memory use and faster type checking. [Read the announcement](https://blog.cloudflare.com/typescript-rust-port/).
+
+## Get started
+
+```sh
+pnpm add -D tsrs
+pnpm exec tsrs --noEmit --fast
+```
+
+`--fast` enables performance optimizations, including adaptive checker counts and additional caches.
+See [fast mode](#fast-mode) for details.
+
+You can try `tsrs` today and give us feedback on performance, memory usage, and conformance.
+Try checking and emitting code in the [browser playground](https://tsrs-playground.void.app).
+
+&lt;a href=&quot;https://github.com/oxc-project/tsrs/blob/main/bench/RESULTS.md&quot;&gt;
+  &lt;img alt=&quot;tsrs --fast, tsrs and TypeScript 7.1 beta: check time and peak memory by project&quot; src=&quot;https://raw.githubusercontent.com/oxc-project/tsrs/main/bench/benchmark.svg&quot;&gt;
+&lt;/a&gt;
+
+## Conformance
+
+We aim to release a stable version against TypeScript 7.1 with 100% conformance.
+See [compatibility and evidence](https://github.com/oxc-project/tsrs/blob/main/docs/COMPATIBILITY.md)
+for supported features and known gaps.
+
+Default mode preserves the pinned TypeScript compiler&#039;s checker behavior, including known diagnostic differences
+when checker count or file order changes. This sensitivity is inherited from TypeScript itself. See
+[differences from pinned TypeScript](https://github.com/oxc-project/tsrs/blob/main/docs/DEFAULTS.md) for the remaining
+runtime differences and unsupported features.
+
+## Versioning
+
+Versions identify the supported TypeScript release and an unpadded tsrs revision. For TypeScript `7.1.0-beta`,
+`7.1.0-beta.tsrs1` is the first tsrs release and `7.1.0-beta.tsrs2` is the next fix. Stable TypeScript `7.1.0`
+uses `7.1.0-tsrs1`.
+
+SemVer compares `tsrsN` as text, so `tsrs10` sorts before `tsrs9`; further sequential revisions require a new
+TypeScript version. These versions are tsrs prereleases, including those targeting stable TypeScript, and publish
+to npm&#039;s `next` tag (`pnpm add -D tsrs@next`). The compiler&#039;s TypeScript
+compatibility version and exact source commit remain available separately in `tsrs --version` and npm metadata.
+See [versioning and releases](https://github.com/oxc-project/tsrs/blob/main/docs/RELEASING_CRATES.md#versioning)
+for nightly versions and release ordering.
+
+## Fast mode
+
+The following defaults and opt-in preset are available in **0.20.0** and later.
+
+By default, tsrs follows the pinned TypeScript compiler&#039;s checker settings: four checkers (capped by file count),
+Go&#039;s file assignment and checker history. Enable the fast preset with `--fast` or
+`TSRS_FAST=1`:
+
+```sh
+pnpm exec tsrs --noEmit --fast
+# Or enable the same preset through the environment:
+TSRS_FAST=1 pnpm exec tsrs --noEmit
+```
+
+Fast mode adapts checker counts to the machine and project, groups related work together, and enables additional
+caches and memory optimizations. It keeps `strict`, `skipLibCheck`, `noCheck` and other checking options as configured.
+
+See [performance options](https://github.com/oxc-project/tsrs/blob/main/docs/USAGE.md#performance-options)
+for configuration, behavior and incremental-cache details.
+
+## Type-aware lint
+
+`tsrs-lint` can replace tsgolint as the backend for [Oxlint](https://oxc.rs)&#039;s type-aware rules. With `--type-check`,
+the same run also reports the type errors of the files Oxlint lints, as tsgolint does. Available in tsrs **0.23.0** and
+later. Oxlint **1.92.0** and later finds `tsrs-lint` when `tsrs` is installed and uses it in place of oxlint-tsgolint:
+
+```sh
+pnpm add -D oxlint tsrs
+TSRS_FAST=1 pnpm exec oxlint --type-aware --type-check
+```
+
+Files Oxlint does not lint are not type-checked, so keep a separate `tsrs --noEmit` run to check whole tsconfig
+programs. See [type checking in the lint run](https://github.com/oxc-project/tsrs/blob/main/tools/tsgolint/README.md#type-checking-in-the-lint-run).
+The chart below was measured with tsrs 0.24.0, when `--type-check` checked whole tsconfig programs.
+
+&lt;a href=&quot;https://github.com/oxc-project/tsrs/blob/main/bench/lint-typecheck/RESULTS.md&quot;&gt;
+  &lt;img alt=&quot;Type-aware lint plus type check on 8 cores: wall time, CPU time and peak memory of one Oxlint run with tsrs, Oxlint with tsrs plus a separate tsrs check, Oxlint with tsgolint plus tsgo, and ESLint with typescript-eslint plus tsc&quot; src=&quot;https://raw.githubusercontent.com/oxc-project/tsrs/main/bench/lint-typecheck/chart.svg&quot;&gt;
+&lt;/a&gt;
+
+## Extra features
+
+[`@tsrs/wasm`](https://github.com/oxc-project/tsrs/blob/main/npm/tsrs-wasm/README.md) provides WebAssembly support
+targeting `wasm32-wasip1` (WASI Preview 1).
+
+## Learn more
+
+- [CLI usage and memory tuning](https://github.com/oxc-project/tsrs/blob/main/docs/USAGE.md)
+- [Editor setup](https://github.com/oxc-project/tsrs/blob/main/docs/LSP.md#editor-setup)
+- [Node API](https://github.com/oxc-project/tsrs/blob/main/docs/NODE_API.md)
+- [WebAssembly for Node and browsers](https://github.com/oxc-project/tsrs/blob/main/npm/tsrs-wasm/README.md)
+- [Benchmarks and methodology](https://github.com/oxc-project/tsrs/blob/main/bench/README.md)
+- [Release notes](https://github.com/oxc-project/tsrs/blob/main/docs/STATUS.md)
+- [Engineering notes](https://github.com/oxc-project/tsrs/blob/main/notes/README.md)
+
+## Contributing
+
+The [issue tracker](https://github.com/oxc-project/tsrs/issues) is open for bug reports. Please include a minimal reproduction.
+Pull requests remain closed because we don&#039;t have the bandwidth to review them.
+
+See the [contributing guide](https://github.com/oxc-project/tsrs/blob/main/CONTRIBUTING.md)
+for building from source and running the suites, the [Code of Conduct](https://github.com/oxc-project/tsrs/blob/main/CODE_OF_CONDUCT.md), and
+[security policy](https://github.com/oxc-project/tsrs/blob/main/SECURITY.md) for reporting vulnerabilities.
+
+## Acknowledgments
+
+We thank the following organizations and contributors:
+
+&lt;p&gt;
+  &lt;a href=&quot;https://depot.dev&quot;&gt;
+    &lt;picture&gt;
+      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/oxc-project/tsrs/main/assets/sponsors/depot-dark.svg&quot;&gt;
+      &lt;img alt=&quot;Depot&quot; src=&quot;https://raw.githubusercontent.com/oxc-project/tsrs/main/assets/sponsors/depot-light.svg&quot; height=&quot;32&quot;&gt;
+    &lt;/picture&gt;
+  &lt;/a&gt;
+  &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://www.owner.com&quot;&gt;
+    &lt;picture&gt;
+      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/oxc-project/tsrs/main/assets/sponsors/owner-dark.svg&quot;&gt;
+      &lt;img alt=&quot;Owner.com&quot; src=&quot;https://raw.githubusercontent.com/oxc-project/tsrs/main/assets/sponsors/owner-light.svg&quot; height=&quot;32&quot;&gt;
+    &lt;/picture&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
+
+- [Depot CI](https://depot.dev) for sponsoring our continuous integration.
+- [Owner.com](https://www.owner.com) for sponsoring the initial work.
+- [Max Schwenk](https://github.com/maschwenk) for the port.
+- [@walkerdb](https://github.com/walkerdb) for improvements to the project.
+- [@JiangWeixian](https://github.com/JiangWeixian) for transferring the `tsrs` npm package name.
+
+We extend special thanks to the [TypeScript team](https://www.typescriptlang.org/) for their support.
+
+## License
+
+`tsrs` is a derivative of TypeScript (Copyright Microsoft Corporation), licensed under [Apache-2.0](https://github.com/oxc-project/tsrs/blob/main/LICENSE).
+The bundled `lib.*.d.ts` files are TypeScript&#039;s. See [NOTICE](https://github.com/oxc-project/tsrs/blob/main/NOTICE) for attribution.
+Not affiliated with or endorsed by Microsoft.
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
             <title><![CDATA[malisper/pgrust]]></title>
             <link>https://github.com/malisper/pgrust</link>
             <guid>https://github.com/malisper/pgrust</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:53 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:51 GMT</pubDate>
             <description><![CDATA[Postgres rewritten in Rust, now faster than Postgres and Clickhouse]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/malisper/pgrust">malisper/pgrust</a></h1>
             <p>Postgres rewritten in Rust, now faster than Postgres and Clickhouse</p>
             <p>Language: Rust</p>
-            <p>Stars: 6,333</p>
-            <p>Forks: 258</p>
-            <p>Stars today: 39 stars today</p>
+            <p>Stars: 6,351</p>
+            <p>Forks: 261</p>
+            <p>Stars today: 21 stars today</p>
             <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;pgrust&lt;/h1&gt;
 
 &lt;p align=&quot;center&quot;&gt;
@@ -678,15 +840,15 @@ ready, instead of being held back for the next release.
             <title><![CDATA[pola-rs/polars]]></title>
             <link>https://github.com/pola-rs/polars</link>
             <guid>https://github.com/pola-rs/polars</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:52 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:50 GMT</pubDate>
             <description><![CDATA[Extremely fast Query Engine for DataFrames, written in Rust]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/pola-rs/polars">pola-rs/polars</a></h1>
             <p>Extremely fast Query Engine for DataFrames, written in Rust</p>
             <p>Language: Rust</p>
-            <p>Stars: 40,605</p>
-            <p>Forks: 3,281</p>
-            <p>Stars today: 19 stars today</p>
+            <p>Stars: 40,634</p>
+            <p>Forks: 3,285</p>
+            <p>Stars today: 28 stars today</p>
             <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://pola.rs&quot;&gt;
     &lt;img src=&quot;https://raw.githubusercontent.com/pola-rs/polars-static/master/banner/polars_github_banner.svg&quot; alt=&quot;Polars logo&quot;&gt;
@@ -890,15 +1052,15 @@ Polars is licensed under the [MIT License](LICENSE) (SPDX: `MIT`).
             <title><![CDATA[t8y2/dbx]]></title>
             <link>https://github.com/t8y2/dbx</link>
             <guid>https://github.com/t8y2/dbx</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:51 GMT</pubDate>
-            <description><![CDATA[25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。]]></description>
+            <pubDate>Wed, 02 Dec 2026 00:04:49 GMT</pubDate>
+            <description><![CDATA[lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/t8y2/dbx">t8y2/dbx</a></h1>
-            <p>25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</p>
+            <p>lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。</p>
             <p>Language: Rust</p>
-            <p>Stars: 31,952</p>
-            <p>Forks: 2,909</p>
-            <p>Stars today: 123 stars today</p>
+            <p>Stars: 32,096</p>
+            <p>Forks: 2,932</p>
+            <p>Stars today: 145 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;p style=&quot;font-size: 18px; white-space: nowrap;&quot;&gt;&lt;strong&gt;100+ databases in 25 MB. Desktop, Docker, CLI, built-in AI assistant, and MCP Server.&lt;/strong&gt;&lt;/p&gt;
 
@@ -1018,6 +1180,18 @@ Polars is licensed under the [MIT License](LICENSE) (SPDX: `MIT`).
 
   &lt;tr&gt;
     &lt;td align=&quot;center&quot; valign=&quot;middle&quot; width=&quot;200&quot;&gt;
+      &lt;a href=&quot;https://console.x6.ai/register?code=EKNZzDPn&quot; target=&quot;_blank&quot;&gt;
+        &lt;img src=&quot;docs/public/sponsors/x6ai-card.png&quot; alt=&quot;x6.ai&quot; width=&quot;175&quot; /&gt;
+      &lt;/a&gt;
+    &lt;/td&gt;
+    &lt;td&gt;
+      x6.ai connects Claude, GPT, Gemini, Grok, and 100+ mainstream models, including leading Chinese models, with a single API key, with a guaranteed cache hit rate of at least 91%. Its client downloads and signs in in one click with zero configuration; membership starts at $5/month and supports Alipay, Visa, and Mastercard. Register through the partner link to get 20%-off and 10%-off coupons.
+      &lt;a href=&quot;https://console.x6.ai/register?code=EKNZzDPn&quot; target=&quot;_blank&quot;&gt;Visit x6.ai&lt;/a&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot; valign=&quot;middle&quot; width=&quot;200&quot;&gt;
       &lt;a href=&quot;https://www.packyapi.ai/register?aff=wyDA&quot; target=&quot;_blank&quot;&gt;
         &lt;img src=&quot;docs/public/sponsors/packyapi-card.png&quot; alt=&quot;PackyCode&quot; width=&quot;175&quot; /&gt;
       &lt;/a&gt;
@@ -1083,23 +1257,7 @@ Polars is licensed under the [MIT License](LICENSE) (SPDX: `MIT`).
       &lt;/a&gt;
     &lt;/td&gt;
     &lt;td&gt;
-      Easysearch is an enterprise-grade distributed search engine compatible with Elasticsearch APIs, combining full-text, vector, geospatial search, real-time analytics, and AI capabilities in one platform.
-      &lt;a href=&quot;https://easysearch.cn&quot; target=&quot;_blank&quot;&gt;Visit Easysearch&lt;/a&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
-
-## Why DBX?
-
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot;&gt;
-      &lt;h3&gt;🪶 25 MB, zero runtime bloat&lt;/h3&gt;
-      &lt;p&gt;No Java JRE. No Python venv. No bundled Chromium. DBX ships as a single small binary — download, install, connect. DBeaver needs Java; TablePlus is Freemium. DBX runs everywhere with nothing extra.&lt;/p&gt;
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot;&gt;
-      &lt;h3&gt;🤖 AI that lives in your editor&lt;/h3&gt;
-      &lt;p&gt;Highlight a table, describe what you want, get SQL back — no copy-paste between tools. Works 
+      Easysearch is an enterprise-gra
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
@@ -1109,15 +1267,15 @@ Polars is licensed under the [MIT License](LICENSE) (SPDX: `MIT`).
             <title><![CDATA[juspay/hyperswitch]]></title>
             <link>https://github.com/juspay/hyperswitch</link>
             <guid>https://github.com/juspay/hyperswitch</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:50 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:48 GMT</pubDate>
             <description><![CDATA[Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/juspay/hyperswitch">juspay/hyperswitch</a></h1>
             <p>Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation</p>
             <p>Language: Rust</p>
-            <p>Stars: 45,947</p>
-            <p>Forks: 6,708</p>
-            <p>Stars today: 9 stars today</p>
+            <p>Stars: 45,957</p>
+            <p>Forks: 6,710</p>
+            <p>Stars today: 17 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;./docs/imgs/hyperswitch-logo-dark.svg#gh-dark-mode-only&quot; alt=&quot;Hyperswitch-Logo&quot; width=&quot;40%&quot; /&gt;
   &lt;img src=&quot;./docs/imgs/hyperswitch-logo-light.svg#gh-light-mode-only&quot; alt=&quot;Hyperswitch-Logo&quot; width=&quot;40%&quot; /&gt;
@@ -1403,15 +1561,15 @@ This product is licensed under the [Apache 2.0 License](LICENSE).
             <title><![CDATA[lbjlaq/Antigravity-Manager]]></title>
             <link>https://github.com/lbjlaq/Antigravity-Manager</link>
             <guid>https://github.com/lbjlaq/Antigravity-Manager</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:49 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:47 GMT</pubDate>
             <description><![CDATA[Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/lbjlaq/Antigravity-Manager">lbjlaq/Antigravity-Manager</a></h1>
             <p>Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。</p>
             <p>Language: Rust</p>
-            <p>Stars: 34,620</p>
-            <p>Forks: 3,625</p>
-            <p>Stars today: 83 stars today</p>
+            <p>Stars: 34,698</p>
+            <p>Forks: 3,635</p>
+            <p>Stars today: 84 stars today</p>
             <h2>README</h2><pre># Antigravity Tools 🚀
 &gt; Professional Account Management &amp; Protocol Proxy System for AI Services (v5.0.4)
 
@@ -1726,15 +1884,15 @@ Due to macOS security gatekeeper, non-App Store apps might show this. You can fi
             <title><![CDATA[SaladDay/cc-switch-cli]]></title>
             <link>https://github.com/SaladDay/cc-switch-cli</link>
             <guid>https://github.com/SaladDay/cc-switch-cli</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:48 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:46 GMT</pubDate>
             <description><![CDATA[⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/SaladDay/cc-switch-cli">SaladDay/cc-switch-cli</a></h1>
             <p>⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.</p>
             <p>Language: Rust</p>
-            <p>Stars: 5,623</p>
-            <p>Forks: 491</p>
-            <p>Stars today: 11 stars today</p>
+            <p>Stars: 5,637</p>
+            <p>Forks: 533</p>
+            <p>Stars today: 17 stars today</p>
             <h2>README</h2><pre>![CC-Switch CLI — one switchboard for every AI CLI](assets/screenshots/hero.png)
 
 &lt;div align=&quot;center&quot;&gt;
@@ -2023,7 +2181,8 @@ If you installed cc-switch via Homebrew, please use Homebrew to upgrade cc-switc
 ### Method 3: Build from Source
 
 **Prerequisites:**
-- Rust 1.85+ ([install via rustup](https://rustup.rs/))
+- [Rustup](https://rustup.rs/) selects the Rust version pinned in [`src-tauri/rust-toolchain.toml`](src-tauri/rust-toolchain.toml).
+- On Windows, use the MSVC Rust toolchain with the Visual Studio C++ Build Tools.
 
 **Build:**
 ```bash
@@ -2034,13 +2193,16 @@ cargo build --release
 # Binary location: ./target/release/cc-switch
 ```
 
-**Install to System:**
-```bash
-# macOS/Linux
-sudo cp target/release/cc-switch /usr/local/bin/
+On macOS/Linux, install the binary to a system bin directory:
 
-# Windows
-copy target\release\cc-switch.exe C:\Windows\System32\
+```bash
+sudo cp target/release/cc-switch /usr/local/bin/
+```
+
+On Windows, run the built executable directly from PowerShell:
+
+```powershell
+.\target\release\cc-switch.exe --version
 ```
 
 ---
@@ -2122,14 +2284,7 @@ cc-switch prompts create [name]      # Create a prompt preset, optionally naming
 cc-switch prompts rename &lt;id&gt; [name] # Rename prompt preset, interactive if name is omitted
 cc-switch prompts edit &lt;id&gt;          # Edit prompt preset
 cc-switch prompts show &lt;id&gt;          # Display full content
-cc-switch prompts delete &lt;id&gt;        # Delete prompt
-cc-switch --app pi prompts system edit append # Edit APPEND_SYSTEM.md
-cc-switch --app pi prompts templates list     # List Pi prompt templates
-```
-
-### 🎯 Skills Management
-
-Manage and extend Claude Code/Codex/Gemini/OpenCode/Hermes/Pi capa
+cc-switch prompts delete &lt;id&gt;        # Delete promp
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
@@ -2139,14 +2294,14 @@ Manage and extend Claude Code/Codex/Gemini/OpenCode/Hermes/Pi capa
             <title><![CDATA[0xPlaygrounds/rig]]></title>
             <link>https://github.com/0xPlaygrounds/rig</link>
             <guid>https://github.com/0xPlaygrounds/rig</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:47 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:45 GMT</pubDate>
             <description><![CDATA[⚙️🦀 Build modular and scalable LLM Applications in Rust]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/0xPlaygrounds/rig">0xPlaygrounds/rig</a></h1>
             <p>⚙️🦀 Build modular and scalable LLM Applications in Rust</p>
             <p>Language: Rust</p>
-            <p>Stars: 9,330</p>
-            <p>Forks: 1,035</p>
+            <p>Stars: 9,343</p>
+            <p>Forks: 1,037</p>
             <p>Stars today: 13 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
 &lt;picture&gt;
@@ -2294,15 +2449,15 @@ Rig is pre-1.0, so releases break APIs. The [changelog](CHANGELOG.md) and
             <title><![CDATA[rtk-ai/rtk]]></title>
             <link>https://github.com/rtk-ai/rtk</link>
             <guid>https://github.com/rtk-ai/rtk</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:46 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:44 GMT</pubDate>
             <description><![CDATA[CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/rtk-ai/rtk">rtk-ai/rtk</a></h1>
             <p>CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies</p>
             <p>Language: Rust</p>
-            <p>Stars: 88,341</p>
-            <p>Forks: 5,686</p>
-            <p>Stars today: 128 stars today</p>
+            <p>Stars: 88,446</p>
+            <p>Forks: 5,706</p>
+            <p>Stars today: 122 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;.github/assets/rtk-banner.png&quot; alt=&quot;RTK — Rust Token Killer. Fewer tokens, more possibilities.&quot;&gt;
 &lt;/p&gt;
@@ -2635,15 +2790,15 @@ flowchart TD
             <title><![CDATA[rustdesk/rustdesk]]></title>
             <link>https://github.com/rustdesk/rustdesk</link>
             <guid>https://github.com/rustdesk/rustdesk</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:45 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:43 GMT</pubDate>
             <description><![CDATA[An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></h1>
             <p>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</p>
             <p>Language: Rust</p>
-            <p>Stars: 132,247</p>
-            <p>Forks: 21,453</p>
-            <p>Stars today: 188 stars today</p>
+            <p>Stars: 132,524</p>
+            <p>Forks: 21,528</p>
+            <p>Stars today: 268 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;res/logo-header.svg&quot; alt=&quot;RustDesk - Your remote desktop&quot;&gt;&lt;br&gt;
   &lt;a href=&quot;#raw-steps-to-build&quot;&gt;Build&lt;/a&gt; •
@@ -2834,15 +2989,15 @@ Please ensure that you run these commands from the root of the RustDesk reposito
             <title><![CDATA[perspective-dev/perspective]]></title>
             <link>https://github.com/perspective-dev/perspective</link>
             <guid>https://github.com/perspective-dev/perspective</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:44 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:42 GMT</pubDate>
             <description><![CDATA[A data visualization and analytics component, especially well-suited for large and/or streaming datasets.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/perspective-dev/perspective">perspective-dev/perspective</a></h1>
             <p>A data visualization and analytics component, especially well-suited for large and/or streaming datasets.</p>
             <p>Language: Rust</p>
-            <p>Stars: 11,910</p>
+            <p>Stars: 11,932</p>
             <p>Forks: 1,391</p>
-            <p>Stars today: 27 stars today</p>
+            <p>Stars today: 31 stars today</p>
             <h2>README</h2><pre>&lt;br /&gt;
 
 &lt;a href=&quot;https://perspective-dev.github.io&quot;&gt;
@@ -3033,15 +3188,15 @@ does not imply any affiliation with or endorsement by them.
             <title><![CDATA[louis-e/arnis]]></title>
             <link>https://github.com/louis-e/arnis</link>
             <guid>https://github.com/louis-e/arnis</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:43 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:41 GMT</pubDate>
             <description><![CDATA[Generate any location from the real world in Minecraft with a high level of detail.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/louis-e/arnis">louis-e/arnis</a></h1>
             <p>Generate any location from the real world in Minecraft with a high level of detail.</p>
             <p>Language: Rust</p>
-            <p>Stars: 18,924</p>
-            <p>Forks: 1,599</p>
-            <p>Stars today: 20 stars today</p>
+            <p>Stars: 18,963</p>
+            <p>Forks: 1,602</p>
+            <p>Stars today: 38 stars today</p>
             <h2>README</h2><pre>&lt;img src=&quot;assets/git/banner.png&quot; width=&quot;100%&quot; alt=&quot;Banner&quot;&gt;
 
 # Arnis [![CI Build Status](https://github.com/louis-e/arnis/actions/workflows/ci-build.yml/badge.svg)](https://github.com/louis-e/arnis/actions) [&lt;img alt=&quot;GitHub Release&quot; src=&quot;https://img.shields.io/github/v/release/louis-e/arnis&quot; /&gt;](https://github.com/louis-e/arnis/releases) [&lt;img alt=&quot;GitHub Downloads (all assets, all releases&quot; src=&quot;https://img.shields.io/github/downloads/louis-e/arnis/total&quot; /&gt;](https://github.com/louis-e/arnis/releases) [![Download here](https://img.shields.io/badge/Download-here-green)](https://github.com/louis-e/arnis/releases) [![Discord](https://img.shields.io/discord/1326192999738249267?label=Discord&amp;color=%237289da)](https://discord.gg/mA2g69Fhxq)
@@ -3166,15 +3321,15 @@ NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR 
             <title><![CDATA[wealthfolio/wealthfolio]]></title>
             <link>https://github.com/wealthfolio/wealthfolio</link>
             <guid>https://github.com/wealthfolio/wealthfolio</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:42 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:40 GMT</pubDate>
             <description><![CDATA[A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/wealthfolio/wealthfolio">wealthfolio/wealthfolio</a></h1>
             <p>A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.</p>
             <p>Language: Rust</p>
-            <p>Stars: 9,839</p>
-            <p>Forks: 862</p>
-            <p>Stars today: 8 stars today</p>
+            <p>Stars: 9,854</p>
+            <p>Forks: 865</p>
+            <p>Stars today: 16 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://github.com/wealthfolio/wealthfolio&quot;&gt;
     &lt;img src=&quot;assets/brand/icon.png&quot; alt=&quot;Logo&quot; width=&quot;80&quot; height=&quot;80&quot;&gt;
@@ -3637,15 +3792,15 @@ All configuration is done via environment variables in `.env.web`.
             <title><![CDATA[ruffle-rs/ruffle]]></title>
             <link>https://github.com/ruffle-rs/ruffle</link>
             <guid>https://github.com/ruffle-rs/ruffle</guid>
-            <pubDate>Tue, 01 Dec 2026 00:04:41 GMT</pubDate>
+            <pubDate>Wed, 02 Dec 2026 00:04:39 GMT</pubDate>
             <description><![CDATA[A Flash Player emulator written in Rust]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/ruffle-rs/ruffle">ruffle-rs/ruffle</a></h1>
             <p>A Flash Player emulator written in Rust</p>
             <p>Language: Rust</p>
-            <p>Stars: 19,007</p>
+            <p>Stars: 19,014</p>
             <p>Forks: 1,214</p>
-            <p>Stars today: 17 stars today</p>
+            <p>Stars today: 11 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://ruffle.rs&quot;&gt;&lt;img alt=&quot;Ruffle&quot; src=&quot;https://ruffle.rs/logo.svg&quot; /&gt;&lt;/a&gt;
 &lt;/p&gt;
@@ -3666,9 +3821,11 @@ All configuration is done via environment variables in `.env.web`.
 
 # Ruffle
 
-Ruffle is an Adobe Flash Player emulator written in the Rust programming language. Ruffle targets both the desktop and the web using WebAssembly.
+Ruffle is an Adobe Flash Player emulator written in the Rust programming language.
+Ruffle targets both the desktop and the web using WebAssembly.
 
 ## Table of Contents
+
 * [Project status](#project-status)
 * [Using Ruffle](#using-ruffle)
 * [Building from source](#building-from-source)
@@ -3686,10 +3843,10 @@ Ruffle is an Adobe Flash Player emulator written in the Rust programming languag
 * [License](#license)
 * [Contributing](#contributing)
 
-
 ## Project status
 
-Ruffle supports ActionScript 1, 2 and 3 pretty well, but it&#039;s still not finished by any means. Please report any issues in the [Issue Tracker](https://github.com/ruffle-rs/ruffle/issues).
+Ruffle supports ActionScript 1, 2 and 3 pretty well, but it&#039;s still not finished by any means.
+Please report any issues in the [Issue Tracker](https://github.com/ruffle-rs/ruffle/issues).
 
 ## Using Ruffle
 
@@ -3736,9 +3893,12 @@ To build in debug mode, simply omit `--release` from the command.
 
 Desktop has a few optional features which you can specify via `--features`, comma separated:
 
-* `tracy`: Enables profiling to [Tracy](https://github.com/wolfpld/tracy). You may need to expand the log filter to see everything, e.g. `RUST_LOG=&quot;warn,ruffle=debug&quot;`
-* `tracy_images`: Enables Tracy frame captures. Implies `tracy`.
-* `tracy_avm`: Enables profiling AVM execution with Tracy. Implies `tracy`.
+* `tracy`: Enables profiling to [Tracy](https://github.com/wolfpld/tracy).
+  You may need to expand the log filter to see everything, e.g. `RUST_LOG=&quot;warn,ruffle=debug&quot;`
+* `tracy_images`: Enables Tracy frame captures.
+  Implies `tracy`.
+* `tracy_avm`: Enables profiling AVM execution with Tracy.
+  Implies `tracy`.
 * `render_debug_labels`: Enables debug labels during rendering, useful for debugging graphics with [renderdoc](https://renderdoc.org/) or similar.
 
 #### macOS
@@ -3747,7 +3907,7 @@ Ruffle desktop can be built from our [Homebrew Tap](https://github.com/ruffle-rs
 
 `brew install --HEAD ruffle-rs/ruffle/ruffle`
 
-_Note: because it is HEAD-only, you&#039;ll need to run `brew upgrade --fetch-HEAD ruffle` each time you want to update._
+*Note: because it is HEAD-only, you&#039;ll need to run `brew upgrade --fetch-HEAD ruffle` each time you want to update.*
 
 ### Web or Extension
 
@@ -3763,8 +3923,9 @@ Follow the [instructions](https://github.com/ruffle-rs/ruffle-android/blob/main/
 ### Scanner
 
 If you have a collection of &quot;real world&quot; SWFs to test against, the scanner may be used to benchmark
-ruffle&#039;s parsing capabilities. Provided with a folder and an output filename, it will attempt to read
-all of the Flash files and report on the success of such a task.
+ruffle&#039;s parsing capabilities.
+Provided with a folder and an output filename, it will attempt to read all of the Flash files and
+report on the success of such a task.
 
 `cargo run --release --package=ruffle_scanner -- scan folder/with/swfs/ results.csv`
 
@@ -3791,7 +3952,9 @@ This currently requires hardware acceleration, but can be run headless (with no 
 
 ## Sponsors
 
-You can support the development of Ruffle via [GitHub Sponsors](https://github.com/sponsors/ruffle-rs). Your sponsorship will help to ensure the accessibility of Flash content for the future. Thank you!
+You can support the development of Ruffle via [GitHub Sponsors](https://github.com/sponsors/ruffle-rs).
+Your sponsorship will help to ensure the accessibility of Flash content for the future.
+Thank you!
 
 Sincere thanks to the diamond level sponsors of Ruffle:
 
@@ -3823,11 +3986,13 @@ Ruffle is licensed under either of
 
 at your option.
 
-Ruffle depends on third-party libraries under compatible licenses. See [LICENSE.md](LICENSE.md) for full information.
+Ruffle depends on third-party libraries under compatible licenses.
+See [LICENSE.md](LICENSE.md) for full information.
 
 ### Contributing
 
-Ruffle welcomes contribution from everyone. See [CONTRIBUTING.md](CONTRIBUTING.md) for help getting started.
+Ruffle welcomes contribution from everyone.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for help getting started.
 
 Unless you explicitly state otherwise, any contribution intentionally submitted
 for inclusion in the work by you shall be dual licensed as above, without any
