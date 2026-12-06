@@ -4,824 +4,497 @@
         <title>GitHub Trending Today for javascript - JavaScript Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for javascript.</description>
-        <lastBuildDate>Sat, 05 Dec 2026 00:03:22 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 06 Dec 2026 00:03:39 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
         <copyright>All rights reserved 2026, GitHub</copyright>
         <item>
-            <title><![CDATA[addyosmani/agent-skills]]></title>
-            <link>https://github.com/addyosmani/agent-skills</link>
-            <guid>https://github.com/addyosmani/agent-skills</guid>
-            <pubDate>Sat, 05 Dec 2026 00:03:22 GMT</pubDate>
-            <description><![CDATA[Production-grade engineering skills for AI coding agents.]]></description>
+            <title><![CDATA[mksglu/context-mode]]></title>
+            <link>https://github.com/mksglu/context-mode</link>
+            <guid>https://github.com/mksglu/context-mode</guid>
+            <pubDate>Sun, 06 Dec 2026 00:03:39 GMT</pubDate>
+            <description><![CDATA[Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a></h1>
-            <p>Production-grade engineering skills for AI coding agents.</p>
+            <h1><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a></h1>
+            <p>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 122,643</p>
-            <p>Forks: 12,756</p>
-            <p>Stars today: 235 stars today</p>
-            <h2>README</h2><pre># Agent Skills
+            <p>Stars: 34,868</p>
+            <p>Forks: 2,410</p>
+            <p>Stars today: 70 stars today</p>
+            <h2>README</h2><pre># Context Mode
 
-**Production-grade engineering skills for AI coding agents.**
+**A free, local plugin for 11 coding agents. It keeps tool output out of your agent&#039;s context window and keeps all usage data on your machine. The plugin is free forever.**
 
-Skills encode the workflows, quality gates, and best practices that senior engineers use when building software. These ones are packaged so AI agents follow them consistently across every phase of development.
+[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&amp;color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&amp;logo=discord&amp;color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)
 
-&lt;a href=&quot;https://trendshift.io/repositories/25200&quot; target=&quot;_blank&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/25200&quot; alt=&quot;addyosmani%2Fagent-skills | Trendshift&quot; style=&quot;width: 250px; height: 55px;&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
+**35K GitHub stars · 1M npm downloads** (read 2026-12-05, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)
 
-![Addy&#039;s Agent Skills](https://addyosmani.com/assets/images/addys-agent-skills.jpg)
+&gt; The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&amp;utm_medium=readme&amp;utm_content=quote)
 
-```
-  DEFINE          PLAN           BUILD          VERIFY         REVIEW          SHIP
- ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐      ┌──────┐
- │ Idea │ ───▶ │ Spec │ ───▶ │ Code │ ───▶ │ Test │ ───▶ │  QA  │ ───▶ │  Go  │
- │Refine│      │  PRD │      │ Impl │      │Debug │      │ Gate │      │ Live │
- └──────┘      └──────┘      └──────┘      └──────┘      └──────┘      └──────┘
-  /spec          /plan          /build        /test         /review       /ship
-```
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/hero-dark.png&quot;&gt;
+  &lt;img src=&quot;docs/assets/readme/hero-light.png&quot; alt=&quot;Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 10 coding agents with 9 MCP tools.&quot;&gt;
+&lt;/picture&gt;
 
----
+**Contents:** [Why](#why) · [Adoption](#adoption-stars-and-npm-downloads) · [Install](#install) · [Try it](#try-it) · [Use cases](#use-cases) · [Benchmarks](#benchmarks) · [How it works](#how-it-works) · [Tools](#tools) · [Security and privacy](#security-and-privacy) · [Context Mode Gateway](#context-mode-gateway) · [License](#license) · [Community](#community)
 
-## Commands
+## Why
 
-10 slash commands that map to the development lifecycle. Each one activates the right skills automatically.
+A coding agent reads files, runs commands and fetches pages, and every result goes into its context window.
+The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.
 
-| What you&#039;re doing | Command | Key principle |
-|-------------------|---------|---------------|
-| Define what to build | `/spec` | Spec before code |
-| Plan how to build it | `/plan` | Small, atomic tasks |
-| Build incrementally | `/build` | One slice at a time |
-| Prove it works | `/test` | Tests are proof |
-| Set the quality bar | `/constraints` | Decide it once, enforce it everywhere |
-| Review before merge | `/review` | Improve code health |
-| Audit web performance | `/webperf` | Measure before you optimize |
-| Audit accessibility | `/a11y` | Automation is a smoke test; manual verification completes the audit |
-| Simplify the code | `/code-simplify` | Clarity over cleverness |
-| Ship to production | `/ship` | Faster is safer |
+- **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.
+- **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.
+- **The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.
+- **Zero telemetry.** The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes.
+- **Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes.
+- **Code Mode.** The agent writes a short script instead of reading the data, and only what the script prints reaches the context: see [How it works, step 5](#code-mode).
+- **Small replies.** On the 36 bench rows with 10 KB or more of raw output, the plugin&#039;s median reply is 99.4% smaller than the raw output.
 
-In Claude Code these install as plugin commands. Where a built-in command has the same name, as `/review` does, use the namespaced form: `/agent-skills:review`.
+## Adoption: stars and npm downloads
 
-Want fewer manual steps once the spec exists? **`/build auto`** generates the plan and implements every task in a single approved pass — you approve the plan once, then it runs autonomously. It removes the human stepping *between* tasks, not the verification: every task is still test-driven and committed individually, and it pauses on failures or risky steps.
+&lt;table&gt;&lt;tr&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#stars&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/star-history-dark.png&quot;&gt;&lt;img src=&quot;docs/assets/readme/star-history-light.png&quot; alt=&quot;Line chart of cumulative GitHub stars for mksglu/context-mode since 2026-02-23. A daily job redraws it.&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#daily&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/npm-downloads-dark.png&quot;&gt;&lt;img src=&quot;docs/assets/readme/npm-downloads-light.png&quot; alt=&quot;Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;&lt;/table&gt;
 
-Skills also activate automatically based on what you&#039;re doing — designing an API triggers `api-and-interface-design`, building UI triggers `frontend-ui-engineering`, and so on.
+Open the [interactive chart](https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#daily) and point at a bar to read its value. Tabs there show days, weeks, months and years. Stars come from the GitHub GraphQL API (`starredAt`); npm downloads come from `api.npmjs.org/downloads/range`. The total up to 2026-10-29 is 683K npm downloads (`stats.json` keeps a daily copy). A daily job redraws both charts.
 
----
+- **Hacker News.** &quot;MCP server that reduces Claude Code context consumption by 98%&quot; reached the front page with 570+ points and 107 comments on 2026-02-28 ([thread](https://news.ycombinator.com/item?id=47193064)).
+- **GitHub Trending.** A bot that watches GitHub Trending logged the repo there on 14 days from 2026-04-24 to 2026-10-17 ([uibm/trending-watcher](https://github.com/uibm/trending-watcher/issues?q=%22mksglu%2Fcontext-mode%22)).
 
-## Quick Start
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/stargazers-dark.png&quot;&gt;
+  &lt;img src=&quot;docs/assets/readme/stargazers-light.png&quot; alt=&quot;Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and more.&quot;&gt;
+&lt;/picture&gt;
 
-**Fastest path — any agent, one command.** The open [skills CLI](https://github.com/vercel-labs/skills) installs into 70+ agents (Claude Code, Cursor, Codex, Copilot, Cline, and more):
+Starred by engineers at these companies: each name is the company field of 2 or more stargazer profiles, read with the GitHub GraphQL API on 2026-11-01 ([data](docs/assets/readme/data/stargazer-companies.json)).
 
-```bash
-npx skills add addyosmani/agent-skills            # install all 26 skills
-npx skills add addyosmani/agent-skills --list     # browse before installing
-```
+## Install
 
-Or grab individual skills:
+Pick your agent: [Claude Code](#install-claude-code) · [Codex](#install-codex) · [Gemini CLI](#install-gemini) · [Qwen Code](#install-qwen) · [Pi](#install-pi) · [OMP](#install-omp) · [OpenCode](#install-opencode) · [Copilot CLI](#install-copilot-cli) · [Kiro](#install-kiro) · [VS Code](#install-vscode) · [ZCode](#install-zcode)
 
-```bash
-npx skills add addyosmani/agent-skills --skill code-review-and-quality   # five-axis review before merge
-npx skills add addyosmani/agent-skills --skill interview-me              # requirements interrogation, one question at a time
-npx skills add addyosmani/agent-skills --skill test-driven-development   # red-green-refactor, enforced
-```
+Open its block and copy its own install command. Each block also holds the update, check and remove steps, and the [Install guide](https://contextmode.ai/docs/engine/install?utm_source=github&amp;utm_medium=readme&amp;utm_content=install) walks through them.
 
-Prefer a native integration? Pick your tool below.
+The plugin needs Node 24.15.0 or later, from the engines field in [package.json](package.json). On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it.
+contextmode installs as the npm package and command `context-mode`.
+Claude Code, Codex, Gemini CLI and Qwen Code install from GitHub, and each of their commands names the release branch.
 
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Claude Code (recommended)&lt;/b&gt;&lt;/summary&gt;
+&lt;details id=&quot;install-claude-code&quot;&gt;&lt;summary&gt;&lt;b&gt;Claude Code&lt;/b&gt;&lt;/summary&gt;
 
-**Marketplace install:**
-
-```
-/plugin marketplace add addyosmani/agent-skills
-/plugin install agent-skills@addy-agent-skills
+```sh
+claude plugin marketplace add mksglu/context-mode
+claude plugin install context-mode@context-mode
 ```
 
-&gt; **SSH errors?** The marketplace clones repos via SSH. If you don&#039;t have SSH keys set up on GitHub, either [add your SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) or use the full HTTPS URL to force HTTPS cloning during the marketplace-add step:
-&gt; ```bash
-&gt; /plugin marketplace add https://github.com/addyosmani/agent-skills.git
-&gt; /plugin install agent-skills@addy-agent-skills
-&gt; ```
-&gt;
-&gt; If `/plugin install` still fails with `git@github.com: Permission denied (publickey)` on Windows or macOS, the recommended workaround is to configure Git once to rewrite GitHub SSH URLs to HTTPS for subprocess clones:
-&gt; ```bash
-&gt; git config --global url.&quot;https://github.com/&quot;.insteadOf git@github.com:
-&gt; ```
-
-**Local / development:**
-
-```bash
-git clone https://github.com/addyosmani/agent-skills.git
-claude --plugin-dir /path/to/agent-skills
+```sh
+# update
+claude plugin update context-mode@context-mode
+# check
+claude plugin list
+# remove
+claude plugin marketplace remove context-mode
 ```
+
+Hooks ✓ (package) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-codex&quot;&gt;&lt;summary&gt;&lt;b&gt;Codex&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+codex plugin marketplace add mksglu/context-mode
+codex plugin add context-mode@context-mode
+# one-time step: trust the plugin hooks
+npm i -g context-mode
+context-mode setup --agents codex
+```
+
+```sh
+# update
+codex plugin marketplace upgrade context-mode
+# check
+codex mcp list
+# remove
+codex plugin remove context-mode@context-mode
+```
+
+Hooks ✓ (hook file) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-gemini&quot;&gt;&lt;summary&gt;&lt;b&gt;Gemini CLI&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+gemini extensions install https://github.com/mksglu/context-mode
+```
+
+```sh
+# update
+gemini extensions update context-mode
+# check
+GEMINI_CLI_TRUST_WORKSPACE=true gemini mcp list
+# remove
+gemini extensions uninstall context-mode
+```
+
+Hooks ✓ (package) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-qwen&quot;&gt;&lt;summary&gt;&lt;b&gt;Qwen Code&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+qwen extensions install https://github.com/mksglu/context-mode:context-mode
+```
+
+```sh
+# update
+qwen extensions update context-mode
+# check
+qwen extensions list
+# remove
+qwen extensions uninstall context-mode
+```
+
+Hooks ✓ (package) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-pi&quot;&gt;&lt;summary&gt;&lt;b&gt;Pi&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+pi install npm:context-mode
+```
+
+```sh
+# update
+pi update --extensions
+# check
+pi list
+# remove
+pi remove npm:context-mode
+```
+
+Hooks ✓ (the plugin&#039;s own event handlers) · MCP ✓ (ctx tools built into the plugin) · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-omp&quot;&gt;&lt;summary&gt;&lt;b&gt;OMP&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+omp plugin install context-mode
+```
+
+```sh
+# update
+omp plugin upgrade context-mode
+# check
+omp plugin list
+# remove
+omp plugin uninstall context-mode
+```
+
+Hooks ✓ (the plugin&#039;s own event handlers) · MCP ✓ (ctx tools built into the plugin) · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-opencode&quot;&gt;&lt;summary&gt;&lt;b&gt;OpenCode&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+opencode plugin add context-mode
+```
+
+```sh
+# update
+opencode plugin update
+# check
+opencode mcp list --pure          # OpenCode 1.19
+opencode mcp list --standalone    # OpenCode 2
+# remove
+opencode plugin remove context-mode
+```
+
+Hooks ✓ (the plugin&#039;s own event handlers) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-copilot-cli&quot;&gt;&lt;summary&gt;&lt;b&gt;Copilot CLI&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+npm i -g context-mode
+context-mode setup --agents copilot-cli
+```
+
+```sh
+# update
+context-mode upgrade
+# check
+context-mode doctor --agents copilot-cli
+copilot mcp list
+# remove
+context-mode setup --remove --agents copilot-cli
+```
+
+Hooks ✓ (hook file) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-kiro&quot;&gt;&lt;summary&gt;&lt;b&gt;Kiro&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+npm i -g context-mode
+context-mode setup --agents kiro
+```
+
+```sh
+# update
+context-mode upgrade
+# check
+context-mode doctor --agents kiro
+# remove
+context-mode setup --remove --agents kiro
+```
+
+Hooks ✓ (hook file) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-vscode&quot;&gt;&lt;summary&gt;&lt;b&gt;VS Code (Copilot)&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+npm i -g context-mode
+context-mode setup --agents vscode
+```
+
+```sh
+# update
+context-mode upgrade
+# check
+context-mode doctor --agents vscode
+# remove
+context-mode setup --remove --agents vscode
+```
+
+Hooks ✓ (hook file) · MCP ✓ · Skills ✓
+
+&lt;/details&gt;
+&lt;details id=&quot;install-zcode&quot;&gt;&lt;summary&gt;&lt;b&gt;ZCode&lt;/b&gt;&lt;/summary&gt;
+
+```sh
+zcode plugins marketplace add mksglu/context-mode
+zcode plugins install context-mode@context-mode
+```
+
+```sh
+# update
+zcode plugins update context-mode@context-mode
+# check
+zcode plugins list
+# remove
+zcode plugins uninstall context-mode@context-mode
+```
+
+Hooks ✓ (hook file) · MCP ✓ · Skills ✓
 
 &lt;/details&gt;
 
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Cursor&lt;/b&gt;&lt;/summary&gt;
+The npm route works for every agent:
 
-Put workflow skills under `.cursor/skills/` (sync from `agent-skills/skills/`) and short policies in `.cursor/rules/*.mdc` — do not paste full skills into rules. Both directories live in your project; this repo does not ship a `.cursor/` folder. See [docs/cursor-setup.md](docs/cursor-setup.md).
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Antigravity CLI&lt;/b&gt;&lt;/summary&gt;
-
-Install as a native plugin for skills and subagents. In affected Antigravity CLI releases, legacy command TOMLs are reported as converted but their wrapper commands are not discoverable; invoke the underlying namespaced skills directly. See [docs/antigravity-setup.md](docs/antigravity-setup.md#lifecycle-workflows-and-command-compatibility).
-
-**Install from the repo:**
-
-```bash
-agy plugin install https://github.com/addyosmani/agent-skills.git
+```sh
+npm i -g context-mode
+context-mode setup
 ```
 
-**Install from a local clone:**
+Setup is also the repair. It shows a plan, saves your earlier config, then applies the plan; when a step ends early, it restores the saved config. To uninstall:
 
-```bash
-git clone https://github.com/addyosmani/agent-skills.git
-agy plugin install ./agent-skills
+```sh
+context-mode setup --remove
+npm rm -g context-mode
 ```
 
+Restart the agent, then run `/ctx-doctor` in it. Each check prints PASS or a fix command, and the [Doctor guide](https://contextmode.ai/docs/engine/doctor?utm_source=github&amp;utm_medium=readme&amp;utm_content=install-doctor) explains each check.
+
+&lt;details&gt;&lt;summary&gt;&lt;b&gt;How we tested the install&lt;/b&gt;&lt;/summary&gt;
+
+Every agent gets hooks, the MCP server and the plugin skills; the last line of each block above says how.
+Hooks reach each agent in one of three ways: in the plugin package (Claude Code, Gemini CLI, Qwen Code), in a hook file (Codex, Copilot CLI, Kiro, VS Code, ZCode), or in a plugin inside the agent (OpenCode, Pi, OMP). The [Agents guide](https://contextmode.ai/docs/engine/agents?utm_source=github&amp;utm_medium=readme&amp;utm_content=install-agents) shows what each agent runs.
+We ran the real binary of each agent with the plugin hook: Claude Code, Codex, Gemini CLI, Qwen Code, Pi, OpenCode, Copilot CLI and ZCode. Each run used a clean temp home and a local test model, on 2.0.0-next.15. OMP 18.20.0 ran the same way with ADR-0026, and CI installs the real OMP on Linux, macOS and Windows.
+For VS Code and Kiro, the check covers the hook setup: VS Code runs the hook command with the documented payload, and kiro-cli 2.35.2 loads all 6 hook entries.
+CI runs setup, doctor, a hook and an MCP handshake for all 11 agents from the packed package on Linux, macOS and Windows. Record: [HOOKS-FIRE.md](docs/architecture/release/HOOKS-FIRE.md).
+Each agent uses its own install command, and [ADR-0023](docs/architecture/adr/ADR-0023-native-install.md) says why.
+
 &lt;/details&gt;
 
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Gemini CLI&lt;/b&gt;&lt;/summary&gt;
+Your first task with the plugin, step by step: [First session](https://contextmode.ai/docs/engine/first-session?utm_source=github&amp;utm_medium=readme&amp;utm_content=install-next). Or paste a prompt from [Try it](#try-it) right now.
 
-Install as native skills for auto-discovery, or add to `GEMINI.md` for persistent context. See [docs/gemini-cli-setup.md](docs/gemini-cli-setup.md).
+## Try it
 
-**Install from the repo:**
-
-```bash
-gemini skills install https://github.com/addyosmani/agent-skills.git --path skills
+Paste one of these prompts into your agent after the install. Each one ran once, live, in Claude Code 2.1.312, and its answer matched the source data ([evidence and rerun steps](bench/evidence/try-it-2026-11-02/README.md)). The headline numbers in [Benchmarks](#benchmarks) use the median of 5 runs. Other agents do the same job with the same tools: `ctx_execute`, `ctx_index` and `ctx_search`.
+After a prompt, run the stats skill and read the report yourself ([See the saving](#see-the-saving)).
+```text
+On https://react.dev/reference/react/useEffect, show me the example that connects to a chat server and cleans up, and list the rules for the dependency array.
 ```
-
-**Install from a local clone:**
-
-```bash
-gemini skills install ./agent-skills/skills/
+The hook sends WebFetch to the sandbox, and the agent searches the page for the example and the rules. 601,984 B raw, 20,860 B reached the context, 96.5% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5).
+```text
+Fetch https://jsonplaceholder.typicode.com/photos. Which photo has the longest title (give its id and title), and how many photos have a title that contains the word &quot;est&quot;?
 ```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Windsurf&lt;/b&gt;&lt;/summary&gt;
-
-Add skill contents to your Windsurf rules configuration. See [docs/windsurf-setup.md](docs/windsurf-setup.md).
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;OpenCode&lt;/b&gt;&lt;/summary&gt;
-
-Copy skills to `.opencode/skills/` (or `~/.config/opencode/skills/`), add a project-local `AGENTS.md`, and use the built-in `skill` tool for agent-driven execution. Optional slash commands can be added under `.opencode/commands/`.
-
-See [docs/opencode-setup.md](docs/opencode-setup.md).
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;GitHub Copilot&lt;/b&gt;&lt;/summary&gt;
-
-Use agent definitions from `agents/` as Copilot personas and skill content in `.github/copilot-instructions.md`. The lifecycle slash commands (`/spec`, `/plan`, `/build`, `/test`, `/review`, `/ship`) are Claude Code commands and do not appear in Copilot; invoke the skills by name (`/spec-driven-development`, …) instead. See [docs/copilot-setup.md](docs/copilot-setup.md).
-
-Using the standalone `copilot` CLI? Install it as a plugin — see [docs/copilot-cli-setup.md](docs/copilot-cli-setup.md).
-
-&lt;/details&gt;
-
-&lt;details&gt;
-  &lt;summary&gt;&lt;b&gt;Kiro IDE &amp; CLI &lt;/b&gt;&lt;/summary&gt;
-  Skills for Kiro reside under &quot;.kiro/skills/&quot; and can be stored under Project or Global level. Kiro also supports Agents.md. See Kiro docs at https://kiro.dev/docs/skills/
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Codex&lt;/b&gt;&lt;/summary&gt;
-
-Install as a native Codex plugin (Codex CLI v0.122+):
-
-```bash
-codex plugin marketplace add addyosmani/agent-skills
-codex plugin add agent-skills@agent-skills
+The agent runs code over 5,000 JSON records in the sandbox and gets back two answers. 1,039,898 B raw, 393 B reached the context, 99.96% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5). The answer is two short facts, so this is the best case of the four.
+```text
+Here is a Linux syslog sample: https://raw.githubusercontent.com/logpai/loghub/master/Linux/Linux_2k.log. How many authentication failures does it contain, and which 3 remote hosts caused the most?
 ```
-
-The first command registers the marketplace; the second installs the plugin. Codex reads the root `skills/` directory directly through `.codex-plugin/plugin.json`. Once installed, invoke skills in chat using `@` (e.g., `@spec-driven-development`). See [docs/codex-setup.md](docs/codex-setup.md) for local installation and troubleshooting.
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Command Code&lt;/b&gt;&lt;/summary&gt;
-
-Install natively with the built-in `cmd skills` command. Command Code clones the repo, discovers every `SKILL.md`, and installs into `.commandcode/skills/`:
-
-```bash
-cmd skills add addyosmani/agent-skills            # pick skills to install (project)
-cmd skills add addyosmani/agent-skills --global   # install for all projects (~/.commandcode/skills/)
-cmd skills add addyosmani/agent-skills -s spec-driven-development  # install a specific skill
+The agent counts failures in a 1,999-line syslog in the sandbox. 216,485 B raw, 566 B reached the context, 99.7% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5).
+```text
+What are the top 10 stories on the Hacker News front page right now? Give title, points and domain for each.
 ```
+The hook sends WebFetch to the sandbox, and the agent reads ten stories from the page. 35,087 B raw, 1,501 B reached the context, 95.7% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5). The front page changes, so the raw size changes with each run.
 
-Installed skills show up in the TUI slash menu, e.g. `/spec-driven-development`. See [docs/commandcode-setup.md](docs/commandcode-setup.md).
+### See the saving
 
-&lt;/details&gt;
+Run the stats skill right after a prompt. Each agent uses its own command; the skill calls `ctx_stats` and shows its report unchanged.
 
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Other Agents&lt;/b&gt;&lt;/summary&gt;
+| Agent | Command |
+|---|---|
+| Claude Code | `/ctx-stats` |
+| Codex | `$ctx-stats` |
+| Copilot CLI | `/ctx-stats` |
+| Gemini CLI | `Call ctx_stats and show me the report.` |
+| Kiro | `Call ctx_stats and show me the report.` |
+| OMP | `/skill:ctx-stats` |
+| OpenCode | `Call ctx_stats and show me the report.` |
+| Pi | `/skill:ctx-stats` |
+| Qwen Code | `Call ctx_stats and show me the report.` |
+| VS Code (Copilot) | `/ctx-stats` |
+| ZCode | `Call ctx_stats and show me the report.` |
 
-Skills are plain Markdown - they work with any agent that accepts system prompts or instruction files. See [docs/getting-started.md](docs/getting-started.md). Hosts that install the pack but aren&#039;t listed above are in [docs/other-hosts.md](docs/other-hosts.md).
+The first lines of a real report, after the JSON prompt above ran as one `ctx_execute` call:
 
-&lt;/details&gt;
+```text
+context-mode stats
+────────────────────────────────────────────────────────────────────────────────
 
-
-
----
-
-## Adoption
-
-Already installed? How you roll the pack out depends on your codebase. The **[Adoption Guide](docs/adoption-guide.md)** covers two paths: the full lifecycle from day one for a greenfield project, or an incremental, verification-first rollout for an established codebase.
-
----
-
-## All 26 Skills
-
-The commands above are entry points. The pack includes 26 skills total — 25 lifecycle skills plus the `using-agent-skills` meta-skill. Each skill is a structured workflow with steps, verification gates, and anti-rationalization tables. You can also reference any skill directly.
-
-### Meta - Discover which skill applies
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [using-agent-skills](skills/using-agent-skills/SKILL.md) | Maps incoming work to the right skill workflow and defines shared operating rules | Starting a session or deciding which skill applies |
-
-### Define - Clarify what to build
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [interview-me](skills/interview-me/SKILL.md) | One-question-at-a-time interview that extracts what the user actually wants instead of what they think they should want, until ~95% confidence | The ask is underspecified, or the user invokes &quot;interview me&quot; / &quot;grill me&quot; |
-| [idea-refine](skills/idea-refine/SKILL.md) | Structured divergent/convergent thinking to turn vague ideas into concrete proposals | You have a rough concept that needs exploration |
-| [spec-driven-development](skills/spec-driven-development/SKILL.md) | Write a PRD covering objectives, commands, structure, code style, testing, and boundaries before any code | Starting a new project, feature, or significant change |
-| [constraint-driven-development](skills/constraint-driven-development/SKILL.md) | Interviews you for a quality bar with sane default thresholds, writes CONSTRAINTS.md, places each check by cost, and catches agents silencing checks or skipping tests to get green | No standards are written down, or an agent is producing more than anyone reads |
-
-### Plan - Break it down
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [planning-and-task-breakdown](skills/planning-and-task-breakdown/SKILL.md) | Decompose specs into small, verifiable tasks with acceptance criteria and dependency ordering | You have a spec and need implementable units |
-
-### Build - Write the code
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [incremental-implementation](skills/incremental-implementation/SKILL.md) | Thin vertical slices - implement, test, verify, commit. Feature flags, safe defaults, rollback-friendly changes | Any change touching more than one file |
-| [test-driven-development](skills/test-driven-development/SKILL.md) | Red-Green-Refactor, test pyramid (80/15/5), test sizes, DAMP over DRY, Beyonce Rule, browser testing | Implementing logic, fixing bugs, or changing behavior |
-| [context-engineering](skills/context-engineering/SKILL.md) | Feed agents the right information at the right time - rules files, context packing, MCP integrations | Starting a session, switching tasks, or when output quality drops |
-| [source-driven-development](skills/source-driven-development/SKILL.md) | Ground every framework decision in official documentation - verify, cite sources, flag what&#039;s unverified | You want authoritative, source-cited code for any framework or library |
-| [doubt-driven-development](skills/doubt-driven-development/SKILL.md) | Adversarial fresh-context review of every non-trivial decision in-flight - CLAIM → EXTRACT → DOUBT → RECONCILE → STOP, with optional user-authorized cross-model escalation | Stakes are high (production, security, irreversible), working in unfamiliar code, or a confident output is cheaper to verify now than to debug later |
-| [frontend-ui-engineering](skills/frontend-ui-engineering/SKILL.md) | Component architecture, design systems, state management, responsive design, WCAG 2.1 AA accessibility | Building or modifying user-facing interfaces |
-| [api-and-interface-design](skills/api-and-interface-design/SKILL.md) | Contract-first design, Hyrum&#039;s Law, One-Version Rule, error semantics, boundary validation | Designing APIs, module boundaries, or public interfaces |
-
-### Verify - Prove it works
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [browser-testing-with-devtools](skills/browser-testing-with-devtools/SKILL.md) | Chrome DevTools MCP for live runtime data - DOM inspection, console logs, network traces, performance profiling | Building or debugging anything that runs in a browser |
-| [debugging-and-error-recovery](skills/debugging-and-error-recovery/SKILL.md) | Five-step triage: reproduce, localize, reduce, fix, guard. Stop-the-line rule, safe fallbacks | Tests fail, builds break, or behavior is unexpected |
-
-### Review - Quality gates before merge
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [code-review-and-quality](skills/code-review-and-quality/SKILL.md) | Five-axis review, change sizing (~100 lines), severity labels (Nit/Optional/FYI), review speed norms, splitting strategies | Before merging any change |
-| [code-simplification](skills/code-simplification/SKILL.md) | Chesterton&#039;s Fence, Rule of 500, reduce complexity while preserving exact behavior | Code works but is harder to read or maintain than it should be |
-| [security-and-hardening](skills/security-and-hardening/SKILL.md) | OWASP Top 10 prevention, auth patterns, secrets management, dependency auditing, three-tier boundary system | Handling user input, auth, data storage, or external integrations |
-| [performance-optimization](skills/performance-optimization/SKILL.md) | Measure-first approach - Core Web Vitals targets, profiling workflows, bundle analysis, anti-pattern detection | Performance requirements exist or you suspect regressions |
-| [accessibility-engineering](skills/accessibility-engineering/SKILL.md) | Audit an existing interface for WCAG 2.2 AA conformance and remediate the violations found - axe-core and pa11y commands, keyboard and screen reader testing, severity triage | Auditing a page or component for accessibility before shipping |
-
-### Ship - Deploy with confidence
-
-| Skill | What It Does | Use When |
-|-------|-------------|----------|
-| [git-workflow-and-versioning](skills/git-workflow-and-versioning/SKILL.md) | Trunk-based development, atomic commits, change sizing (~100 lines), the commit-as-save-point pattern | Making any code change (always) |
-| [ci-cd-and-automation](skills/ci-cd-and-automation/SKILL.md) | Shift Left, Faster is Safer, feature flags, quality gate pipelines, failure feedback loops | Setting up or modifying build and deploy pipelines |
-| [deprecation-and-migration](skills/deprecation-and-migration/SKILL.md) | Code-as-liability mindset, compulsory vs advisory deprecation, migration patterns, zombie code removal | Removing old systems, migrating users, or sunsetting features |
-| [documentation-and-adrs](skills/documentation-and-adrs/SKILL.md) | Architecture Decision Records, API docs, inline documentation standards - document the *why* | Making architectural decisions, changing APIs, or shipping features |
-| [observability-and-instrumentation](skills/observability-and-instrumentation/SKILL.md) | Structured logging, RED metrics, OpenTelemetry tracing, symptom-based alerting - instrument as you build | Adding telemetry, or shipping anything that runs in production |
-| [shipping-and-launch](skills/shipping-and-launch/SKILL.md) | Pre-launch checklists, feature flag lifecycle, staged rollouts, rollback procedures, monitoring setup | Preparing to deploy to production |
-
----
-
-## Agent Personas
-
-Pre-configured specialist personas for targeted reviews:
-
-| Agent | Role | Perspective |
-|-------|------|-------------|
-| [code-reviewer](agents/code-reviewer.md) | Senior Staff Engineer | Five-axis code review with &quot;would a staff engineer approve this?&quot; standard |
-| [test-engineer](agents/test-engineer.md) | QA Specialist | Test strategy, coverage analysis, and the Prove-It pattern |
-| [security-auditor](agents/security-auditor.md) | Security Engineer | Vulnerability detection, threat modeling, OWASP assessment |
-| [web-performance-auditor](agents/web-performance-auditor.md) | Web Performance Engineer | Core Web Vitals audit with Quick/Deep modes and a metric-honesty rule; run it via `/webperf` |
-| [accessibility-auditor](agents/accessibility-auditor.md) | Accessibility Engineer | WCAG 2.2 AA audit with a scorecard and findings ranked by real user impact; run it via `/a11y` |
-
-See [docs/agents.md](docs/agents.md) for the decision matrix, orchestration rules, and how personas compose with skills and slash commands.
-
----
-
-## Reference Checklists
-
-Quick-reference material that skills pull in when needed:
-
-| Reference | Covers |
-|-----------|--------|
-| [definition-of-done.md](references/definition-of-done.md) | Project-wide standing bar every change clears, contrasted with per-task acceptance criteria |
-| [testing-patterns.md](references/testing-patterns.md) | Test structure, naming, mocking, React/API/E2E examples, anti-patterns (JavaScript/TypeScript) |
-| [security-checklist.md](references/security-checklist.md) | Pre-commit checks, auth, input validation, headers, CORS, OWASP Top 10 |
-| [performance-checklist.md](references/performance-checklist.md) | Core Web Vitals targets, frontend/backend checklists, measurement commands |
-| [accessibility-checklist.md](references/accessibility-checklist.md) | Keyboard nav, screen readers, visual design, ARIA, testing tools |
-| [observability-checklist.md](references/observability-checklist.md) | On-call questions, structured logging, RED/USE metrics, tracing, symptom-based alerting, pre-launch gate |
-| [orchestration-patterns.md](references/orchestration-patterns.md) | Endorsed multi-persona orchestration patterns, anti-patterns, and the &quot;personas don&#039;t invoke personas&quot; rule |
-
----
-
-## How Skills Work
-
-Every skill follows a consistent anatomy:
-
+This session · 1 call · &lt;1m active
+  1015.5 KB became 3.7 KB: 1011.8 KB kept out (99.6%)
+  Without context-mode |████████████████████████████████████████|  1015.5 KB
+  With context-mode    |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|     3.7 KB
+  about 259K tokens kept out, 1.3 times a 200K window
 ```
-┌─────────────────────────────────────────────────┐
-│  SKILL.md                                       │
-│                                                 │
-│  ┌─ Frontmatter ─────────────────────────────┐  │
-│  │ name: lowercase-hyphen-name               │  │
-│  │ description: Guides agents through [task].│  │
-│  │              Use when…                    │  │
-│  └───────────────────────────────────────────┘  │                                                                                                
-│  Overview         → What this skill does        │
-│  When to Use      → Triggering conditions       │
-│  Process          → Step-by-step workflow       │
-│  Rationalizations → Excuses + rebuttals         │
-│  Red Flags        → Signs something&#039;s wrong     │
-│  Verification     → Evidence requirements       │
-└─────────────────────────────────────────────────┘
-```
+Captured 2026-11-03 with 2.0.0-next.35: `release-out/server.mjs` over MCP in a temp HOME.
 
-**Key design choices:**
+Next, the same numbers for 20 real tools, in [Use cases](#use-cases).
 
-- **Process, not prose.** Skills are workflows agents follow, not reference docs they read. Each has steps, checkpoints, and exit criteria.
-- **Anti-rationalization.
+## Use cases
+
+Real tool output from public projects, run through Context Mode. Bench of 2026-11-01 on 2.0.0-next.23 (commit 16a4bcc5), median of 5 runs.
+
+| What you do | Tool | Raw | Reaches the context | Saved |
+|---|---|---:|---:|---:|
+| [Read a browser page](bench/a-sandbox/README.md#a-devtools-mcp-snapshot) | Chrome DevTools MCP `take_snapshot`, [Code Mode](#code-mode) | 136,514 B | 463 B | 99.7% |
+| [List 40 issues](bench/a-sandbox/README.md#a-gh-issue-list-vite) | GitHub CLI `gh issue list --json`, [Code Mode](#code-mode) | 182,943 B | 850 B | 99.5% |
+| [List 25 pull requests with checks](bench/a-sandbox/README.md#a-gh-pr-list-vite) | GitHub CLI `gh pr list --json`, [Code Mode](#code-mode) | 195,471 B | 776 B | 99.6% |
+| [Look up library docs](bench/a-sandbox/README.md#a-context7-query-docs-vite) | Context7 `query-docs`, [Code Mode](#code-mode) | 6,917 B | 473 B | 93.2% |
+| [Run 1,106 tests](bench/a-sandbox/README.md#a-vitest-run-vite) | Vitest `vitest run --reporter=verbose`, [Code Mode](#code-mode) | 62,909 B | 429 B | 99.3% |
+| [Lint a source folder](bench/a-sandbox/README.md#a-biome-lint-vite) | Biome `biome lint --reporter=json`, [Code Mode](#code-mode) | 288,523 B | 577 B | 99.8% |
+| [Install a workspace](bench/a-sandbox/README.md#a-pnpm-install-vite) | pnpm `pnpm install --frozen-lockfile`, [Code Mode](#code-mode) | 14,988 B | 199 B | 98.7% |
+| [Install packages](bench/a-sandbox/README.md#a-npm-install-log) | npm `npm install --loglevel http`, [Code Mode](#code-mode) | 37,761 B | 435 B | 98.8% |
+| [Read container logs](bench/a-sandbox/README.md#a-docker-logs-mongo) | Docker `docker logs`, [Code Mode](#code-mode) | 60,374 B | 587 B | 99.0% |
+| [Plan 72 resources](bench/a-sandbox/README.md#a-terraform-plan) | Terraform `terraform plan`, [Code Mode](#code-mode) | 34,081 B | 166 B | 99.5% |
+| [Read 300 commits with file stats](bench/a-sandbox/README.md#a-git-log-stat-vite) | git `git log --stat`, [Code Mode](#code-mode) | 164,385 B | 268 B | 99.8% |
+| [Read an 89 KB source file](bench/f-hook-redirect/README.md#f-read-vite-config) | Read, sent to `ctx_execute` by the hook | 91,362 B | 375 B | 99.6% |
+| [Fetch a 265 KB docs page](bench/f-hook-redirect/README.md#f-webfetch-vite-docs) | WebFetch, sent to `ctx_index` and `ctx_search` | 271,731 B | 439 B | 99.8% |
+| [Fetch a 214 KB API reply](bench/f-hook-redirect/README.md#f-bash-curl-post) | curl in Bash, replaced after it runs | 219,175 B | 291 B | 99.9% |
+| [Print a 187 KB git log in Bash](bench/f-hook-redirect/README.md#f-bash-dump-post) | Bash, output replaced after it runs | 191,120 B | 204 B | 99.9% |
+| [Print the same git log through a host tool](bench/d-externalize/README.md#d-real-git-log) | Host tool output over the cap, indexed whole | 191,120 B | 2,842 B | 98.5% |
+| [Print a 214 KB GitHub API reply through a host tool](bench/d-externalize/README.md#d-real-github-json) | Host tool output over the cap, indexed whole | 219,175 B | 4,060 B | 98.1% |
+| [Read a 45 KB log file](bench/f-hook-redirect/README.md#f-read-large-file) | Read, sent to `ctx_execute` by the hook | 46,216 B | 371 B | 99.2% |
+| [Read a 60 KB source file](bench/f-hook-redirect/README.md#f-read-big-source) | Read, sent to `ctx_execute` by the hook | 61,576 B | 374 B | 99.4% |
+| [Debug for a full session: 8 outputs, 3 searches](bench/g-overhead/README.md#g-session-total) | All hooks and tools | 281,261 B | 3,266 B | 98.8% |
+
+Source: [bench/results/2026-11-01-darwin-arm64.json](bench/results/2026-11-01-darwin-arm64.json), one row per line; [SOURCE.md](bench/fixtures/data/SOURCE.md) names where each input comes from.
+Click a task to open its case: the command, the input file with its sha256, and the run command, so you can run t
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>JavaScript</category>
         </item>
         <item>
-            <title><![CDATA[poteto/hiring-without-whiteboards]]></title>
-            <link>https://github.com/poteto/hiring-without-whiteboards</link>
-            <guid>https://github.com/poteto/hiring-without-whiteboards</guid>
-            <pubDate>Sat, 05 Dec 2026 00:03:21 GMT</pubDate>
-            <description><![CDATA[⭐️ Companies that don't have a broken hiring process]]></description>
+            <title><![CDATA[CesiumGS/cesium]]></title>
+            <link>https://github.com/CesiumGS/cesium</link>
+            <guid>https://github.com/CesiumGS/cesium</guid>
+            <pubDate>Sun, 06 Dec 2026 00:03:38 GMT</pubDate>
+            <description><![CDATA[An open-source JavaScript library for world-class 3D globes and maps 🌎]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/poteto/hiring-without-whiteboards">poteto/hiring-without-whiteboards</a></h1>
-            <p>⭐️ Companies that don't have a broken hiring process</p>
+            <h1><a href="https://github.com/CesiumGS/cesium">CesiumGS/cesium</a></h1>
+            <p>An open-source JavaScript library for world-class 3D globes and maps 🌎</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 53,879</p>
-            <p>Forks: 4,010</p>
-            <p>Stars today: 27 stars today</p>
-            <h2>README</h2><pre># Hiring Without Whiteboards
+            <p>Stars: 16,017</p>
+            <p>Forks: 3,911</p>
+            <p>Stars today: 2 stars today</p>
+            <h2>README</h2><pre># CesiumJS
 
-A list of companies (or teams) that don&#039;t do &quot;whiteboard&quot; interviews. &quot;Whiteboards&quot; are used as a metaphor, and are a _symbol_ for the kinds of CS trivia questions that are associated with bad interview practices. Whiteboards are not bad – CS trivia questions are. Using sites like HackerRank/LeetCode _probably_ fall into a similar category.
+[![Build Status](https://github.com/CesiumGS/cesium/actions/workflows/dev.yml/badge.svg)](https://github.com/CesiumGS/cesium/actions/workflows/dev.yml)
+[![npm](https://img.shields.io/npm/v/cesium)](https://www.npmjs.com/package/cesium)
+[![Docs](https://img.shields.io/badge/docs-online-orange.svg)](https://cesium.com/learn/)
 
-The companies and teams listed here use interview techniques and questions that resemble day-to-day work. For example, pairing on a real world problem or a paid/unpaid take home exercise. Read (and contribute to) [our recommendations](RECOMMENDATIONS.md) for ways to conduct better interviews.
+![Cesium](https://github.com/CesiumGS/cesium/wiki/logos/Cesium_Logo_Color.jpg)
 
-### tl;dr
+CesiumJS is a JavaScript library for creating 3D globes and 2D maps in a web browser without a plugin. It uses WebGL for hardware-accelerated graphics, and is cross-platform, cross-browser, and tuned for dynamic-data visualization.
 
-- Discussing a real world problem (with or without whiteboard) is 👍
-- Solving CS trivia, technical puzzles, riddles, brainteasers (with or without whiteboard) is 👎
-
-Please open a [PR](https://github.com/poteto/hiring-without-whiteboards/pull/new/master) to be added.
-
-### Duds
-
-If you&#039;ve been through an interview with one of these companies recently, and your experience suggests otherwise from their description, please open a [PR](https://github.com/poteto/hiring-without-whiteboards/pull/new/master) to remove them from this list.
-
-### Discussion and other reads
-
-&lt;!--lint disable--&gt;
-
-- Discussion
-  - [HackerNews (2017)](https://news.ycombinator.com/item?id=13874026)
-  - [HackerNews (2020)](https://web.archive.org/web/20260123042620/https://news.ycombinator.com/item?id=23981795)
-- [Finding a better alternative to the whiteboard interview](https://theoutline.com/post/1256/finding-a-better-alternative-to-the-whiteboard-interview)
-- [How to hire engineering talent without the BS](https://jes.al//2023/03/how-to-hire-engineering-talent-without-the-bs/)
-- [How I Hire Programmers](http://www.aaronsw.com/weblog/hiring.en) by Aaron Swartz
-
-&lt;!--lint enable--&gt;
+Built on open formats, CesiumJS is designed for robust interoperability and scaling for massive datasets.
 
 ---
 
-## 0 - 9
+[**Examples**](https://sandcastle.cesium.com/) :earth_asia: [**Docs**](https://cesium.com/learn/cesiumjs-learn/) :earth_americas: [**Website**](https://cesium.com/cesiumjs) :earth_africa: [**Forum**](https://community.cesium.com/) :earth_asia: [**User Stories**](https://cesium.com/user-stories/)
 
-- [1000.software](https://www.1000.software/careers) | Krakow, Poland / Remote | Series of 2 interviews first on soft skills, second on technical skills (how to build things, how to solve specific, real world problem, best practice) and meeting with a team leader. Sometimes a take home, simple project.
+---
 
-## A - C
+## :rocket: Get started
 
-- [Aalyria](https://ats.rippling.com/aalyria-careers/jobs) | Remote | Timeboxed design exercise and related coding exercise, followed by a technical/behavioral discussion with the team, and behavioral interview with leadership
-- [Able](https://able.co/careers) | Lima, PE / Remote | Coding interview, Technical interview (Backlog Refinement + System Design), Leadership interview (Behavioural)
-- [Abstract](https://www.abstract.com) | San Francisco, CA
-- [Accenture](https://www.accenture.com/us-en/careers) | San Francisco, CA / Los Angeles, CA / New York, NY / Kuala Lumpur, Malaysia | Technical phone discussion with architecture manager, followed by behavioral interview focusing on soft skills
-- [Accredible](https://www.accredible.com/careers) | Cambridge, UK / San Francisco, CA / Remote | Take home project, then a pair-programming and discussion onsite / Skype round.
-- [Acko](https://www.acko.com/careers) | Mumbai, India | Phone interview, followed by a small take home problem. Finally a F2F or skype pair programming session
-- [Acumen](https://www.acumenci.com/careers/) | London, UK | Small take home test, and sit in on some sprint rituals on-site
-- [Adaface](https://www.adaface.com) | Remote/ Singapore, Singapore / Bangalore, India | Conversational on-the-job technical assessment, followed by video calls with technical lead and founders
-- [AdCellerant](https://adcellerant.com/career-job-listing/) | Denver, CO | Technical phone screen, 5-day take home code challenge, then on-site interview comprised of cultural and technical discussions
-- [Adeva](https://adevait.com) | New York, USA | 4 steps interviewing process that includes online coding assignment + lead engineer call.
-- [AdEx Network](https://www.adex.network) | Sofia, Bulgaria / Remote | Email screening process, followed by a take-home assignment
-- [Admiral](https://getadmiral.com) | Gainesville, FL / Remote | Intro phone call with hiring manager, take-home assignment, (mostly) non-technical on-site with team/leadership
-- [Adnymics](https://adnymics.com) | Munich, DE | Take home project, then work with the team for a day
-- [Adthena](https://adthena.com) | London, UK | Takehome project and discussion on-site
-- [Adyen](https://www.adyen.com) | Amsterdam, NL | Take-home assignment, design discussion based on take home, culture fit etc. Provides visa sponsorship to the Netherlands.
-- [Affinipay](https://www.affinipay.com) | Austin, TX | Short takehome project + video interview about coding with engineering manager
-- [Agency Enterprise Studio](https://ae.studio) | Remote / Los Angeles, CA / Florianópolis, Brazil | Live coding of a task you&#039;d do daily
-- [Ageno](https://ageno.pl) | Bielsko-Biala, Poland | Simple Magento Take-home project and discussion on the real world problems.
-- [AgileMD](https://www.agilemd.com) | San Francisco, CA | Takehome project
-- [AImotive](https://aimotive.com/career/) | Budapest, Hungary | Small take-home project, then in-person interview about technical background
-- [Airbase](https://www.airbase.com/careers) | San Francisco, CA; Bangalore, India; Remote | Intro Call with HR or EMs, small take-home project, two tech rounds with Airbase Engineers (based on real world engineering problems), followed by a final values round with the Founder or Director of Engineering.
-- [Airtable](https://airtable.com/careers) | San Francisco, CA; Austin, TX; Mountain View, CA; New York, NY; Remote | Take home project that resembles a problem Airtable solves for. Five hour on-site which includes a discussion of the project, UI design, discussing architectural tradeoffs, and code debugging.
-- [Albert](https://jobs.lever.co/meetalbert/) | Los Angeles, CA | Discussion with senior engineer, and then practical pair programming related to my experience + the position
-- [Algolia](https://www.algolia.com/careers) | Paris, France / San Francisco, CA | Takehome project &amp; Onsite discussions and presentation
-- [all about apps GmbH](https://www.allaboutapps.at) | Vienna, Austria | 2-phase technical discussion &amp; examination with department heads and management.
-- [Allegro](https://allegro.pl) | Warsaw, Poland; Poznan, Poland; Torun, Poland; Wroclaw, Poland; Krakow, Poland | Take home, simple project. Series of 2 technical interviews (how to build things, how to solve specific, real world problem) and meeting with a team leader.
-- [Alluxi](https://www.alluxi.mx) | Monterrey, Mexico | Initial skype interview, technical interview with Senior engineer and work sample review.
-- [Almabase](https://www.almabase.com/careers#believe) | Bengaluru, India | Take-home assignment, design discussion based on take home, low level and high level design rounds based on real life problems, culture fit etc. during onsite.
-- [AlphaSights](https://www.alphasights.com/careers/open-roles/) | London, UK / New York, NY / Remote | Initial interview, pair programming then final round with general technical questions
-- [AMAGI](https://amagi.io) | Makati, Philippines | 1) Review of your resume, portfolio, and/or GitHub profile; 2) 1 hour discussion (in-person or Skype) about your goals, experience, personal culture, and how to apply technical solutions to real problems;
-- [Anderson Merchandisers](https://amerch.com) | Remote / Dallas, TX | Technical discussion about the technologies they are currently using. Going over background and resume.
-- [Angaza](https://www.angaza.com/careers/) | San Francisco, CA | Take-home assignment with guaranteed feedback, on-site interviews involving actual day-to-day work
-- [Anyfin](https://career.anyfin.com) | Stockholm, Sweden | Takehome project &amp; Onsite discussions and presentation.
-- [Aparkado](https://aparkado.de) | Cologne, Germany / Remote | Intro with Co-Founder, team fit with the team plus a small real-world problem to solve, followed by final round with CEO / Co-Founder.
-- [Apollo Agriculture](https://apolloagriculture.com) | Nairobi, Kenya / Remote | Takehome project or Worksample (or whiteboard)
-- [Applied](https://www.beapplied.com) | London, UK | Situational judgement tests focusing on real-world soft skills (online then in structured interview)
-- [Articulate](https://www.articulate.com/about/careers/) | Remote | Take-home project &amp; pair program on a problem similar to daily work
-- [Artsy](https://www.artsy.net/jobs#engineering) | New York, NY / London, UK / Berlin, Germany / Los Angeles, CA / Hong Kong, Hong Kong / Remote | Our process: 1) Informal chat 2) Application 3) Phone screen 4) In-person interview with 1 lead, 2 individual contributors and 1 non-engineer (30-45 mins each), focusing on your work habits and expertise as demonstrated in your previous work 5) ~4 in-depth professional reference calls (30-45 mins each).
-- [ASI Data Science](https://www.asidatascience.com/careers) | London, UK | Project to work at home, general technical questions, pair programming with engineers
-- [ASOS](https://www.asoscareers.com) | London, UK | Take home or in-person code refactoring exercise, in-person walk-though of solution including software craftsmanship principles and design decisions, in-person freestyle architecture walk-through
-- [Ataccama](https://jobs.ataccama.com) | Prague, Czech Republic | Face to face interview (skype or onsite), coding task for 30 min, meeting with team members
-- [Atlan](https://atlan.com) | New Delhi, India | A mini project (to be done within 8 days), followed by a discussion with the team you&#039;re applying to. Then as the final step, a call with one of the founders.
-- [Auto1](https://www.auto1-group.com/jobs) | Berlin, DE | Series of Skype interviews which covers general technical questions, followed by a take-home assignment
-- [Automattic](https://automattic.com/work-with-us/) | Remote | short take-home code test, then a part-time, paid project.
-- [AutoScout24](https://github.com/AutoScout24/hiring) | Munich, Germany | Skype interview followed by home assignment from our day-to-day business and then on-site interview including lunch with a team
-- [Avant](https://avant.com/jobs) | Chicago, IL | Pair programming interviews.
-- [Avarteq GmbH](https://www.avarteq.com/career) | Berlin, Germany / Saarbrücken, Germany | Technical interview with our developers on-site or remote followed by a work sample in a pair programming session or a previous take-home project with a follow-up discussion and detailed feedback.
-- [Axelerant](https://www.axelerant.com/careers) | Remote | Take-home project, interviews with hr and engineering team.
-- [Axiacore](https://axiacore.com) | Bogota, Colombia | We talk about on how is your process when solving problems.
-- [Axios](https://www.axios.com/careers) | Arlington, VA / New York, NY / San Francisco, CA / Remote | Take-home project, with discussion.
-- [B12](https://boards.greenhouse.io/b12#.WMlLfRIrJTa) | New York, NY | Take-home exercises and pair-programming with the team.
-- [Babylon Health iOS Team](https://github.com/Babylonpartners/iOS-Interview-Demo) | London, UK | Take-home project, on-site presentation and discussion, design and product interview.
-- [Backbase](https://workatbackbase.com) | Amsterdam, Netherlands; Cardiff, Wales; London, UK; Atlanta, GA | Takehome project, interviews
-- [Badoo](https://team.bumble.com/jobs) | London, UK | Take-home project, then a discussion onsite round.
-- [BAE Systems Digital Intelligence](https://cybercareers.baesystems.com) | London, UK / Manchester, UK / Guildford, UK / Gloucester, UK | Initial interview with experience based technical questions, second interview pair programming on problem similar to daily work
-- [Bakken &amp; Bæck](https://bakkenbaeck.com/jobs) | Oslo, Norway; Amsterdam, Netherlands; Bonn, Germany | Skype interview followed by take-home assignment and a visit to one of our offices
-- [Barracuda View Team](https://www.barracuda.com/company/careers) | Chelmsford, MA / Remote | Phone screen, remote pair programming session, technical discussion interview, culture fit interview
-- [Basecamp](https://basecamp.com/about/jobs) | Chicago, IL / Remote
-- [BCW Group](https://www.bcw.group) | Remote | Behavioral interview with the technical lead and hiring manager, followed by a take-home project, and finally a brief discussion about how the exercise went.
-- [Beam Benefits](https://www.beambenefits.com/careers) | Columbus, OH / Remote | Phone Screen, Take Home Project, In-Person or remote Pairing and Cross-Functional Interview
-- [Belka](https://www.belkadigital.com) | Trento, Italy; Munich, Germany | We give you a small task that you can do alone and then we evaluate your work with you
-- [Bemind](https://www.bemind.me) | Biella, Italy / Latina, Italy / Remote | Series of interviews, discussion about technical background and past experiences, take-home project &amp; pair programming
-- [Bendyworks](https://bendyworks.com/careers) | Madison, WI | Interviews and pair programming on personal projects
-- [Benefex](https://hellobenefex.com/about-us/careers) | Southampton, UK / Remote | A short, 3-stages interview process. The first stage is with HR. The second stage is a take-home assignment. The third stage is discussing the take-home assignment solution with two engineers.
-- [Benshi.ai](https://www.benshi.ai) | Barcelona, Spain | Initial 15-30 mins interview with HR, followed by 15-30 mins chat with hiring manager to clear out basic concepts, then followed by take-home task for 5 days
-- [Betterment](https://www.betterment.com/careers) | New York, NY | Long process of a series of interviews: 15mins Recruiter Chat, 1hr Hiring Manager, 1hr Technical Interview Code, 1hr Technical Interview System Design, 15mins Recruiter Chat, 1hr Direct Manager Connect, 30mins Team Connect (2 people), 30mins Executive Interview, 30mins Product Connect, 15mins Recruiter Chat Wrap Up.
-- [BetterPT](https://www.betterhealthcare.co/careers) | New York, NY | Initial phone interview, project using our tech stack, on-site code review/pair programming and &quot;meet the team&quot;.
-- [bevelop](https://bevelop.de) | Aschaffenburg, BY / Remote | Initial introductory call, on-sight or remote trial day with project
-- [BigaBid](https://www.bigabid.com/careers) | Tel Aviv, Israel | Design a real time solution to a problem relevant to the business, followed by a take home project implementing a lean version of the solution
-- [BigBinary](https://www.bigbinary.com/jobs) | Remote | Phone discussion with a developer and the CEO
-- [BioConnect](https://bioconnect.com) | Toronto, Canada | Take-home assignment &amp; discussion
-- [Bitchief Technology Services](https://www.bitchief.com) | India, Gurgaon | Screening Round: General comms and aptitude, Technical Round: Questions related to required technology, Home Assignments
-- [bitExpert AG](https://www.bitexpert.de) | Mannheim, Germany | Interview with experience based technical questions
-- [Bitpanda](https://www.bitpanda.com/en/career) | Cracow, Poland / Remote | HR talk, take-home task, tech interview, culture fit interview
-- [Bits of Love](https://www.bitsoflove.be/careers) | Bruges, Belgium | In-person interview to evaluate experience and motivation, potentially followed by take-home project.
-- [Bitso](https://bitso.com/jobs) | Mexico City, Mexico / Remote | Intro phone or hangouts/skype call with People team, take home project followed by walkthrough of your code and some tech questions focused on your experience, founders video call with one of the founders
-- [Blackdot Solutions](https://blackdotsolutions.com) | Cambridge, UK | Take-home project followed by on-site face-to-face walkthru of your code focusing on decisions/reasoning/technology used.
-- [BlackTech](https://blacktech.com.np) | Pokhara, NP | Take-home project followed by on-site face to face or remote video conference interview.
-- [Bleacher Report](https://bleacherreport.com) | San Francisco, CA, USA | Take-home project; on-site discussion about the project and meeting with different teams
-- [Blendle](https://www.homerun.co) | Utrecht, The Netherlands | Take-home project &amp; pair program on a problem similar to daily work
-- [blogfoster](https://github.com/blogfoster/join-the-engineering-team) | Berlin, Germany | Take-home project, discussion on-site
-- [Bloom Works](https://bloomworks.digital/jobs) | Remote | Discussion, pair-programming exercise
-- [Blue Bottle Coffee](https://www.bluebottlecoffee.com) | Oakland, CA | Technical Phone Screen, Take Home Challenge, Technical in-persons.
-- [Bluesoft](http://www.bluesoft.com.br) | São Paulo, Brazil | Takehome project and an interview to evaluate the candidate&#039;s previous experience.
-- [Bocoup](https://bocoup.com/careers) | Boston, MA / Remote | Pair programming with personal laptop on typical problem seen at work
-- [Bonusly](https://bonus.ly/careers) | Boulder, CO | Values &amp; Tech focused interview - Process: 30 minute with HR, 45 minute Google Meet interview with 2 team members, ~2-4 hour take-home project, on-site interview involving 2 values-alignment interviews and 1 technical interview going over your take home project
-- [BookingSync](https://www.bookingsync.com/en/jobs) | Remote | Small takehome project, interviews over skype with team members.
-- [BoomTown](https://boomtownroi.com) | Charleston, SC / Atlanta, GA / Remote | Conversational in-person interviews with potential team members and managers that revolve around past experience and how that could be applied to future work
-- [Botika](https://botika.ai) | San Marino, RSM | View code, projects, libraries or any other open source story that you have been a part of, take-home project followed by on-site face-to-face walkthru of your code focusing on decisions/reasoning/technology used.
-- [Bouvet](https://www.bouvet.no) | Bergen, Norway | Pair programming with senior engineers
-- [brainn.co](https://brainn.co) | São Paulo, BR | Zoom/On-site interview, take-home project and interview with a team leader.
-- [BrainStation-23](https://brainstation-23.com) | Dhaka, BD | A practical project followed by series of in-person interview sessions
-- [Bramble](https://www.brmbl.io) | Remote | Slack interview, take home test, pairing, culture-fit interview.
-- [Breather](https://www.breather.com) | Montreal, Canada | Series of interviews including a conversation about the candidate’s experience and a technical discussion involving real world problems
-- [BrightHR](https://www.brighthr.com/careers) | Manchester, UK | Telephone conversation, coding exercise at home, on-site pairing with a cultural interview, meet the team.
-- [brightwheel](https://mybrightwheel.com) | San Francisco, CA | Take home exercise, and systems design.
-- [Broad Institute&#039;s Data Sciences Platform](https://www.broadinstitute.org/dsp) | Cambridge, MA | Phone screen, small take home project, both a technical and non-technical discussion panel, and a panel following up on the take home project walking through the solution and making a modification to the original code
-- [Broadlume](https://apply.workable.com/broadlume/) | New York, NY / Remote | Intro phone call with HR, second conversation with Broadlume engineer, and final pairing interview with Broadlume engineer over a screenshare
-- [Brooklyn Data Co](https://www.brooklyndata.co) | Remote | Zoom interview, take-home project followed by technical interview with ICs with opportunities to discuss the project, interview with team leaders.
-- [BrowserStack](https://www.browserstack.com/careers) | Mumbai, India; Dublin, Ireland | Initial phone screen with semi-technical questions, two 2-hour assignments based on real problems solved in company (allowed to lookup internet), final interview with EMs/Director.
-- [BRYTER](https://www.bryter.com/careers) | Remote | Initial 30min video call for getting to know each other, one 90min technical interview where you talk about one relevant previous project and we then dive deeper together (no pairing session or any other kind of exercise), second 90mi
+Visit the [Downloads page](https://cesium.com/downloads/) to download a pre-built copy of CesiumJS.
 
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>JavaScript</category>
-        </item>
-        <item>
-            <title><![CDATA[remoteintech/remote-jobs]]></title>
-            <link>https://github.com/remoteintech/remote-jobs</link>
-            <guid>https://github.com/remoteintech/remote-jobs</guid>
-            <pubDate>Sat, 05 Dec 2026 00:03:20 GMT</pubDate>
-            <description><![CDATA[Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/remoteintech/remote-jobs">remoteintech/remote-jobs</a></h1>
-            <p>Source for remoteintech.company — a community-maintained directory of remote-friendly tech companies</p>
-            <p>Language: JavaScript</p>
-            <p>Stars: 41,361</p>
-            <p>Forks: 3,986</p>
-            <p>Stars today: 25 stars today</p>
-            <h2>README</h2><pre># Remote In Tech
+### npm &amp; yarn
 
-**[remoteintech.company](https://remoteintech.company)** — A community-maintained directory of remote-friendly tech companies.
+If you’re building your application using a module bundler such as Webpack, Parcel, or Rollup, you can install CesiumJS via the [`cesium` npm package](https://www.npmjs.com/package/cesium):
 
-&gt; This repository is the source code for the site. To browse the directory, visit **[remoteintech.company](https://remoteintech.company)**.
-
-## Contributing a Company
-
-We welcome contributions! See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the frontmatter template, valid field values, required sections, and what the validation bot checks.
-
-In short: create `src/companies/{slug}.md`, fill in the frontmatter, run `npm run build`, and open a PR. The bot will comment with any issues to fix.
-
-## Development
-
-```bash
-npm install         # Install dependencies
-npm run start       # Dev server with hot reload
-npm run build       # Production build
+```sh
+npm install cesium --save
 ```
 
-Requires Node.js 22+.
+Then, import CesiumJS in your app code. Import individual modules to benefit from tree shaking optimizations through most build tools:
 
-## Credits
+```js
+import { Viewer } from &quot;cesium&quot;;
+import &quot;cesium/Build/Cesium/Widgets/widgets.css&quot;;
 
-Built with [Eleventy Excellent](https://github.com/madrilene/eleventy-excellent) by [Lene Saile](https://github.com/madrilene).
+const viewer = new Viewer(&quot;cesiumContainer&quot;);
+```
 
-## License
+In addition to the `cesium` package, CesiumJS is also [distributed as scoped npm packages for better dependency management](https://cesium.com/blog/2022/12/07/modular-structure-in-cesiumjs/):
 
-ISC
+- [`@cesium/engine`](./packages/engine/README.md) - CesiumJS&#039;s core, rendering, and data APIs
+- [`@cesium/widgets`](./packages/widgets/README.md) - A widgets library for use with CesiumJS
+
+### What next?
+
+See our [Quickstart Guide](https://cesium.com/learn/cesiumjs-learn/cesiumjs-quickstart/) for more information on getting a CesiumJS app up and running.
+
+Instructions for serving local data are in the CesiumJS
+[Offline Guide](./Documentation/OfflineGuide/README.md).
+
+Interested in contributing? See [CONTRIBUTING.md](CONTRIBUTING.md). :heart:
+
+## :green_book: License
+
+[Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html). CesiumJS is free for both commercial and non-commercial use.
+
+## :earth_americas: Where does the Global 3D Content come from?
+
+The Cesium platform follows an [open-core business model](https://cesium.com/why-cesium/open-ecosystem/cesium-business-model/) with open source runtime engines such as CesiumJS and optional commercial subscription to Cesium ion.
+
+CesiumJS can stream [3D content such as terrain, imagery, and 3D Tiles from the commercial Cesium ion platform](https://cesium.com/platform/cesium-ion/content/) alongside open standards from other offline or online services. We provide Cesium ion as the quickest option for all users to get up and running, but you are free to use any combination of content sources with CesiumJS that you please.
+
+Bring your own data for tiling, hosting, and streaming from Cesium ion. [Using Cesium ion](https://cesium.com/ion/signup/) helps support CesiumJS development.
+
+## :white_check_mark: Features
+
+- Stream in 3D Tiles and other standard formats from Cesium ion or another source
+- Visualize and analyze on a high-precision WGS84 globe
+- Share with users on desktop or mobile
+
+See more in the [CesiumJS Features Checklist](https://github.com/CesiumGS/cesium/wiki/CesiumJS-Features-Checklist).
 </pre>
-          ]]></content:encoded>
-            <category>JavaScript</category>
-        </item>
-        <item>
-            <title><![CDATA[tt-a1i/archify]]></title>
-            <link>https://github.com/tt-a1i/archify</link>
-            <guid>https://github.com/tt-a1i/archify</guid>
-            <pubDate>Sat, 05 Dec 2026 00:03:19 GMT</pubDate>
-            <description><![CDATA[Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/tt-a1i/archify">tt-a1i/archify</a></h1>
-            <p>Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.</p>
-            <p>Language: JavaScript</p>
-            <p>Stars: 103,368</p>
-            <p>Forks: 7,056</p>
-            <p>Stars today: 452 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/archify-lockup-dark.svg&quot; /&gt;
-    &lt;img src=&quot;docs/assets/archify-lockup-light.svg&quot; alt=&quot;Archify&quot; width=&quot;440&quot; height=&quot;121&quot; /&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
-&lt;h3 align=&quot;center&quot;&gt;Turn anything you want to understand, plan, or share into an interactive visual.&lt;/h3&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;img src=&quot;docs/assets/archify-readme-hero.png&quot; alt=&quot;Archify — interactive diagrams&quot; width=&quot;960&quot; /&gt;&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;Official channels：&lt;/strong&gt; &lt;a href=&quot;https://archify.si&quot;&gt;archify.si&lt;/a&gt; · &lt;a href=&quot;https://github.com/tt-a1i/archify&quot;&gt;GitHub&lt;/a&gt;&lt;br/&gt;Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. &lt;a href=&quot;#official-services&quot;&gt;Service details →&lt;/a&gt;&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own.&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs&lt;/strong&gt;&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;See what the community is creating—and imagine what you could make next.&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://archify.si/gallery.html&quot;&gt;&lt;strong&gt;Live demos&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;#start&quot;&gt;&lt;strong&gt;Get started&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;https://archify.si/guide.html&quot;&gt;&lt;strong&gt;Scenario guide&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;#community&quot;&gt;&lt;strong&gt;Community&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;./README_ZH.md&quot;&gt;&lt;strong&gt;简体中文&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;./README_JA.md&quot;&gt;&lt;strong&gt;日本語&lt;/strong&gt;&lt;/a&gt; &amp;nbsp;·&amp;nbsp;
-  &lt;a href=&quot;./README_KO.md&quot;&gt;&lt;strong&gt;한국어&lt;/strong&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/31352?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-31352&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/31352&quot; alt=&quot;tt-a1i/archify | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/tt-a1i/archify/stargazers&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/stars/tt-a1i/archify?style=flat-square&amp;amp;color=E5B650&amp;amp;logo=github&amp;amp;label=Stars&quot; alt=&quot;GitHub stars&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://skills.sh/tt-a1i/archify/archify&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/installs-130K%2B-0EA5E9?style=flat-square&quot; alt=&quot;130K+ installs on skills.sh&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/license-Apache--2.0-22c55e?style=flat-square&quot; alt=&quot;Apache License 2.0&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#installation-options&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/works_with-Claude_Code_%7C_Codex_%7C_Cursor_%7C_OpenCode_%7C_Copilot-7C3AED?style=flat-square&quot; alt=&quot;Works with Claude Code, Codex, Cursor, OpenCode, and GitHub Copilot&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;CHANGELOG.md#334--2026-12-01&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/version-3.3.4-0891b2?style=flat-square&quot; alt=&quot;Stable version 3.3.4&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://archify.si/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Website-0891B2?style=for-the-badge&quot; alt=&quot;Archify website&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://discord.gg/6xWMjgCeUq&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;amp;logo=discord&amp;amp;logoColor=white&quot; alt=&quot;Join Archify on Discord&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#community&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/WeChat-07C160?style=for-the-badge&amp;amp;logo=wechat&amp;amp;logoColor=white&quot; alt=&quot;Archify WeChat group&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#community&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/QQ-1688D8?style=for-the-badge&amp;amp;logo=qq&amp;amp;logoColor=white&quot; alt=&quot;Archify QQ group&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://x.com/t20000622yy&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Creator_on_X-181717?style=for-the-badge&amp;amp;logo=x&amp;amp;logoColor=white&quot; alt=&quot;Follow the creator on X&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;#support-archify&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Support-E2500E?style=for-the-badge&quot; alt=&quot;Support Archify&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;a href=&quot;#sponsors&quot;&gt;&lt;strong&gt;❤️ Partners &amp; sponsors: Kimi Work · Supercode · OpenLux&lt;/strong&gt;&lt;/a&gt;&lt;/p&gt;
-
-## See Archify in action
-
-&lt;!-- archify-launch-video --&gt;
-
-https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542
-
-**One sentence. Your repo, mapped.** Watch the 60-second tour: map a whole repository, put the findings on your architecture diagram, walk through a real PR, and export it as video. [Try the interactive examples ↗](https://archify.si/gallery.html)
-
-&lt;a id=&quot;start&quot;&gt;&lt;/a&gt;
-
-### Install, then describe your idea
-
-Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations.
-
-**With an AI agent.** Paste this:
-
-```text
-Install Archify for me by reading https://raw.githubusercontent.com/tt-a1i/archify/main/llms.txt
-```
-
-Send this to your agent:
-
-```text
-Use Archify to diagram a web request: Browser calls the API,
-the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.
-```
-
-Then continue: “Add authentication”, “Highlight the cache-miss path”, or “Switch to the light theme”.
-
-**No repository is required:** start with a description, or ask your agent to read a repository for a source-backed architecture diagram.
-
-[Choose your agent](https://archify.si/start.html?agent=cursor&amp;type=architecture) · [Installation details and update checks](#quick-start) · [Create and check diagrams with your agent](https://archify.si/agent-diagrams)
-
-## Ask a question, get a one-page answer
-
-Not every answer is one diagram. Ask your agent to answer as a page and Archify builds an **explainer**: the conclusion first, then one panel per question, with tables, steps, charts, code and validated diagrams.
-
-[![An explainer page: the answer first, then steps beside the sequence diagram they walk through](docs/assets/explainer-tls-en.png)](https://archify.si/cases/explainer/tls-first-visit.html)
-
-- **Conclusion first.** The answer and its reasons lead; every panel takes one question.
-- **Diagrams that explain.** Steps sit beside the diagram they walk through and light its parts as you read. Click any node to open the full interactive view.
-- **Easy to check.** Claims cite numbered sources; repository excerpts are pinned to a commit and open in a source card.
-- **Easy to share.** One HTML file with four styles and light or dark themes. Export a PNG, WebP or JPG long image, or print to PDF. Ask about any panel to get a follow-up your agent can use to revise just that panel.
-
-```text
-Use Archify to answer as one page: our API&#039;s P99 went from 80 ms to 600 ms
-while the mean barely moved. What is the likely cause, and how should we investigate?
-```
-
-The default `offer` mode answers in chat first and may suggest an Explainer once per conversation for a complex flow, a diagnosis, a comparison or a report. Ask for an Explainer or a page to create it directly.
-
-To change the default, tell your agent or add a line to its global rules file (such as `~/.codex/AGENTS.md` or `~/.claude/CLAUDE.md`). Use `[archify explainer: on-demand]` to silence offers, `[archify explainer: proactive]` to make pages automatically for eligible complex answers, or `[archify explainer: always-on]` to add a compact page to each eligible reply that reaches a conclusion. Remove the line to restore `offer`.
-
-Live examples: [First HTTPS visit](https://archify.si/cases/explainer/tls-first-visit.html) · [P99 latency (Chinese)](https://archify.si/cases/explainer/p99-tail-latency.html) · [How Archify finalize keeps the last good file, read from this repository (Chinese)](https://archify.si/cases/explainer/finalize-delivery.html) · [First rental checklist (Chinese)](https://archify.si/cases/explainer/first-rental.html)
-
-&lt;a id=&quot;sponsors&quot;&gt;&lt;/a&gt;
-
-## ❤️ Sponsors
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.kimi.ai/?aff=archify&quot;&gt;&lt;img src=&quot;docs/assets/sponsors/archify-kimi-work.png&quot; alt=&quot;Archify × Kimi Work collaboration banner&quot; width=&quot;800&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-**Archify × Kimi Work.** Find Archify in the Kimi Work plugin store as **Interactive Architecture Diagram**. Describe your system in one sentence to create an interactive diagram. **[Try it in Kimi Work →](https://www.kimi.ai/?aff=archify)**
-
-&lt;table&gt;
-&lt;tr&gt;
-  &lt;td align=&quot;center&quot; width=&quot;240&quot;&gt;&lt;a href=&quot;https://supercode.sh/?utm_source=archify&quot;&gt;&lt;img src=&quot;https://cdn.supercode.sh/sponsors/supercode-logo.png&quot; alt=&quot;Supercode&quot; width=&quot;200&quot;/&gt;&lt;/a&gt;&lt;br/&gt;&lt;strong&gt;&lt;a href=&quot;https://supercode.sh/?utm_source=archify&quot;&gt;supercode.sh&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;&lt;a href=&quot;https://supercode.sh/?utm_source=archify&quot;&gt;Supercode&lt;/a&gt; sponsors Archify and enhances Codex and Cursor with token optimization, curated Skills, and spec-driven development. Archify is featured as a &lt;a href=&quot;https://supercode.sh/en/skills/tt-a1i/archify/archify&quot;&gt;Supercode Editor’s Choice&lt;/a&gt; skill.&lt;br/&gt;&lt;br/&gt;&lt;a href=&quot;https://supercode.sh/en/skills/tt-a1i/archify/archify&quot;&gt;&lt;img src=&quot;https://supercode.sh/badges/editors-choice.svg&quot; alt=&quot;Supercode Editor’s Choice — Archify&quot; width=&quot;240&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td align=&quot;center&quot; width=&quot;240&quot;&gt;&lt;a href=&quot;https://www.openlux.ai/register?channel=c_qdvanbpc&quot;&gt;&lt;img src=&quot;docs/assets/sponsors/openlux-logo.png&quot; alt=&quot;OpenLux&quot; width=&quot;200&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;strong&gt;&lt;a href=&quot;https://www.openlux.ai/register?channel=c_qdvanbpc&quot;&gt;OpenLux&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Thank you to OpenLux for sponsoring this project! OpenLux is an all-in-one AI platform for businesses, bringing together leading AI models from major providers worldwide. With fast, reliable service and responsive technical support, OpenLux offers base pricing for Claude, OpenAI, and Gemini models as low as 8.82%, 4%, and 8% of official rates, respectively.&lt;br/&gt;&lt;br/&gt;Exclusive offer for Archify users: Sign up through our referral link and enjoy up to 7.5% off credit top-ups!&lt;br/&gt;&lt;br/&gt;&lt;a href=&quot;https://www.openlux.ai/register?channel=c_qdvanbpc&quot;&gt;Get started with OpenLux →&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td align=&quot;center&quot; width=&quot;240&quot;&gt;&lt;a href=&quot;https://www.packyapi.ai/register?aff=bN97&quot;&gt;&lt;img src=&quot;docs/assets/sponsors/packycode-logo.png&quot; alt=&quot;PackyCode&quot; width=&quot;200&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;strong&gt;&lt;a href=&quot;https://www.packyapi.ai/register?aff=bN97&quot;&gt;PackyCode&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Access leading AI models through PackyCode with one API endpoint and one API key. Enjoy automatic failover and dedicated high-speed routes for Codex and Claude Code.&lt;br/&gt;&lt;br/&gt;Get started with $1 in free credits, a discount on your first top-up, and savings of up to 80% on eligible routes. Pay in RMB with no currency conversion markups or extra top-up fees.&lt;br/&gt;&lt;br/&gt;&lt;a href=&quot;https://www.packyapi.ai/register?aff=bN97&quot;&gt;Get started with PackyCode →&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td align=&quot;center&quot; width=&quot;240&quot;&gt;&lt;a href=&quot;https://www.aicodemirror.ai/register?invitecode=WC26FL&quot;&gt;&lt;img src=&quot;docs/assets/sponsors/aicodemirror-logo.jpg&quot; alt=&quot;AICodeMirror&quot; width=&quot;200&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;strong&gt;&lt;a href=&quot;https://www.aicodemirror.ai/register?invitecode=WC26FL&quot;&gt;AICodeMirror&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Thank you to AICodeMirror for sponsoring Archify! AICodeMirror provides API relay services for Claude, Codex, and Gemini, with enterprise-grade concurrency, invoice issuance, and 24/7 technical support. Codex pricing starts at 7% of standard rates, with additional top-up discounts.&lt;br/&gt;&lt;br/&gt;Exclusive offer for Archify users: Register through our referral link to receive 20% off your first top-up.&lt;br/&gt;&lt;br/&gt;&lt;a href=&quot;https://www.aicodemirror.ai/register?invitecode=WC26FL&quot;&gt;Try AICodeMirror →&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td align=&quot;center&quot; width=&quot;240&quot;&gt;&lt;a href=&quot;https://zturbo.top&quot;&gt;&lt;img src=&quot;docs/assets/sponsors/zturbo-logo.png&quot; alt=&quot;ZTURBO&quot; width=&quot;200&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;strong&gt;&lt;a href=&quot;https://zturbo.top&quot;&gt;ZTURBO&lt;/a&gt;&lt;/strong&gt;&lt;/td&gt;
-&lt;td&gt;Fast, stable connectivity for developers and AI users.&lt;br/&gt;New users can try the service for free and receive an exclusive bonus on their first top-up. Supports Windows, macOS, iOS, and Android; long-term plans work out to less than ¥1 per day.&lt;br/&gt;&lt;br/&gt;Free trial · First top-up bonus · Multi-device connectivity&lt;br/&gt;&lt;br/&gt;&lt;a href=&quot;https://zturbo.top&quot;&gt;Try ZTURBO →&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td colspan=&quot;2&quot;&gt;&lt;a href=&quot;https://www.infistar.cc/register?aff=9N89LEMV&amp;amp;ref_source=link&quot;&gt;&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;website/public/assets/sponsors/infistar-banner-en-dark.svg&quot; /&gt;
-  &lt;img src=&quot;website/public/assets/sponsors/infistar-banner-en-light.svg&quot; alt=&quot;Infistar.cc&quot; width=&quot;660&quot; /&gt;
-&lt;/picture&gt;&lt;/a&gt;&lt;br/&gt;Infistar provides access to Claude, GPT, Gemini and DeepSeek with one API key for text, image and video creation. Model API pricing starts at 1% of official rates.&lt;br/&gt;&lt;br/&gt;Archify users receive CNY 5 in trial credit when signing up through this link.&lt;br/&gt;&lt;br/&gt;&lt;a href=&quot;https://www.infistar.cc/register?aff=9N89LEMV&amp;amp;ref_source=link&quot;&gt;Try Infistar →&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&gt; Want to sponsor Archify? [Contact us by email.](mailto:2801884530@qq.com)
-
-## Show what matters
-
-| Explain an agent workflow | Follow a cache miss | Explore service relationships |
-|---|---|---|
-| [![Agent workflow tracing everything the planner drives](docs/assets/archify-demo-reach.png)](https://archify.si/gallery/artifacts/agent-tool-call.workflow.html?theme=dark&amp;present=1#focus=planner&amp;reach=downstream) | [![Cache-miss sequence showing the Web App to Postgres route](docs/assets/archify-demo-route.png)](https://archify.si/gallery/artifacts/cache-miss.sequence.html?theme=dark&amp;present=1#route=web~db) | [![Production architecture comparing backend and database roles](docs/assets/archify-demo-lens.png)](https://archify.si/gallery/artifacts/production-deployment.architecture.html?theme=dark&amp;present=1#lens=backend~database) |
-| Trace everything downstream of one step. | Highlight the path from web app to database. | Focus on authored backend and database connections. |
-
-The [Proof Lab](https://archify.si/gallery.html) contains all 11 checked-in scenarios, their JSON sources, and validation receipts.
-
-### Understand a real repository
-
-&lt;sub&gt;CODE → DIAGRAM · A source-backed system map&lt;/sub&gt;
-
-[![MCO runtime architecture generated from the public mco-org/mco repository](docs/assets/mco-runtime-share-card.png)](https://archify.si/cases/mco-runtime.architecture.html?theme=dark&amp;present=1)
-
-Archify traced [`mco-org/mco`](https://github.com/mco-org/mco) at `9f1a1cf` and produced this checked map. **[Open it ↗](https://archify.si/cases/mco-runtime.architecture.html?theme=dark&amp;present=1)** · [trace reach ↗](https://archify.si/cases/mco-runtime.architecture.html?theme=dark#focus=router&amp;reach=downstream) · [typed source](docs/cases/mco-runtime.architecture.json)
-
-### Diagnose a repository
-
-&lt;sub&gt;CODE ANALYSIS · Built into the Skill, no extra install&lt;/sub&gt;
-
-| Dependency star map | 3D model of the same run |
-|---|---|
-| [![Atlas star map: modules around a ring, file dependencies drawn across it, findings and coupling in the side panel](docs/assets/code-analysis-views/atlas.png)](archify/modules/code-analysis/docs/USAGE.md) | [![Atlas 3D: the most-depended-on module as the trunk, other modules branching at the height of their dependency layer](docs/assets/code-analysis-views/atlas-3d.png)](archify/modules/code-analysis/docs/USAGE.md) |
-
-**Architecture Diagnosis** reads a repository and shows how it actually hangs together: dependency cycles, tightly coupled modules, complexity hotspots and layer-rule breaks, each linked to the source behind it, with a fix task you can hand back to your agent. Pair it with an architecture diagram and every component shows its issue count. JS/TS, Python, Java, Go, Rust, C and C++ are supported; the result is one offline HTML file.
-
-```text
-Use archify Code Analysis on this repository: show module coupling, dependency cycles and hotspots.
-```
-
-[Code Analysis guide](archify/modules/code-analysis/docs/USAGE.md)
-
-### Walk through it as a story, or a pull request
-
-&lt;sub&gt;STORY · PR WALKTHROUGH&lt;/sub&gt;
-
-- **Story video.** Ask your agent to add a guided story to any diagram. The page gains a Story mode with a timeline and captions, and **Export → Story video** records it at 1080p, 60 fps (WebM or MP4). Several diagrams can also be choreographed into one stage page or video. [Story authoring](archify/references/story-authoring.md)
-- **PR walkthrough.** Ask your agent to explain a pull request or branch: Archify marks what changed directly on the diagram and can attach light and dark diagrams to a GitHub PR or GitLab MR. The default install includes the `archify-pr` Skill, which offers this while you prepare a PR, and only for material diffs. [PR review](archify/references/pr-review.md)
-
-```text
-Use archify to add a guided story to this diagram and export it as a video.
-```
-
-### Easy to extend. More ways to make it yours.
-
-&lt;sub&gt;COMMUNITY STORIES · Selected examples shared by users&lt;/sub&gt;
-
-**Keep building after the diagram is generated.** Archify is open source and its output is standalone HTML. Ask your agent to adapt it, connect useful links, or add interactions for your own workflow. Community creations already span team collaboration, travel planning, legal citation checks, contract review, and incident retrospectives. These are just a few examples.
-
-One user started with a hand-drawn multi-agent architecture, turned it into an interactive diagram, then added a Kimi execution pool through conversation. Others asked their agent to read a project and brought the resulting architecture into Feishu or DingTalk for team discussion.
-
-Another user turned a Shanghai CityWalk guide into a four-day itinerary: switch between days, inspect a stop, and jump to Amap, Xiaohongshu, or Dianping. The author also added arrival check-ins and stop notes, turning the itinerary into a small tool to use during the trip. These extensions were added by the community author for this particular artifact.
-
-**[▶ Explore the interactive Shanghai CityWalk](https://archify.si/cases/community/shanghai-citywalk.html)**
-
-[![A community-created four-day Shanghai CityWalk itinerary](docs/assets/community/shanghai-citywalk.png)](https://archify.si/cases/community/shanghai-citywalk.html)
-
-**[▶ Try the interactive version](https://archify.si/cases/community/shanghai-citywalk.html)** · Switch between D1–D4 and click a place to explore.
-
-&lt;sub&gt;Community artifact · Shanghai CityWalk · Four days of routes and place links&lt;/sub&gt;
-
-### Download it. Open it. Explore it.
-
-The output is a self-contained HTML file. Download it and open it in your browser to use the node details and path exploration included in that artifact. No Archify installation is needed to view it. Send the HTML to someone else and the interactions go with it; external websites and map links need a network connection.
-
-**[Explore the Shanghai CityWalk ↗](https://archify.si/cases/community/shanghai-citywalk.html)** · **[Download HTML ↓](https://github.com/tt-a1i/archify/raw/refs/heads/main/docs/cases/community/shanghai-citywalk.html)**
-
-&lt;sub&gt;Try switching between D1–D4, opening a place card, or following a map link. Times and place information reflect the author&#039;s original itinerary.&lt;/sub&gt;
-
-## Community and recognition
-
-- **#1 on GitHub Trending&#039;s weekly, all-language repository list.** [Ranking screenshot published by the creator on September 1, 2026](https://x.com/t20000622yy/status/2094656813576880285), with all languages and “This week” selected.
-- **Featured and interviewed by QbitAI.** [Project feature](https://www.qbitai.com/2026/09/482469.html) · [The developer&#039;s story](https://www.qbitai.com/2026/09/488519.html).
-- **Shared with developer communities.** [midudev&#039;s post](https://x.com/midudev/status/2094425974406320207).
-
-&lt;sub&gt;A selection of public coverage, community shares, and historical milestones. Follow the links for dates and sources.&lt;/sub&gt;
-
-## Preview
-
-&lt;details&gt;
-&lt;summary&gt;Themes, exports, and share cards&lt;/summary&gt;
-
-Same diagram, two themes, one click to switch:
-
-| Dark | Light |
-|---|---|
-| ![Dark theme
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>JavaScript</category>
         </item>
@@ -829,15 +502,15 @@ Same diagram, two themes, one click to switch:
             <title><![CDATA[affaan-m/ECC]]></title>
             <link>https://github.com/affaan-m/ECC</link>
             <guid>https://github.com/affaan-m/ECC</guid>
-            <pubDate>Sat, 05 Dec 2026 00:03:18 GMT</pubDate>
+            <pubDate>Sun, 06 Dec 2026 00:03:37 GMT</pubDate>
             <description><![CDATA[The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/affaan-m/ECC">affaan-m/ECC</a></h1>
             <p>The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 316,587</p>
-            <p>Forks: 46,363</p>
-            <p>Stars today: 729 stars today</p>
+            <p>Stars: 317,122</p>
+            <p>Forks: 46,455</p>
+            <p>Stars today: 570 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;assets/hero.png&quot; alt=&quot;ECC - the agent harness operating system&quot; width=&quot;100%&quot; /&gt;
 &lt;/p&gt;
@@ -1199,360 +872,502 @@ Current Codex releases can install ECC as a native repo-marketplace plugin. The 
             <category>JavaScript</category>
         </item>
         <item>
-            <title><![CDATA[Parcha-ai/agentrun]]></title>
-            <link>https://github.com/Parcha-ai/agentrun</link>
-            <guid>https://github.com/Parcha-ai/agentrun</guid>
-            <pubDate>Sat, 05 Dec 2026 00:03:17 GMT</pubDate>
-            <description><![CDATA[AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.]]></description>
+            <title><![CDATA[nicobailon/visual-explainer]]></title>
+            <link>https://github.com/nicobailon/visual-explainer</link>
+            <guid>https://github.com/nicobailon/visual-explainer</guid>
+            <pubDate>Sun, 06 Dec 2026 00:03:36 GMT</pubDate>
+            <description><![CDATA[Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/Parcha-ai/agentrun">Parcha-ai/agentrun</a></h1>
-            <p>AgentRun is an open-source agent operating system that supercharges your agents. It adds self-improvement, durable execution and a control plane on top of your choice of agent harness, compute and models. Your agents become smarter, more fault-tolerant, and use fewer tokens with every run.</p>
+            <h1><a href="https://github.com/nicobailon/visual-explainer">nicobailon/visual-explainer</a></h1>
+            <p>Agent skill that generates rich HTML pages or slide decks for diagrams, diff reviews, plan audits, data tables, and project recaps</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 1,360</p>
-            <p>Forks: 116</p>
-            <p>Stars today: 11 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://agentrun.ai&quot;&gt;&lt;img alt=&quot;agent.run()&quot; src=&quot;docs/assets/readme/wordmark.png&quot; width=&quot;380&quot;&gt;&lt;/a&gt;
+            <p>Stars: 11,523</p>
+            <p>Forks: 715</p>
+            <p>Stars today: 34 stars today</p>
+            <h2>README</h2><pre>&lt;p&gt;
+  &lt;img src=&quot;banner.png&quot; alt=&quot;visual-explainer&quot; width=&quot;1100&quot;&gt;
 &lt;/p&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;Run smarter agents. Use fewer tokens.&lt;/b&gt;
-&lt;/p&gt;
+# visual-explainer
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#case-studies&quot;&gt;Our code review bill went up 36x this year. Now a review costs us 18 cents. See how ↓&lt;/a&gt;
-&lt;/p&gt;
+**An agent skill that turns complex terminal output into styled HTML pages you actually want to read.**
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.npmjs.com/package/@parcha/agentrun&quot;&gt;&lt;img alt=&quot;npm&quot; src=&quot;https://img.shields.io/npm/v/@parcha/agentrun?style=flat-square&amp;label=npm&amp;color=ff8700&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/Parcha-ai/agentrun/actions/workflows/ci.yml?query=branch%3Amain&quot;&gt;&lt;img alt=&quot;Package checks&quot; src=&quot;https://img.shields.io/github/actions/workflow/status/Parcha-ai/agentrun/ci.yml?branch=main&amp;style=flat-square&amp;label=checks&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img alt=&quot;License: Apache-2.0&quot; src=&quot;https://img.shields.io/badge/license-Apache--2.0-0a7ea4?style=flat-square&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://agentrun.ai/docs&quot;&gt;&lt;img alt=&quot;Docs&quot; src=&quot;https://img.shields.io/badge/docs-agentrun.ai-ff8700?style=flat-square&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://console.agentrun.ai/&quot;&gt;&lt;b&gt;AgentRun Cloud&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;#set-it-up-with-one-prompt&quot;&gt;Run locally&lt;/a&gt; ·
-  &lt;a href=&quot;#deploy-it&quot;&gt;Self-host&lt;/a&gt;
-&lt;/p&gt;
+Ask your agent to explain a system architecture, review a diff, or compare requirements against a plan. Instead of ASCII art and box-drawing tables, it generates a self-contained HTML page and opens it in your browser.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#get-started&quot;&gt;Quickstart&lt;/a&gt; ·
-  &lt;a href=&quot;#connect-your-existing-agent&quot;&gt;Connect your agent&lt;/a&gt; ·
-  &lt;a href=&quot;#case-studies&quot;&gt;Case studies&lt;/a&gt; ·
-  &lt;a href=&quot;#take-the-tour&quot;&gt;Tour&lt;/a&gt; ·
-  &lt;a href=&quot;#templates&quot;&gt;Templates&lt;/a&gt; ·
-  &lt;a href=&quot;#deploy-it&quot;&gt;Deploy&lt;/a&gt; ·
-  &lt;a href=&quot;https://agentrun.ai/docs&quot;&gt;Docs&lt;/a&gt;
-&lt;/p&gt;
-
-AgentRun is an open-source platform that supercharges your agents. It adds self-improvement, durable execution and a
-control plane on top of your favorite agent harness. Your agents become smarter, more fault tolerant and use fewer
-tokens with every run.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://discord.gg/qj6AqruHEn&quot;&gt;&lt;img alt=&quot;Join our Discord&quot; src=&quot;https://img.shields.io/badge/Join%20our%20Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot;&gt;&lt;/a&gt;
-  &lt;br&gt;Show what you’re building, swap workflows, and get help debugging a run.
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://agentrun.ai&quot;&gt;&lt;img alt=&quot;An agent&#039;s Learning tab in the AgentRun console: since it learned, answers take 2 seconds instead of 10 and a run costs $0.0077 instead of $0.05, with the two notes it kept&quot; src=&quot;docs/assets/readme/learning.png&quot; width=&quot;100%&quot;&gt;&lt;/a&gt;
-  &lt;br&gt;&lt;sub&gt;An agent&#039;s Learning tab: what it kept, and what changed since. Demo data from the console&#039;s recorded fixtures.&lt;/sub&gt;
-&lt;/p&gt;
-
-## Case studies
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;docs/case-studies/code-review.md&quot;&gt;&lt;img alt=&quot;1.6x the real bugs Greptile caught&quot; src=&quot;docs/assets/case-studies/case-code-review.png&quot; width=&quot;49%&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;docs/case-studies/merchant-classification.md&quot;&gt;&lt;img alt=&quot;7x cheaper once it learned the job&quot; src=&quot;docs/assets/case-studies/case-merchant-codes.png&quot; width=&quot;49%&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-**Code review.** Greptile started charging a dollar a review in March, then our agents took off, and our bill went
-from $180 a month to $6,451. So we built our own reviewer on a cheap model and tuned it on our own PRs. It costs 18 cents a review, and on 30 PRs
-it had never seen it caught 1.6x the real bugs Greptile did. [How we built it](docs/case-studies/code-review.md) · [Tune one on your repo](docs/tutorials/tune-a-template.md)
-
-**Merchant codes.** We let Opus figure out how to classify merchants, then handed what it learned to a cheap model.
-Same job, $0.89 down to $0.12 a merchant. [How it works](docs/case-studies/merchant-classification.md) · [Do it with your own job](docs/tutorials/learn-then-hand-off.md)
-
-## Why AgentRun
-
-Agents are great at figuring things out. The problem is they figure out the same things over and over. Give an agent
-a job it has done a hundred times and it rediscovers the same API, rereads the same docs and rebuilds the same plan, and
-you pay for every token of it.
-
-Bring your agent on the harness it runs best on: Claude Code, Codex, OpenCode or pi. AgentRun does everything around it:
-
-- **It learns the work.** After each run, the agent keeps what will help next time: a note, a skill, or a workflow
-  that does the job without the loop. The next run starts from there.
-- **It never loses a run.** Every run lives in one store. Kill the server mid-run, start it again, and the run carries
-  on. Give each agent the computer the job needs: a sandbox, a Linux desktop, an Android phone or a browser.
-- **You stay in control.** Approvals, spend caps and one console for every agent: what needs you, what failed, what&#039;s
-  running and what it cost.
-
-You don&#039;t build the plumbing: provider integrations, recovery, run tracking and learning are all here. Use
-[AgentRun Cloud](docs/getting-started.md#agentrun-cloud) for hosted access, or run the open-source platform on your
-laptop, in one container, or as a server with runners. Apache-2.0.
-
-## Get started
-
-**AgentRun Cloud.** Run agents without maintaining your own server. [Open Cloud](https://console.agentrun.ai/) to
-create an account or sign in. For help setting up your team&#039;s workflows,
-[talk to us](https://calendly.com/d/dtwn-dsp-nx5/agentrun).
-
-Prefer your own machine or infrastructure? Have your coding agent set it up below, or
-[self-host on Railway, Render, Northflank, a VPS, Kubernetes, Coolify, Dokploy or Docker](#deploy-it) yourself. The
-[getting-started guide](docs/getting-started.md) explains the three options. Wherever it runs, AgentRun counts itself
-anonymously; `AGENTRUN_TELEMETRY=0` or `DO_NOT_TRACK=1` turns that off ([anonymous usage counts](docs/telemetry.md)).
-
-Ready-made agent templates are at [marketplace.agentrun.ai](https://marketplace.agentrun.ai). Pick one and run it on
-your own AgentRun server.
-
-&lt;a id=&quot;start-in-three-steps&quot;&gt;&lt;/a&gt;
-&lt;a id=&quot;run-locally-in-three-steps&quot;&gt;&lt;/a&gt;
-
-### Set it up with one prompt
-
-Paste this into Claude Code, Codex or another coding agent:
-
-```text
-Read https://agentrun.ai/SKILL.md and follow it to set up AgentRun for me. Ask me where AgentRun should run before you install or deploy anything.
+```
+&gt; draw a diagram of our authentication flow
+&gt; /diff-review
+&gt; /plan-review ~/docs/refactor-plan.md
 ```
 
-Your agent first asks where AgentRun should run: this computer (macOS or Linux), your own always-on machine, Railway,
-Render or AgentRun Cloud. It installs nothing before you answer. It can bring in a Claude Code or Codex job you
-already schedule as the first run, or create and run a first agent with you. You save keys and passwords in the
-AgentRun console, never in the chat. The link is [the setup skill](docs/SKILL.md) in this repository.
+https://github.com/user-attachments/assets/55ebc81b-8732-40f6-a4b1-7c3781aa96ec
 
-&lt;details&gt;
-&lt;summary&gt;Or run it locally yourself, in three steps&lt;/summary&gt;
+## Why
 
-You need Node 24.22.3 or newer, on macOS or Linux.
+Every coding agent defaults to ASCII art when you ask for a diagram. Box-drawing characters, monospace alignment hacks, text arrows. It works for trivial cases, but anything beyond a 3-box flowchart turns into an unreadable mess.
 
-Already use Claude Code or Codex? [Connect your existing agent](#connect-your-existing-agent) with its current
-configuration and sign-in. You do not need to add a model key to AgentRun for that connection. The steps below
-start a new agent from a template.
+Tables are worse. Ask the agent to compare 15 requirements against a plan and you get a wall of pipes and dashes that wraps and breaks in the terminal. The data is there but it&#039;s painful to read.
 
-1. **Start it.**
+This skill fixes that. Real typography, dark/light themes, hand-drawn diagrams that animate and respond to the reader. Normal skill use has no build step and no dependency beyond a browser; optional MCP and PPTX utilities use small Node dependencies.
 
-   ```sh
-   npx @parcha/agentrun
-   ```
+&lt;img src=&quot;replay.gif&quot; alt=&quot;A job queue drawn as a state machine and replayed one event at a time: five jobs pile into the queue, two workers take jobs, a timed-out job lights the retry route back to the end of the queue, the queue drains, then jobs flow through the full picture&quot; width=&quot;720&quot;&gt;
 
-   It starts the server and one runner on port 7340 (or the next free one), keeps everything in `~/.agentrun` (not the
-   folder you run it in: `--data DIR` names another, and a new folder alone is not a new install), and
-   opens the console in your browser. It runs in that terminal until you press Ctrl-C there, which stops it.
+Step through a state machine one event at a time: the route each event took lights up, jobs pile into queues and drain, and each step says why it happened ([example](examples/replay-job-queue.html)).
 
-2. **Continue with ChatGPT, or add a model key.** In the console, set a password, then press **Continue with ChatGPT**
-   (on the first screen, or under **Settings → Model keys**) and sign in on OpenAI&#039;s page: Codex and pi agents run on
-   your ChatGPT plan, with no key. Or add a key in the same place: one `OPENROUTER_API_KEY` gives every harness a model;
-   an Anthropic key runs pi and Claude Code; an OpenAI key runs pi, Codex and OpenCode.
+## Install
 
-3. **Run your first agent.** Open **Templates**, apply **KYB due diligence**, and start a run with a company&#039;s name and
-   website. It needs nothing but your ChatGPT sign-in or your model key. When it finishes, the run&#039;s **Report** tab has
-   a due diligence report with a verdict and every claim cited. Then open the agent&#039;s **Learning** tab to see what it
-   kept for next time.
+| Harness | Support | Install path / behavior |
+|---|---|---|
+| Claude Code | Marketplace plugin | Preserved marketplace shape with source at `plugins/visual-explainer/` |
+| Pi | Package metadata plus installer | `package.json` advertises the skill, prompts, and native `visual_explainer` tool with `prepare` and `render` actions; `install-pi.sh` installs copied skill/prompt resources for legacy manual installs |
+| MCP hosts | Local stdio MCP server | `visual-explainer-mcp` exposes prepare and render tools, prompt templates, and read-only skill resources without starting an HTTP server |
+| PPTX export | Best-effort static utility | `visual-explainer-pptx` converts simple HTML slide decks to `.pptx`; HTML remains the source of truth |
+| Video export | Local renderer (needs ffmpeg, Chrome, and `playwright-core`, installed separately) | `/generate-video` writes a video deck and `visual-explainer-video` records it to a 1080p MP4, frame by frame, narrated when a speech API key is set and captioned otherwise |
+| Antigravity CLI | Native Agent Skills path | Copy `plugins/visual-explainer/` to `~/.gemini/antigravity-cli/skills/visual-explainer` for global use or `.agents/skills/visual-explainer` for one workspace |
+| Codex CLI | Native skill path plus optional prompts | Copy to `~/.codex/skills/visual-explainer`; optional prompts go in `~/.codex/prompts/` if your Codex build supports them |
+| OpenCode/opencode | Observed skill/command paths | Copy to `~/.config/opencode/skill/visual-explainer`; optional commands go in `~/.config/opencode/command/` |
+| Cursor | Native Agent Skills path | Copy `plugins/visual-explainer/` to `~/.cursor/skills/visual-explainer` globally or `.cursor/skills/visual-explainer` per workspace; optional legacy rule in `configs/cursor/` |
+| Agent Plugins clients | [Agent Plugins](https://agent-plugins.org/) 1.0.0 plugin | The repository root is the plugin: `plugin.json` plus `skills/visual-explainer`, a link to `plugins/visual-explainer/`. On Windows, clone with `git -c core.symlinks=true` so the link resolves |
+| OpenClaw | Lightweight AGENTS/rules guidance | Use the supplied AGENTS guidance with the canonical skill directory |
+| VS Code Copilot / Copilot CLI | Custom instructions or rules guidance | Add the supplied AGENTS guidance to your supported workspace instruction or rules setup |
 
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Docker, sandboxes and running it on a server&lt;/summary&gt;
-
-If Docker is running on your machine, new agents get a Docker sandbox with a shell. Its image builds on first use,
-which takes a few minutes, and the console says when it&#039;s ready. Without Docker, agents still read and write files,
-but get no shell.
-
-Want your own server with a URL? [Self-host on Railway or Render](#deploy-it).
-
-&lt;/details&gt;
-
-## Connect your existing agent
-
-Already have agents running in a backend, Docker deployment or terminal? **Connect agent** can observe them
-through the same CLI and OpenTelemetry Collector used by hosted AgentRun. The OSS console shows their reported
-activity and token usage while your application keeps starting the work. Follow
-[Observe agents that already run elsewhere](connector/README.md#observe-agents-that-already-run-elsewhere).
-Observation needs no model key and does not automatically enable learning or import transcripts.
-
-Keep the project, instructions, skills, MCP tools and sign-in you already use in Claude Code or Codex. AgentRun can
-start new jobs with that setup and show their activity and results in the console.
-
-**Development build:** remote connections currently require the server and the Python connector from the same
-reviewed checkout. The published observation-only CLI does not include this remote execution mode. Follow the
-[source connector setup](connector/README.md) for installation and the matching Node bridge.
-
-1. **Choose your coding agent.** In Mission Control or Connected agents, open the **Connect agent** dropdown and
-   select your coding agent. The button remembers your choice and provides a prompt that reads the skill from
-   this server&#039;s build.
-2. **Choose what to bring.** The skill first distinguishes **observing existing sessions** from letting AgentRun
-   **start future jobs**. For future jobs, choose **a live connection**, **past history**, or **both**,
-   then confirms the source machine, project and runtime. For a laptop, VM or container separate from the server,
-   use **Connection setup → Another machine** and create a code with the chosen scope. Enter it directly in the
-   source CLI&#039;s secure prompt. Your native credentials stay on that machine; the worker connects outbound.
-3. **See the result.** For **History only**, open Runs and check the imported conversations and counts; no worker
-   or model job is started. For a **live connection** or **Both**, open the connected agent, verify its setup, and
-   start a job. Keep a remote source worker online. Turn **Self-improving** On to give future native runs your
-   standing corrections, which you can inspect and edit in Learning. Native connections do not compile or run
-   learned workflows; those require managed execution or a compatible backend workflow bridge.
-
-History import brings selected completed conversations into Runs without executing them or automatically training
-the agent. A live connection starts new CLI sessions; it does not attach to a desktop conversation already in
-progress. You can connect first and import history later with an explicitly approved history scope.
-
-[Connection and history guide](docs/native-agents.md) · [Remote CLI installation and commands](connector/README.md)
-
-Already use Codex CLI or Claude Code directly? [Connect its existing sessions for learning](docs/tutorials/existing-cli-learning.md)
-with project-scoped hooks that capture completed prompts and deliver explicit owner corrections. Keep starting
-the agent normally; no SDK wrapper or AgentRun task launcher is needed.
-
-Already run an agent inside your backend with an SDK? The development build can add checked learning around its
-existing call site. Your backend keeps its job queue, tools, model credentials and cancellation; AgentRun records
-the run and supplies accepted learning to the next fresh task. Use the matching client and server from this checkout.
-
-| Backend SDK | Integration |
-| --- | --- |
-| Claude Agent SDK | [Wrap your existing query and custom tools](docs/tutorials/claude-sdk-learning.md) |
-| Codex SDK | [Wrap your existing Codex client and fresh threads](docs/tutorials/codex-sdk-learning.md) |
-| External platforms, including OpenClaw and Capy | [Report agents, scheduled jobs and threads from their platform](docs/tutorials/platform-sdk-runs.md) |
-
-The [live examples](examples/sdk-learning/README.md) verify native tool execution, owner-correction delivery in a fresh
-session, and a learning-Off control. Separate workflow examples verify compilation, an independent check, and reuse
-through the backend&#039;s tool bridge. Workflow compilation adds server model usage.
-
-## Take the tour
-
-**Workflows that make the call.** A step can ask a fast typed question, see how sure the answer is, and pick a route.
-Here the model leans approve at 0.61, below the workflow&#039;s 0.75 bar, so the case goes to review.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;A KYB onboarding workflow in the AgentRun console: registry and certificate checks in parallel, a cross-check, and a Jev decision with approve 0.61, review 0.33 and reject 0.06, sent to review under the 0.75 rule&quot; src=&quot;docs/assets/readme/workflow-decision.png&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
-
-**Every agent in one place.** Mission Control opens first: what needs you, what failed, what&#039;s running and what it
-cost, by day, by harness and by tool.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;Mission Control in the AgentRun console: agents, runs, tokens, run time, success rate and cost, per day, by harness and by tool&quot; src=&quot;docs/assets/readme/mission-control.png&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
-
-**Every agent is an API.** Start a run from the Playground, then copy the same request into your code.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;The AgentRun Playground: a form to start a run on the left, and the same request as curl on the right&quot; src=&quot;docs/assets/readme/api.png&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
-
-**You stay in control.** An agent can stop and ask you, and the run waits until you answer.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;A run waiting on a person in the AgentRun console: the agent asks which currency an invoice&#039;s amounts are in&quot; src=&quot;docs/assets/readme/input-required.png&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
-
-## Agents that learn the work
-
-Turn it on with `&quot;learning&quot;: true` in an agent&#039;s definition. An agent learns two things, both kept in its own git
-folder, and every run starts from that folder&#039;s `main`.
-
-```mermaid
-flowchart LR
-    start[&quot;Run starts from&lt;br/&gt;the agent&#039;s main&quot;] --&gt; work[&quot;Run does the job&quot;]
-    work --&gt; fin[&quot;Run&#039;s end: your words to corrections.md,&lt;br/&gt;a workflow draft when one is due&quot;]
-    fin --&gt; check[&quot;Code checks,&lt;br/&gt;then one replay check&quot;]
-    check --&gt;|kept| commit[&quot;Commit to main&quot;]
-    commit --&gt; start
+**Claude Code (marketplace):**
+```shell
+/plugin marketplace add nicobailon/visual-explainer
+/plugin install visual-explainer@visual-explainer-marketplace
 ```
 
-- **Corrections** are your words. A grade&#039;s words, or a message you send after a run&#039;s first answer, become one line
-  of the agent&#039;s `corrections.md` at that run&#039;s end. Every later run is given the file whole, under `# Learned`.
-- **Learned workflows** run as one tool call on any harness, under the run&#039;s own cap and tool permissions. Once the
-  agent has 20 completed runs (`learning: { &quot;compile_after&quot;: 20 }` is the default), one run&#039;s end compiles the job into
-  a workflow draft. Code checks the draft and dry-runs it (no model is asked and no tool runs), then it is replayed
-  once on those runs&#039; inputs and serves only when it answers enough of them alone and agrees with the agent&#039;s answers.
+Note: Claude Code plugins namespace commands as `/visual-explainer:command-name`.
 
-The agent&#039;s **Learning** tab shows its corrections, its workflows and the log of changes. Edit the corrections there,
-or with `PUT /v2/agents/{id}/learning/corrections`. Git keeps the history. `DELETE /v2/agents/{id}/learning` resets
-it: everything the agent learned is deleted, history included, and the agent and its runs stay. Learning starts over
-from the runs after it: `compile_after` counts from the reset.
+**Pi:**
+```bash
+pi install git:github.com/nicobailon/visual-explainer
+```
 
-&lt;details&gt;
-&lt;summary&gt;What gets kept, and what gets refused&lt;/summary&gt;
+Or from a local checkout:
+```bash
+git clone --depth 1 https://github.com/nicobailon/visual-explainer.git
+pi install ./visual-explainer
+```
 
-Each agent has a learning folder: plain git with one branch, `main`. Over a cap a write is refused whole, never cut:
-2048 bytes for `corrections.md`, 16384 for a draft&#039;s `workflow.json`, 1024 for its README. A secret or a secret&#039;s
-shape in a correction or a draft refuses it too. A held draft gets one revision, shown the inputs it disagreed on;
-held again, it stops, and nothing compiles again until you act.
-
-&lt;/details&gt;
-
-## Workflows
-
-A lot of agents don&#039;t need to be agents. Write repeatable work as a typed workflow: tool calls, model steps and fast
-typed decisions (yes or no, pick one, a score, each with its confidence), with an agent to fall back on when a case is
-unclear. AgentRun runs it as an agent&#039;s revision, under the agent&#039;s tool permissions and a cap like any run, and a
-trigger can start one.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;Support workflow: search for an answer, check it with Jev, and return it or ask an agent to investigate&quot; src=&quot;docs/assets/support-workflow.gif&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;&lt;sub&gt;An illustration of the control flow in &lt;code&gt;examples/support-answer.mjs&lt;/code&gt;, not a recording of a model run.&lt;/sub&gt;
-&lt;/p&gt;
-
-Watch any workflow run node by node, pause it and resume it, and read every decision and why it was made:
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;A batch workflow mid-run in the AgentRun console: 20 certificates fan out, a Jev judge inspects each one, live counts and a pause button at the top&quot; src=&quot;docs/assets/readme/workflow-run.png&quot; width=&quot;100%&quot;&gt;
-&lt;/p&gt;
-
-&lt;details&gt;
-&lt;summary&gt;What a workflow looks like&lt;/summary&gt;
-
-A workflow is a JSON document of typed steps:
+The package manifest advertises the canonical skill, command templates, and Pi tool:
 
 ```json
-{
-  &quot;v&quot;: 2, &quot;name&quot;: &quot;read-site&quot;,
-  &quot;schemas&quot;: {
-    &quot;In&quot;:   { &quot;type&quot;: &quot;object&quot;, &quot;required&quot;: [&quot;website&quot;], &quot;properties&quot;: { &quot;website&quot;: { &quot;type&quot;: &quot;string&quot; } } },
-    &quot;Page&quot;: { &quot;type&quot;: &quot;object&quot;, &quot;required&quot;: [&quot;ok&quot;], &quot;properties&quot;: { &quot;ok&quot;: { &quot;type&quot;: &quot;boolean&quot; } } }
-  },
-  &quot;input&quot;:  { &quot;schemaId&quot;: &quot;In&quot; },
-  &quot;output&quot;: { &quot;schemaId&quot;: &quot;Page&quot;, &quot;path&quot;: &quot;home&quot; },
-  &quot;root&quot;: { &quot;node&quot;: &quot;chain&quot;, &quot;steps&quot;: [
-    { &quot;node&quot;: &quot;call&quot;, &quot;label&quot;: &quot;Read the home page&quot;, &quot;via&quot;: &quot;tool&quot;, &quot;tool&quot;: &quot;web_fetch&quot;,
-      &quot;args&quot;: { &quot;url&quot;: &quot;{website}&quot; }, &quot;out&quot;: &quot;Page&quot;, &quot;as&quot;: &quot;home&quot;, &quot;deadline_s&quot;: 60 }
-  ] }
+&quot;pi&quot;: {
+  &quot;extensions&quot;: [&quot;./plugins/visual-explainer/extension.ts&quot;],
+  &quot;skills&quot;: [&quot;./plugins/visual-explainer&quot;],
+  &quot;prompts&quot;: [&quot;./plugins/visual-explainer/commands&quot;],
+  &quot;image&quot;: &quot;./banner.png&quot;
 }
 ```
 
-Steps can call tools, run a model, ask a fast typed question, branch on the answer, map over a list in parallel, loop a
-bounded number of times, call other workflows, or hand the hard case to an agent. Save one as an agent&#039;s `workflow`
-field; `npx @parcha/agentrun workflows validate` checks it first. The [workflow language](packages/dsl/README.md) also
-runs on its own inside your app, with a [TypeScript builder](docs/authoring.md).
+The Pi extension registers one native `visual_explainer` tool. Use `action: &quot;prepare&quot;` to plan a visual explanation after generating or reviewing a substantial plan, architecture, diff, or implementation, and `action: &quot;render&quot;` to render a page source (`path`) or complete HTML to the output directory (see below), with the same output jail as the MCP server. Render can open with `viewer: &quot;browser&quot;` by default, `viewer: &quot;glimpse&quot;` when `glimpseui` is installed, or `viewer: &quot;auto&quot;` to try Glimpse and fall back to the browser. `/generate-web-diagram` remains the bundled prompt template command.
 
-&lt;/details&gt;
+#### Pi output directory
 
-## Runs that survive
+Output defaults to `~/.agents/diagrams/`, regardless of global or `--local` installation. **Merge** this field into existing personal (`~/.pi/agent/settings.json`) or project (`&lt;project&gt;/.pi/settings.json`) settings, then run `/reload` or restart Pi:
 
-Every agent, revision, run and step lives in one store. Stop the server mid-run and start it again, and the run carries
-on. With several runners, another runner picks up a dead runner&#039;s runs once their 30-second lease runs out. A finished
-step is never run again; a write a crash cut off mid-call is marked interrupted rather than retried, so you can check it.
+```json
+{
+  &quot;visualExplainer&quot;: {
+    &quot;outputDir&quot;: &quot;project&quot;
+  }
+}
+```
 
-## You stay in control
+Precedence: default → personal settings → trusted project settings → nonblank `VISUAL_EXPLAINER_OUTPUT_DIR`. Pi handles merging and project trust.
 
-- **Approvals.** Each tool is allowed, asks you first, or is denied. A call that asks waits on the run&#039;s page until you
-  answer. &quot;Never ask&quot; lets an agent run unattended, and a deny set on the server still holds over it.
-- **Spend caps, when you want one.** Give a run a cap and it pauses there instead of failing, and tells you the least it
-  needs to go on. A cost AgentRun can&#039;t price reads &quot;unknown&quot;, never $0.
-- **Questions.** An agent can stop and ask you, and the run waits until you answer.
-- **One console.** Each run has a live Timeline, its files and, for a browser, a screen you can take over.
+- `&quot;project&quot;` uses the session&#039;s Git root plus `.agents/diagrams/`, or the session directory outside Git.
+- Other strings are paths: `&quot;docs/diagrams&quot;`, `&quot;/some/destination&quot;`, or `&quot;~/Documents/my diagrams&quot;`. Relative paths use the session directory; only the exact `&quot;project&quot;` is special.
+- Blank values select the default; non-strings are an error. The environment variable keeps its existing behavior (resolved against Pi&#039;s launch directory, no `~`).
 
-## Templates
+Prepare reports `outputDir`; `/fact-check` uses it when no path is given. Only the native Pi tool reads this setting; a Pi without `getSettings()` keeps the default.
 
-Six ready-made agents. Apply one in one screen, make it yours, and measure it with its own eval cases. Each template is
-one folder: the agent&#039;s instructions, its skills, its rules and its eval cases. **Templates → Apply** grants nothing
-until you tick each MCP tool yourself.
+If you previously used the old curl/manual installer, remove those copied files before using `pi install`; otherwise Pi will report skill and prompt conflicts because the user-level copies shadow the package resources:
 
-| Template | What it does |
-|
+```bash
+rm -rf ~/.pi/agent/skills/visual-explainer
+rm -f ~/.pi/agent/prompts/{compare,diff-review,fact-check,generate-slides,generate-video,generate-visual-plan,generate-web-diagram,plan-review,project-recap,state-machine}.md
+rm -f ~/.pi/agent/prompts/s[h]are*.md
+```
+
+The legacy installer still works if you prefer copied skill and prompt files over package management, but it does not install the native Pi tool:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/nicobailon/visual-explainer/main/install-pi.sh | bash
+```
+
+**MCP:**
+
+Use `visual-explainer-mcp` from a package install, or run `npm install --no-package-lock` before pointing your host at `plugins/visual-explainer/mcp/server.mjs` from a checkout. Some hosts need an absolute path to the binary. The MCP server is local stdio only. It does not call an LLM, start an HTTP listener, handle credentials, or write outside its configured output directory (default `~/.agents/diagrams/`). Set `VISUAL_EXPLAINER_OUTPUT_DIR` to move that jail to another directory on the same machine; unset keeps the default path byte-identical. A configured jail must resolve to itself, so symlinked jail paths, including macOS `/tmp`, are rejected before anything is created. The default directory follows a symlinked `~/.agents`. Render targets reject existing symlinks and are written through a temporary file rename. Point the jail at a directory only your user can write; avoid world-writable or group-writable shared folders so another local user cannot replace render targets between validation and write.
+
+Example package configuration:
+
+```json
+{
+  &quot;mcpServers&quot;: {
+    &quot;visual-explainer&quot;: {
+      &quot;command&quot;: &quot;visual-explainer-mcp&quot;
+    }
+  }
+}
+```
+
+Example checkout configuration:
+
+```json
+{
+  &quot;mcpServers&quot;: {
+    &quot;visual-explainer&quot;: {
+      &quot;command&quot;: &quot;node&quot;,
+      &quot;args&quot;: [&quot;/absolute/path/to/visual-explainer/plugins/visual-explainer/mcp/server.mjs&quot;]
+    }
+  }
+}
+```
+
+The server exposes two tools: `visual_explainer_prepare` and `visual_explainer_render_html`. Render defaults to `open: false`; set `open: true` only when you want the server to request a browser or Glimpse window. It also exposes the bundled command templates as MCP prompts and the canonical `SKILL.md`, its `references/*.md`, the kit stylesheet, and command markdown as read-only resources.
+
+**Antigravity CLI:**
+
+Antigravity CLI is the supported Google successor path for consumer Gemini CLI workflows. It loads Agent Skills from `.agents/skills/` at the workspace level or `~/.gemini/antigravity-cli/skills/` globally.
+
+Global install:
+```bash
+git clone --depth 1 https://github.com/nicobailon/visual-explainer.git /tmp/visual-explainer
+
+mkdir -p ~/.gemini/antigravity-cli/skills
+cp -R /tmp/visual-explainer/plugins/visual-explainer ~/.gemini/antigravity-cli/skills/visual-explainer
+
+rm -rf /tmp/visual-explainer
+```
+
+PowerShell (global):
+```powershell
+$ErrorActionPreference = &#039;Stop&#039;
+$tmp = Join-Path $env:TEMP (&quot;visual-explainer-&quot; + [guid]::NewGuid().ToString())
+$dest = Join-Path $env:USERPROFILE &quot;.gemini\antigravity-cli\skills\visual-explainer&quot;
+$parent = Split-Path -Parent $dest
+$run = $null
+$staging = $null
+$backup = $null
+$moved = $false
+$attempted = $false
+$installed = $false
+New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+try {
+  $repo = Join-Path $tmp &#039;repo&#039;
+  git clone --depth 1 https://github.com/nicobailon/visual-explainer.git $repo
+  if ($LASTEXITCODE -ne 0) { throw &quot;git clone failed with exit code $LASTEXITCODE&quot; }
+  New-Item -ItemType Directory -Force -Path $parent | Out-Null
+  $run = Join-Path $parent (&quot;.visual-explainer-install-&quot; + [guid]::NewGuid().ToString())
+  $staging = Join-Path $run &#039;staging&#039;
+  $backup = Join-Path $run &#039;backup&#039;
+  New-Item -ItemType Directory -Force -Path $run | Out-Null
+  Copy-Item -LiteralPath (Join-Path $repo &#039;plugins\visual-explainer&#039;) -Destination $staging -Recurse -Force
+  if (-not (Test-Path -LiteralPath (Join-Path $staging &#039;SKILL.md&#039;) -PathType Leaf)) { throw &#039;staged skill is incomplete&#039; }
+  if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination $backup; $moved = $true }
+  $attempted = $true
+  Move-Item -LiteralPath $staging -Destination $dest
+  $installed = $true
+} finally {
+  if (-not $installed -and $attempted) {
+    if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination (Join-Path $run &#039;failed&#039;) -ErrorAction SilentlyContinue }
+    if ($moved -and (Test-Path -LiteralPath $backup) -and -not (Test-Path -LiteralPath $dest)) { Move-Item -LiteralPath $backup -Destination $dest -ErrorAction SilentlyContinue }
+  }
+  if ($run -and ((-not (Test-Path -LiteralPath $backup)) -or $installed)) { Remove-Item -LiteralPath $run -Recurse -Force -ErrorAction SilentlyContinue }
+  Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
+}
+```
+
+Workspace install:
+```bash
+git clone --depth 1 https://github.com/nicobailon/visual-explainer.git /tmp/visual-explainer
+
+mkdir -p .agents/skills
+cp -R /tmp/visual-explainer/plugins/visual-explainer .agents/skills/visual-explainer
+
+rm -rf /tmp/visual-explainer
+```
+
+PowerShell (workspace):
+```powershell
+$ErrorActionPreference = &#039;Stop&#039;
+$tmp = Join-Path $env:TEMP (&quot;visual-explainer-&quot; + [guid]::NewGuid().ToString())
+$dest = &quot;.agents\skills\visual-explainer&quot;
+$parent = Split-Path -Parent $dest
+$run = $null
+$staging = $null
+$backup = $null
+$moved = $false
+$attempted = $false
+$installed = $false
+New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+try {
+  $repo = Join-Path $tmp &#039;repo&#039;
+  git clone --depth 1 https://github.com/nicobailon/visual-explainer.git $repo
+  if ($LASTEXITCODE -ne 0) { throw &quot;git clone failed with exit code $LASTEXITCODE&quot; }
+  New-Item -ItemType Directory -Force -Path $parent | Out-Null
+  $run = Join-Path $parent (&quot;.visual-explainer-install-&quot; + [guid]::NewGuid().ToString())
+  $staging = Join-Path $run &#039;staging&#039;
+  $backup = Join-Path $run &#039;backup&#039;
+  New-Item -ItemType Directory -Force -Path $run | Out-Null
+  Copy-Item -LiteralPath (Join-Path $repo &#039;plugins\visual-explainer&#039;) -Destination $staging -Recurse -Force
+  if (-not (Test-Path -LiteralPath (Join-Path $staging &#039;SKILL.md&#039;) -PathType Leaf)) { throw &#039;staged skill is incomplete&#039; }
+  if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination $backup; $moved = $true }
+  $attempted = $true
+  Move-Item -LiteralPath $staging -Destination $dest
+  $installed = $true
+} finally {
+  if (-not $installed -and $attempted) {
+    if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination (Join-Path $run &#039;failed&#039;) -ErrorAction SilentlyContinue }
+    if ($moved -and (Test-Path -LiteralPath $backup) -and -not (Test-Path -LiteralPath $dest)) { Move-Item -LiteralPath $backup -Destination $dest -ErrorAction SilentlyContinue }
+  }
+  if ($run -and ((-not (Test-Path -LiteralPath $backup)) -or $installed)) { Remove-Item -LiteralPath $run -Recurse -Force -ErrorAction SilentlyContinue }
+  Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
+}
+```
+
+Launch `agy` in the project and use `/skills` to confirm `visual-explainer` is discovered. Ask Antigravity to use the `visual-explainer` skill for diagrams, visual reviews, slide decks, and complex tables. Antigravity SDK projects can reuse the same `SKILL.md` content as an Agent Skill resource, but this repo does not ship a separate SDK wrapper. The bundled prompt templates remain reference markdown under `plugins/visual-explainer/commands/`; no separate Antigravity plugin adapter is included.
+
+**Codex CLI:**
+```bash
+git clone --depth 1 https://github.com/nicobailon/visual-explainer.git /tmp/visual-explainer
+
+mkdir -p ~/.codex/skills ~/.codex/prompts
+cp -R /tmp/visual-explainer/plugins/visual-explainer ~/.codex/skills/visual-explainer
+
+# Optional, only if your Codex build supports prompt templates:
+cp /tmp/visual-explainer/plugins/visual-explainer/commands/*.md ~/.codex/prompts/
+
+rm -rf /tmp/visual-explainer
+```
+
+PowerShell:
+```powershell
+$ErrorActionPreference = &#039;Stop&#039;
+$tmp = Join-Path $env:TEMP (&quot;visual-explainer-&quot; + [guid]::NewGuid().ToString())
+$dest = Join-Path $env:USERPROFILE &quot;.codex\skills\visual-explainer&quot;
+$parent = Split-Path -Parent $dest
+$promptDir = Join-Path $env:USERPROFILE &quot;.codex\prompts&quot;
+$run = $null
+$staging = $null
+$backup = $null
+$moved = $false
+$attempted = $false
+$installed = $false
+New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+try {
+  $repo = Join-Path $tmp &#039;repo&#039;
+  git clone --depth 1 https://github.com/nicobailon/visual-explainer.git $repo
+  if ($LASTEXITCODE -ne 0) { throw &quot;git clone failed with exit code $LASTEXITCODE&quot; }
+  New-Item -ItemType Directory -Force -Path $parent, $promptDir | Out-Null
+  $run = Join-Path $parent (&quot;.visual-explainer-install-&quot; + [guid]::NewGuid().ToString())
+  $staging = Join-Path $run &#039;staging&#039;
+  $backup = Join-Path $run &#039;backup&#039;
+  New-Item -ItemType Directory -Force -Path $run | Out-Null
+  Copy-Item -LiteralPath (Join-Path $repo &#039;plugins\visual-explainer&#039;) -Destination $staging -Recurse -Force
+  if (-not (Test-Path -LiteralPath (Join-Path $staging &#039;SKILL.md&#039;) -PathType Leaf)) { throw &#039;staged skill is incomplete&#039; }
+  # Optional, only if your Codex build supports prompt templates:
+  Copy-Item -Path (Join-Path $staging &#039;commands\*.md&#039;) -Destination $promptDir -Force
+  if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination $backup; $moved = $true }
+  $attempted = $true
+  Move-Item -LiteralPath $staging -Destination $dest
+  $installed = $true
+} finally {
+  if (-not $installed -and $attempted) {
+    if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination (Join-Path $run &#039;failed&#039;) -ErrorAction SilentlyContinue }
+    if ($moved -and (Test-Path -LiteralPath $backup) -and -not (Test-Path -LiteralPath $dest)) { Move-Item -LiteralPath $backup -Destination $dest -ErrorAction SilentlyContinue }
+  }
+  if ($run -and ((-not (Test-Path -LiteralPath $backup)) -or $installed)) { Remove-Item -LiteralPath $run -Recurse -Force -ErrorAction SilentlyContinue }
+  Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
+}
+```
+
+Invoke with `$visual-explainer` or ask Codex to use the `visual-explainer` skill. If prompts are installed and supported, use `/prompts:diff-review`, `/prompts:plan-review`, etc.
+
+**OpenCode/opencode:**
+```bash
+git clone --depth 1 https://github.com/nicobailon/visual-explainer.git /tmp/visual-explainer
+
+mkdir -p ~/.config/opencode/skill ~/.config/opencode/command
+cp -R /tmp/visual-explainer/plugins/visual-explainer ~/.config/opencode/skill/visual-explainer
+
+# Optional command templates:
+cp /tmp/visual-explainer/plugins/visual-explainer/commands/*.md ~/.config/opencode/command/
+
+rm -rf /tmp/visual-explainer
+```
+
+PowerShell:
+```powershell
+$ErrorActionPreference = &#039;Stop&#039;
+$tmp = Join-Path $env:TEMP (&quot;visual-explainer-&quot; + [guid]::NewGuid().ToString())
+$dest = Join-Path $env:USERPROFILE &quot;.config\opencode\skill\visual-explainer&quot;
+$parent = Split-Path -Parent $dest
+$promptDir = Join-Path $env:USERPROFILE &quot;.config\opencode\command&quot;
+$run = $null
+$staging = $null
+$backup = $null
+$moved = $false
+$attempted = $false
+$installed = $false
+New-Item -ItemType Directory -Force -Path $tmp | Out-Null
+try {
+  $repo = Join-Path $tmp &#039;repo&#039;
+  git clone --depth 1 https://github.com/nicobailon/visual-explainer.git $repo
+  if ($LASTEXITCODE -ne 0) { throw &quot;git clone failed with exit code $LASTEXITCODE&quot; }
+  New-Item -ItemType Directory -Force -Path $parent, $promptDir | Out-Null
+  $run = Join-Path $parent (&quot;.visual-explainer-install-&quot; + [guid]::NewGuid().ToString())
+  $staging = Join-Path $run &#039;staging&#039;
+  $backup = Join-Path $run &#039;backup&#039;
+  New-Item -ItemType Directory -Force -Path $run | Out-Null
+  Copy-Item -LiteralPath (Join-Path $repo &#039;plugins\visual-explainer&#039;) -Destination $staging -Recurse -Force
+  if (-not (Test-Path -LiteralPath (Join-Path $staging &#039;SKILL.md&#039;) -PathType Leaf)) { throw &#039;staged skill is incomplete&#039; }
+  # Optional command templates:
+  Copy-Item -Path (Join-Path $staging &#039;commands\*.md&#039;) -Destination $promptDir -Force
+  if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination $backup; $moved = $true }
+  $attempted = $true
+  Move-Item -LiteralPath $staging -Destination $dest
+  $installed = $true
+} finally {
+  if (-not $installed -and $attempted) {
+    if (Test-Path -LiteralPath $dest) { Move-Item -LiteralPath $dest -Destination (Join-Path $run &#039;failed&#039;) -ErrorAction SilentlyContinue }
+    if ($moved -and (Test-Path -LiteralPath $backup) -and -not (Test-Path -LiteralPath $dest)) { Move-Item -LiteralPath $backup -Destination $dest -ErrorAction SilentlyContinue }
+  }
+  if ($run -and ((-not (Test-Path -LiteralPath $backup)) -or $installed)) { Remove-Item -LiteralPath $run -Recurse -Force -ErrorAction SilentlyContinue }
+  Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue
+}
+```
+
+Activate it by asking OpenCode to use the `visual-explainer` skill. Command-template behavior depends on the installed OpenCode/opencode build.
+
+**Cursor:**
+
+Cursor loads Agent Skills from `~/.cursor/skills/` globally and `.curs
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[algorithm-visualizer/algorithm-visualizer]]></title>
+            <link>https://github.com/algorithm-visualizer/algorithm-visualizer</link>
+            <guid>https://github.com/algorithm-visualizer/algorithm-visualizer</guid>
+            <pubDate>Sun, 06 Dec 2026 00:03:35 GMT</pubDate>
+            <description><![CDATA[🎆Interactive Online Platform that Visualizes Algorithms from Code]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/algorithm-visualizer/algorithm-visualizer">algorithm-visualizer/algorithm-visualizer</a></h1>
+            <p>🎆Interactive Online Platform that Visualizes Algorithms from Code</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 49,697</p>
+            <p>Forks: 7,680</p>
+            <p>Stars today: 13 stars today</p>
+            <h2>README</h2><pre># Algorithm Visualizer
+
+## Introduction
+Welcome to Algorithm Visualizer, an interactive online platform designed to bring algorithms to life through visualization. Whether you&#039;re a student, teacher, or professional, our platform provides an engaging way to explore and understand various algorithms.
+
+[![GitHub contributors](https://img.shields.io/github/contributors/algorithm-visualizer/algorithm-visualizer.svg?style=flat-square)](https://github.com/algorithm-visualizer/algorithm-visualizer/graphs/contributors)
+[![GitHub license](https://img.shields.io/github/license/algorithm-visualizer/algorithm-visualizer.svg?style=flat-square)](https://github.com/algorithm-visualizer/algorithm-visualizer/blob/master/LICENSE)
+
+## Languages and Frameworks Used
+[![Languages](https://skillicons.dev/icons?i=html,css,js,react,nodejs,redux)](https://skillicons.dev)
+
+
+## Key Features
+&lt;ul&gt; 
+&lt;li&gt;
+
+### Visualize algorithms from code:
+Algorithm Visualizer allows you to witness algorithms in action by visualizing code written in various programming languages. This visual approach facilitates a better understanding of algorithmic behavior..&lt;/li&gt;
+&lt;li&gt;
+
+### Learn about Algorithms:
+Explore our collection of tutorials, articles, and videos that serve as valuable resources for learning about algorithms.
+&lt;/li&gt;
+&lt;/ul&gt;
+
+## algorithms
+In this repository, you&#039;ll find visualizations of algorithms showcased in the website&#039;s side menu. Contributions here directly impact the educational content available on the platform.   https://github.com/algorithm-visualizer/algorithms&lt;/li&gt;
+&lt;/ul&gt;
+
+
+## tracers
+Explore the various visualization libraries in different programming languages. These libraries extract visualization commands from code.
+https://github.com/search?q=topic%3Avisualization-library+org%3Aalgorithm-visualizer&amp;type=Repositories&lt;/li&gt;
+&lt;/ul&gt;
+
+## Live Demo
+Learning an algorithm gets much easier with visualizing it. Don&#039;t get what we mean? Check it out:
+
+[**algorithm-visualizer.org**![Screenshot](https://raw.githubusercontent.com/algorithm-visualizer/algorithm-visualizer/master/branding/screenshot.png)](https://algorithm-visualizer.org/)
+
+## Contributing
+
+Our project consists of multiple repositories, each playing a crucial role in the Algorithm Visualizer ecosystem. If you&#039;re interested in contributing, check out the guidelines for the specific repository:
+
+
+- [**`algorithm-visualizer`**](https://github.com/algorithm-visualizer/algorithm-visualizer) is a web app written in React. It contains UI components and interprets commands into visualizations. Check out [the contributing guidelines](CONTRIBUTING.md).
+
+- [**`server`**](https://github.com/algorithm-visualizer/server) serves the web app and provides APIs that it needs on the fly. (e.g., GitHub sign in, compiling/running code, etc.)
+
+- [**`algorithms`**](https://github.com/algorithm-visualizer/algorithms) contains visualizations of algorithms shown on the side menu of the website.
+
+- [**`tracers.*`**](https://github.com/search?q=topic%3Avisualization-library+org%3Aalgorithm-visualizer&amp;type=Repositories) are visualization libraries written in each supported language. They extract visualizing commands from code.
+
+Ready to contribute? Explore the repositories and become part of the Algorithm Visualizer community!</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[hakimel/reveal.js]]></title>
+            <link>https://github.com/hakimel/reveal.js</link>
+            <guid>https://github.com/hakimel/reveal.js</guid>
+            <pubDate>Sun, 06 Dec 2026 00:03:34 GMT</pubDate>
+            <description><![CDATA[The HTML Presentation Framework]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/hakimel/reveal.js">hakimel/reveal.js</a></h1>
+            <p>The HTML Presentation Framework</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 72,705</p>
+            <p>Forks: 17,009</p>
+            <p>Stars today: 12 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://revealjs.com&quot;&gt;
+  &lt;img src=&quot;https://hakim-static.s3.amazonaws.com/reveal-js/logo/v1/reveal-black-text-sticker.png&quot; alt=&quot;reveal.js&quot; width=&quot;500&quot;&gt;
+  &lt;/a&gt;
+  &lt;br&gt;&lt;br&gt;
+  &lt;a href=&quot;https://github.com/hakimel/reveal.js/actions&quot;&gt;&lt;img src=&quot;https://github.com/hakimel/reveal.js/actions/workflows/test.yml/badge.svg&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://slides.com/&quot;&gt;&lt;img src=&quot;https://static.slid.es/images/slides-github-banner-320x40.png?1&quot; alt=&quot;Slides&quot; width=&quot;160&quot; height=&quot;20&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+reveal.js is an open source HTML presentation framework. It enables anyone with a web browser to create beautiful presentations for free. Check out the live demo at [revealjs.com](https://revealjs.com/).
+
+The framework comes with a powerful feature set including [nested slides](https://revealjs.com/vertical-slides/), [Markdown support](https://revealjs.com/markdown/), [Auto-Animate](https://revealjs.com/auto-animate/), [PDF export](https://revealjs.com/pdf-export/), [speaker notes](https://revealjs.com/speaker-view/), [LaTeX typesetting](https://revealjs.com/math/), [syntax highlighted code](https://revealjs.com/code/) and an [extensive API](https://revealjs.com/api/).
+
+---
+
+Want to create reveal.js presentation in a graphical editor? Try &lt;https://slides.com&gt;. It&#039;s made by the same people behind reveal.js.
+
+---
+
+### Getting started
+
+- 🚀 [Install reveal.js](https://revealjs.com/installation)
+- 👀 [View the demo presentation](https://revealjs.com/demo)
+- 📖 [Read the documentation](https://revealjs.com/markup/)
+- 🖌 [Try the visual editor for reveal.js at Slides.com](https://slides.com/)
+- 🎬 [Watch the reveal.js video course (paid)](https://revealjs.com/course)
+
+---
+
+&lt;div align=&quot;center&quot;&gt;
+  MIT licensed | Copyright © 2011-2026 Hakim El Hattab, https://hakim.se
+&lt;/div&gt;
+</pre>
           ]]></content:encoded>
             <category>JavaScript</category>
         </item>
