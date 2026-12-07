@@ -4,7 +4,7 @@
         <title>GitHub Trending Today for rust - Rust Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for rust.</description>
-        <lastBuildDate>Sun, 06 Dec 2026 00:03:50 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 07 Dec 2026 00:04:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
@@ -13,20 +13,20 @@
             <title><![CDATA[dmtrKovalenko/fframes]]></title>
             <link>https://github.com/dmtrKovalenko/fframes</link>
             <guid>https://github.com/dmtrKovalenko/fframes</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:50 GMT</pubDate>
+            <pubDate>Mon, 07 Dec 2026 00:04:20 GMT</pubDate>
             <description><![CDATA[programmatic video rendering framework that is actually fast]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/dmtrKovalenko/fframes">dmtrKovalenko/fframes</a></h1>
             <p>programmatic video rendering framework that is actually fast</p>
             <p>Language: Rust</p>
-            <p>Stars: 5,734</p>
-            <p>Forks: 170</p>
-            <p>Stars today: 512 stars today</p>
+            <p>Stars: 6,071</p>
+            <p>Forks: 183</p>
+            <p>Stars today: 480 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;landing/brand/fframes-wordmark-dark.svg&quot; /&gt;
-    &lt;img alt=&quot;fframes&quot; src=&quot;landing/brand/fframes-wordmark.svg&quot; width=&quot;360&quot; /&gt;
-  &lt;/picture&gt;
+    &lt;img alt=&quot;fframes&quot; src=&quot;landing/brand/fframes-wordmark.svg&quot; width=&quot;290&quot; align=&quot;bottom&quot; /&gt;
+  &lt;/picture&gt;&amp;emsp;&amp;emsp;&lt;a href=&quot;https://trendshift.io/repositories/266160?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-266160&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/266160&quot; alt=&quot;fframes on Trendshift&quot; width=&quot;180&quot; align=&quot;bottom&quot; /&gt;&lt;/a&gt;
 &lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
@@ -36,7 +36,6 @@
 &lt;p align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://crates.io/crates/fframes&quot;&gt;&lt;img alt=&quot;crates.io&quot; src=&quot;https://img.shields.io/crates/v/fframes.svg&quot; /&gt;&lt;/a&gt;
   &lt;a href=&quot;https://docs.rs/fframes&quot;&gt;&lt;img alt=&quot;docs.rs&quot; src=&quot;https://img.shields.io/docsrs/fframes&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;./LICENSE.txt&quot;&gt;&lt;img alt=&quot;MIT license&quot; src=&quot;https://img.shields.io/badge/license-MIT-blue.svg&quot; /&gt;&lt;/a&gt;
   &lt;a href=&quot;https://x.com/fframes_rust&quot;&gt;&lt;img alt=&quot;@fframes_rust on X&quot; src=&quot;https://img.shields.io/badge/X-@fframes__rust-black.svg&quot; /&gt;&lt;/a&gt;
 &lt;/p&gt;
 
@@ -313,13 +312,23 @@ the selected drawing backend. Playback and filmstrip workers release idle source
 The GPU preview draws each scene through Skia directly into the window drawable or swapchain.
 The default buffer holds up to four prepared scene trees, and only the frame under the pointer
 is prepared while you drag the timeline. Decoders reuse the pixel buffers of frames that no
-scene tree holds any more. The CPU backend draws directly into the window buffer.
+scene tree holds any more. The native player can also draw through Skia on the CPU, directly
+into the window buffer. This is separate from the tiny-skia project backend selected by
+`cargo fframes new --backend cpu`.
 
 `cargo fframes new` takes `--template single-scene|multi-scene`, `--format landscape|portrait|square|uhd`, `--fps`,
 `--title` and `--backend`. On macOS and Linux (arm64, x86_64) the first build downloads prebuilt Skia and ffmpeg
 libraries and takes under a minute on a fast machine; other targets and feature combinations
-compile them from source (up to ~20 minutes). Later builds take seconds. `--backend cpu` skips Skia (no preview window, slower renders). To track `main`, install with
+compile them from source (up to ~20 minutes). Later builds take seconds. To track `main`, install with
 `--git https://github.com/dmtrKovalenko/fframes`.
+
+A project generated with `--backend cpu` skips Skia and does not include the `preview` command.
+To inspect a frame without the preview window, run:
+
+```sh
+cargo fframes new my-cpu-video --backend cpu --yes
+cd my-cpu-video &amp;&amp; cargo run --release -- frame 1s
+```
 
 ## Requirements
 
@@ -446,626 +455,18 @@ fframes is released under the [MIT License](./LICENSE.txt).
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[google/comprehensive-rust]]></title>
-            <link>https://github.com/google/comprehensive-rust</link>
-            <guid>https://github.com/google/comprehensive-rust</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:49 GMT</pubDate>
-            <description><![CDATA[This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/google/comprehensive-rust">google/comprehensive-rust</a></h1>
-            <p>This is the Rust course used by the Android team at Google. It provides you the material to quickly teach Rust.</p>
-            <p>Language: Rust</p>
-            <p>Stars: 33,633</p>
-            <p>Forks: 2,114</p>
-            <p>Stars today: 12 stars today</p>
-            <h2>README</h2><pre># Comprehensive Rust 🦀
-
-[![Build workflow](https://img.shields.io/github/actions/workflow/status/google/comprehensive-rust/build.yml?style=flat-square)](https://github.com/google/comprehensive-rust/actions/workflows/build.yml?query=branch%3Amain)
-[![GitHub contributors](https://img.shields.io/github/contributors/google/comprehensive-rust?style=flat-square)](https://github.com/google/comprehensive-rust/graphs/contributors)
-[![GitHub stars](https://img.shields.io/github/stars/google/comprehensive-rust?style=flat-square)](https://github.com/google/comprehensive-rust/stargazers)
-
-This repository has the source code for Comprehensive Rust 🦀, a multi-day Rust
-course developed by the Android team. The course covers all aspects of Rust,
-from basic syntax to generics and error handling. It also includes deep dives on
-[Android], [Chromium], [bare-metal], and [concurrency].
-
-[Android]: https://google.github.io/comprehensive-rust/android.html
-[Chromium]: https://google.github.io/comprehensive-rust/chromium.html
-[bare-metal]: https://google.github.io/comprehensive-rust/bare-metal.html
-[concurrency]: https://google.github.io/comprehensive-rust/concurrency.html
-
-Read the course at **https://google.github.io/comprehensive-rust/**.
-
-## Course Format and Target Audience
-
-The course is used internally at Google to teach Rust to experienced software
-engineers, typically with a background in C++ or Java.
-
-The course is taught in a classroom setting, and we hope it will be useful for
-others who want to teach Rust to their team. The course is less ideal for
-self-study, since you would miss out on classroom discussions. You would not see
-the questions and answers, nor the compiler errors we trigger when going through
-the code samples. We hope to improve the self-study experience via
-[speaker notes](https://github.com/google/comprehensive-rust/issues/53) and by
-[publishing videos](https://github.com/google/comprehensive-rust/issues/52).
-
-## Press
-
-Articles and blog posts from around the web which cover Comprehensive Rust:
-
-- 2023-09-08:
-  _[Teaching Rust in 5 days](https://mo8it.com/blog/teaching-rust/)_.
-  Comprehensive Rust was used as a base for a 5-day university class on Rust.
-- 2023-09-21:
-  _[Scaling Rust Adoption Through Training](https://security.googleblog.com/2023/09/scaling-rust-adoption-through-training.html)_.
-  We published a blog post with details on the development of the course.
-- 2023-10-02:
-  _[In Search of Rust Developers, Companies Turn to In-House Training](https://www.darkreading.com/application-security/seeking-rust-developers-in-house-training)_.
-  About how Microsoft, Google, and others are training people in Rust.
-- 2024-10-18:
-  _[Rust Training at Scale | Rust Global @ RustConf 2024](https://youtu.be/7h5KyMqt2-Q?si=4M99HdWWxMaqN8Zr)_.
-  What Google learned from teaching Comprehensive Rust for more than two years.
-
-## Setup
-
-The course is built using a few tools:
-
-- [mdbook](https://github.com/rust-lang/mdBook)
-- [mdbook-svgbob](https://github.com/boozook/mdbook-svgbob)
-- [mdbook-i18n-helpers and i18n-report](https://github.com/google/mdbook-i18n-helpers)
-- [mdbook-exerciser](mdbook-exerciser/)
-- [mdbook-course](mdbook-course/)
-- [mdbook-linkcheck2](https://github.com/marxin/mdbook-linkcheck2)
-- [Bazel](https://bazel.build/)
-
-First, install Rust by following the instructions on https://rustup.rs/. Next,
-install Bazel via the
-[Bazelisk version manager](https://github.com/bazelbuild/bazelisk). Then clone
-this repository:
-
-```shell
-git clone https://github.com/google/comprehensive-rust/
-cd comprehensive-rust
-```
-
-Then run the following command to install the correct versions of all tools
-mentioned above:
-
-```shell
-cargo xtask install-tools
-```
-
-You will find the tools in your `~/.cargo/bin/` directory afterwards.
-
-## Commands
-
-Here are some of the commonly used commands you can run in the project. Run
-`cargo xtask` to view all available commands.
-
-| Command                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| --------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `cargo xtask install-tools` | Install all the tools the project depends on.                                                                                                                                                                                                                                                                                                                                                                                          |
-| `cargo xtask serve`         | Start a web server with the course. You&#039;ll find the content on http://localhost:3000. To serve any of the translated versions of the course, add the language flag (--language or -l) followed by xx, where xx is the ISO 639 language code (e.g. cargo xtask serve -l da for the Danish translation).                                                                                                                                 |
-| `cargo xtask rust-tests`    | Test the included Rust snippets.                                                                                                                                                                                                                                                                                                                                                                                                       |
-| `cargo xtask web-tests`     | Run the web driver tests in the tests directory.                                                                                                                                                                                                                                                                                                                                                                                       |
-| `cargo xtask build`         | Create a static version of the course in the `book/` directory. Note that you have to separately build and zip exercises and add them to book/html. To build any of the translated versions of the course, add the language flag (--language or -l) followed by xx, where xx is the ISO 639 language code (e.g. cargo xtask build -l da for the Danish translation). [TRANSLATIONS.md](TRANSLATIONS.md) contains further instructions. |
-
-&gt; **Note** On Windows, you need to enable symlinks
-&gt; (`git config --global core.symlinks true`) and Developer Mode.
-
-## Contributing
-
-We welcome contributions. Please see [CONTRIBUTING.md](CONTRIBUTING.md) for
-details.
-
-## License
-
-This project is licensed under a mix of the Apache License 2.0 and the Creative
-Commons Attribution 4.0 International License.
-
-- **Source Code:** All source code files and code examples embedded in the
-  documentation are licensed under the [Apache License, Version 2.0](LICENSE).
-
-- **Documentation &amp; Content:** All non-source code assets—specifically Markdown
-  (`.md`) files, documentation, and images—are licensed under the
-  [Creative Commons Attribution 4.0 International License](LICENSE-CC-BY).
-
-## Contact
-
-For questions or comments, please contact
-[Martin Geisler](mailto:mgeisler@google.com) or start a
-[discussion on GitHub](https://github.com/google/comprehensive-rust/discussions).
-We would love to hear from you.
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[rustls/rustls]]></title>
-            <link>https://github.com/rustls/rustls</link>
-            <guid>https://github.com/rustls/rustls</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:48 GMT</pubDate>
-            <description><![CDATA[A modern TLS library in Rust]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/rustls/rustls">rustls/rustls</a></h1>
-            <p>A modern TLS library in Rust</p>
-            <p>Language: Rust</p>
-            <p>Stars: 7,931</p>
-            <p>Forks: 971</p>
-            <p>Stars today: 23 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;img width=&quot;512&quot; src=&quot;https://raw.githubusercontent.com/rustls/rustls/main/admin/logo/rustls.svg&quot;&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-Rustls is a modern TLS library written in Rust.
-&lt;/p&gt;
-
-# Status
-
-Rustls is used in production at many organizations and projects. We aim to maintain
-reasonable API surface stability but the API may evolve as we make changes to accommodate
-new features or performance improvements.
-
-We have a [roadmap](https://github.com/rustls/rustls/blob/main/ROADMAP.md) for our future plans. We also have [benchmarks](https://github.com/rustls/rustls/blob/main/BENCHMARKING.md) to
-prevent performance regressions and to let you evaluate rustls on your target hardware.
-
-If you&#039;d like to help out, please see [CONTRIBUTING.md](https://github.com/rustls/rustls/blob/main/CONTRIBUTING.md).
-
-[![Build Status](https://github.com/rustls/rustls/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/rustls/rustls/actions/workflows/build.yml?query=branch%3Amain)
-[![Coverage Status (codecov.io)](https://codecov.io/gh/rustls/rustls/branch/main/graph/badge.svg)](https://codecov.io/gh/rustls/rustls/)
-[![Documentation](https://docs.rs/rustls/badge.svg)](https://docs.rs/rustls/)
-[![Chat](https://img.shields.io/discord/976380008299917365?logo=discord)](https://discord.gg/MCSB76RU96)
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/9034/badge)](https://www.bestpractices.dev/projects/9034)
-
-The maintainers pronounce &quot;rustls&quot; as rustles (rather than rust-TLS), but we don&#039;t feel strongly
-about it.
-
-## Changelog
-
-The detailed list of changes in each release can be found at
-https://github.com/rustls/rustls/releases.
-
-# Documentation
-
-https://docs.rs/rustls/
-
-# Approach
-
-Rustls is a TLS library that aims to provide a good level of cryptographic security,
-requires no configuration to achieve that security, and provides no unsafe features or
-obsolete cryptography by default.
-
-Rustls implements TLS1.2 and TLS1.3 for both clients and servers. See [the full
-list of protocol features](https://docs.rs/rustls/latest/rustls/manual/_04_features/index.html).
-
-### Platform support
-
-While Rustls itself is platform independent, it requires the use of cryptography primitives
-for implementing the cryptography algorithms used in TLS. In Rustls, a
-[`crypto::CryptoProvider`] represents a collection of crypto primitive implementations.
-
-By providing a custom instance of the [`crypto::CryptoProvider`] struct, you
-can replace all cryptography dependencies of rustls.  This is a route to being portable
-to a wider set of architectures and environments, or compliance requirements.  See the
-[`crypto::CryptoProvider`] documentation for more details.
-
-[`crypto::CryptoProvider`]: https://docs.rs/rustls/latest/rustls/crypto/struct.CryptoProvider.html
-
-### Cryptography providers
-
-Since Rustls 0.22 it has been possible to choose the provider of the cryptographic primitives
-that Rustls uses. This may be appealing if you have specific platform, compliance or feature
-requirements.
-
-From 0.24, users must explicitly provide a crypto provider when constructing `ClientConfig` or
-`ServerConfig` instances. See the [`crypto::CryptoProvider`] documentation for more details.
-
-#### First-party providers
-
-The Rustls project currently maintains two cryptography providers:
-
-* [`rustls-aws-lc-rs`] - a provider that uses the [`aws-lc-rs`] crate for cryptography.
-While this provider can be harder to build on [some platforms][aws-lc-rs-platforms-faq], it provides excellent
-performance and a complete feature set (including post-quantum algorithms).
-* [`rustls-ring`] - a provider that uses the [`ring`] crate for cryptography. This
-provider is easier to build on a variety of platforms, but has a more limited feature set
-(for example, it does not support post-quantum algorithms).
-
-The Rustls team recommends using the [`rustls-aws-lc-rs`] crate for its complete feature set
-and performance. See [the aws-lc-rs FAQ][aws-lc-rs-platforms-faq] for more details of the
-platform/architecture support constraints in aws-lc-rs.
-
-See the documentation for [`crypto::CryptoProvider`] for details on how providers are
-selected.
-
-(For rustls versions prior to 0.24, both of these providers were shipped as part of the rustls
-crate, and Cargo features were used to select the preferred provider. The `aws-lc-rs` feature
-was enabled by default.)
-
-[`rustls-aws-lc-rs`]: https://crates.io/crates/rustls-aws-lc-rs
-[`aws-lc-rs`]: https://crates.io/crates/aws-lc-rs
-[aws-lc-rs-platforms-faq]: https://aws.github.io/aws-lc-rs/faq.html#can-i-run-aws-lc-rs-on-x-platform-or-architecture
-[`rustls-ring`]: https://crates.io/crates/rustls-ring
-[`ring`]: https://crates.io/crates/ring
-
-#### Third-party providers
-
-The community has also developed many third-party providers for Rustls. Some of particular note
-include:
-
-* [`rustls-graviola`] - a provider that uses [`graviola`] for cryptography.
-* [`rustls-symcrypt`] - a provider that uses Microsoft&#039;s [SymCrypt] library.
-
-[`rustls-graviola`]: https://crates.io/crates/rustls-graviola
-[`graviola`]: https://github.com/ctz/graviola
-[`rustls-symcrypt`]: https://github.com/microsoft/rustls-symcrypt
-[SymCrypt]: https://github.com/microsoft/SymCrypt
-[`rustls-openssl`]: https://github.com/tofay/rustls-openssl
-[OpenSSL]: https://openssl-library.org/
-
-For more third-party providers, see [PROVIDERS.md].
-
-See the [Making a custom CryptoProvider] section of the documentation for more information
-on this topic.
-
-[Making a custom CryptoProvider]: https://docs.rs/rustls/latest/rustls/crypto/struct.CryptoProvider.html#making-a-custom-cryptoprovider
-[PROVIDERS.md]: https://github.com/rustls/rustls/blob/main/PROVIDERS.md
-
-# Example code
-
-Our [examples] directory contains demos that show how to handle I/O using the
-[`stream::Stream`] helper, as well as more complex asynchronous I/O using [`mio`].
-If you&#039;re already using Tokio for an async runtime you may prefer to use
-[`tokio-rustls`] instead of interacting with rustls directly.
-
-The [`mio`] based examples are the most complete, and discussed below. Users
-new to Rustls may prefer to look at the simple client/server examples before
-diving in to the more complex MIO examples.
-
-[examples]: examples/
-[`stream::Stream`]: https://docs.rs/rustls/latest/rustls/struct.Stream.html
-[`mio`]: https://docs.rs/mio/latest/mio/
-[`tokio-rustls`]: https://docs.rs/tokio-rustls/latest/tokio_rustls/
-
-## Client example program
-
-The MIO client example program is named `tls-client-mio`.
-
-Some sample runs:
-
-```
-$ cargo run --bin tls-client-mio -- --http jbp.io
-HTTP/1.1 200 OK
-Date: Tue, 23 Jun 2026 16:13:40 GMT
-Content-Type: text/html; charset=utf-8
-Connection: close
-(...)
-```
-
-Run `cargo run --bin tls-client-mio -- --help` for more options.
-
-## Server example program
-
-The MIO server example program is named `tls-server-mio`.
-
-Here&#039;s a sample run; we start a TLS echo server, then connect to it with
-`openssl` and `tls-client-mio`:
-
-```
-$ cargo run --bin tls-server-mio -- --certs test-ca/rsa-2048/end.fullchain --key test-ca/rsa-2048/end.key -p 8443 echo &amp;
-$ echo hello world | openssl s_client -ign_eof -quiet -connect localhost:8443
-depth=2 CN = ponytown RSA CA
-verify error:num=19:self signed certificate in certificate chain
-hello world
-^C
-$ echo hello world | cargo run --bin tls-client-mio -- --cafile test-ca/rsa-2048/ca.cert --port 8443 localhost
-hello world
-^C
-```
-
-Run `cargo run --bin tls-server-mio -- --help` for more options.
-
-# License
-
-Rustls is distributed under the following three licenses:
-
-- Apache License version 2.0.
-- MIT license.
-- ISC license.
-
-These are included as LICENSE-APACHE, LICENSE-MIT and LICENSE-ISC
-respectively.  You may use this software under the terms of any
-of these licenses, at your option.
-
-# Project Membership
-
-- Joe Birr-Pixton ([@ctz], Project Founder - full-time funded by [Prossimo])
-- Dirkjan Ochtman ([@djc], Co-maintainer)
-- Daniel McCarney ([@cpu], Co-maintainer)
-- Josh Aas ([@bdaehlie], Project Management)
-
-[@ctz]: https://github.com/ctz
-[@djc]: https://github.com/djc
-[@cpu]: https://github.com/cpu
-[@bdaehlie]: https://github.com/bdaehlie
-[Prossimo]: https://www.memorysafety.org/initiative/rustls/
-
-# Code of conduct
-
-This project adopts the [Rust Code of Conduct](https://www.rust-lang.org/policies/code-of-conduct).
-Please email rustls-mod@googlegroups.com to report any instance of misconduct, or if you
-have any comments or questions on the Code of Conduct.
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[xai-org/x-algorithm]]></title>
-            <link>https://github.com/xai-org/x-algorithm</link>
-            <guid>https://github.com/xai-org/x-algorithm</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:47 GMT</pubDate>
-            <description><![CDATA[Algorithm powering the For You feed on X]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/xai-org/x-algorithm">xai-org/x-algorithm</a></h1>
-            <p>Algorithm powering the For You feed on X</p>
-            <p>Language: Rust</p>
-            <p>Stars: 34,576</p>
-            <p>Forks: 5,559</p>
-            <p>Stars today: 16 stars today</p>
-            <h2>README</h2><pre># X For You Feed Algorithm
-
-This repository contains the core code that determines which posts a viewer sees in the **For You** feed on X. It combines in-network content (from accounts the viewer follows) with out-of-network content (discovered through ML-based retrieval and other mechanisms), filters content based on a variety of inputs, and ranks posts using a transformer model.
-
-## Table of Contents
-
-- [Notable Updates](#notable-updates)
-  - [October 26th, 2026](#october-26th-2026)
-  - [October 13th, 2026](#october-13th-2026)
-  - [October 8th, 2026](#october-8th-2026)
-  - [September 18th, 2026](#september-18th-2026)
-  - [August 14th, 2026](#august-14th-2026)
-  - [August 13th, 2026](#august-13th-2026)
-- [Overview](#overview)
-- [System Architecture](#system-architecture)
-  - [Request Path](#request-path)
-  - [Labeling Path](#labeling-path)
-- [Components](#components)
-- [How It Works](#how-it-works)
-  - [Scoring and Ranking](#scoring-and-ranking)
-  - [Filtering](#filtering)
-- [Experiments and Configuration](#experiments-and-configuration)
-- [What&#039;s not in this repo?](#whats-not-in-this-repo)
-- [Under the Hood Label Transparency Tool](#under-the-hood-label-transparency-tool)
-- [Key Design Decisions](#key-design-decisions)
-- [License](#license)
-
----
-
-
-
-## Notable Updates
-
-### October 26th, 2026
-
-- **Brazil 2026 Elections filter removed.** With the 2026 Brazilian elections over, we have removed `Brazil2026ElectionFilter` from For You. Posts from the accounts it covered are no longer filtered out because of it. See the [August 14th, 2026](#august-14th-2026) update for what the filter did.
-
-### October 13th, 2026
-
-- ***Retrieval trained to surface posts people read all the way through.*** [Phoenix retrieval](phoenix/xrex/models/recsys_two_tower_model.py) is now also trained to surface posts that people read all the way through.
-
-### October 8th, 2026
-
-- ***Ranking predicts time spent much better.*** The [Phoenix ranking model](phoenix/xrex/models/recsys_model.py) now does a better job of estimating how long you&#039;ll spend on each post: see the [code](phoenix/xrex/models/loss_recsys.py).
-
-### September 18th, 2026
-
-- **[Under the Hood](#under-the-hood-label-transparency-tool).** Reports now include information about whether one&#039;s account or posts have had their visibility limited because of required compliance with law(s). For example, you&#039;ll be able to see if any of your posts were withheld from showing in a country following a legal demand — and which country.
-
-### August 14th, 2026
-
-Notable updates:
-
-- **How weights work.** There&#039;s a common misconception about how weights related to actions (e.g. Like, Share, Block, Report, etc) work in ranking. The weights scale the predicted probabilities of such actions (or predicted continuous values, e.g. dwell time) — they do *not* scale the raw engagement counts, so e.g. it&#039;d be incorrect to see that a report has 468 times higher weight than a like and conclude that e.g. &quot;1 report cancels out 468 likes&quot;. The weights are a multiple on your own predicted probability of Liking, Reporting, etc, which is substantially driven by your own behavior. We&#039;ve [added comments](home-mixer/params/param.rs) [to the code](xai-value-model/scoring.rs) so that LLMs or people reading it are more likely to understand it correctly.
-- **Brazil 2026 Elections.** As [announced by X](https://x.com/XBR/status/2088341967864320507?s=20), in accordance with Brazilian electoral law, For You began running `Brazil2026ElectionFilter`, which removed posts from accounts reported to Brazil&#039;s Electoral Court for the 2026 election, unless the viewer explicitly follows the account. *(Removed after the election; see the [October 26th, 2026](#october-26th-2026) update.)*
-
-### August 13th, 2026
-
-This release:
-
-- Adds key configuration parameters (including weights used to blend predicted action values into a score for a post)
-- Adds code for systems that impact whether a post is filtered from the For You feed
-- Replaces the Phoenix demonstration model with the code used to train the models the feed uses, as well as synthetic data generation code so one can run a proof-of-concept training run of Phoenix.
-
-Among new systems included are:
-
-1. **Visibility filtering:** [`visibility-filtering/`](visibility-filtering/) determines whether to show a post, drop it, or show it behind an interstitial.
-2. **The systems that produce labels that drive visibility filtering&#039;s responses:** rules that apply labels ([`botmaker/`](botmaker/), [`botmaker-rules/`](botmaker-rules/), [`scarecrow/`](scarecrow/)), models that score accounts on various dimensions ([`agatha/`](agatha/), [`bdsm/`](bdsm/), [`user-cred-v2/`](user-cred-v2/)), models that examine images and video ([`media-model-proxy/`](media-model-proxy/), [`clip/`](clip/)), and enforcement ([`abuse-enforcement-service/`](abuse-enforcement-service/)).
-3. **Phoenix model code:** [`phoenix/`](phoenix/) now contains code that trains and runs the model, plus synthetic data generation.
-4. **SimClusters:** [`simclusters/`](simclusters/), an additional source of posts from accounts the viewer does not follow that is called in retrieval alongside Thunder and Phoenix retrieval.
-
-This update is also paired with a new [**Under the Hood**](#under-the-hood-label-transparency-tool) transparency tool that allows people to see aggregate statistics about the labels on their account and posts that can limit visibility.
-
----
-
-
-
-## Overview
-
-The For You feed is assembled per request. Posts come from two places:
-
-1. **In-Network** — [`thunder/`](thunder/) keeps recent posts from the accounts a viewer follows in memory
-2. **Out-of-Network** — [`phoenix/`](phoenix/) retrieval and [`simclusters/`](simclusters/) find posts from accounts the viewer does not follow. [`popular_posts_source`](home-mixer/sources/popular_posts_source.rs) adds a shared list of popular recent posts.
-
-Both are ranked together by the same model. **Phoenix** reads the viewer&#039;s recent engagement history and predicts, for each post, how likely the viewer is to take each action on it. Those predictions are combined into one score using weights held in the code — see [Scoring and Ranking](#scoring-and-ranking).
-
-Two pipelines do the work. The **Post Pipeline** finds, ranks and filters posts. The **Blending Pipeline** wraps it and adds what the model does not rank: ads, Who to Follow recommendations, prompts.
-
-Ranking sets the order. Whether a post can be shown at all is decided separately, by [`visibility-filtering/`](visibility-filtering/), from the viewer&#039;s own actions such as blocks and mutes and from labels that other systems here attach to posts and accounts.
-
----
-
-
-
-## System Architecture
-
-
-
-### Request Path
-
-&lt;pre&gt;
-┌──────────────────────────────────────────────────────────────────────────────────────────┐
-│                                   FOR YOU FEED REQUEST                                   │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────── HOME MIXER   &lt;a href=&quot;home-mixer/&quot;&gt;home-mixer/&lt;/a&gt; ────────────────────────────────┐
-│                                                                                          │
-├───────────────────────  POST PIPELINE   &lt;a href=&quot;home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs&quot;&gt;PhoenixCandidatePipeline&lt;/a&gt;  ───────────────────────┤
-│                                                                                          │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 1. &lt;a href=&quot;home-mixer/query_hydrators/&quot;&gt;QUERY HYDRATION&lt;/a&gt;                                                                 │  │
-│  │    user action sequence — the viewer&#039;s recent engagements, and the                 │  │
-│  │    main input to the model · following list · blocks and mutes · muted             │  │
-│  │    keywords · posts already seen and served · followed topics, etc.                │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 2. &lt;a href=&quot;home-mixer/sources/&quot;&gt;CANDIDATE SOURCES&lt;/a&gt; — queried in parallel                                         │  │
-│  │    ┌───────────────────────────────┐ ┌────────────────────────────────────────┐    │  │
-│  │    │ IN-NETWORK                    │ │ OUT-OF-NETWORK                         │    │  │
-│  │    │ &lt;a href=&quot;thunder/&quot;&gt;Thunder&lt;/a&gt;                       │ │ &lt;a href=&quot;phoenix/&quot;&gt;Phoenix retrieval&lt;/a&gt;   retrieval model    │    │  │
-│  │    │   recent posts from the       │ │ &lt;a href=&quot;simclusters/&quot;&gt;SimClusters&lt;/a&gt;         cluster similarity │    │  │
-│  │    │   accounts the viewer follows │ │ &lt;a href=&quot;home-mixer/sources/popular_posts_source.rs&quot;&gt;Popular posts&lt;/a&gt;       shared list        │    │  │
-│  │    └───────────────────────────────┘ └────────────────────────────────────────┘    │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 3. &lt;a href=&quot;home-mixer/candidate_hydrators/&quot;&gt;CANDIDATE HYDRATION&lt;/a&gt;                                                             │  │
-│  │    post text and media · author details and account labels · quoted post ·         │  │
-│  │    language · engagement counts · subscription status, etc.                        │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 4. &lt;a href=&quot;home-mixer/filters/&quot;&gt;PRE-SCORING FILTERS&lt;/a&gt;                                                             │  │
-│  │    duplicates across sources · older than 48 hours · the viewer&#039;s own              │  │
-│  │    posts · blocked and muted accounts · muted keywords · already seen              │  │
-│  │    or served · subscriber-only posts the viewer cannot access, etc.                │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 5. SCORING                                                                         │  │
-│  │    &lt;a href=&quot;home-mixer/scorers/phoenix_scorer.rs&quot;&gt;PhoenixScorer&lt;/a&gt;   a probability for each action the viewer might take             │  │
-│  │    &lt;a href=&quot;home-mixer/scorers/value_model.rs&quot;&gt;RankingScorer&lt;/a&gt;   weighted sum, then repeated-author decay, an                    │  │
-│  │                    out-of-network discount, a new-author boost                     │  │
-│  │    &lt;a href=&quot;home-mixer/scorers/vm_ranker.rs&quot;&gt;VMRanker&lt;/a&gt;        calls the scoring/reranking service in &lt;a href=&quot;vm-ranker/&quot;&gt;vm-ranker/&lt;/a&gt;               │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 6. SELECTION — &lt;a href=&quot;home-mixer/selectors/top_k_score_selector.rs&quot;&gt;TopKScoreSelector&lt;/a&gt;                                                   │  │
-│  │    sort by final score, keep the top K                                             │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 7. &lt;a href=&quot;home-mixer/filters/&quot;&gt;POST-SELECTION FILTERS&lt;/a&gt; — after the order is fixed                               │  │
-│  │    &lt;a href=&quot;home-mixer/candidate_hydrators/vf_candidate_hydrator.rs&quot;&gt;VFCandidateHydrator&lt;/a&gt;  asks &lt;a href=&quot;visibility-filtering/&quot;&gt;visibility-filtering/&lt;/a&gt; per post and viewer             │  │
-│  │    &lt;a href=&quot;home-mixer/filters/vf_filter.rs&quot;&gt;VFFilter&lt;/a&gt;             removes the posts it said to drop                          │  │
-│  │    &lt;a href=&quot;home-mixer/filters/dedup_conversation_filter.rs&quot;&gt;DedupConversationFilter&lt;/a&gt;  collapses branches of one conversation                 │  │
-│  │                         ◄── these labels come from the Labeling Path               │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                                                                          │
-├─────────────────────  BLENDING PIPELINE   &lt;a href=&quot;home-mixer/candidate_pipeline/for_you_candidate_pipeline.rs&quot;&gt;ForYouCandidatePipeline&lt;/a&gt;  ──────────────────────┤
-│                                                                                          │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ the ranked posts are one source here; the others add non-post items:               │  │
-│  │    ads · Who to Follow · prompts · push-to-home, etc.                              │  │
-│  │                                                                                    │  │
-│  │ &lt;a href=&quot;home-mixer/selectors/blender_selector.rs&quot;&gt;BlenderSelector&lt;/a&gt; interleaves them. The default &lt;a href=&quot;home-mixer/ads/partition_organic_blender.rs&quot;&gt;ads blender&lt;/a&gt; reorders                 │  │
-│  │ posts for ad adjacency. Who to Follow and prompts go at fixed positions.           │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ &lt;a href=&quot;home-mixer/side_effects/&quot;&gt;SIDE EFFECTS&lt;/a&gt; — after the response is sent                                          │  │
-│  │    record which posts were served · refresh the post cache · log ad                │  │
-│  │    and client events, etc.                                                         │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                                                                          │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────────────────────────────────────────────────────────────────┐
-│                                 RANKED FOR YOU TIMELINE                                  │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-&lt;/pre&gt;
-
-Stages can be switched on and off individually, with defaults in [`home-mixer/params/param.rs`](home-mixer/params/param.rs) — see [Experiments and Configuration](#experiments-and-configuration) for how those defaults relate to what runs in production.
-
-### Labeling Path
-
-&lt;pre&gt;
-┌───────  1. CONTENT UNDERSTANDING — happens continuously, not on the request path  ───────┐
-│                                                                                          │
-│    POSTS AND MEDIA                    ACCOUNTS                                           │
-│    &lt;a href=&quot;grox/&quot;&gt;grox/&lt;/a&gt;          classifiers for     &lt;a href=&quot;agatha/&quot;&gt;agatha/&lt;/a&gt;        blocks and reports                  │
-│                   text and media                     relative to favorites               │
-│    &lt;a href=&quot;media-model-proxy/&quot;&gt;media-model-&lt;/a&gt;   image and video     &lt;a href=&quot;bdsm/&quot;&gt;bdsm/&lt;/a&gt;          inauthentic behavior                │
-│      &lt;a href=&quot;media-model-proxy/&quot;&gt;proxy/&lt;/a&gt;       models              &lt;a href=&quot;user-cred-v2/&quot;&gt;user-cred-v2/&lt;/a&gt;  PageRank over follow                │
-│    &lt;a href=&quot;clip/&quot;&gt;clip/&lt;/a&gt;          image and text                     and engagement edges                │
-│                   embeddings the                                                         │
-│                   media models use                                                       │
-│                                                                                          │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────────  2. LABELING RULES  ───────────────────────────────────┐
-│                                                                                          │
-│    &lt;a href=&quot;scarecrow/&quot;&gt;scarecrow/&lt;/a&gt;  reacts to events as they happen. Embeds &lt;a href=&quot;botmaker/&quot;&gt;botmaker/&lt;/a&gt; as its                  │
-│       rule engine and loads rules from &lt;a href=&quot;botmaker-rules/scarecrow/&quot;&gt;botmaker-rules/scarecrow/&lt;/a&gt;. A rule                 │
-│       reads: on this event, if these conditions hold, apply this label.                  │
-│                                                                                          │
-│    &lt;a href=&quot;abuse-enforcement-service/&quot;&gt;abuse-enforcement-service/&lt;/a&gt;  reads model scores about an account. Its                  │
-│       rules label the account or its posts, challenge it, or suspend it.                 │
-│       It does not re-apply an action overturned on appeal (&lt;a href=&quot;abuse-ledger-service/&quot;&gt;abuse-ledger-service/&lt;/a&gt;).       │
-│                                                                                          │
-│    &lt;a href=&quot;safety-label-user-agg/&quot;&gt;safety-label-user-agg/&lt;/a&gt;  labels an account for what its posts collected.               │
-│                                                                                          │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────────────  3. STORAGE  ──────────────────────────────────────┐
-│             labels are written to storage, and read back on the request path             │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌───────────────────  4. VISIBILITY FILTERING   &lt;a href=&quot;visibility-filtering/&quot;&gt;visibility-filtering/&lt;/a&gt;  ────────────────────┐
-│                                                                                          │
-│    for each post and viewer, one of four answers:                                        │
-│                                                                                          │
-│       ALLOW          show the post normally                                              │
-│       NOTICE         show the post with a notice attached to it                          │
-│       INTERSTITIAL   show it behind an interstitial the viewer can tap                   │
-│                      through, e.g. for adult or graphic media                            │
-│       DROP           do not show it                                                      │
-│                                                                                          │
-│    the rules read the labels above, plus whether the viewer blocks, mutes                │
-│    or follows the author, whether that account is protected, suspended or                │
-│    deactivated, subscriber-only status, and the viewer&#039;s settings and                    │
-│    country. Some rules drop a post only when it is a recommendation from                 │
-│    an account the viewer does not follow — spam caught at high recall, for               │
-│  
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
             <title><![CDATA[donutbrowser/donutbrowser]]></title>
             <link>https://github.com/donutbrowser/donutbrowser</link>
             <guid>https://github.com/donutbrowser/donutbrowser</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:46 GMT</pubDate>
+            <pubDate>Mon, 07 Dec 2026 00:04:19 GMT</pubDate>
             <description><![CDATA[The Most Private Anti-Detect Browser 🍩]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/donutbrowser/donutbrowser">donutbrowser/donutbrowser</a></h1>
             <p>The Most Private Anti-Detect Browser 🍩</p>
             <p>Language: Rust</p>
-            <p>Stars: 4,654</p>
-            <p>Forks: 502</p>
-            <p>Stars today: 63 stars today</p>
+            <p>Stars: 4,802</p>
+            <p>Forks: 521</p>
+            <p>Stars today: 213 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;img src=&quot;assets/logo.png&quot; alt=&quot;Donut Browser logo&quot; width=&quot;120&quot;&gt;
   &lt;h1&gt;Donut Browser&lt;/h1&gt;
@@ -1102,23 +503,23 @@ Websites link accounts that come from the same device, and then one ban can take
 
 &lt;!-- install-links-start --&gt;
 &lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_aarch64.dmg&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.0 for macOS (Apple Silicon, DMG)&quot; src=&quot;https://img.shields.io/badge/macOS-Apple_Silicon_.dmg-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x64-setup.exe&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.0 for Windows (x64 installer)&quot; src=&quot;https://img.shields.io/badge/Windows-x64_installer-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_amd64.deb&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.0 for Linux (x64, deb)&quot; src=&quot;https://img.shields.io/badge/Linux-x64_.deb-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_aarch64.dmg&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.1 for macOS (Apple Silicon, DMG)&quot; src=&quot;https://img.shields.io/badge/macOS-Apple_Silicon_.dmg-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x64-setup.exe&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.1 for Windows (x64 installer)&quot; src=&quot;https://img.shields.io/badge/Windows-x64_installer-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.deb&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.1 for Linux (x64, deb)&quot; src=&quot;https://img.shields.io/badge/Linux-x64_.deb-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
 
 | OS | Package | x64 | ARM64 |
 |---|---|---|---|
-| macOS | DMG | | [Apple Silicon](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_aarch64.dmg) |
-| Windows | Installer | [setup.exe](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x64-setup.exe) | |
-| Windows | Portable | [zip](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x64-portable.zip) | |
-| Linux | deb | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_amd64.deb) | [arm64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_arm64.deb) |
-| Linux | rpm | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut-0.37.0-1.x86_64.rpm) | [aarch64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut-0.37.0-1.aarch64.rpm) |
-| Linux | AppImage | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_amd64.AppImage) | [aarch64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_aarch64.AppImage) |
-| Linux | Flatpak | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_x86_64.flatpak) | |
-| Linux | Snap | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/Donut_0.37.0_amd64.snap) | |
+| macOS | DMG | | [Apple Silicon](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_aarch64.dmg) |
+| Windows | Installer | [setup.exe](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x64-setup.exe) | |
+| Windows | Portable | [zip](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x64-portable.zip) | |
+| Linux | deb | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.deb) | [arm64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_arm64.deb) |
+| Linux | rpm | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut-0.37.1-1.x86_64.rpm) | [aarch64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut-0.37.1-1.aarch64.rpm) |
+| Linux | AppImage | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.AppImage) | [aarch64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_aarch64.AppImage) |
+| Linux | Flatpak | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x86_64.flatpak) | |
+| Linux | Snap | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.snap) | |
 
-Version 0.37.0. Verify a download with [SHA256SUMS.txt](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.0/SHA256SUMS.txt).
+Version 0.37.1. Verify a download with [SHA256SUMS.txt](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/SHA256SUMS.txt).
 &lt;!-- install-links-end --&gt;
 
 Or use a package manager:
@@ -1334,617 +735,77 @@ This project is licensed under the AGPL-3.0 License. See the [LICENSE](LICENSE) 
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[trycua/cua]]></title>
-            <link>https://github.com/trycua/cua</link>
-            <guid>https://github.com/trycua/cua</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:45 GMT</pubDate>
-            <description><![CDATA[Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.]]></description>
+            <title><![CDATA[LadybirdBrowser/ladybird]]></title>
+            <link>https://github.com/LadybirdBrowser/ladybird</link>
+            <guid>https://github.com/LadybirdBrowser/ladybird</guid>
+            <pubDate>Mon, 07 Dec 2026 00:04:18 GMT</pubDate>
+            <description><![CDATA[Truly independent web browser]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/trycua/cua">trycua/cua</a></h1>
-            <p>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.</p>
+            <h1><a href="https://github.com/LadybirdBrowser/ladybird">LadybirdBrowser/ladybird</a></h1>
+            <p>Truly independent web browser</p>
             <p>Language: Rust</p>
-            <p>Stars: 34,340</p>
-            <p>Forks: 2,589</p>
-            <p>Stars today: 106 stars today</p>
-            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://cua.ai&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
-    &lt;picture&gt;
-      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; alt=&quot;Cua logo&quot; width=&quot;150&quot; srcset=&quot;img/logo_white.svg&quot;&gt;
-      &lt;source media=&quot;(prefers-color-scheme: light)&quot; alt=&quot;Cua logo&quot; width=&quot;150&quot; srcset=&quot;img/logo_black.svg&quot;&gt;
-      &lt;img alt=&quot;Cua logo&quot; width=&quot;150&quot; src=&quot;img/logo_black.svg&quot;&gt;
-    &lt;/picture&gt;
-  &lt;/a&gt;
+            <p>Stars: 70,766</p>
+            <p>Forks: 3,420</p>
+            <p>Stars today: 159 stars today</p>
+            <h2>README</h2><pre># Ladybird
 
-  &lt;p align=&quot;center&quot;&gt;&lt;strong&gt;Combine your existing computers into one supercomputer.&lt;/strong&gt;&lt;br&gt;Cua Spaces: your computers, shared by your team and its agents. This repository also holds Cua Driver for desktop automation, Lume for local VMs, CUA-S1 decision models and Cua Bench for evaluating computer-use agents.&lt;/p&gt;
+[Ladybird](https://ladybird.org) is a truly independent web browser, using a novel engine based on web standards.
 
-  &lt;p align=&quot;center&quot;&gt;&lt;strong&gt;&lt;a href=&quot;https://spaces.cua.ai&quot;&gt;Get Cua Spaces&lt;/a&gt;&lt;/strong&gt;&lt;/p&gt;
+&gt; [!IMPORTANT]
+&gt; Ladybird is alpha software, so some websites won’t work, and it will crash sometimes.
+&gt; When that happens, tell us! You can report a broken site from inside the browser.
+&gt; After a crash, you can read the crash report and decide whether to send it.
+&gt; Our [privacy policy](https://ladybird.org/privacy/) has the details.
 
-  &lt;p align=&quot;center&quot;&gt;
-    &lt;a href=&quot;https://cua.ai&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/cua.ai-0ea5e9&quot; alt=&quot;cua.ai&quot;&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://discord.gg/mVnXXpdE85&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-Join%20Server-10b981?logo=discord&amp;logoColor=white&quot; alt=&quot;Discord&quot;&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://x.com/trycua&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://img.shields.io/twitter/follow/trycua?style=social&quot; alt=&quot;Twitter&quot;&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://cua.ai/docs&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Docs-0ea5e9.svg&quot; alt=&quot;Documentation&quot;&gt;&lt;/a&gt;
-    &lt;br&gt;
-&lt;a href=&quot;https://www.star-history.com/#trycua/cua&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://api.star-history.com/badge?repo=trycua/cua&amp;type=trending&quot; alt=&quot;trycua/cua | GitHub Trending on Star History&quot; width=&quot;266&quot; height=&quot;64&quot;/&gt;&lt;/a&gt;
-  &lt;/p&gt;
+## Features
 
-&lt;/div&gt;
+We aim to build a complete, usable browser for the modern web.
 
-## Choose your path
+Ladybird uses a [multi-process architecture](Documentation/ProcessArchitecture.md) with a main UI process,
+WebContent renderer processes, and helper processes for tasks such as networking, image decoding, compositing and media.
 
-&lt;div align=&quot;center&quot;&gt;
-  &lt;table width=&quot;100%&quot;&gt;
-    &lt;tr&gt;
-      &lt;td colspan=&quot;3&quot; align=&quot;center&quot; valign=&quot;top&quot;&gt;
-        &lt;a href=&quot;#cua-spaces&quot;&gt;
-          &lt;img src=&quot;img/card-cua-spaces-wide.webp&quot; alt=&quot;Cua Spaces: full desktops for your agents. macOS and Linux Spaces on computers you own.&quot; width=&quot;100%&quot;&gt;
-        &lt;/a&gt;
-      &lt;/td&gt;
-    &lt;/tr&gt;
-    &lt;tr&gt;
-      &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;33.33%&quot;&gt;
-        &lt;a href=&quot;#cua-driver&quot;&gt;
-          &lt;img src=&quot;img/card-cua-driver.webp&quot; alt=&quot;Cua Driver: inspect and operate apps on macOS, Windows, and Linux&quot; width=&quot;100%&quot;&gt;
-        &lt;/a&gt;
-      &lt;/td&gt;
-      &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;33.33%&quot;&gt;
-        &lt;a href=&quot;#lume&quot;&gt;
-          &lt;img src=&quot;img/card-cua-lume.webp&quot; alt=&quot;Lume: local macOS and Linux VMs on Apple Silicon&quot; width=&quot;100%&quot;&gt;
-        &lt;/a&gt;
-      &lt;/td&gt;
-      &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;33.33%&quot;&gt;
-        &lt;a href=&quot;#cua-bench&quot;&gt;
-          &lt;img src=&quot;img/card-cua-bench.webp&quot; alt=&quot;Cua Bench: create tasks, evaluate agents, and export trajectories&quot; width=&quot;100%&quot;&gt;
-        &lt;/a&gt;
-      &lt;/td&gt;
-    &lt;/tr&gt;
-  &lt;/table&gt;
-&lt;/div&gt;
+Documents from different sites run in separate renderer processes, each sandboxed from the rest of the system.
+Image decoding and network connections are done out of process, separately for each site, to be more robust against
+malicious content.
 
-- **Cua Spaces:** [Install the app and run your first Space](https://cua.ai/docs/spaces/quickstart).
-- **Cua Driver:** [Operate Calculator and verify its result](https://cua.ai/docs/cua-driver/quickstart).
-- **Lume:** [Create a Tahoe VM and connect over SSH](https://cua.ai/docs/lume/quickstart).
-- **Cua SDK and CLI:** [Install `cua` and create a local sandbox](#cua-sdk-and-cli).
-- **CUA-S1:** [Explore small, specialized models for computer-use decisions](#cua-s1).
-- **Cua Bench:** [Create and verify a simulated task](https://cua.ai/docs/cua-bench/quickstart).
+At the moment, many core library support components are inherited from SerenityOS:
 
-Bring your own agent and model, or explore CUA-S1 for specialized decisions. Cua provides the computer and automation tools. [Computer-Use 2.0](https://cua.ai/docs/cua-driver/concepts/how-cua-driver-works) describes an agent moving between code, APIs, and graphical interfaces within the same task.
+- LibWeb: Web rendering engine
+- LibJS: JavaScript engine
+- LibWasm: WebAssembly implementation
+- LibCrypto/LibTLS: Cryptography primitives and Transport Layer Security
+- LibHTTP: HTTP/1.1 client
+- LibGfx: 2D Graphics Library, Image Decoding and Rendering
+- LibUnicode: Unicode and locale support
+- LibMedia: Audio and video playback
+- LibCore: Event loop, OS abstraction layer
+- LibIPC: Inter-process communication
 
----
+## How do I run this?
 
-## Cua Spaces
+Download the alpha release for Linux or macOS from [ladybird.org](https://ladybird.org/download/).
 
-**Combine your existing computers into one supercomputer.** Your computers, shared by your team and its agents.
+To build it yourself, see the [build instructions](Documentation/BuildInstructionsLadybird.md).
 
-Cua Spaces is a desktop app that gives your agents full desktops. Each desktop is a Space: a macOS VM built locally on your Mac, or a Linux or Omarchy image. Spaces run on your Mac, on other computers you own, and in [your own cloud account](https://cua.ai/docs/cua-sdk/guides/local-runtimes#your-own-cloud) (AWS, Google Cloud or Modal), and the app keeps them in your menu bar and notch.
+Ladybird runs on Linux, macOS, Windows (with WSL2), and many other \*Nixes.
 
-- **Teleport.** Move a signed-in app, such as Chrome or Slack, into a Space and it opens there still signed in. Your sessions stay in the Cua Keyvault, encrypted on your Mac, and reach a Space only after you approve.
-- **Multiplayer.** You and your agents work on the same desktop, each with your own cursor. Step in to make a choice, then hand the desktop back.
-- **Agent-ready images.** Spaces images ship with [cua-spacesd](libs/cua-spacesd/README.md), so agents get processes, files, screenshots and input as soon as a Space starts.
+## How do I read the documentation?
 
-https://github.com/user-attachments/assets/a2ccc86b-10d0-48c0-bee6-7ae652ba1c59
+Code-related documentation can be found in the [documentation](Documentation/) folder.
 
-**Install on macOS 26 or later**
+## Get in touch and participate!
 
-```sh
-curl -fsSL https://cua.ai/install.sh | sh
-```
+Join [our Discord server](https://discord.gg/nvfjVJ4Svh) to participate in issue and development discussions.
 
-On macOS the installer selects the Cua Spaces app by default and adds the `cua` CLI. You can also [download the signed `.dmg`](https://github.com/trycua/cua/releases/download/cua-spaces-v0.9.4/cua-spaces-0.9.4-darwin-universal.dmg), or get the `.pkg` from the [Cua Spaces 0.9.4 release](https://github.com/trycua/cua/releases/tag/cua-spaces-v0.9.4).
+Please read [Getting involved with Ladybird](Documentation/GettingStartedContributing.md) if you&#039;re new to Ladybird and want to help.
 
-Spaces is free for individuals. Pro is $18 a month and Teams is $30 per seat a month, available now from 1 seat. See [pricing](https://cua.ai/pricing). The app is source-available under [FSL-1.1-MIT](#licensing).
+Before opening an issue, please see the [issue policy](CONTRIBUTING.md#issue-policy) and the [detailed issue-reporting guidelines](ISSUES.md).
 
-**[Quickstart](https://cua.ai/docs/spaces/quickstart)** | **[Teleport an app](https://cua.ai/docs/spaces/guides/teleport-an-app)** | **[Share a Space](https://cua.ai/docs/spaces/guides/share-a-space)** | **[Host Spaces on a spare Mac (relay, Tailscale or SSH)](https://cua.ai/docs/spaces/guides/add-a-computer#use-a-spare-mac-to-host-spaces)** | **[Your own cloud](https://cua.ai/docs/cua-sdk/guides/local-runtimes#your-own-cloud)** | **[App source](apps/cua-spaces-macos/README.md)**
-
----
-
-## Cua Driver
-
-Give your agent tools to inspect and operate native desktop apps and browsers on macOS, Windows, and Linux. Connect through the CLI, MCP, or typed SDKs. Background delivery lets agents work without moving your pointer or taking focus when the app and platform support it; see [platform support](https://cua.ai/docs/cua-driver/concepts/platform-support) for the boundaries.
-
-**macOS / Linux**
-
-```sh
-/bin/bash -c &quot;$(curl -fsSL https://cua.ai/driver/install.sh)&quot;
-```
-
-**Windows (PowerShell)**
-
-```powershell
-irm https://cua.ai/driver/install.ps1 | iex
-```
-
-**Your first result:** connect your agent, ask it to compute 6 × 7 in Calculator, and have it verify that the app displays 42. The tutorial covers platform setup, permissions, and agent connection.
-
-**[Drive your first app](https://cua.ai/docs/cua-driver/quickstart)** | **[Installation](https://cua.ai/docs/cua-driver/quickstart)** | **[CLI Reference](https://cua.ai/docs/cua-driver/reference/cli)**
-
-Using Claude Code, Codex, Cursor, OpenClaw, or another agent? [Find your integration](https://cua.ai/docs/cua-driver/guides/connect-your-agent). Source documentation and architecture notes live in [`libs/cua-driver/README.md`](libs/cua-driver/README.md).
-
-### See Cua Driver in action
-
-Two Cua Driver sessions select cells in LibreOffice Calc and objects in Inkscape on an Omarchy desktop while a terminal stays in the foreground. Watch the 50-second demo.
-
-https://github.com/user-attachments/assets/b4e5517c-d2db-4758-b4cf-07131b0753b2
-
----
-
-## Lume
-
-Create and manage local macOS and Linux VMs on Apple Silicon using Apple&#039;s Virtualization.Framework.
-
-```bash
-/bin/bash -c &quot;$(curl -fsSL https://cua.ai/lume/install.sh)&quot;
-```
-
-**Your first result:** create a vanilla macOS Tahoe VM from an Apple restore image, start it, and connect over SSH. The tutorial uses the Lume CLI directly and explains the unattended setup defaults.
-
-**[Create your first Lume VM](https://cua.ai/docs/lume/quickstart)** | **[Installation](https://cua.ai/docs/lume/quickstart)** | **[CLI reference](https://cua.ai/docs/lume/reference/cli)**
-
----
-
-## Cua SDK and CLI
-
-One SDK and one `cua` command for local VMs and containers, and for any computer that runs [cua-spacesd](libs/cua-spacesd/README.md).
-
-**macOS / Linux**
-
-```sh
-curl -fsSL https://cua.ai/install.sh | sh
-```
-
-**Windows (PowerShell)**
-
-```powershell
-irm https://cua.ai/install.ps1 | iex
-```
-
-In a terminal the script first says what Cua Spaces is. The command-line tools (the `cua` program) are always installed; you choose whether to add the Cua Spaces app (on by default) and Cua Driver, which lets AI agents use your apps while you keep working (off by default). It then runs `cua auth login`, which signs you in and offers to set up your AI coding agents (Claude Code, Codex, Cursor, and others). The app asks on its first run whether your other devices may use this computer. Add Cua Driver with `sh -s -- --select cua-driver`, or skip the choice with `--only cua-driver`. See [the installer options](scripts/install/README.md).
-
-```sh
-cua sb create ubuntu --name dev          # a gVisor container, set up on first use
-cua sb exec dev uname -a
-cua sb screenshot dev
-cua sb rm dev
-```
-
-The same sandbox from Python:
-
-```python
-from cua_sandbox import Image, Sandbox
-
-async with Sandbox.ephemeral(Image.linux(), local=True) as sb:
-    print((await sb.shell.run(&quot;uname -a&quot;)).stdout)
-```
-
-- **SDK:** the same API in Python (`pip install cua`), TypeScript (`@trycua/cua`) and Rust (`cua-sdk`), running embedded in your process or through a shared `cua daemon`. Swift and Kotlin bindings are not yet released.
-- **Sandboxes need no agent inside.** Readiness comes from the runtime and optional port probes. Images that ship cua-spacesd (port 3211) add processes, files, screenshots, input through cua-driver, and low-latency video and audio streaming. There is no agent layer in the SDK either: drive sandboxes from your own harness ([guide](https://cua.ai/docs/cua-sdk/guides/own-harness)).
-- **Your own computers.** `cua host setup` makes this computer reachable through the cua.ai relay with no port forwarding.
-
-**[SDK README](libs/cua/README.md)** | **[Quickstart](https://cua.ai/docs/cua-sdk/quickstart)** | **[CLI reference](https://cua.ai/docs/cua-cli/reference/cli)** | **[Sandbox SDK reference](https://cua.ai/docs/cua-sdk/reference/sandbox)**
-
----
-
-## CUA-S1
-
-CUA-S1 is our family of small, specialized System 1 models for computer use. We use &quot;System 1&quot; as an engineering analogy for fast, bounded decisions, such as choosing which value belongs in a field or whether to leave an element alone. It is not a strict classification of model architectures or a replacement for a general-purpose agent&#039;s planning and reasoning.
-
-The first research profile focuses on forms: scoring decisions from structured interface elements and document values rather than generating a response token by token. Application code orders the actions, and the optional Cua Driver integration handles execution with explicit action boundaries.
-
-The project includes Python model code, synthetic-data generation, training, and evaluation. The GitHub component is an early, source-only research release; model weights are hosted separately on Hugging Face. The source is MIT-licensed. Check each model and dataset card for its scope, limitations, and artifact-specific license.
-
-**[Explore CUA-S1](libs/cua-s1)** | **[Model card](libs/cua-s1/MODEL_CARD.md)** | **[Safety and deployment guidance](libs/cua-s1/SECURITY.md)**
-
-**CUA-S1-FORMS on Hugging Face:** **[Model weights](https://huggingface.co/cua-ai/cua-s1-forms)** | **[Dataset](https://huggingface.co/datasets/cua-ai/cua-s1-forms)**
-
----
-
-## Cua Bench
-
-Build computer-use tasks, evaluate agents, and export trajectories for training. Start with a simulated task that requires no VM, Docker, or model API key.
-
-With Python 3.12 or 3.13 and [uv](https://docs.astral.sh/uv/) installed:
-
-```bash
-uv tool install &#039;cua-bench[browser]&#039;
-uv tool run --from &#039;cua-bench[browser]&#039; playwright install chromium
-```
-
-**Your first result:** create a small task, run its reference solution, and verify that its evaluator reports a reward of `1.0`. Then try the same task yourself.
-
-**[Build your first task](https://cua.ai/docs/cua-bench/quickstart)** | **[What is Cua-Bench?](https://cua.ai/docs/cua-bench)** | **[CLI reference](https://cua.ai/docs/cua-bench/reference/cli)** | **[Partner with us](https://cuabench.ai/)**
-
----
-
-## Packages
-
-| Package                                                 | Description                                                                          |
-| ------------------------------------------------------- | ------------------------------------------------------------------------------------ |
-| [cua-driver](libs/cua-driver/README.md)                 | Background computer-use agent for macOS, Windows, and Linux                          |
-| [cua SDK and CLI](libs/cua/README.md)                   | Rust core and the `cua` command: sandboxes, local runtimes, images, Spaces           |
-| [cua (Python)](libs/cua/python/README.md)               | The cua SDK for Python (`pip install cua`)                                           |
-| [@trycua/cua](libs/cua/typescript/README.md)            | The cua SDK for Node and the browser, plus `@trycua/cua/spaces`                      |
-| [Cua (Swift)](libs/cua/swift/README.md)                 | The cua SDK for Swift (SwiftPM, XCFramework; not yet released)                       |
-| [cua-sandbox](libs/python/cua-sandbox/README.md)        | High-level Python `Sandbox`/`Image`/`Pool` API, a thin wrapper over the cua SDK      |
-| [cua-spacesd](libs/cua-spacesd/README.md)         | In-sandbox daemon on port 3211: processes, files, desktop, streaming (gRPC)          |
-| [Cua Spaces for macOS](apps/cua-spaces-macos/README.md) | The Spaces app on macOS: menu bar and notch, live streams, teleport, agent threads   |
-| [Cua Spaces core](apps/cua-spaces/README.md)            | The shared Spaces app core, and the Tauri app for Linux and Windows                  |
-| [cua-bench](libs/cua-bench/README.md)                   | Benchmarks and RL environments for computer-use                                      |
-| [lume](https://cua.ai/docs/lume/reference/cli) | macOS/Linux VM management on Apple Silicon                                          |
-
-### Deprecated packages
-
-Cua no longer maintains these. They will not receive updates or fixes, their CI/CD is switched off, and existing releases and image tags stay on npm, PyPI and Docker Hub. See [Migrate from deprecated packages](https://cua.ai/docs/cua-sdk/guides/cua-cloud-ended#deprecated-packages).
-
-| Package                                                  | Registry | Use instead                                                                                                                                      |
-| -------------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
-| [cuabot](libs/cuabot/README.md)                          | npm      | **Do not run it:** it has known security issues. Stop it and uninstall it ([how](libs/cuabot/README.md)), then use Cua Driver or the `cua` CLI. |
-| `cua-computer`                                           | PyPI     | The [`cua` SDK](#cua-sdk-and-cli) for sandboxes, [Cua Driver](#cua-driver) for the computer you are on                                           |
-| `cua-computer-server`                                    | PyPI     | Images that ship [cua-spacesd](libs/cua-spacesd/README.md), or [Cua Driver](#cua-driver)                                                         |
-| [cua-agent](libs/python/agent/README.md)                 | PyPI     | A coding agent with the [Cua Driver MCP](https://cua.ai/docs/cua-driver/guides/connect-your-agent), or `sandbox.agents()` in the `cua` SDK       |
-| [cua-som](libs/python/som/README.md)                     | PyPI     | [Cua Driver](#cua-driver)                                                                                                                        |
-| [cua-core](libs/python/core/README.md) | PyPI | [Cua Driver](#cua-driver) or the [`cua` SDK](#cua-sdk-and-cli); [cua-bench](libs/cua-bench/README.md) still uses the last release |
-| [cua-bench-ui](libs/python/bench-ui/README.md) | PyPI | Nothing: only [cua-bench](libs/cua-bench/README.md) uses it, at its last release |
-| [cua-sandbox-apps](libs/python/cua-sandbox-apps/README.md) | PyPI | The [`cua` SDK](#cua-sdk-and-cli) |
-| [@trycua/core](libs/typescript/core/README.md), `@trycua/playground` | npm | [`@trycua/cua`](libs/cua/typescript/README.md) |
-| [lumier](libs/lumier/README.md) | Docker Hub | [Lume](https://cua.ai/docs/lume/reference/cli), or a sandbox from the [`cua` SDK](#cua-sdk-and-cli) |
-| [xfce](libs/xfce/README.md), [xfce-cua](libs/xfce-cua/README.md), [kasm](libs/kasm/README.md), [qemu-docker](libs/qemu-docker/README.md) images | Docker Hub | The images in [libs/images](libs/images/README.md) (`ghcr.io/trycua/linux`, `windows`, `macos`) through the [`cua` SDK](#cua-sdk-and-cli) |
-
----
-
-## Resources
-
-- [Documentation](https://cua.ai/docs): guides, examples, and API reference
-- [Blog](https://cua.ai/blog): tutorials, updates, and research
-- [Discord](https://discord.com/invite/mVnXXpdE85): community support and discussions
-- [GitHub Issues](https://github.com/trycua/cua/issues): bug reports and feature requests
-- [Security](.github/SECURITY.md): private vulnerability reporting
-
-## Citation
-
-If Cua supports your research, please cite the software:
-
-```bibtex
-@software{cua2025,
-  author  = {{Cua AI, Inc.}},
-  title   = {Cua},
-  year    = {2025},
-  url     = {https://github.com/trycua/cua},
-  license = {MIT}
-}
-```
-
-For reproducibility, include the Cua release or commit used in your experiments. Citation metadata is also available in [`CITATION.cff`](CITATION.cff).
-
-## Contributing
-
-We welcome contributions. See our [Contributing Guidelines](.github/CONTRIBUTING.md) for details.
-
-## Licensing
-
-Everything outside Cua Spaces and Cua Driver Bench is MIT-licensed ([LICENSE](LICENSE.md)): the cua SDK and its Python, TypeScript, Swift and Kotlin packages, the `cua` command and `cua daemon`, Cua Driver, Lume and the rest of this repository unless a directory says otherwise.
-Cua Spaces is source-available under [FSL-1.1-MIT](https://fsl.software): the Spaces apps, cua-spacesd, the Cua Keyvault, teleport, Cua Volume (`cua-volume`) and the streaming client, codecs and viewers. The streaming wire protocol stays MIT. It is free to use, self-host and build on, with no competing hosted service, and each release becomes MIT two years after it ships.
-Cua Driver Bench (`libs/cua-driver-bench`) is under the same [FSL-1.1-MIT](libs/cua-driver-bench/LICENSE); versions published before 11 Oct 2026 (#4973, #4978) were MIT.
-The MIT parts never depend on the FSL parts. Some subdirectories carry their own licence; [LICENSING.md](legal/LICENSING.md) lists each one and how the two fit together.
-Offering Spaces, or Cua Driver Bench, as a hosted or managed service? See [COMMERCIAL.md](legal/COMMERCIAL.md). For use of our names and logo, see [TRADEMARKS.md](legal/TRADEMARKS.md).
-
-Third-party components have their own licenses:
-
-- [Kasm](libs/kasm/LICENSE) (MIT)
-- [`cua-som`](libs/python/som) is an optional package licensed under
-  AGPL-3.0-or-later. Its Ultralytics dependency retains its own license; inspect
-  the resolved dependency version and its notices before redistribution.
-- The Microsoft OmniParser repository [states
-  CC-BY-4.0](https://github.com/microsoft/OmniParser/blob/master/LICENSE) for its
-  repository content. Model files downloaded from the separate OmniParser model
-  repository are distinct artifacts; verify the terms published with the exact
-  model revision before redistributing them.
-- The 
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[hydra-db/hydradb]]></title>
-            <link>https://github.com/hydra-db/hydradb</link>
-            <guid>https://github.com/hydra-db/hydradb</guid>
-            <pubDate>Sun, 06 Dec 2026 00:03:44 GMT</pubDate>
-            <description><![CDATA[HydraDB - fast graph database on object storage]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/hydra-db/hydradb">hydra-db/hydradb</a></h1>
-            <p>HydraDB - fast graph database on object storage</p>
-            <p>Language: Rust</p>
-            <p>Stars: 13,163</p>
-            <p>Forks: 5,358</p>
-            <p>Stars today: 15 stars today</p>
-            <h2>README</h2><pre># HydraDB
-
-[![OpenCypher TCK](https://github.com/hydra-db/hydradb/actions/workflows/opencypher-tck.yml/badge.svg)](https://github.com/hydra-db/hydradb/actions/workflows/opencypher-tck.yml)
-[![Release](https://img.shields.io/github/v/release/hydra-db/hydradb?sort=semver)](https://github.com/hydra-db/hydradb/releases)
-[![License: ELv2](https://img.shields.io/badge/license-ELv2-blue.svg)](LICENSE)
-[![Rust 1.99+](https://img.shields.io/badge/rust-1.99%2B-orange.svg)](rust-toolchain.toml)
-[![Benchmarks](https://img.shields.io/badge/benchmarks-live-brightgreen.svg)](https://hydra-db.github.io/benchmark/)
-[![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&amp;logoColor=white)](https://discord.gg/HcBKJHXmnu)
-
-HydraDB is an object-store-native distributed graph database written in Rust.
-It pairs durable graph storage on SlateDB with snapshot-consistent OpenCypher
-queries, GraphBLAS traversal, Neo4j-compatible Bolt, and an HTTPS query API.
-S3-compatible storage is the source of truth; query nodes and indexers hold
-only disposable cache in memory and on local SSD, so they scale and restart
-without moving the graph.
-
-Join the community on [Discord](https://discord.gg/HcBKJHXmnu). Contributions
-start with an approved issue; see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Why HydraDB
-
-- **Object-store durability.** Graph records, WALs, manifests, and immutable
-  traversal indexes live in S3-compatible storage.
-- **Independent compute.** Query nodes and indexers scale separately and rebuild
-  their local caches from durable state.
-- **Safe writer handoff.** Object-store CAS leases pick the active writer per
-  cell; SlateDB writer epochs fence stale writers.
-- **Consistent reads.** Every query runs against one pinned SlateDB snapshot,
-  combining a compiled CSC generation with its visible WAL overlay.
-- **Graph-native execution.** Property indexes, reverse adjacency, sparse
-  traversal, and SuiteSparse GraphBLAS.
-- **Familiar clients.** Neo4j drivers over Bolt 5.x, or the typed JSON and
-  streaming NDJSON HTTP API.
-- **Bounded operation.** Auth, deadlines, result limits, backpressure,
-  cancellation, cache budgets, metrics, and traces are part of the runtime.
-
-## Architecture
-
-```mermaid
-flowchart LR
-    C[&quot;Applications&lt;br/&gt;Neo4j drivers or HTTPS&quot;]
-    SVC[&quot;Service or load balancer&quot;]
-
-    subgraph Q[&quot;Query tier&quot;]
-        Q1[&quot;graph-node&quot;]
-        Q2[&quot;graph-node&quot;]
-        QN[&quot;graph-node&quot;]
-    end
-
-    subgraph I[&quot;Indexing tier&quot;]
-        IX1[&quot;graph-indexer&quot;]
-        IXN[&quot;graph-indexer&quot;]
-    end
-
-    CACHE[&quot;Disposable memory and SSD cache&quot;]
-    STORE[&quot;S3-compatible object storage&lt;br/&gt;WAL, SSTs, leases, CSC generations&quot;]
-
-    C --&gt; SVC
-    SVC --&gt; Q1
-    SVC --&gt; Q2
-    SVC --&gt; QN
-    Q1 &lt;--&gt; CACHE
-    Q2 &lt;--&gt; CACHE
-    QN &lt;--&gt; CACHE
-    Q1 &lt;--&gt; STORE
-    Q2 &lt;--&gt; STORE
-    QN &lt;--&gt; STORE
-    IX1 &lt;--&gt; STORE
-    IXN &lt;--&gt; STORE
-```
-
-Query nodes serve reads and canonical mutations. Indexer workers build immutable
-CSC generations asynchronously and publish them through atomic object-store
-pointers. Readers stay correct when an index is absent or behind because the
-visible WAL tail is applied to the indexed base. See
-[architecture.md](architecture.md) for the full design.
-
-## Getting Started
-
-### Run with Docker
-
-The published image needs no Rust toolchain or native libraries. Each release
-pushes `ghcr.io/hydra-db/hydradb` for `linux/amd64` and `linux/arm64`, tagged
-`latest`, the version (`0.5.0`, `0.5`, `0`), and `sha-&lt;commit&gt;`. Its entrypoint
-is `graph-node`. A single plaintext development node on a local directory:
-
-```bash
-mkdir -p .hydradb/store
-printf &#039;%s\n&#039; &#039;local-development-token-32-bytes&#039; &gt; .hydradb/auth-token
-chmod 600 .hydradb/auth-token
-
-docker run -d --name hydradb \
-  -p 127.0.0.1:7687:7687 -p 127.0.0.1:8443:8443 -p 127.0.0.1:9090:9090 \
-  -v &quot;$PWD/.hydradb/store:/data&quot; \
-  -v &quot;$PWD/.hydradb/auth-token:/run/secrets/auth-token:ro&quot; \
-  -e CLOUD_PROVIDER=local -e LOCAL_PATH=/data \
-  -e GRAPH_NAMESPACE=default -e GRAPH_ID=default \
-  -e GRAPH_CELL_ID=cell-0 -e GRAPH_CELLS=cell-0 -e GRAPH_NODE_ID=node-0 \
-  -e GRAPH_ADVERTISED_BOLT_ADDR=127.0.0.1:7687 \
-  -e GRAPH_BOLT_NODE_ADDRESSES=node-0=127.0.0.1:7687 \
-  -e GRAPH_AUTH_TOKEN_FILE=/run/secrets/auth-token -e GRAPH_ALLOW_PLAINTEXT=true \
-  ghcr.io/hydra-db/hydradb:latest
-
-curl -fsS http://127.0.0.1:9090/readyz &amp;&amp; echo READY
-```
-
-Ports, token, and namespace match [Run a local node](#run-a-local-node), so its
-`curl` examples work unchanged. Bolt clients use any non-empty username and the
-token as the password. The graph persists in `.hydradb/store` across
-`docker rm`; delete the directory to start over.
-
-The token is readable only by its owner, and the ports are published on
-loopback only, so nothing outside this machine can reach the node. This recipe
-is for local development. For production, treat the token as a real secret:
-generate a unique random value, keep it out of docs and shell history, deliver
-it through a secret manager (the [Helm chart](#kubernetes) mounts it from a
-Kubernetes Secret), and turn TLS back on by dropping `GRAPH_ALLOW_PLAINTEXT`.
-
-The container runs as uid `10001`. Docker Desktop maps bind-mount ownership for
-you. On Linux, hand both mounts to that uid first, or the node exits with
-`Permission denied` on the store or the `0600` token:
-
-```bash
-sudo chown -R 10001:10001 .hydradb/store .hydradb/auth-token
-```
-
-Don&#039;t use `--user` instead: the image&#039;s cache directory is owned by `10001`,
-and the node exits with `Permission denied`. Change `GRAPH_ADVERTISED_BOLT_ADDR`
-and `GRAPH_BOLT_NODE_ADDRESSES` if clients reach the node by another address.
-
-The image also ships `graph-indexer` and `falkor-dump-import` (use
-`--entrypoint`), and is built with the DataFusion engine and OTLP export. For
-production, use the [Helm chart](#kubernetes), which defaults to this image.
-
-### Prerequisites
-
-Building from source needs Rust 1.99+, a C/C++ toolchain, `libcypher-parser`,
-and SuiteSparse GraphBLAS. [`just`](https://github.com/casey/just) runs the
-recipes. On Ubuntu or WSL:
-
-```bash
-sudo apt-get install -y build-essential clang libclang-dev cmake pkg-config \
-  libcypher-parser-dev libgraphblas-dev curl git python3 python3-venv
-```
-
-On macOS: `brew install just cmake pkg-config llvm suite-sparse` and
-`brew install cleishm/neo4j/libcypher-parser`. Install Rust from
-[rustup.rs](https://rustup.rs), not Homebrew. [AGENTS.md](AGENTS.md) has the full
-native-dependency setup and the common build and startup failure modes.
-
-### Build and verify
-
-```bash
-git clone https://github.com/hydra-db/hydradb.git
-cd hydradb
-
-just native-check   # confirms cypher-parser and GraphBLAS are discoverable
-just check          # compiles every default-feature target
-```
-
-`bash scripts/runtime_smoke.sh` then builds `graph-node`, starts it, and
-exercises Bolt and HTTP against a throwaway store, printing `runtime-smoke-ok`.
-
-### Run a local node
-
-A single plaintext development node on a local directory. TLS is required in
-deployed environments and disabled explicitly here.
-
-```bash
-mkdir -p .hydradb/store .hydradb/cache
-printf &#039;%s\n&#039; &#039;local-development-token-32-bytes&#039; &gt; .hydradb/auth-token
-
-export CLOUD_PROVIDER=local LOCAL_PATH=&quot;$PWD/.hydradb/store&quot;
-export GRAPH_NAMESPACE=default GRAPH_ID=default GRAPH_CELL_ID=cell-0 GRAPH_CELLS=cell-0
-export GRAPH_NODE_ID=node-0 GRAPH_BOLT_NODE_ADDRESSES=node-0=127.0.0.1:7687
-export GRAPH_ADVERTISED_BOLT_ADDR=127.0.0.1:7687
-export GRAPH_DATA_CACHE_DIR=&quot;$PWD/.hydradb/cache&quot;
-export GRAPH_AUTH_TOKEN_FILE=&quot;$PWD/.hydradb/auth-token&quot; GRAPH_ALLOW_PLAINTEXT=true
-export RUST_MIN_STACK=33554432
-
-cargo run --locked --features server-runtime --bin graph-node
-```
-
-It listens on Bolt `127.0.0.1:7687`, HTTP `127.0.0.1:8443`, and admin
-`127.0.0.1:9090`. The node holds the foreground; from a second shell, write and
-read a small graph over HTTP:
-
-```bash
-TOKEN=&#039;local-development-token-32-bytes&#039;
-
-curl -sS http://127.0.0.1:8443/v1/graphs/default/query \
-  -H &quot;Authorization: Bearer $TOKEN&quot; -H &#039;X-Graph-Namespace: default&#039; \
-  -H &#039;Content-Type: application/json&#039; \
-  --data &#039;{&quot;cell_id&quot;:&quot;cell-0&quot;,&quot;query&quot;:&quot;CREATE (a {id: 1})-[:FOLLOWS]-&gt;(b {id: 2})&quot;}&#039;
-
-curl -sS http://127.0.0.1:8443/v1/graphs/default/query \
-  -H &quot;Authorization: Bearer $TOKEN&quot; -H &#039;X-Graph-Namespace: default&#039; \
-  -H &#039;Content-Type: application/json&#039; \
-  --data &#039;{&quot;cell_id&quot;:&quot;cell-0&quot;,&quot;query&quot;:&quot;MATCH (a {id: 1})-[:FOLLOWS]-&gt;(b) RETURN b.id AS id&quot;}&#039;
-```
-
-The second call returns one row with `{&quot;type&quot;:&quot;vertex_id&quot;,&quot;value&quot;:2}`.
-
-## Querying
-
-HydraDB speaks a practical OpenCypher subset for reads and mutations: typed
-relationships, bounded variable-length paths, property and label predicates,
-ordering, pagination, aggregation, `OPTIONAL MATCH`, `UNION`, and batched
-`UNWIND` writes. Connect with a Neo4j driver over a routed URI
-(`neo4j://127.0.0.1:7687`; `neo4j+s://` with a trusted certificate).
-
-Snapshot-scoped native path and degree procedures (`algo.SPpaths`,
-`algo.SSpaths`, `algo.MSpaths`, `algo.degree`) run over compiled GraphBLAS
-topology. The query surface, worked examples, and read-consistency modes are in
-[USING-HYDRADB.md](USING-HYDRADB.md) and the
-[OpenCypher subset](cypher-compat.md).
-
-## Kubernetes
-
-The Helm chart deploys query nodes, indexer workers, services, cache volumes,
-network policies, disruption budgets, TLS, authentication, and optional
-Prometheus integration.
-
-```bash
-helm upgrade --install hydradb charts/hydradb \
-  --namespace hydradb --create-namespace \
-  --values charts/hydradb/examples/values-eks.yaml \
-  --atomic --timeout 15m
-```
-
-Copy and edit the example values first; credentials, buckets, image references,
-TLS, and advertised Bolt addresses are environment-specific. See the
-[Helm chart guide](charts/hydradb/README.md).
-
-## Observability
-
-The public HTTP server exposes `GET /healthz`; graph-node and indexer admin
-servers expose `GET /readyz` and `GET /metrics`. Build with `otlp` added to the
-feature set to export OpenTelemetry data. Duration histograms state their unit
-in the metric name (`_seconds` vs `_microseconds`); do not compare across the
-two. The optional failed-query telemetry sink is described in
-[crates/query-telemetry/README.md](crates/query-telemetry/README.md).
-
-## Development
-
-Run `just` for the full command surface; recipes run from the repository root.
-`just ci` runs the local CI-equivalent sequence. The openCypher TCK runner lives
-under `query-language/` behind the `just tck-*` recipes. Benchmark, stress,
-chaos, and deployment harnesses are maintained separately in
-[hydra-db/benchmark](https://github.com/hydra-db/benchmark).
-
-```text
-src/core/           configuration, graph model, cache policy, errors
-src/shard/          storage lifecycle, reads, writes, queries, path procedures
-src/engine/         routing, placement, immutable indexes, index GC
-src/query/          OpenCypher parsing, algebra, planning, transport types
-src/client/         Bolt, HTTP, authentication, quotas, cursors
-src/sparse_kernel/  Rust sparse and SuiteSparse GraphBLAS execution
-crates/             placement and telemetry workspace crates
-charts/hydradb/     Kubernetes Helm chart
-query-language/     openCypher and GQL grammar, harness, and the TCK suite
-```
-
-## Documentation
-
-| Document | Contents |
-|---|---|
-| [Architecture](architecture.md) | Design, snapshots, writer ownership, query execution, indexing |
-| [Using HydraDB](USING-HYDRADB.md) | Connecting, the OpenCypher dialect, path queries, query engines, consistency, operating |
-| [OpenCypher subset](cypher-compat.md) | What the engine accepts and rejects at parse time |
-| [Helm chart guide](charts/hydradb/README.md) | Kubernetes configuration, TLS, auth, upgrades |
-
-## Benchmarks
-
-Published results are on the
-[HydraDB benchmark site](https://hydra-db.github.io/benchmark/); the harness
-lives in [hydra-db/benchmark](https://github.com/hydra-db/benchmark).
-
-## Contributing
-
-Issues and pull requests are welcome. Keep changes focused, add regression
-coverage for behavioral changes, and run `just ci` before opening a PR. Changes
-to storage, fencing, snapshots, routing, or index publication should state the
-invariant they preserve and include a failure-oriented test.
+The project participation guidelines can be found in [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## License
 
-HydraDB is licensed under the [Elastic License 2.0 (ELv2)](LICENSE).
+Ladybird is licensed under a 2-clause BSD license.
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
