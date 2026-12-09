@@ -4,7 +4,7 @@
         <title>GitHub Trending Today for rust - Rust Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for rust.</description>
-        <lastBuildDate>Tue, 08 Dec 2026 00:03:49 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:03:59 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
@@ -13,15 +13,15 @@
             <title><![CDATA[magnitudedev/magnitude]]></title>
             <link>https://github.com/magnitudedev/magnitude</link>
             <guid>https://github.com/magnitudedev/magnitude</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:49 GMT</pubDate>
+            <pubDate>Wed, 09 Dec 2026 00:03:59 GMT</pubDate>
             <description><![CDATA[Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></h1>
             <p>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
             <p>Language: Rust</p>
-            <p>Stars: 11,718</p>
-            <p>Forks: 931</p>
-            <p>Stars today: 1,026 stars today</p>
+            <p>Stars: 13,027</p>
+            <p>Forks: 1,094</p>
+            <p>Stars today: 1,409 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/brand/icon-dark.svg&quot;&gt;
@@ -116,18 +116,161 @@ Yes. Magnitude is 100% free and open source under Apache 2.0. Prompts, files, an
             <category>Rust</category>
         </item>
         <item>
+            <title><![CDATA[rust-lang/cargo]]></title>
+            <link>https://github.com/rust-lang/cargo</link>
+            <guid>https://github.com/rust-lang/cargo</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:58 GMT</pubDate>
+            <description><![CDATA[The Rust package manager]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/rust-lang/cargo">rust-lang/cargo</a></h1>
+            <p>The Rust package manager</p>
+            <p>Language: Rust</p>
+            <p>Stars: 15,901</p>
+            <p>Forks: 3,283</p>
+            <p>Stars today: 10 stars today</p>
+            <h2>README</h2><pre># Cargo
+
+Cargo downloads your Rust project’s dependencies and compiles your project.
+
+**To start using Cargo**, learn more at [The Cargo Book].
+
+**To start developing Cargo itself**, read the [Cargo Contributor Guide].
+
+[The Cargo Book]: https://doc.rust-lang.org/cargo/
+[Cargo Contributor Guide]: https://rust-lang.github.io/cargo/contrib/
+
+&gt; The Cargo binary distributed through with Rust is maintained by the Cargo
+&gt; team for use by the wider ecosystem.
+&gt; For all other uses of this crate (as a binary or library) this is maintained
+&gt; by the Cargo team, primarily for use by Cargo and not intended for external
+&gt; use (except as a transitive dependency). This crate may make major changes to
+&gt; its APIs.
+
+
+## Compiling from Source
+
+### Requirements
+
+Cargo requires the following tools and packages to build:
+
+* `cargo` and `rustc`
+* A C compiler [for your platform](https://github.com/rust-lang/cc-rs#compile-time-requirements)
+* `git` (to clone this repository)
+
+**Other requirements:**
+
+The following are optional based on your platform and needs.
+
+* `pkg-config` — This is used to help locate system packages, such as `libssl` headers/libraries. This may not be required in all cases, such as using vendored OpenSSL, or on Windows.
+* OpenSSL — Only needed on Unix-like systems and only if the `vendored-openssl` Cargo feature is not used.
+
+  This requires the development headers, which can be obtained from the `libssl-dev` package on Ubuntu or `openssl-devel` with apk or yum or the `openssl` package from Homebrew on macOS.
+
+  If using the `vendored-openssl` Cargo feature, then a static copy of OpenSSL will be built from source instead of using the system OpenSSL.
+  This may require additional tools such as `perl` and `make`.
+
+  On macOS, common installation directories from Homebrew, MacPorts, or pkgsrc will be checked. Otherwise it will fall back to `pkg-config`.
+
+  On Windows, the system-provided Schannel will be used instead.
+
+  LibreSSL is also supported.
+
+**Optional system libraries:**
+
+The build will automatically use vendored versions of the following libraries. However, if they are provided by the system and can be found with `pkg-config`, then the system libraries will be used instead:
+
+* [`libcurl`](https://curl.se/libcurl/) — Used for network transfers.
+* [`libgit2`](https://libgit2.org/) — Used for fetching git dependencies.
+* [`libssh2`](https://www.libssh2.org/) — Used for SSH access to git repositories.
+* [`libz`](https://zlib.net/) (AKA zlib) — Used by the above C libraries for data compression. (Rust code uses [`zlib-rs`](https://github.com/trifectatechfoundation/zlib-rs) instead.)
+
+It is recommended to use the vendored versions as they are the versions that are tested to work with Cargo.
+
+### Compiling
+
+First, you&#039;ll want to check out this repository
+
+```
+git clone https://github.com/rust-lang/cargo.git
+cd cargo
+```
+
+With `cargo` already installed, you can simply run:
+
+```
+cargo build --release
+```
+
+## Adding new subcommands to Cargo
+
+Cargo is designed to be extensible with new subcommands without having to modify
+Cargo itself. See [the Wiki page][third-party-subcommands] for more details and
+a list of known community-developed subcommands.
+
+[third-party-subcommands]: https://github.com/rust-lang/cargo/wiki/Third-party-cargo-subcommands
+
+
+## Releases
+
+Cargo releases coincide with Rust releases.
+High level release notes are available as part of [Rust&#039;s release notes][rel].
+Detailed release notes are available in the [changelog].
+
+[rel]: https://github.com/rust-lang/rust/blob/master/RELEASES.md
+[changelog]: https://doc.rust-lang.org/nightly/cargo/CHANGELOG.html
+
+## Reporting issues
+
+Found a bug? We&#039;d love to know about it!
+
+Please report all issues on the GitHub [issue tracker][issues].
+
+[issues]: https://github.com/rust-lang/cargo/issues
+
+## Contributing
+
+See the **[Cargo Contributor Guide]** for a complete introduction
+to contributing to Cargo.
+
+Code documentation: &lt;https://doc.rust-lang.org/nightly/nightly-rustc/cargo/&gt;
+
+## License
+
+Cargo is primarily distributed under the terms of both the MIT license
+and the Apache License (Version 2.0).
+
+See [LICENSE-APACHE](LICENSE-APACHE) and [LICENSE-MIT](LICENSE-MIT) for details.
+
+### Third party software
+
+This product includes software developed by the OpenSSL Project
+for use in the OpenSSL Toolkit (https://www.openssl.org/).
+
+In binary form, this product includes software that is licensed under the
+terms of the GNU General Public License, version 2, with a linking exception,
+which can be obtained from the [upstream repository][1].
+
+See [LICENSE-THIRD-PARTY](LICENSE-THIRD-PARTY) for details.
+
+[1]: https://github.com/libgit2/libgit2
+
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
             <title><![CDATA[flectar/mail]]></title>
             <link>https://github.com/flectar/mail</link>
             <guid>https://github.com/flectar/mail</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:48 GMT</pubDate>
+            <pubDate>Wed, 09 Dec 2026 00:03:57 GMT</pubDate>
             <description><![CDATA[Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/flectar/mail">flectar/mail</a></h1>
             <p>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</p>
             <p>Language: Rust</p>
-            <p>Stars: 2,977</p>
-            <p>Forks: 237</p>
-            <p>Stars today: 270 stars today</p>
+            <p>Stars: 3,551</p>
+            <p>Forks: 321</p>
+            <p>Stars today: 825 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;img src=&quot;resources/app-icon/flectar-mail-masked.png&quot; width=&quot;88&quot; alt=&quot;Flectar Mail logo&quot;&gt;
   &lt;h1 align=&quot;center&quot;&gt;
@@ -450,7 +593,7 @@ WebView. If a message renders incorrectly, please
 ## 📥 Get Flectar Mail
 
 Flectar Mail is in development and not yet stable. Preview builds are on
-[GitHub Releases](https://github.com/flectar/mail/releases).
+[GitHub Releases](https://github.com/flectar/mail/releases/latest).
 
 &gt; [!WARNING]
 &gt; **Google OAuth verification requires an annual CASA security assessment.**
@@ -487,297 +630,1061 @@ signing, iOS sideloading, and building from source with
 | 🔒 **Security** | Report vulnerabilities privately as described in [SECURITY.md](SECURITY.md), and keep their details out of public issues. |
 | 🌐 **Open source** | One open-source application with no separate community edition, licensed under the [GNU Affero General Public License v3](LICENSE). The [licensing overview](LICENSING.md) has the practical details. |
 | 🛠️ **Contribute** | [CONTRIBUTING.md](CONTRIBUTING.md) explains how to help shape the project. |
-| 💬 **Chat** | Ask questions, share ideas, and talk with the developers and the communit
+| 💬 **Chat** | Ask questions, share ideas, and talk with the developers and the c
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[GeorgeXie2333/usque-app]]></title>
-            <link>https://github.com/GeorgeXie2333/usque-app</link>
-            <guid>https://github.com/GeorgeXie2333/usque-app</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:47 GMT</pubDate>
-            <description><![CDATA[Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.]]></description>
+            <title><![CDATA[rust-lang/rust]]></title>
+            <link>https://github.com/rust-lang/rust</link>
+            <guid>https://github.com/rust-lang/rust</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:56 GMT</pubDate>
+            <description><![CDATA[Empowering everyone to build reliable and efficient software.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/GeorgeXie2333/usque-app">GeorgeXie2333/usque-app</a></h1>
-            <p>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</p>
+            <h1><a href="https://github.com/rust-lang/rust">rust-lang/rust</a></h1>
+            <p>Empowering everyone to build reliable and efficient software.</p>
             <p>Language: Rust</p>
-            <p>Stars: 639</p>
-            <p>Forks: 95</p>
-            <p>Stars today: 40 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+            <p>Stars: 122,578</p>
+            <p>Forks: 16,661</p>
+            <p>Stars today: 52 stars today</p>
+            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/branding/usque-readme-banner-dark.png&quot;&gt;
-    &lt;img src=&quot;assets/branding/usque-readme-banner.png&quot; alt=&quot;Usque — Unofficial client compatible with Cloudflare® WARP® services&quot; width=&quot;100%&quot;&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-dark.svg&quot;&gt;
+    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-light.svg&quot;&gt;
+    &lt;img alt=&quot;The Rust Programming Language: A language empowering everyone to build reliable and efficient software&quot;
+         src=&quot;https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-light.svg&quot;
+         width=&quot;50%&quot;&gt;
   &lt;/picture&gt;
+
+[Website][Rust] | [Getting started] | [Learn] | [Documentation] | [Contributing]
+&lt;/div&gt;
+
+This is the main source code repository for [Rust]. It contains the compiler,
+standard library, and documentation.
+
+[Rust]: https://www.rust-lang.org/
+[Getting Started]: https://www.rust-lang.org/learn/get-started
+[Learn]: https://www.rust-lang.org/learn
+[Documentation]: https://www.rust-lang.org/learn#learn-use
+[Contributing]: CONTRIBUTING.md
+
+## Why Rust?
+
+- **Performance:** Fast and memory-efficient, suitable for critical services, embedded devices, and easily integrated with other languages.
+
+- **Reliability:** Our rich type system and ownership model ensure memory and thread safety, reducing bugs at compile-time.
+
+- **Productivity:** Comprehensive documentation, a compiler committed to providing great diagnostics, and advanced tooling including package manager and build tool ([Cargo]), auto-formatter ([rustfmt]), linter ([Clippy]) and editor support ([rust-analyzer]).
+
+[Cargo]: https://github.com/rust-lang/cargo
+[rustfmt]: https://github.com/rust-lang/rustfmt
+[Clippy]: https://github.com/rust-lang/rust-clippy
+[rust-analyzer]: https://github.com/rust-lang/rust-analyzer
+
+## Quick Start
+
+Read [&quot;Installation&quot;] from [The Book].
+
+[&quot;Installation&quot;]: https://doc.rust-lang.org/book/ch01-01-installation.html
+[The Book]: https://doc.rust-lang.org/book/index.html
+
+## Installing from Source
+
+If you really want to install from source (though this is not recommended), see
+[INSTALL.md](INSTALL.md).
+
+## Getting Help
+
+See https://www.rust-lang.org/community for a list of chat platforms and forums.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+For a detailed explanation of the compiler&#039;s architecture and how to begin contributing, see the [rustc-dev-guide](https://rustc-dev-guide.rust-lang.org/).
+
+## License
+
+Rust is primarily distributed under the terms of both the MIT license and the
+Apache License (Version 2.0), with portions covered by various BSD-like
+licenses.
+
+See [LICENSE-APACHE](LICENSE-APACHE), [LICENSE-MIT](LICENSE-MIT), and
+[COPYRIGHT](COPYRIGHT) for details.
+
+## Trademark
+
+[The Rust Foundation][rust-foundation] owns and protects the Rust and Cargo
+trademarks and logos (the &quot;Rust Trademarks&quot;).
+
+If you want to use these names or brands, please read the
+[Rust language trademark policy][trademark-policy].
+
+Third-party logos may be subject to third-party copyrights and trademarks. See
+[Licenses][policies-licenses] for details.
+
+[rust-foundation]: https://rustfoundation.org/
+[trademark-policy]: https://rustfoundation.org/policy/rust-trademark-policy/
+[policies-licenses]: https://www.rust-lang.org/policies/licenses
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[rustdesk/rustdesk]]></title>
+            <link>https://github.com/rustdesk/rustdesk</link>
+            <guid>https://github.com/rustdesk/rustdesk</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:55 GMT</pubDate>
+            <description><![CDATA[An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/rustdesk/rustdesk">rustdesk/rustdesk</a></h1>
+            <p>An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 134,078</p>
+            <p>Forks: 21,964</p>
+            <p>Stars today: 256 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;res/logo-header.svg&quot; alt=&quot;RustDesk - Your remote desktop&quot;&gt;&lt;br&gt;
+  &lt;a href=&quot;#raw-steps-to-build&quot;&gt;Build&lt;/a&gt; •
+  &lt;a href=&quot;#how-to-build-with-docker&quot;&gt;Docker&lt;/a&gt; •
+  &lt;a href=&quot;#file-structure&quot;&gt;Structure&lt;/a&gt; •
+  &lt;a href=&quot;#screenshots&quot;&gt;Screenshots&lt;/a&gt;&lt;br&gt;
+  [&lt;a href=&quot;docs/README-UA.md&quot;&gt;Українська&lt;/a&gt;] | [&lt;a href=&quot;docs/README-CS.md&quot;&gt;česky&lt;/a&gt;] | [&lt;a href=&quot;docs/README-ZH.md&quot;&gt;中文&lt;/a&gt;] | [&lt;a href=&quot;docs/README-HU.md&quot;&gt;Magyar&lt;/a&gt;] | [&lt;a href=&quot;docs/README-ES.md&quot;&gt;Español&lt;/a&gt;] | [&lt;a href=&quot;docs/README-FA.md&quot;&gt;فارسی&lt;/a&gt;] | [&lt;a href=&quot;docs/README-FR.md&quot;&gt;Français&lt;/a&gt;] | [&lt;a href=&quot;docs/README-DE.md&quot;&gt;Deutsch&lt;/a&gt;] | [&lt;a href=&quot;docs/README-PL.md&quot;&gt;Polski&lt;/a&gt;] | [&lt;a href=&quot;docs/README-ID.md&quot;&gt;Indonesian&lt;/a&gt;] | [&lt;a href=&quot;docs/README-FI.md&quot;&gt;Suomi&lt;/a&gt;] | [&lt;a href=&quot;docs/README-ML.md&quot;&gt;മലയാളം&lt;/a&gt;] | [&lt;a href=&quot;docs/README-JP.md&quot;&gt;日本語&lt;/a&gt;] | [&lt;a href=&quot;docs/README-NL.md&quot;&gt;Nederlands&lt;/a&gt;] | [&lt;a href=&quot;docs/README-IT.md&quot;&gt;Italiano&lt;/a&gt;] | [&lt;a href=&quot;docs/README-RU.md&quot;&gt;Русский&lt;/a&gt;] | [&lt;a href=&quot;docs/README-PTPT.md&quot;&gt;Português (Portugal)&lt;/a&gt;] | [&lt;a href=&quot;docs/README-PTBR.md&quot;&gt;Português (Brasil)&lt;/a&gt;] | [&lt;a href=&quot;docs/README-EO.md&quot;&gt;Esperanto&lt;/a&gt;] | [&lt;a href=&quot;docs/README-KR.md&quot;&gt;한국어&lt;/a&gt;] | [&lt;a href=&quot;docs/README-AR.md&quot;&gt;العربي&lt;/a&gt;] | [&lt;a href=&quot;docs/README-VN.md&quot;&gt;Tiếng Việt&lt;/a&gt;] | [&lt;a href=&quot;docs/README-DA.md&quot;&gt;Dansk&lt;/a&gt;] | [&lt;a href=&quot;docs/README-GR.md&quot;&gt;Ελληνικά&lt;/a&gt;] | [&lt;a href=&quot;docs/README-TR.md&quot;&gt;Türkçe&lt;/a&gt;] | [&lt;a href=&quot;docs/README-NO.md&quot;&gt;Norsk&lt;/a&gt;] | [&lt;a href=&quot;docs/README-RO.md&quot;&gt;Română&lt;/a&gt;] | [&lt;a href=&quot;docs/README-KA.md&quot;&gt;ქართული&lt;/a&gt;]&lt;br&gt;
+  &lt;b&gt;We need your help to translate this README, &lt;a href=&quot;https://github.com/rustdesk/rustdesk/tree/master/src/lang&quot;&gt;RustDesk UI&lt;/a&gt; and &lt;a href=&quot;https://github.com/rustdesk/doc.rustdesk.com&quot;&gt;RustDesk Doc&lt;/a&gt; to your native language&lt;/b&gt;
 &lt;/p&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  English
-  ·
-  &lt;a href=&quot;README.zh-CN.md&quot;&gt;简体中文&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.zh-Hant.md&quot;&gt;繁體中文&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.ja.md&quot;&gt;日本語&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.ko.md&quot;&gt;한국어&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.ru.md&quot;&gt;Русский&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.fa.md&quot;&gt;فارسی&lt;/a&gt;
-&lt;/p&gt;
+&gt; [!Caution]
+&gt; **Misuse Disclaimer:** &lt;br&gt;
+&gt; The developers of RustDesk do not condone or support any unethical or illegal use of this software. Misuse, such as unauthorized access, control or invasion of privacy, is strictly against our guidelines. The authors are not responsible for any misuse of the application.
 
-&lt;p align=&quot;center&quot;&gt;
-  An unofficial client compatible with Cloudflare® WARP® services for Windows, macOS, Linux and Android / Android TV,&lt;br&gt;
-  with a native Flutter interface and a Rust MASQUE engine.
-&lt;/p&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/GeorgeXie2333/usque-app/releases/latest&quot;&gt;&lt;img alt=&quot;Download the latest release&quot; src=&quot;https://img.shields.io/github/v/release/GeorgeXie2333/usque-app?style=for-the-badge&amp;label=Download&amp;color=C2500C&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+Chat with us: [Discord](https://discord.gg/nDceKgxnkV) | [Twitter](https://twitter.com/rustdesk) | [Reddit](https://www.reddit.com/r/rustdesk) | [YouTube](https://www.youtube.com/@rustdesk)
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/GeorgeXie2333/usque-app/releases&quot;&gt;&lt;img alt=&quot;Total downloads&quot; src=&quot;https://img.shields.io/github/downloads/GeorgeXie2333/usque-app/total?color=C2500C&quot;&gt;&lt;/a&gt;
-  &lt;img alt=&quot;Platforms: Windows, macOS, Linux, Android&quot; src=&quot;https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-555555&quot;&gt;
-  &lt;a href=&quot;LICENSE.md&quot;&gt;&lt;img alt=&quot;MIT License&quot; src=&quot;https://img.shields.io/badge/license-MIT-C2500C.svg&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+[![RustDesk Server Pro](https://img.shields.io/badge/RustDesk%20Server%20Pro-Advanced%20Features-blue)](https://rustdesk.com/pricing.html)
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;sub&gt;An independent project. Not affiliated with, sponsored by, or endorsed by Cloudflare, Inc.&lt;/sub&gt;
-&lt;/p&gt;
+Yet another remote desktop solution, written in Rust. Works out of the box with no configuration required. You have full control of your data, with no concerns about security. You can use our rendezvous/relay server, [set up your own](https://rustdesk.com/server), or [write your own rendezvous/relay server](https://github.com/rustdesk/rustdesk-server-demo).
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;
-      &lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/p&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-windows-home-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-windows-home.png&quot; alt=&quot;Usque Home on Windows&quot; width=&quot;720&quot;&gt;
-      &lt;/picture&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;
-      &lt;p&gt;&lt;strong&gt;Android&lt;/strong&gt;&lt;/p&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-android-connect-dark.gif&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-android-connect.gif&quot; alt=&quot;Usque connecting on Android&quot; width=&quot;280&quot;&gt;
-      &lt;/picture&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+![image](https://user-images.githubusercontent.com/71636191/171661982-430285f0-2e12-4b1d-9957-4a58e375304d.png)
 
-&lt;p align=&quot;center&quot;&gt;&lt;sub&gt;English interface previews rendered from the current source with sample data.&lt;/sub&gt;&lt;/p&gt;
+RustDesk welcomes contribution from everyone. See [CONTRIBUTING.md](docs/CONTRIBUTING.md) for help getting started.
 
-## Overview
+[**FAQ**](https://github.com/rustdesk/rustdesk/wiki/FAQ)
 
-- **Performance** — a Rust MASQUE engine over HTTP/3 with automatic HTTP/2 fallback, batched UDP I/O on Android and Linux, a larger UDP receive buffer on Windows and Android, and selectable congestion control including BBRv2 and experimental BBRv3.
-- **VPN and local proxies** — system VPN (TUN), SOCKS5 and HTTP proxy share one WARP connection and can run together.
-- **Chain proxy** — leave WARP through OpenVPN, WireGuard, Proton VPN, VPN Gate, HTTP or SOCKS5.
-- **Routing and ad blocking** — DIRECT / REJECT / PROXY rules for domains and CIDRs, Ads rules and country-based direct routing.
-- **Encrypted DNS** — DoH or DoT for the WARP exit and for direct-rule queries.
-- **Network diagnostics** — latency, packet loss and 60-second trends, with deep checks only after confirmation.
-- **Scenes** — save common network setups in **Profiles** and switch between them.
-- **Privacy** — a server-key check that cannot be skipped, system credential stores, redacted local diagnostics and no analytics.
-- **Platform integration** — Windows tray, Android Quick Settings tile and TV navigation; 21 languages with light and dark themes.
+[**BINARY DOWNLOAD**](https://github.com/rustdesk/rustdesk/releases)
 
-## Screens
+[**NIGHTLY BUILD**](https://github.com/rustdesk/rustdesk/releases/tag/nightly)
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-scenes-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-scenes.png&quot; alt=&quot;Scenes in Profiles&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Scenes&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;Switch saved network setups&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-chain-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-chain.png&quot; alt=&quot;Chain proxy with a WireGuard exit&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Chain proxy&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;OpenVPN, WireGuard and proxy exits&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-routing-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-routing.png&quot; alt=&quot;Bypass settings with routing rules&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Bypass settings&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;Direct, block or proxy by rule&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-quality-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-quality.png&quot; alt=&quot;Network quality page&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Network quality&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;Latency, loss and throughput&lt;/sub&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+[&lt;img src=&quot;https://f-droid.org/badge/get-it-on.png&quot;
+    alt=&quot;Get it on F-Droid&quot;
+    height=&quot;80&quot;&gt;](https://f-droid.org/en/packages/com.carriez.flutter_hbb)
+[&lt;img src=&quot;https://flathub.org/api/badge?svg&amp;locale=en&quot;
+    alt=&quot;Get it on Flathub&quot;
+    height=&quot;80&quot;&gt;](https://flathub.org/apps/com.rustdesk.RustDesk)
 
-## How it works
+## Dependencies
 
-Apps reach Usque through the VPN or proxies you turn on. Usque carries their traffic to WARP over MASQUE, where it leaves directly or through an optional chain exit. Explicit direct rules send matching traffic through your current network instead.
+Desktop versions use Flutter or Sciter (deprecated) for GUI. This tutorial is for Sciter only, since it is easier and more friendly to start. Check out our [CI](https://github.com/rustdesk/rustdesk/blob/master/.github/workflows/flutter-build.yml) for building the Flutter version.
 
-```mermaid
-flowchart LR
-  apps[&quot;Apps and system traffic&quot;]
-  usque([&quot;Usque&quot;])
-  warp[&quot;WARP&quot;]
-  chain[&quot;Optional chain exit&lt;br/&gt;OpenVPN · WireGuard&lt;br/&gt;Proton VPN · VPN Gate&lt;br/&gt;HTTP · SOCKS5&quot;]
-  local[&quot;Current network&quot;]
-  net((&quot;Internet&quot;))
+Please download Sciter dynamic library yourself.
 
-  apps --&gt;|&quot;VPN/TUN&lt;br/&gt;SOCKS5 · HTTP&quot;| usque
-  usque --&gt;|&quot;MASQUE&lt;br/&gt;HTTP/3 · HTTP/2&quot;| warp
-  warp --&gt; net
-  warp -.-&gt; chain -.-&gt; net
-  usque -.-&gt;|&quot;DIRECT rules&quot;| local -.-&gt; net
+[Windows](https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.win/x64/sciter.dll) |
+[Linux](https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.lnx/x64/libsciter-gtk.so) |
+[macOS](https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.osx/libsciter.dylib)
 
-  classDef brand fill:#C2500C,stroke:#C2500C,color:#ffffff
-  class usque brand
+## Raw Steps to build
+
+- Prepare your Rust development env and C++ build env
+
+- Install [vcpkg](https://github.com/microsoft/vcpkg), and set `VCPKG_ROOT` env variable correctly
+
+  - Windows: vcpkg install libvpx:x64-windows-static libyuv:x64-windows-static opus:x64-windows-static aom:x64-windows-static
+  - Linux/macOS: vcpkg install libvpx libyuv opus aom
+
+- run `cargo run`
+
+## [Build](https://rustdesk.com/docs/en/dev/build/)
+
+## How to Build on Linux
+
+### Ubuntu 18 (Debian 10)
+
+```sh
+sudo apt install -y zip g++ gcc git curl wget nasm yasm libgtk-3-dev clang libxcb-randr0-dev libxdo-dev \
+        libxfixes-dev libxcb-shape0-dev libxcb-xfixes0-dev libasound2-dev libpulse-dev cmake make \
+        libclang-dev ninja-build libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev
 ```
 
-## Download
+### openSUSE Tumbleweed
 
-Version **v0.3.5** adds macOS desktop support and configurable parallel connections, and makes scenes easier to switch. For an installed version, follow its release notes and the documentation at its tag.
+```sh
+sudo zypper install gcc-c++ git curl wget nasm yasm gcc gtk3-devel clang libxcb-devel libXfixes-devel cmake alsa-lib-devel gstreamer-devel gstreamer-plugins-base-devel xdotool-devel
+```
 
-| Platform | Minimum system | Package |
-| --- | --- | --- |
-| Windows | Windows 10 2004, build 19041 | x64-v2 or ARM64 installer EXE |
-| macOS | macOS 13 or later | DMGs for Apple Silicon (arm64) and Intel (x86_64) |
-| Linux (since v0.3.3) | Ubuntu 22.04+, Debian 12+, supported Fedora; systemd | amd64 or arm64 AppImage, deb or rpm |
-| Android / Android TV | Android 8.0, API 26 | arm64-v8a, x86_64 or armeabi-v7a APK, or the universal APK |
+### Fedora 28 (CentOS 8)
 
-Windows x64 requires a CPU supporting **x86-64-v2**; ARM64 Windows uses the native ARM64 package. When the Android ABI is unknown, use the larger universal APK, which contains all three ABIs. Each release also includes two Windows MSI files reserved for in-app updates; install Windows manually with the EXE.
+```sh
+sudo yum -y install gcc-c++ git curl wget nasm yasm gcc gtk3-devel clang libxcb-devel libxdo-devel libXfixes-devel pulseaudio-libs-devel cmake alsa-lib-devel gstreamer1-devel gstreamer1-plugins-base-devel
+```
 
-&gt; [!IMPORTANT]
-&gt; **Download official packages only from [GitHub Releases](https://github.com/GeorgeXie2333/usque-app/releases).** Pull Request artifacts, local builds, and untagged binaries are not official.
-&gt;
-&gt; **Verify before installing.** Compare the package SHA-256 with `SHA256SUMS` and GitHub&#039;s asset digest, then verify the signer fingerprint published in the release notes. On Linux, also verify the Ed25519 manifest. Stop if any value differs.
-&gt;
-&gt; **Never bypass a warning.** Pre-1.0 Windows and Android packages use fixed, project-controlled self-signed certificates: Windows may show an unknown-publisher warning, and Android packages are installed outside Google Play. Do not disable antivirus or the firewall, or import certificates from unofficial packages, to bypass a warning.
+### Arch (Manjaro)
 
-- **Upgrades migrate configuration one way.** v0.3.2 and v0.3.3 use configuration schema 26; upgrading from v0.3.1 migrates schema 24 to 26, which v0.3.1 and older clients cannot read. v0.3.4 migrates schema 26 to 27, which v0.3.3 and older clients cannot read. Reinstalling an older package does not reverse the migration, so review [configuration compatibility](docs/INSTALLATION.md#configuration-compatibility-when-upgrading) and any required pre-upgrade backup first. v0.3.5 migrates to schema 28, which v0.3.4 and older clients cannot read.
-- **Linux:** the first AppImage VPN setup installs a background service with administrator authorization, and credentials require an unlocked Secret Service keyring. The [Linux desktop guide](docs/LINUX_DESKTOP.md) covers GNOME/KDE, X11/Wayland, recovery and the tested coverage.
-- **Updates** require confirmation before downloading and use the platform installer; there is no unattended installation.
-- [Installation and removal](docs/INSTALLATION.md) covers upgrades, uninstall, recovery and Android developer verification; [Code signing](docs/CODE_SIGNING.md) lists the official identities.
+```sh
+sudo pacman -Syu --needed unzip git cmake gcc curl wget yasm nasm zip make pkg-config clang gtk3 xdotool libxcb libxfixes alsa-lib pipewire
+```
 
-## Quick start
+### Install vcpkg
 
-1. Install a [verified official package](docs/INSTALLATION.md#verify-before-installing) and open Usque.
-2. Complete the first-run permissions and terms steps, then register a Consumer WARP® account, optionally with a WARP License Key. If setup was interrupted, check the saved result before registering again. Usque does not accept new WARP Secret imports.
-3. Open **Proxy**. Turn on **TUN** (Windows/Linux) or **VPN** (Android) under **Device traffic**, and the **SOCKS5 proxy** or **HTTP proxy** switch at the top of its own section, then connect from **Home**.
+```sh
+git clone https://github.com/microsoft/vcpkg
+cd vcpkg
+git checkout 2023.04.15
+cd ..
+vcpkg/bootstrap-vcpkg.sh
+export VCPKG_ROOT=$HOME/vcpkg
+vcpkg/vcpkg install libvpx libyuv opus aom
+```
 
-Android setup requests only optional notifications. VPN authorization is requested when connecting with VPN output and may disconnect another VPN; proxy-only connections do not request it. These switches take effect immediately; listener address and port edits require **Apply changes**.
+### Fix libvpx (For Fedora)
 
-| Connection option | When to use it |
-| --- | --- |
-| VPN/TUN | Route system traffic through the tunnel, with your bypass and Android per-app rules. |
-| SOCKS5 | Give compatible applications a local TCP/UDP proxy; remote DNS is the default. |
-| HTTP proxy | Give compatible applications a local HTTP proxy, including HTTPS through CONNECT. |
-| System proxy (Windows/Linux) | Point Windows or GNOME/KDE proxy settings at Usque&#039;s HTTP proxy; HTTP output must be enabled. |
+```sh
+cd vcpkg/buildtrees/libvpx/src
+cd *
+./configure
+sed -i &#039;s/CFLAGS+=-I/CFLAGS+=-fPIC -I/g&#039; Makefile
+sed -i &#039;s/CXXFLAGS+=-I/CXXFLAGS+=-fPIC -I/g&#039; Makefile
+make
+cp libvpx.a $HOME/vcpkg/installed/x64-linux/lib/
+cd
+```
 
-VPN, SOCKS5 and HTTP are enabled by default; system proxy is off. They share one WARP connection and can run together. Turning off every output keeps the WARP connection open, but no app traffic uses it. Each account stores its own credentials; only one account connects at a time. Network settings are shared by all accounts.
+### Build
 
-## Features
+```sh
+curl --proto &#039;=https&#039; --tlsv1.2 -sSf https://sh.rustup.rs | sh
+source $HOME/.cargo/env
+git clone --recurse-submodules https://github.com/rustdesk/rustdesk
+cd rustdesk
+mkdir -p target/debug
+wget https://raw.githubusercontent.com/c-smile/sciter-sdk/master/bin.lnx/x64/libsciter-gtk.so
+mv libsciter-gtk.so target/debug
+VCPKG_ROOT=$HOME/vcpkg cargo run
+```
 
-### Performance and transport
+## How to build with Docker
 
-- **Throughput:** the engine batches UDP sends and receives (`sendmmsg`/`recvmmsg`) on Android and Linux, requests a larger [UDP receive buffer](docs/UDP_RECEIVE_BUFFER.md) on Windows and Android, and offers [selectable HTTP/3 congestion control](docs/congestion-control.md): Cubic by default, BBRv2, experimental BBRv3 and Reno.
-- **Automatic transport:** HTTP/3 with HTTP/2 fallback. IPv4 and IPv6 connection attempts help find a reachable endpoint, and supported H3 network changes can migrate the connection. See [path behavior](docs/h3-path-infrastructure.md).
-- **[Experimental L4 mode](docs/L4_PROXY.md)** (opt-in) proxies TCP over HTTP/3. Without an OpenVPN TCP chain, it does not forward ordinary UDP, so applications that need UDP may not work. Auto does not select L4.
+Begin by cloning the repository and building the Docker container:
 
-### Scenes and accounts
+```sh
+git clone https://github.com/rustdesk/rustdesk
+cd rustdesk
+git submodule update --init --recursive
+docker build -t &quot;rustdesk-builder&quot; .
+```
 
-- **[Local connection scenes](docs/SCENARIOS.md)** in **Profiles** save account binding, chain proxy, endpoints, endpoint IP preference and transport. Review changes before use and restore the latest switch; the TUN/VPN and proxy switches, routing and DNS stay global. Saving a scene does not change the running connection, and saved and applied states remain distinct. Accounts are under **Manage accounts → Accounts**.
-- **WARP login information export:** after confirmation, export your Consumer WARP login information (WARP Secret) to a file you choose. Usque cannot import that file to restore the account after reinstalling.
+Then, each time you need to build the application, run the following command:
 
-### Chain proxy
+```sh
+docker run --rm -it -v $PWD:/home/user/rustdesk -v rustdesk-git-cache:/home/user/.cargo/git -v rustdesk-registry-cache:/home/user/.cargo/registry -e PUID=&quot;$(id -u)&quot; -e PGID=&quot;$(id -g)&quot; rustdesk-builder
+```
 
-- Open **Proxy → Chain proxy** to leave WARP through **OpenVPN**, **WireGuard**, [**WARP via WireGuard**](docs/WARP_WIREGUARD.md), [**Proton VPN**](docs/PROTON_VPN.md), **VPN Gate**, **HTTP** or **SOCKS5**. Import a VPN configuration or add a proxy server, then select and apply one. Off by default; see the [chain proxy guide](docs/CHAIN_PROXY.md).
-- VPN, SOCKS5 and HTTP share the exit; explicit direct rules still apply.
-- Native Proton setup is under validation; live sign-in, the human puzzle and the full tunnel remain untested.
+Note that the first build may take longer before dependencies are cached, subsequent builds will be faster. Additionally, if you need to specify different arguments to the build command, you may do so at the end of the command in the `&lt;OPTIONAL-ARGS&gt;` position. For instance, if you wanted to build an optimized release version, you would run the command above followed by `--release`. The resulting executable will be available in the target folder on your system, and can be run with:
 
-### Routing, blocking and DNS
+```sh
+target/debug/rustdesk
+```
 
-- Full-tunnel VPN, tunneled DNS, Kill Switch, LAN access and [DIRECT/REJECT/PROXY routing rules with Ads](docs/ROUTING.md). Custom domains and CIDRs support more-specific exceptions; conflicts are checked before saving.
-- Custom routing-rule edits apply to new flows during a stable connection without reconnecting. Existing TCP/CONNECT streams and active UDP targets retain their paths; check the apply result for pending or failed changes.
-- Ads rules are prepared automatically when enabled and applied, checked every seven days while the app runs, and take effect on new requests without reconnecting. **Rule details** provides status, source and manual updates.
-- Optional country-based direct routing downloads the selected countries&#039; GeoIP data and the global GeoSite catalog separately. Usque uses domain rules when the name is visible, otherwise IP rules; unknown destinations stay in the tunnel.
-- Custom [WARP exit DNS](docs/WARP_DNS.md): open **Settings → Advanced network settings → WARP DNS**, choose Plain DNS, DoH or DoT, and select **Apply changes**. Changing DNS reconnects an established session; the final chain exit keeps its own DNS policy.
+Or, if you&#039;re running a release executable:
 
-### Diagnostics
+```sh
+target/release/rustdesk
+```
 
-- Local [network diagnostics](docs/network-doctor.md) and a **Network Quality** page showing latency, packet-loss readings and availability, queues and 60-second trends. Standard checks read local state; Deep checks send test requests only after confirmation.
+Please ensure that you run these commands from the root of the RustDesk repository, or the application may not find the required resources. Also note that other cargo subcommands such as `install` or `run` are not currently supported via this method as they would install or run the program inside the container instead of the host.
 
-### Desktop and Android
+## File Structure
 
-- **Windows:** tray with a status badge and TUN and system-proxy switches; background notifications for a reconnect lasting five seconds, a connection error, and recovery after a reported interruption; single-instance activation, start on boot, close-to-tray and a remembered window position. **Ctrl+1–4** selects pages, **Ctrl+S** applies changes, and **F5** refreshes VPN Gate or diagnostics. See [tray and keyboard controls](docs/INSTALLATION.md#tray-and-keyboard-controls).
-- **Android:** Quick Settings tile, launcher shortcuts, boot recovery and TV navigation.
-- **Android per-app proxy** applies to the whole app, across accounts. When off, all apps use the VPN. When on, only selected apps do; newly installed apps must be selected. With Android **Block connections without VPN**, unselected apps are blocked instead of bypassing the tunnel.
-- **Everywhere:** twenty-one languages, with light and dark themes.
+- **[libs/hbb_common](https://github.com/rustdesk/hbb_common)**: config, tcp/udp wrapper, and some other utility functions shared with the server
+- **[libs/base](https://github.com/rustdesk/rustdesk/tree/master/libs/base)**: protobuf, fs functions for file transfer, keyboard and platform code used only by this app
+- **[libs/scrap](https://github.com/rustdesk/rustdesk/tree/master/libs/scrap)**: screen capture and video codecs
+- **[libs/enigo](https://github.com/rustdesk/rustdesk/tree/master/libs/enigo)**: platform specific keyboard/mouse control
+- **[libs/clipboard](https://github.com/rustdesk/rustdesk/tree/master/libs/clipboard)**: file copy and paste implementation for Windows, Linux, macOS.
+- **[src/ui](https://github.com/rustdesk/rustdesk/tree/master/src/ui)**: obsolete Sciter UI (deprecated)
+- **[src/server](https://github.com/rustdesk/rustdesk/tree/master/src/server)**: audio/clipboard/input/video services, and network connections
+- **[src/client.rs](https://github.com/rustdesk/rustdesk/tree/master/src/client.rs)**: start a peer connection
+- **[src/rendezvous_mediator.rs](https://github.com/rustdesk/rustdesk/tree/master/src/rendezvous_mediator.rs)**: Communicate with [rustdesk-server](https://github.com/rustdesk/rustdesk-server), wait for remote direct (TCP hole punching) or relayed connection
+- **[src/platform](https://github.com/rustdesk/rustdesk/tree/master/src/platform)**: platform specific code
+- **[flutter](https://github.com/rustdesk/rustdesk/tree/master/flutter)**: Flutter code for desktop and mobile
 
-## Privacy and security
+## Screenshots
 
-- **Verified server.** Usque requires the WARP server&#039;s public key to match the registered key. There is no option to skip this check.
-- **Protected credentials.** Credentials stay in Windows Credential Manager, the Linux Secret Service keyring or Android Keystore. Windows and Linux use a separate Agent for privileged network operations; Android runs the VPN in a dedicated process.
-- **Local proxies.** Proxies listen on loopback by default. SOCKS5 and HTTP support optional username/password authentication; without configured credentials they require no authentication. Proxy-only mode does not provide a system-wide VPN Kill Switch.
-- **No analytics.** Diagnostics are generated locally and redacted. There is no usage analytics or automatic upload, and quality history stays in memory. Logs default to INFO and are limited to 7 days or 20 MiB. Do not post credentials or raw diagnostic bundles in public Issues; report vulnerabilities through [SECURITY.md](SECURITY.md).
+![Connection Manager](https://github.com/rustdesk/rustdesk/assets/28412477/db82d4e7-c4bc-4823-8e6f-6af7eadf7651)
 
-### Limits
+![Connected to a Windows PC](https://github.com/rustdesk/rustdesk/assets/28412477/9baa91e9-3362-4d06-aa1a-7518edcbd7ea)
 
-- Android&#039;s in-app Kill Switch cannot protect traffic after the VPN process dies. VPN Gate terminal failures also end the connection. To keep apps blocked after the VPN ends, enable both system **Always-on VPN** and **Block connections without VPN**. See [Android setup](docs/INSTALLATION.md#android-and-android-tv).
-- Usque does not combine several paths for extra bandwidth. Some quality readings, including HTTP/2 packet loss and PMTU, are unavailable. Local diagnostics cannot detect traffic leaks.
+![File Transfer](https://github.com/rustdesk/rustdesk/assets/28412477/39511ad3-aa9a-4f8c-8947-1cce286a46ad)
 
-### DNS privacy
+![TCP Tunneling](https://github.com/rustdesk/rustdesk/assets/28412477/78e8708f-e87e-4570-8373-1360033ea6c5)
 
-- **Direct rules use your current network&#039;s DNS by default.** Country-based and custom-domain direct rules use **Current network DNS**: matching domain queries go to the DNS servers on your current network, outside the VPN. You can instead choose **DoH** with a full HTTPS URL or **DoT** with a server name and port. New drafts prefill Cloudflare; saved custom settings are preserved. That resolver receives the queries; connection failures do not switch them to plaintext DNS. See [configuration steps and examples](docs/encrypted-direct-dns.md).
-- **Other remote VPN queries** use the WARP tunnel or the selected final chain exit. HTTP/SOCKS5 chain DNS defaults to verified Cloudflare® DoH through that proxy; custom or non-default inherited DNS retains TCP DNS. With these exits, application-selected UDP/53 queries use TCP to that resolver, with no physical DNS fallback. See the [chain DNS choices](docs/CHAIN_PROXY.md#http-and-socks5-exits--http-与-socks5-出口).
-- **Apps that use their own encrypted DNS** hide domain names from Usque, so direct routing uses IP rules.
-- Rule downloads also respect Android Lockdown and any remaining Windows Kill Switch while disconnected.
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[BurntSushi/ripgrep]]></title>
+            <link>https://github.com/BurntSushi/ripgrep</link>
+            <guid>https://github.com/BurntSushi/ripgrep</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:54 GMT</pubDate>
+            <description><![CDATA[ripgrep recursively searches directories for a regex pattern while respecting your gitignore]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/BurntSushi/ripgrep">BurntSushi/ripgrep</a></h1>
+            <p>ripgrep recursively searches directories for a regex pattern while respecting your gitignore</p>
+            <p>Language: Rust</p>
+            <p>Stars: 70,970</p>
+            <p>Forks: 3,430</p>
+            <p>Stars today: 68 stars today</p>
+            <h2>README</h2><pre>ripgrep (rg)
+------------
+ripgrep is a line-oriented search tool that recursively searches the current
+directory for a regex pattern. By default, ripgrep will respect gitignore rules
+and automatically skip hidden files/directories and binary files. (To disable
+all automatic filtering by default, use `rg -uuu`.) ripgrep has first class
+support on Windows, macOS and Linux, with binary downloads available for [every
+release](https://github.com/BurntSushi/ripgrep/releases). ripgrep is similar to
+other popular search tools like The Silver Searcher, ack and grep.
 
-### Experimental and unsupported
+[![Build status](https://github.com/BurntSushi/ripgrep/workflows/ci/badge.svg)](https://github.com/BurntSushi/ripgrep/actions)
+[![Crates.io](https://img.shields.io/crates/v/ripgrep.svg)](https://crates.io/crates/ripgrep)
+[![Packaging status](https://repology.org/badge/tiny-repos/ripgrep.svg)](https://repology.org/project/ripgrep/badges)
 
-[Zero Trust enrollment](docs/ZERO_TRUST_EXPERIMENTAL.md) is experimental. It uses
-an organization identity for the MASQUE Internet tunnel and does not provide full
-Cloudflare One™ Client compatibility. iOS, store distribution and a public CLI
-are outside this release&#039;s scope.
+Dual-licensed under MIT or the [UNLICENSE](https://unlicense.org).
 
-### macOS in v0.3.5
 
-The macOS version supports local HTTP and SOCKS5 proxies on macOS 13 and later. System-wide TUN remains disabled in release DMGs. See the [macOS feature matrix](docs/MACOS_WINDOWS_PARITY.md) and [installation guide](docs/INSTALLATION.md#choose-a-package).
+### CHANGELOG
 
-Historical **unofficial v0.3.3 dev pre-release** for macOS 13+:
-[Apple Silicon (arm64)](https://github.com/JustinL330/usque-app/releases/download/macos-dev-v0.3.3-compact-12636756/usque-v0.3.3-macos-arm64.dmg)
-or [Intel (x86_64)](https://github.com/JustinL330/usque-app/releases/download/macos-dev-v0.3.3-compact-12636756/usque-v0.3.3-macos-x86_64.dmg).
-These ad-hoc signed packages are not notarized or production releases. Read the
-[release notes, checksums and manifests](https://github.com/JustinL330/usque-app/releases/tag/macos-dev-v0.3.3-compact-12636756)
-before testing; system VPN activation remains disabled.
-The compact images reduce downloads by 46.6% / 43.2%; see the
-[size explanation and validation](docs/MACOS_PACKAGE_SIZE.md). These older
-downloads include CEF verification and all application languages.
+Please see the [CHANGELOG](CHANGELOG.md) for a release history.
 
-The historical downloads above predate current macOS scenes and recovery. macOS
-supports Proton account sign-in, but not guest registration or the embedded
-verification browser; import a Proton configuration when browser verification
-is required. Use official releases for current packages.
+### Documentation quick links
 
-The [macOS test checklist](docs/MACOS_QA_CHECKLIST.md) separates isolated tests
-from actual device acceptance. The following items remain open:
+* [Installation](#installation)
+* [User Guide](GUIDE.md)
+* [Frequently Asked Questions](FAQ.md)
+* [Regex syntax](https://docs.rs/regex/1/regex/#syntax)
+* [Configuration files](GUIDE.md#configuration-file)
+* [Shell completions](FAQ.md#complete)
+* [Building](#building)
+* [Translations](#translations)
 
-- **System VPN/TUN:** ordinary DMGs keep it disabled. The Agent still requires
-  device acceptance for routing, DNS and Kill Switch protection. Proxy-only
-  mode protects traffic that applications send to the proxy.
-- **System proxy and chain exits:** isolated configuration, recovery and transport
-  tests do not establish a successful live connection. Real aut
+
+### Screenshot of search results
+
+[![A screenshot of a sample search with ripgrep](https://burntsushi.net/stuff/ripgrep1.png)](https://burntsushi.net/stuff/ripgrep1.png)
+
+
+### Quick examples comparing tools
+
+This example searches the entire
+[Linux kernel source tree](https://github.com/BurntSushi/linux)
+(after running `make defconfig &amp;&amp; make -j8`) for `[A-Z]+_SUSPEND`, where
+all matches must be words. Timings were collected on a system with an Intel
+i9-12900K 5.2 GHz.
+
+Please remember that a single benchmark is never enough! See my
+[blog post on ripgrep](https://blog.burntsushi.net/ripgrep/)
+for a very detailed comparison with more benchmarks and analysis.
+
+| Tool | Command | Line count | Time |
+| ---- | ------- | ---------- | ---- |
+| ripgrep (Unicode) | `rg -n -w &#039;[A-Z]+_SUSPEND&#039;` | 536 | **0.082s** (1.00x) |
+| [hypergrep](https://github.com/p-ranav/hypergrep) | `hgrep -n -w &#039;[A-Z]+_SUSPEND&#039;` | 536 | 0.167s (2.04x) |
+| [git grep](https://www.kernel.org/pub/software/scm/git/docs/git-grep.html) | `git grep -P -n -w &#039;[A-Z]+_SUSPEND&#039;` | 536 | 0.273s (3.34x) |
+| [The Silver Searcher](https://github.com/ggreer/the_silver_searcher) | `ag -w &#039;[A-Z]+_SUSPEND&#039;` | 534 | 0.443s (5.43x) |
+| [ugrep](https://github.com/Genivia/ugrep) | `ugrep -r --ignore-files --no-hidden -I -w &#039;[A-Z]+_SUSPEND&#039;` | 536 | 0.639s (7.82x) |
+| [git grep](https://www.kernel.org/pub/software/scm/git/docs/git-grep.html) | `LC_ALL=C git grep -E -n -w &#039;[A-Z]+_SUSPEND&#039;` | 536 | 0.727s (8.91x) |
+| [git grep (Unicode)](https://www.kernel.org/pub/software/scm/git/docs/git-grep.html) | `LC_ALL=en_US.UTF-8 git grep -E -n -w &#039;[A-Z]+_SUSPEND&#039;` | 536 | 2.670s (32.70x) |
+| [ack](https://github.com/beyondgrep/ack3) | `ack -w &#039;[A-Z]+_SUSPEND&#039;` | 2677 | 2.935s (35.94x) |
+
+Here&#039;s another benchmark on the same corpus as above that disregards gitignore
+files and searches with a whitelist instead. The corpus is the same as in the
+previous benchmark, and the flags passed to each command ensure that they are
+doing equivalent work:
+
+| Tool | Command | Line count | Time |
+| ---- | ------- | ---------- | ---- |
+| ripgrep | `rg -uuu -tc -n -w &#039;[A-Z]+_SUSPEND&#039;` | 447 | **0.063s** (1.00x) |
+| [ugrep](https://github.com/Genivia/ugrep) | `ugrep -r -n --include=&#039;*.c&#039; --include=&#039;*.h&#039; -w &#039;[A-Z]+_SUSPEND&#039;` | 447 | 0.607s (9.62x) |
+| [GNU grep](https://www.gnu.org/software/grep/) | `grep -E -r -n --include=&#039;*.c&#039; --include=&#039;*.h&#039; -w &#039;[A-Z]+_SUSPEND&#039;` | 447 | 0.674s (10.69x) |
+
+Now we&#039;ll move to searching on single large file. Here is a straight-up
+comparison between ripgrep, ugrep and GNU grep on a file cached in memory
+(~13GB, [`OpenSubtitles.raw.en.gz`](https://object.pouta.csc.fi/OPUS-OpenSubtitles/v2018/mono/en.txt.gz), decompressed):
+
+| Tool | Command | Line count | Time |
+| ---- | ------- | ---------- | ---- |
+| ripgrep (Unicode) | `rg -w &#039;Sherlock [A-Z]\w+&#039;` | 7882 | **1.042s** (1.00x) |
+| [ugrep](https://github.com/Genivia/ugrep) | `ugrep -w &#039;Sherlock [A-Z]\w+&#039;` | 7882 | 1.339s (1.28x) |
+| [GNU grep (Unicode)](https://www.gnu.org/software/grep/) | `LC_ALL=en_US.UTF-8 egrep -w &#039;Sherlock [A-Z]\w+&#039;` | 7882 | 6.577s (6.31x) |
+
+In the above benchmark, passing the `-n` flag (for showing line numbers)
+increases the times to `1.664s` for ripgrep and `9.484s` for GNU grep. ugrep
+times are unaffected by the presence or absence of `-n`.
+
+Beware of performance cliffs though:
+
+| Tool | Command | Line count | Time |
+| ---- | ------- | ---------- | ---- |
+| ripgrep (Unicode) | `rg -w &#039;[A-Z]\w+ Sherlock [A-Z]\w+&#039;` | 485 | **1.053s** (1.00x) |
+| [GNU grep (Unicode)](https://www.gnu.org/software/grep/) | `LC_ALL=en_US.UTF-8 grep -E -w &#039;[A-Z]\w+ Sherlock [A-Z]\w+&#039;` | 485 | 6.234s (5.92x) |
+| [ugrep](https://github.com/Genivia/ugrep) | `ugrep -w &#039;[A-Z]\w+ Sherlock [A-Z]\w+&#039;` | 485 | 28.973s (27.51x) |
+
+And performance can drop precipitously across the board when searching big
+files for patterns without any opportunities for literal optimizations:
+
+| Tool | Command | Line count | Time |
+| ---- | ------- | ---------- | ---- |
+| ripgrep | `rg &#039;[A-Za-z]{30}&#039;` | 6749 | **15.569s** (1.00x) |
+| [ugrep](https://github.com/Genivia/ugrep) | `ugrep -E &#039;[A-Za-z]{30}&#039;` | 6749 | 21.857s (1.40x) |
+| [GNU grep](https://www.gnu.org/software/grep/) | `LC_ALL=C grep -E &#039;[A-Za-z]{30}&#039;` | 6749 | 32.409s (2.08x) |
+| [GNU grep (Unicode)](https://www.gnu.org/software/grep/) | `LC_ALL=en_US.UTF-8 grep -E &#039;[A-Za-z]{30}&#039;` | 6795 | 8m30s (32.74x) |
+
+Finally, high match counts also tend to both tank performance and smooth
+out the differences between tools (because performance is dominated by how
+quickly one can handle a match and not the algorithm used to detect the match,
+generally speaking):
+
+| Tool | Command | Line count | Time |
+| ---- | ------- | ---------- | ---- |
+| ripgrep | `rg the` | 83499915 | **6.948s** (1.00x) |
+| [ugrep](https://github.com/Genivia/ugrep) | `ugrep the` | 83499915 | 11.721s (1.69x) |
+| [GNU grep](https://www.gnu.org/software/grep/) | `LC_ALL=C grep the` | 83499915 | 15.217s (2.19x) |
+
+### Why should I use ripgrep?
+
+* It can replace many use cases served by other search tools
+  because it contains most of their features and is generally faster. (See
+  [the FAQ](FAQ.md#posix4ever) for more details on whether ripgrep can truly
+  replace grep.)
+* Like other tools specialized to code search, ripgrep defaults to
+  [recursive search](GUIDE.md#recursive-search) and does [automatic
+  filtering](GUIDE.md#automatic-filtering). Namely, ripgrep won&#039;t search files
+  ignored by your `.gitignore`/`.ignore`/`.rgignore` files, it won&#039;t search
+  hidden files and it won&#039;t search binary files. Automatic filtering can be
+  disabled with `rg -uuu`.
+* ripgrep can [search specific types of files](GUIDE.md#manual-filtering-file-types).
+  For example, `rg -tpy foo` limits your search to Python files and `rg -Tjs
+  foo` excludes JavaScript files from your search. ripgrep can be taught about
+  new file types with custom matching rules.
+* ripgrep supports many features found in `grep`, such as showing the context
+  of search results, searching multiple patterns, highlighting matches with
+  color and full Unicode support. Unlike GNU grep, ripgrep stays fast while
+  supporting Unicode (which is always on).
+* ripgrep has optional support for switching its regex engine to use PCRE2.
+  Among other things, this makes it possible to use look-around and
+  backreferences in your patterns, which are not supported in ripgrep&#039;s default
+  regex engine. PCRE2 support can be enabled with `-P/--pcre2` (use PCRE2
+  always) or `--auto-hybrid-regex` (use PCRE2 only if needed). An alternative
+  syntax is provided via the `--engine (default|pcre2|auto)` option.
+* ripgrep has [rudimentary support for replacements](GUIDE.md#replacements),
+  which permit rewriting output based on what was matched.
+* ripgrep supports [searching files in text encodings](GUIDE.md#file-encoding)
+  other than UTF-8, such as UTF-16, latin-1, GBK, EUC-JP, Shift_JIS and more.
+  (Some support for automatically detecting UTF-16 is provided. Other text
+  encodings must be specifically specified with the `-E/--encoding` flag.)
+* ripgrep supports searching files compressed in a common format (brotli,
+  bzip2, gzip, lz4, lzma, xz, or zstandard) with the `-z/--search-zip` flag.
+* ripgrep supports
+  [arbitrary input preprocessing filters](GUIDE.md#preprocessor)
+  which could be PDF text extraction, less supported decompression, decrypting,
+  automatic encoding detection and so on.
+* ripgrep can be configured via a
+  [configuration file](GUIDE.md#configuration-file).
+
+In other words, use ripgrep if you like speed, filtering by default, fewer
+bugs and Unicode support.
+
+
+### Why shouldn&#039;t I use ripgrep?
+
+Despite initially not wanting to add every feature under the sun to ripgrep,
+over time, ripgrep has grown support for most features found in other file
+searching tools. This includes searching for results spanning across multiple
+lines, and opt-in support for PCRE2, which provides look-around and
+backreference support.
+
+At this point, the primary reasons not to use ripgrep probably consist of one
+or more of the following:
+
+* You need a portable and ubiquitous tool. While ripgrep works on Windows,
+  macOS and Linux, it is not ubiquitous and it does not conform to any
+  standard such as POSIX. The best tool for this job is good old grep.
+* There still exists some other feature (or bug) not listed in this README that
+  you rely on that&#039;s in another tool that isn&#039;t in ripgrep.
+* There is a performance edge case where ripgrep doesn&#039;t do well where another
+  tool does do well. (Please file a bug report!)
+* ripgrep isn&#039;t possible to install on your machine or isn&#039;t available for your
+  platform. (Please file a bug report!)
+
+
+### Is it really faster than everything else?
+
+Generally, yes. A large number of benchmarks with detailed analysis for each is
+[available on my blog](https://blog.burntsushi.net/ripgrep/).
+
+Summarizing, ripgrep is fast because:
+
+* It is built on top of
+  [Rust&#039;s regex engine](https://github.com/rust-lang/regex).
+  Rust&#039;s regex engine uses finite automata, SIMD and aggressive literal
+  optimizations to make searching very fast. (PCRE2 support can be opted into
+  with the `-P/--pcre2` flag.)
+* Rust&#039;s regex library maintains performance with full Unicode support by
+  building UTF-8 decoding directly into its deterministic finite automaton
+  engine.
+* It supports searching with either memory maps or by searching incrementally
+  with an intermediate buffer. The former is better for single files and the
+  latter is better for large directories. ripgrep chooses the best searching
+  strategy for you automatically.
+* Applies your ignore patterns in `.gitignore` files using a
+  [`RegexSet`](https://docs.rs/regex/1/regex/struct.RegexSet.html).
+  That means a single file path can be matched against multiple glob patterns
+  simultaneously.
+* It uses a lock-free parallel recursive directory iterator, courtesy of
+  [`crossbeam`](https://docs.rs/crossbeam) and
+  [`ignore`](https://docs.rs/ignore).
+
+
+### Feature comparison
+
+Andy Lester, author of [ack](https://beyondgrep.com/), has published an
+excellent table comparing the features of ack, ag, git-grep, GNU grep and
+ripgrep: https://beyondgrep.com/feature-comparison/
+
+Note that ripgrep has grown a few significant new features recently that
+are not yet present in Andy&#039;s table. This includes, but is not limited to,
+configuration files, passthru, support for searching compressed files,
+multiline search and opt-in fancy regex support via PCRE2.
+
+
+### Playground
+
+If you&#039;d like to try ripgrep before installing, there&#039;s an unofficial
+[playground](https://codapi.org/ripgrep/) and an [interactive
+tutorial](https://codapi.org/try/ripgrep/).
+
+If you have any questions about these, please open an issue in the [tutorial
+repo](https://github.com/nalgeon/tryxinyminutes).
+
+
+### Installation
+
+The binary name for ripgrep is `rg`.
+
+**[Archives of precompiled binaries for ripgrep are available for Windows,
+macOS and Linux.](https://github.com/BurntSushi/ripgrep/releases)** Linux and
+Windows binaries are static executables. Users of platforms not explicitly
+mentioned below are advised to download one of these archives.
+
+If you&#039;re a **macOS Homebrew** or a **Linuxbrew** user, then you can install
+ripgrep from homebrew-core:
+
+```
+brew install ripgrep
+```
+
+If you&#039;re a **MacPorts** user, then you can install ripgrep from the
+[official ports](https://www.macports.org/ports.php?by=name&amp;substr=ripgrep):
+
+```
+sudo port install ripgrep
+```
+
+If you&#039;re a **Windows Chocolatey** user, then you can install ripgrep from the
+[official repo](https://chocolatey.org/packages/ripgrep):
+
+```
+choco install ripgrep
+```
+
+If you&#039;re a **Windows Scoop** user, then you can install ripgrep from the
+[official bucket](https://github.com/ScoopInstaller/Main/blob/master/bucket/ripgrep.json):
+
+```
+scoop install ripgrep
+```
+
+If you&#039;re a **Windows Winget** user, then you can install ripgrep from the
+[winget-pkgs](https://github.com/microsoft/winget-pkgs/tree/master/manifests/b/BurntSushi/ripgrep)
+repository:
+
+```
+winget install BurntSushi.ripgrep.MSVC
+```
+
+If you&#039;re an **Arch Linux** user, then you can install ripgrep from the official repos:
+
+```
+sudo pacman -S ripgrep
+```
+
+If you&#039;re a **Gentoo** user, you can install ripgrep from the
+[official repo](https://packages.gentoo.org/packages/sys-apps/ripgrep):
+
+```
+sudo emerge sys-apps/ripgrep
+```
+
+If you&#039;re a **Fedora** user, you can install ripgrep from official
+repositories.
+
+```
+sudo dnf install ripgrep
+```
+
+If you&#039;re an **openSUSE** user, ripgrep is included in **openSUSE Tumbleweed**
+and **openSUSE Leap** since 15.1.
+
+```
+sudo zypper install ripgrep
+```
+
+If you&#039;re a **CentOS Stream 10** user, you can install ripgrep from the
+[EPEL](https://docs.fedoraproject.org/en-US/epel/getting-started/) repository:
+
+```
+sudo dnf config-manager --set-enabled crb
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo dnf install ripgrep
+```
+
+If you&#039;re a **Red Hat 10** user, you can install ripgrep from the
+[EPEL](https://docs.fedoraproject.org/en-US/epel/getting-started/) repository:
+
+```
+sudo subscription-manager repos --enable codeready-builder-for-rhel-10-$(arch)-rpms
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo dnf install ripgrep
+```
+
+If you&#039;re a **Rocky Linux 10** user, you can install ripgrep from the
+[EPEL](https://docs.fedoraproject.org/en-US/epel/getting-started/) repository:
+
+```
+sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-10.noarch.rpm
+sudo dnf install ripgrep
+```
+
+If you&#039;re a **Nix** user, you can install ripgrep from
+[nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/by-name/ri/ripgrep/package.nix):
+
+```
+nix-env --install ripgrep
+```
+
+If you&#039;re a **Flox** user, you can install ripgrep as follows:
+
+```
+flox install ripgrep
+```
+
+If you&#039;re a **Guix** user, you can install ripgrep from the official
+package collection:
+
+```
+guix install ripgrep
+```
+
+If you&#039;re a **Debian** user (or a user of a Debian derivative like **Ubuntu**),
+then ripgrep can be installed using a binary `.deb` file provided in each
+[ripgrep release](https://github.com/BurntSushi/ripgrep/releases).
+
+```
+curl -LO https://github.com/BurntSushi/ripgrep/releases/download/14.1.1/ripgrep_14.1.1-1_amd64.deb
+sudo dpkg -i ripgrep_14.1.1-1_amd64.deb
+```
+
+If you run Debian stable, ripgrep is [officially maintained by
+Debian](https://tracker.debian.org/pkg/rust-ripgrep), although its version may
+be older than the `deb` package available in the previous step.
+
+```
+sudo apt-get install ripgrep
+```
+
+If you&#039;re an **Ubuntu Cosmic (18.10)** (or newer) user, ripgrep is
+[available](https://launchpad.net/ubuntu/+source/rust-ripgrep) using the same
+packaging as Debian:
+
+```
+sudo apt-get install ripgrep
+```
+
+(N.B. Various snaps for ripgrep on Ubuntu are also available, but none of them
+seem to work right and generate a number of very strange bug reports that I
+don&#039;t know how to fix and don&#039;t have the time to fix. Therefore, it is no
+longer a recommended installation option.)
+
+If you&#039;re an **ALT** user, you can install ripgrep from the
+[official repo](https://packages.altlinux.org/en/search?name=ripgrep):
+
+```
+sudo apt-get install ripgrep
+```
+
+If you&#039;re a **FreeBSD** user, then you can install ripgrep from the
+[official ports](https://www.freshports.org/textproc/ripgrep/):
+
+```
+sudo pkg install ripgrep
+```
+
+If you&#039;re an **OpenBSD** user, then you can install ripgrep from the
+[official ports](https://openports.se/textproc/ripgrep):
+
+```
+doas pkg_add ripgrep
+```
+
+If you&#039;re a **NetBSD** user, then you can install ripgrep from
+[pkgsrc](https://pkgsrc.se/textproc/ripgrep):
+
+```
+sudo pkgin install ripgrep
+```
+
+If you&#039;re a **Haiku x86_64** user, then you can install ripgrep from the
+[official ports](https://github.com/haikuports/haikuports/tree/master/sys-apps/ripgrep):
+
+```
+sudo pkgman install ripgrep
+```
+
+If you&#039;re a **Haiku x86_gcc2** user, then you can install ripgrep from the
+same port as Haiku x86_64 using the x86 secondary architecture build:
+
+```
+sudo pkgman install ripgrep_x86
+```
+
+If you&#039;re a **Void Linux** user, then you can install ripgrep from the
+[official repository](https://voidlinux.org/packages/?arch=x86_64&amp;q=ripgrep):
+
+```
+sudo xbps-install -Syv ripgrep
+```
+
+If you&#039;re a **Rust programmer**, ripgrep can be installed with `cargo`.
+
+* Note that the minimum supported version of Rust for ripgrep is **1.96.0**,
+  although ripgrep may work with older versions.
+* Note that the binary may be bigger than expected because it contains debug
+  symbols. This is intentional. To remove debug symbols and therefore reduce
+  the file size, run `strip` on the binary.
+
+```
+cargo install ripgrep
+```
+
+Alternatively, one can use [`cargo
+binstall`](https://github.com/cargo-bins/cargo-binstall) to install a ripgrep
+binary directly from GitHub:
+
+```
+cargo binstall ripgrep
+```
+
+
+### Building
+
+ripgrep is written in Rust, so you&#039;ll need to grab a
+[Rust installation](https://www.rust-lang.org/) in order to compile it.
+ripgrep compiles with Rust 1.96.0 (stable) or newer. In general, ripgrep tracks
+the latest stable release of the Rust compiler.
+
+To build ripgrep:
+
+```
+git clone https://github.com/BurntSushi/ripgrep
+cd ripgrep
+cargo build --release
+./target/release/rg --version
+0.1.3
+```
+
+**NOTE:** In the past, ripgrep supported a `simd-accel` Cargo feature when
+using a Rust nightly compiler. This only benefited UTF-16 transcoding.
+Since it required unstable features, this build mode was prone to breakage.
+Because of that, support for it has been removed. If you want SIMD
+optimizations for UTF-16 transcoding, then you&#039;ll have to petition the
+[`encoding_rs`](https://github.com/hsivonen/encoding_rs) project to use stable
+APIs.
+
+Finally, optional PCRE2 support can be built with ripgrep by enabling the
+`pcre2` feature:
+
+```
+cargo build --release --features &#039;pcre2&#039;
+```
+
+Enabling the PCRE2 feature works with a stable Rust compiler and will
+attempt to automatically find and link with your system&#039;s PCRE2 library via
+`pkg-config`. If one doesn&#039;t exist, then ripgrep will build PCRE2 from source
+using your system&#039;s C compiler and then statically link it into the final
+executable. Static linking can be forced even when there is an available PCRE2
+system library by either building ripgrep with the MUSL target or by setting
+`PCRE2_SYS_STATIC=1`.
+
+ripgrep can be built with the MUSL target on Linux by first installing the MUSL
+library on your system (consult your friendly neighborhood package manager).
+Then you just need to add MUSL support to your Rust 
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[hyperium/hyper]]></title>
+            <link>https://github.com/hyperium/hyper</link>
+            <guid>https://github.com/hyperium/hyper</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:53 GMT</pubDate>
+            <description><![CDATA[An HTTP library for Rust]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/hyperium/hyper">hyperium/hyper</a></h1>
+            <p>An HTTP library for Rust</p>
+            <p>Language: Rust</p>
+            <p>Stars: 16,614</p>
+            <p>Forks: 1,871</p>
+            <p>Stars today: 22 stars today</p>
+            <h2>README</h2><pre># [hyper](https://hyper.rs)
+
+[![crates.io](https://img.shields.io/crates/v/hyper.svg)](https://crates.io/crates/hyper)
+[![Released API docs](https://docs.rs/hyper/badge.svg)](https://docs.rs/hyper)
+[![MIT licensed](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
+[![CI](https://github.com/hyperium/hyper/workflows/CI/badge.svg)](https://github.com/hyperium/hyper/actions?query=workflow%3ACI)
+[![Discord chat][discord-badge]][discord-url]
+
+A protective and efficient HTTP library for all.
+
+- HTTP/1 and HTTP/2
+- Asynchronous design
+- Leading in performance
+- Tested and **correct**
+- Extensive production use
+- Client and Server APIs
+
+**Get started** by looking over the [guides](https://hyper.rs/guides/1/).
+
+## &quot;Low-level&quot;
+
+hyper is a relatively low-level library, meant to be a building block for
+libraries and applications.
+
+If you are looking for a convenient HTTP client, then you may wish to consider
+[reqwest](https://github.com/seanmonstar/reqwest).
+
+If you are not sure what HTTP server to choose, then you may want to consider
+[axum](https://github.com/tokio-rs/axum) or
+[warp](https://github.com/seanmonstar/warp), the latter taking a more functional
+approach. Both are built on top of this library.
+
+## Contributing
+
+To get involved, take a look at [CONTRIBUTING](CONTRIBUTING.md).
+
+If you prefer chatting, there is an active community in the [Discord server][discord-url].
+
+## License
+
+hyper is provided under the MIT license. See [LICENSE](LICENSE).
+
+[discord-badge]: https://img.shields.io/discord/500028886025895936.svg?logo=discord
+[discord-url]: https://discord.gg/kkwpueZ
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[matthart1983/netwatch]]></title>
+            <link>https://github.com/matthart1983/netwatch</link>
+            <guid>https://github.com/matthart1983/netwatch</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:52 GMT</pubDate>
+            <description><![CDATA[Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/matthart1983/netwatch">matthart1983/netwatch</a></h1>
+            <p>Network diagnostics in your terminal. Inspect traffic, connections and network behaviour. Built with Rust.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 4,129</p>
+            <p>Forks: 206</p>
+            <p>Stars today: 20 stars today</p>
+            <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;netwatch&lt;/h1&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;strong&gt;Network diagnostics in your terminal.&lt;/strong&gt;&lt;br&gt;
+  Linux, macOS, Windows and FreeBSD.
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/matthart1983/netwatch/actions/workflows/ci.yml?query=branch%3Amain&quot;&gt;&lt;img src=&quot;https://github.com/matthart1983/netwatch/actions/workflows/ci.yml/badge.svg?branch=main&quot; alt=&quot;CI status on main&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/matthart1983/netwatch/releases/latest&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/v/release/matthart1983/netwatch&quot; alt=&quot;Latest release&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a title=&quot;Tool of The Week on Terminal Trove&quot; href=&quot;https://terminaltrove.com/netwatch/&quot;&gt;&lt;img src=&quot;docs/media/terminal_trove_totw_badge.svg&quot; alt=&quot;Terminal Trove Tool of The Week&quot; height=&quot;54&quot; /&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;docs/media/demo-dense-light.gif&quot; alt=&quot;netwatch&#039;s dense view on a light terminal: a mirrored braille throughput graph with download above the axis and upload below, per-interface rates with sparklines, four-hop latency budgets, and a connection table with the selected socket&#039;s kernel TCP state&quot; width=&quot;900&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;em&gt;&lt;code&gt;netwatch --view dense&lt;/code&gt;. Four boxes, no chrome, every keybind on a border. Download grows up from the axis, upload grows down.&lt;/em&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  Featured in &lt;a href=&quot;https://www.youtube.com/watch?v=TBOtZ3mBktM&amp;amp;t=112s&quot;&gt;35 Self-Hosted Projects on GitHub&lt;/a&gt; by Github Awesome.
+&lt;/p&gt;
+
+netwatch shows what your machine is doing on the network: every connection and the process behind it where the OS exposes that, the latency of each hop on the way out, and, with capture permissions, the packets decoded up to the application layer. It is one binary and needs no configuration.
+
+## Install
+
+```bash
+brew install netwatch                 # macOS / Linux
+scoop install netwatch                # Windows (needs Npcap)
+cargo binstall netwatch-tui           # prebuilt binary (needs cargo-binstall)
+cargo install netwatch-tui            # build from source, anywhere with Rust
+paru -S netwatch-tui                  # Arch (AUR)
+nix-shell -p netwatch                 # NixOS / Nix
+conda install -c conda-forge netwatch # conda / mamba (Linux, macOS)
+```
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;Debian / Ubuntu&lt;/strong&gt; (apt repository)&lt;/summary&gt;
+
+The [apt repository](https://matthart1983.github.io/netwatch/) is signed:
+
+```bash
+curl -fsSL https://matthart1983.github.io/netwatch/apt/netwatch.gpg \
+  | sudo tee /usr/share/keyrings/netwatch.gpg &gt;/dev/null
+echo &quot;deb [signed-by=/usr/share/keyrings/netwatch.gpg] \
+https://matthart1983.github.io/netwatch/apt stable main&quot; \
+  | sudo tee /etc/apt/sources.list.d/netwatch.list
+sudo apt update &amp;&amp; sudo apt install netwatch
+```
+
+&lt;/details&gt;
+
+**Fedora:** `sudo dnf copr enable matthart1983/netwatch &amp;&amp; sudo dnf install netwatch`
+
+**Container:** `docker run --rm -it --net=host --pid=host --cap-add=NET_RAW ghcr.io/matthart1983/netwatch`
+
+**Binaries** for macOS, Linux (x86_64, aarch64, armv5te), FreeBSD (x86_64) and
+Windows are on the
+[releases page](https://github.com/matthart1983/netwatch/releases/latest), with
+`.deb`, `.rpm`, checksums and signed provenance. The Linux builds are static and
+need nothing installed; Windows needs [Npcap](https://npcap.com/#download).
+
+The FreeBSD binary needs FreeBSD 13 or newer; on anything older, build from
+source with `cargo install netwatch-tui`.
+[Verifying a download](docs/REFERENCE.md#verifying-a-download) ·
+[every channel](docs/PACKAGING.md).
+
+## Run
+
+Packet capture needs elevated access. On Linux, grant `cap_net_raw,cap_bpf,cap_perfmon+eip` to a binary [restricted to a netwatch group](docs/REFERENCE.md#running-without-sudo-linux), or run the [systemd unit](packaging/systemd/netwatch.service). `sudo netwatch` works, but as root the sandbox is defence in depth only and containment is limited. See the [threat model](docs/THREAT-MODEL.md).
+
+```bash
+netwatch              # interfaces, connections, config. No privileges.
+sudo netwatch         # works; root containment is limited
+netwatch --lite       # one 80x24 screen
+netwatch --view dense # four boxes, 130x44 or larger
+netwatch --demo       # replay a recorded Diagnose incident, no capture needed
+```
+
+`1` to `9` and `0` switch tabs, `V` cycles the three views, `?` shows every key.
+
+### Without the TUI
+
+```bash
+netwatch doctor                          # what netwatch can see on this host, and why not
+netwatch diagnose run --budget 30s       # one bounded diagnosis; exit 0 clean, 1 issue, 2 no evidence
+netwatch diagnose run --format json      # the same, for scripts
+netwatch daemon --metrics                # headless; Prometheus /metrics on 127.0.0.1:9464
+netwatch uptime --since 7d               # outages this week: when, how long, and which hop failed
+netwatch geoip update                    # download the offline GeoIP databases
+```
+
+`daemon` runs the same collectors with no screen; a [systemd unit](packaging/systemd/netwatch.service) and a [launchd agent](packaging/launchd/com.netwatch.agent.plist) ship with it, and [Prometheus export](docs/observability-export.md) lists the metrics. `--remote URL` with `NETWATCH_API_KEY` streams snapshots to a backend you run. Both stay accepted through 1.x, and what they do is experimental: the wire format may change. So are AI Insights, `netwatch resolver set` and `recover`, and the JSON in PCAPNG packet comments: [what that covers](docs/CAPABILITIES.md#experimental). [Every command and flag](docs/REFERENCE.md#command-line).
+
+## The tabs
+
+| # | Tab | Shows |
+|---|-----|-------|
+| 1 | Dashboard | Latency tiles, mirrored throughput, the link carrying it, connections rolled up per process |
+| 2 | Connections | Every socket with process, PID, state, GeoIP, RTT, retransmits |
+| 3 | Interfaces | Addresses, MTU, rates, errors, drops |
+| 4 | Packets | Live decode, TLS 1.3 and 1.2 decryption, JA4, stream tracking, display filters, PCAPNG and PCAP export |
+| 5 | Stats | Protocol breakdown and handshake-timing histogram |
+| 6 | Topology | Machine, gateway, DNS, top hosts, traceroute, how long the connection has been up |
+| 7 | Timeline | Connections by TCP state, with alerts |
+| 8 | Processes | Bandwidth per process |
+| 9 | Diagnose | Issue, cause, fix, verified close. `report.md` from the same objects |
+| 0 | Egress | Learned destinations, promoted policy, drift |
+
+[Every keybinding](docs/REFERENCE.md#keyboard-controls), [display filters](docs/REFERENCE.md#display-filters), [decoders](docs/REFERENCE.md#deep-packet-inspection), [themes](docs/REFERENCE.md#themes), [configuration](docs/REFERENCE.md#configuration).
+
+## Views
+
+`V` cycles all three without a restart; the collectors keep running.
+
+| View | Size | For |
+|---|---|---|
+| Full | any | The ten tabs above |
+| Lite (`--lite`) | 80x24 | An SSH session to a Pi, or a tmux split |
+| Dense (`--view dense`) | 130x44+ | The hero image: four boxes, braille throughput, kernel TCP detail |
+
+[Why they look like this](docs/DESIGN-0.30.md#8-dense-and-lite).
+
+## Docs
+
+| | |
+|---|---|
+| [Reference](docs/REFERENCE.md) | Keys, filters, decoders, configuration, permissions |
+| [Stability](STABILITY.md) | What 1.0 promises, and what stays experimental |
+| [Diagnose](docs/REFERENCE.md#how-it-works) | Baselines, the 30 rules, ranked causes, verified closes |
+| [TLS decryption](docs/REFERENCE.md#tls-13--12-decryption) | Point `SSLKEYLOGFILE` at netwatch and read your own traffic |
+| [Egress linting](docs/egress-linter-plan.md) | Observe destinations, promote a policy, alert on what you block |
+| [Security and forensics](docs/REFERENCE.md#security--forensics) | Beaconing, scans, DNS tunnelling, JA4, the flight recorder |
+| [Capability matrix](docs/CAPABILITIES.md) | Platform differences, diagnostic limits and verification scope |
+| [Attribution evidence](docs/attribution.md) | Identity, freshness, coverage denominators and controlled results |
+| [Doctor command](docs/doctor.md) | Read-only setup report, JSON capabilities and optional capture check |
+| [Design 0.30](docs/DESIGN-0.30.md) | Why the screens look the way they do |
+| [Architecture](docs/WIKI.md) | Runtime, source map, permissions model, how to build and verify |
+| [AI Insights](docs/INSIGHTS.md) | Optional LLM commentary inside Diagnose, off by default. Experimental |
+| [Prometheus export](docs/observability-export.md) | Exposed metrics and scrape config |
+| [Packaging](docs/PACKAGING.md) | Every channel, and what updates it |
+| [Changelog](CHANGELOG.md) | Every release |
+
+Diagnose misread your network? [Open an issue](https://github.com/matthart1983/netwatch/issues/new?template=bug_report.md) with what you saw and the output of `netwatch diagnose run --format json`. It names your gateway and resolver addresses, so edit those out if you&#039;d rather.
+
+## Related
+
+[syswatch](https://github.com/matthart1983/syswatch) and [diskwatch](https://github.com/matthart1983/diskwatch) share the layout and palette. [kernwatch](https://github.com/matthart1983/kernwatch) covers Linux scheduling, memory pressure and block I/O. [essh](https://github.com/matthart1983/essh) keeps remote shells alive across connection drops, with the same look.
+
+## Thanks
+
+Much of the packaging is other people&#039;s work. Dominiquini and kemelzaidan maintain [`netwatch-tui`](https://aur.archlinux.org/packages/netwatch-tui) and [`netwatch-tui-bin`](https://aur.archlinux.org/packages/netwatch-tui-bin) on the AUR, tomasrivera the [nixpkgs package](https://github.com/NixOS/nixpkgs/blob/nixos-unstable/pkgs/by-name/ne/netwatch/package.nix), [scillidan](https://github.com/scillidan) the [Scoop entry](https://github.com/ScoopInstaller/Main/blob/master/bucket/netwatch.json), [pavelzw](https://github.com/pavelzw) the [conda-forge feedstock](https://github.com/conda-forge/netwatch-feedstock), and the Homebrew maintainers took the formula into core. File packaging problems with them and netwatch bugs here.
+
+[@lamchau](https://github.com/lamchau), [@fdncred](https://github.com/fdncred) and [@PeteE](https://github.com/PeteE) sent patches. Everyone who opened an issue with a repro or argued with a design decision is the reason the output is right on more terminals than mine.
+
+## Contributing
+
+[Discussions](https://github.com/matthart1983/netwatch/discussions), [issues](https://github.com/matthart1983/netwatch/issues), [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT
+</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
@@ -785,15 +1692,15 @@ from actual device acceptance. The following items remain open:
             <title><![CDATA[trycua/cua]]></title>
             <link>https://github.com/trycua/cua</link>
             <guid>https://github.com/trycua/cua</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:46 GMT</pubDate>
+            <pubDate>Wed, 09 Dec 2026 00:03:51 GMT</pubDate>
             <description><![CDATA[Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/trycua/cua">trycua/cua</a></h1>
             <p>Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.</p>
             <p>Language: Rust</p>
-            <p>Stars: 34,925</p>
-            <p>Forks: 2,625</p>
-            <p>Stars today: 342 stars today</p>
+            <p>Stars: 35,123</p>
+            <p>Forks: 2,632</p>
+            <p>Stars today: 235 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;a href=&quot;https://cua.ai&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;
     &lt;picture&gt;
@@ -906,7 +1813,7 @@ irm https://cua.ai/driver/install.ps1 | iex
 
 **[Drive your first app](https://cua.ai/docs/cua-driver/quickstart)** | **[Installation](https://cua.ai/docs/cua-driver/quickstart)** | **[CLI Reference](https://cua.ai/docs/cua-driver/reference/cli)**
 
-Using Claude Code, Codex, Cursor, OpenClaw, or another agent? [Find your integration](https://cua.ai/docs/cua-driver/guides/connect-your-agent). Source documentation and architecture notes live in [`libs/cua-driver/README.md`](libs/cua-driver/README.md).
+Using Claude Code, Codex, Cursor, OpenClaw, or another agent? [Find your integration](https://cua.ai/docs/cua-driver/guides/connect-your-agent). Cua Driver is standalone: it needs no Cua Spaces and no VM. Source documentation and architecture notes live in [`libs/cua-driver/README.md`](libs/cua-driver/README.md).
 
 ### See Cua Driver in action
 
@@ -1084,1565 +1991,77 @@ Third-party components have their own licenses:
 - The Microsoft OmniParser repository [states
   CC-BY-4.0](https://github.com/microsoft/OmniParser/blob/master/LICENSE) for its
   repository content. Model files downloaded from the separate OmniParser model
-  repository are distinct artifacts; verify the terms published with the exact
-  model revision before redistributing them.
-- The 
+  repository are distinct artifacts; verify the terms published with t
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[trymirai/uzu]]></title>
-            <link>https://github.com/trymirai/uzu</link>
-            <guid>https://github.com/trymirai/uzu</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:45 GMT</pubDate>
-            <description><![CDATA[A high-performance inference engine for AI models]]></description>
+            <title><![CDATA[vercel/turborepo]]></title>
+            <link>https://github.com/vercel/turborepo</link>
+            <guid>https://github.com/vercel/turborepo</guid>
+            <pubDate>Wed, 09 Dec 2026 00:03:50 GMT</pubDate>
+            <description><![CDATA[The build system for coding agents.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/trymirai/uzu">trymirai/uzu</a></h1>
-            <p>A high-performance inference engine for AI models</p>
+            <h1><a href="https://github.com/vercel/turborepo">vercel/turborepo</a></h1>
+            <p>The build system for coding agents.</p>
             <p>Language: Rust</p>
-            <p>Stars: 3,572</p>
-            <p>Forks: 258</p>
-            <p>Stars today: 24 stars today</p>
-            <h2>README</h2><pre># uzu
-
-A high-performance inference engine for AI models.
-
-[![Qwen4 35B A3B output speed, input speed and memory on Apple M5 Max](docs/images/benchmarks/qwen4-35b-a3b-m5-max.png)](https://trymirai.com/models/trymirai-qwen4-35b-a3b-m?device=macos-m5-max)
-
-&lt;details&gt;
-&lt;summary&gt;Apple M4 Max&lt;/summary&gt;
-
-[![Qwen4 35B A3B output speed, input speed and memory on Apple M4 Max](docs/images/benchmarks/qwen4-35b-a3b-m4-max.png)](https://trymirai.com/models/trymirai-qwen4-35b-a3b-m?device=macos-m4-max)
-
-&lt;/details&gt;
-
-For more benchmarks details, see [trymirai.com/metrics](https://trymirai.com/metrics).
-
-## Mirai Quantization
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://huggingface.co/trymirai/Qwen3.8-27B-M&quot;&gt;&lt;img alt=&quot;KL divergence versus checkpoint size for Qwen3.8 27B Mirai-M&quot; src=&quot;docs/images/benchmarks/qwen3.8-27b-m-kl-vs-size.png&quot; width=&quot;70%&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Mirai-L and Mirai-S&lt;/summary&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://huggingface.co/trymirai/Qwen3.8-27B-L&quot;&gt;&lt;img alt=&quot;KL divergence versus checkpoint size for Qwen3.8 27B Mirai-L&quot; src=&quot;docs/images/benchmarks/qwen3.8-27b-l-kl-vs-size.png&quot; width=&quot;70%&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://huggingface.co/trymirai/Qwen3.8-27B-S&quot;&gt;&lt;img alt=&quot;KL divergence versus checkpoint size for Qwen3.8 27B Mirai-S&quot; src=&quot;docs/images/benchmarks/qwen3.8-27b-s-kl-vs-size.png&quot; width=&quot;70%&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;/details&gt;
-
-We designed our quantization format with the goal of maximising decode performance, and we deliberately traded off rate/distortion profile for hardware friendliness. Read how it works in the [blog post](https://trymirai.com/blog/quantization), and find every Mirai checkpoint in our [Hugging Face collections](https://huggingface.co/trymirai/collections). Checkpoints are exported to the uzu format with [lalamo](https://github.com/trymirai/lalamo).
-
-## Installation
-
-Install the Mirai app together with `mirai`, the uzu command line tool, using [Homebrew](https://formulae.brew.sh/cask/mirai#default). It needs an Apple Silicon Mac with macOS 27 Golden Gate or newer:
-
-```bash
-brew install --cask mirai
-```
-
-Run `mirai` to browse, download, and chat with models. Preselect a model with `--model`, passing its identifier or repository id:
-
-```bash
-mirai --model trymirai/Qwen4-35B-A3B-M
-```
-
-If the model is not downloaded yet, `mirai` starts downloading it automatically.
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Server&lt;/b&gt;&lt;/summary&gt;
-&lt;blockquote&gt;
-
-`mirai server` runs an OpenAI-compatible HTTP server:
-
-```bash
-mirai server --model trymirai/Qwen3.8-27B-M
-```
-
-The model is loaded on startup (and downloaded first if needed). By default the server listens on `127.0.0.1:8000`; override the address with `--host` and `--port`:
-
-```bash
-mirai server --model trymirai/Qwen3.8-27B-M --host 0.0.0.0 --port 8080
-```
-
-It exposes the following endpoints, available both at the root and under `/v1`:
-
-- `POST /v1/chat/completions` — chat completions, with streaming when `&quot;stream&quot;: true`. Honors `temperature`, `top_p`, `top_k`, `max_tokens`, and `seed`. Requests without a `seed` use the one passed with `--seed`, or a random one.
-- `GET /v1/models` — lists the loaded model.
-
-```bash
-curl http://127.0.0.1:8000/v1/chat/completions \
-    -H &quot;Content-Type: application/json&quot; \
-    -d &#039;{
-        &quot;model&quot;: &quot;trymirai/Qwen3.8-27B-M&quot;,
-        &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Hello!&quot;}],
-        &quot;stream&quot;: true
-    }&#039;
-```
-
-To send images to a model that accepts them, use an array for the user message’s `content`. Include one `{&quot;type&quot;:&quot;image_url&quot;,&quot;image_url&quot;:{&quot;url&quot;:&quot;...&quot;}}` part per image, with the image as a base64 data URL (`data:image/jpeg;base64,...`), followed by a `{&quot;type&quot;:&quot;text&quot;,&quot;text&quot;:&quot;What changed between these photos?&quot;}` part.
-
-### Decision models
-
-When `--model` is a decision model, the server serves the [TypeSafe System One API](https://api.typesafe.ai/redoc) instead of chat completions:
-
-```bash
-mirai server --model trymirai/d3-flash-M
-```
-
-It exposes the following endpoints, available both at the root and under `/v1`:
-
-- `POST /v1/systemone` (or `/v1/decisions`) — answers questions about a `state` text in one request.
-- `GET /v1/models` — lists the loaded model.
-
-The request body has a `state` string and a `questions` object that maps your question names to questions. Each question has a `type`, optional `instructions`, and `criteria`:
-
-- `choice` — picks one option. `criteria` maps 1 to 255 option names to their descriptions (or `null`). The answer has the chosen name, a probability for each name, and a confidence.
-- `noul` — yes or no. `criteria` is optional and may describe the answers as `{&quot;false&quot;: &quot;...&quot;, &quot;true&quot;: &quot;...&quot;}`. The answer `noul` is the probability of yes.
-- `score` — rates on a scale. `criteria` lists 2 to 10 distinct levels from lowest to highest. The answer `score` is the expected level index, with a probability for each level index and a `legend` mapping indices to levels.
-
-```bash
-curl http://127.0.0.1:8000/v1/systemone \
-    -H &quot;Content-Type: application/json&quot; \
-    -d &#039;{
-        &quot;state&quot;: &quot;The headphones arrived a day early and sound amazing. The battery lasts all week, and I have already recommended them to two friends.&quot;,
-        &quot;questions&quot;: {
-            &quot;topic&quot;: {
-                &quot;type&quot;: &quot;choice&quot;,
-                &quot;instructions&quot;: &quot;What is this message about?&quot;,
-                &quot;criteria&quot;: {
-                    &quot;praise&quot;: &quot;Compliments about a product or service&quot;,
-                    &quot;question&quot;: &quot;Asks for information or help&quot;,
-                    &quot;complaint&quot;: &quot;Reports a problem&quot;
-                }
-            },
-            &quot;recommend&quot;: {
-                &quot;type&quot;: &quot;noul&quot;,
-                &quot;instructions&quot;: &quot;Would the customer recommend the product?&quot;
-            },
-            &quot;satisfaction&quot;: {
-                &quot;type&quot;: &quot;score&quot;,
-                &quot;instructions&quot;: &quot;How satisfied is the customer?&quot;,
-                &quot;criteria&quot;: [&quot;Unhappy&quot;, &quot;Neutral&quot;, &quot;Happy&quot;, &quot;Delighted&quot;]
-            }
-        }
-    }&#039;
-```
-
-The response answers each question under its name (probabilities rounded here):
-
-```json
-{
-    &quot;model&quot;: &quot;vllm-sr:d3-flash:9b:mirai:mirai-m:4&quot;,
-    &quot;answers&quot;: {
-        &quot;topic&quot;: {
-            &quot;type&quot;: &quot;choice&quot;,
-            &quot;choice&quot;: &quot;praise&quot;,
-            &quot;probabilities&quot;: {&quot;praise&quot;: 0.9995, &quot;question&quot;: 0.0001, &quot;complaint&quot;: 0.0004},
-            &quot;confidence&quot;: 0.9957
-        },
-        &quot;recommend&quot;: {
-            &quot;type&quot;: &quot;noul&quot;,
-            &quot;noul&quot;: 0.9987
-        },
-        &quot;satisfaction&quot;: {
-            &quot;type&quot;: &quot;score&quot;,
-            &quot;score&quot;: 2.8875,
-            &quot;probabilities&quot;: {&quot;0&quot;: 0.0005, &quot;1&quot;: 0.0015, &quot;2&quot;: 0.1080, &quot;3&quot;: 0.8900},
-            &quot;confidence&quot;: 0.7420,
-            &quot;legend&quot;: {&quot;0&quot;: &quot;Unhappy&quot;, &quot;1&quot;: &quot;Neutral&quot;, &quot;2&quot;: &quot;Happy&quot;, &quot;3&quot;: &quot;Delighted&quot;}
-        }
-    },
-    &quot;usage&quot;: {&quot;input_tokens&quot;: 374, &quot;output_tokens&quot;: 0}
-}
-```
-
-Compared to the TypeSafe API, the server is text only: `state`, `instructions`, and criteria are strings, and there are no `assets` or `box` questions. `model` is optional and ignored, since the loaded model answers. Errors use the same OpenAI-style body as chat completions: an invalid question is rejected with status 400 and names it, for example `&quot;param&quot;: &quot;questions.satisfaction&quot;`.
-
-&lt;/blockquote&gt;
-&lt;/details&gt;
-
-## SDK
-
-
-&lt;details&gt;
-&lt;summary&gt;Rust&lt;/summary&gt;
-&lt;br&gt;
-
-Add the dependency:
-
-```toml
-[dependencies]
-uzu = { git = &quot;https://github.com/trymirai/uzu&quot;, branch = &quot;main&quot;, package = &quot;uzu&quot; }
-```
-
-Run the code below:
-
-```rust
-use std::io::{self, Write};
-
-use uzu::{
-    engine::{Engine, EngineConfig},
-    types::session::chat::{ChatConfig, ChatMessage, ChatReplyConfig},
-};
-
-#[tokio::main]
-async fn main() -&gt; Result&lt;(), Box&lt;dyn std::error::Error&gt;&gt; {
-    let engine_config = EngineConfig::default();
-    let engine = Engine::new(engine_config).await?;
-
-    let model = engine.model(&quot;trymirai/Qwen3.5-0.8B-M&quot;.to_string()).await?.ok_or(&quot;Model not found&quot;)?;
-    let downloader = engine.download(&amp;model).await?;
-    while let Some(update) = downloader.next().await {
-        print!(&quot;\r\u{001B}[2KDownload progress: {:.2}%&quot;, update.progress() * 100.0);
-        io::stdout().flush()?;
-    }
-    println!();
-
-    let session = engine.chat(model, ChatConfig::default()).await?;
-
-    let messages = vec![
-        ChatMessage::system().with_text(&quot;You are a helpful assistant&quot;.to_string()),
-        ChatMessage::user().with_text(&quot;Tell me a short, funny story about a robot&quot;.to_string()),
-    ];
-
-    let replies = session.reply(messages, ChatReplyConfig::default()).await?;
-    if let Some(reply) = replies.last() {
-        println!(&quot;Reasoning: {}&quot;, reply.message.reasoning().unwrap_or_default());
-        println!(&quot;Text: {}&quot;, reply.message.text().unwrap_or_default());
-    }
-
-    Ok(())
-}
-```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Python&lt;/summary&gt;
-&lt;br&gt;
-
-Add the dependency:
-
-```bash
-uv add uzu==0.7.11
-```
-
-Run the code below:
-
-```python
-import asyncio
-
-from uzu import ChatConfig, ChatMessage, ChatReplyConfig, Engine, EngineConfig
-
-
-async def main() -&gt; None:
-    engine_config = EngineConfig.create()
-    engine = await Engine.create(engine_config)
-
-    model = await engine.model(&quot;trymirai/Qwen3.5-0.8B-M&quot;)
-    if model is None:
-        return
-
-    async for update in (await engine.download(model)).iterator():
-        print(f&quot;\rDownload progress: {update.progress:.2%}&quot;, end=&quot;&quot;, flush=True)
-    print()
-
-    session = await engine.chat(model, ChatConfig.create())
-
-    messages = [
-        ChatMessage.system().with_text(&quot;You are a helpful assistant&quot;),
-        ChatMessage.user().with_text(&quot;Tell me a short, funny story about a robot&quot;),
-    ]
-
-    replies = await session.reply(messages, ChatReplyConfig.create())
-    if not replies:
-        return
-
-    message = replies[-1].message
-    print(f&quot;Reasoning: {message.reasoning}&quot;)
-    print(f&quot;Text: {message.text}&quot;)
-
-
-if __name__ == &quot;__main__&quot;:
-    asyncio.run(main())
-```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Swift&lt;/summary&gt;
-&lt;br&gt;
-
-Add the dependency:
-
-```swift
-dependencies: [
-    .package(url: &quot;https://github.com/trymirai/uzu.git&quot;, from: &quot;0.7.11&quot;)
-]
-```
-
-Run the code below:
-
-```swift
-import Foundation
-import Uzu
-
-public func runQuickStart() async throws {
-    let engineConfig = EngineConfig.create()
-    let engine = try await Engine.create(config: engineConfig)
-    
-    guard let model = try await engine.model(identifier: &quot;trymirai/Qwen3.5-0.8B-M&quot;) else {
-        return
-    }
-    
-    for try await update in try await engine.download(model: model).iterator() {
-        print(String(format: &quot;\r\u{001B}[2KDownload progress: %.2f%%&quot;, update.progress() * 100), terminator: &quot;&quot;)
-        fflush(stdout)
-    }
-    print()
-    
-    let session = try await engine.chat(model: model, config: .create())
-    
-    let messages = [
-        ChatMessage.system().withText(text: &quot;You are a helpful assistant&quot;),
-        ChatMessage.user().withText(text: &quot;Tell me a short, funny story about a robot&quot;)
-    ]
-    
-    let reply = try await session.reply(input: messages, config: .create())
-    guard let message = reply.last?.message else {
-        return
-    }
-    
-    print(&quot;Reasoning: \(message.reasoning() ?? &quot;empty&quot;)&quot;)
-    print(&quot;Text: \(message.text() ?? &quot;empty&quot;)&quot;)
-}
-```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;TypeScript&lt;/summary&gt;
-&lt;br&gt;
-
-Add the dependency:
-
-```bash
-pnpm add @trymirai/uzu@0.7.11
-```
-
-Run the code below:
-
-```ts
-import { ChatConfig, ChatMessage, ChatReplyConfig, Engine, EngineConfig } from &#039;@trymirai/uzu&#039;;
-
-async function main() {
-    let engineConfig = EngineConfig.create();
-    let engine = await Engine.create(engineConfig);
-
-    let model = await engine.model(&#039;trymirai/Qwen3.5-0.8B-M&#039;);
-    if (!model) {
-        throw new Error(&#039;Model not found&#039;);
-    }
-
-    for await (const update of await engine.download(model)) {
-        process.stdout.write(`\rDownload progress: ${(update.progress * 100).toFixed(2)}%`);
-    }
-    console.log();
-
-    let session = await engine.chat(model, ChatConfig.create());
-
-    let messages = [
-        ChatMessage.system().withText(&#039;You are a helpful assistant&#039;),
-        ChatMessage.user().withText(&#039;Tell me a short, funny story about a robot&#039;)
-    ];
-
-    let reply = await session.reply(messages, ChatReplyConfig.create());
-    let message = reply[0]?.message;
-
-    if (message) {
-        console.log(&#039;Reasoning: &#039;, message.reasoning);
-        console.log(&#039;Text: &#039;, message.text);
-    }
-}
-
-main().catch((error) =&gt; {
-    console.error(error);
-});
-```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Kotlin&lt;/summary&gt;
-&lt;br&gt;
-
-Add the dependency:
-
-```kotlin
-// settings.gradle.kts
-includeBuild(&quot;&lt;uzu checkout&gt;/crates/legacy/uzu/bindings/kotlin&quot;)
-
-// build.gradle.kts
-dependencies {
-    implementation(&quot;com.trymirai:uzu&quot;)
-}
-```
-
-Build the engine for your machine first with `cargo tools build kotlin` in the uzu checkout. It runs on macOS (Apple
-silicon, Metal), Linux and Windows (x86-64, Vulkan), and Android (below); the Vulkan requirements are in the
-[CLI section](https://github.com/trymirai/uzu#cli) of the main README. The structured output example also uses
-`org.json:json`.
-On Windows, use a JDK whose bundled C++ runtime (`bin\msvcp140.dll`) is 14.40 or newer, such as Eclipse Temurin 27:
-GPU drivers crash with an older one, like the 14.29 runtime of Android Studio&#039;s JDK.
-
-An application on JDK 27 needs two settings: Kotlin 2.4 targets JVM 26 at most, so Java&#039;s target must match it, and
-JNA loads the engine library, which the JDK warns about unless native access is enabled:
-
-```kotlin
-// build.gradle.kts
-java { targetCompatibility = JavaVersion.toVersion(26) }
-
-application {
-    applicationDefaultJvmArgs = listOf(&quot;--enable-native-access=ALL-UNNAMED&quot;)
-}
-```
-
-On Android, build the engine for arm64 with `cargo tools build kotlin --targets android`, which needs the Android NDK
-and cargo-ndk (`cargo tools install kotlin`). The bindings come from the last target built, so this replaces the
-desktop build. The app&#039;s Gradle settings also need the repository of rustls-platform-verifier, which checks the
-engine&#039;s HTTPS certificates:
-
-```kotlin
-// settings.gradle.kts
-dependencyResolutionManagement {
-    repositories {
-        google()
-        mavenCentral()
-        maven(&quot;https://github.com/rustls/rustls-platform-verifier/raw/maven-archive/android-release-support/maven/&quot;) {
-            content {
-                includeGroup(&quot;org.rustls&quot;)
-            }
-        }
-    }
-}
-
-// app/build.gradle.kts
-android {
-    defaultConfig {
-        // The engine is built for arm64 only; without this filter the app also installs on other ABIs and fails at
-        // launch.
-        ndk { abiFilters += &quot;arm64-v8a&quot; }
-    }
-}
-```
-
-Set `minSdk = 31` and run on an arm64 device with Vulkan 1.3. An androidx.startup initializer merged into the app&#039;s
-manifest sets the SDK up when the app&#039;s main process starts, so use the SDK from that process. It stores models in the
-app&#039;s no-backup files directory. [`apps/playground-android`](https://github.com/trymirai/uzu/tree/main/apps/playground-android)
-is a complete app.
-
-Run the code below:
-
-```kotlin
-package com.trymirai.uzu.examples
-
-import com.trymirai.uzu.Engine
-import com.trymirai.uzu.EngineConfig
-import com.trymirai.uzu.asFlow
-import com.trymirai.uzu.create
-import com.trymirai.uzu.shoji.ChatConfig
-import com.trymirai.uzu.shoji.ChatMessage
-import com.trymirai.uzu.shoji.ChatReplyConfig
-import com.trymirai.uzu.system
-import com.trymirai.uzu.user
-
-suspend fun runQuickStart() {
-    val engine = Engine.create(EngineConfig.create())
-
-    val model = checkNotNull(engine.model(&quot;trymirai/Qwen3.5-0.8B-M&quot;)) { &quot;Model not found&quot; }
-    engine.download(model).asFlow().collect { update -&gt;
-        println(&quot;Download progress: %.2f%%&quot;.format(update.progress() * 100))
-    }
-
-    val session = engine.chat(model, ChatConfig.create())
-
-    val messages = listOf(
-        ChatMessage.system().withText(&quot;You are a helpful assistant&quot;),
-        ChatMessage.user().withText(&quot;Tell me a short, funny story about a robot&quot;),
-    )
-
-    val message = checkNotNull(session.reply(messages, ChatReplyConfig.create()).lastOrNull()?.message) {
-        &quot;Reply is empty&quot;
-    }
-
-    println(&quot;Reasoning: ${message.reasoning() ?: &quot;empty&quot;}&quot;)
-    println(&quot;Text: ${message.text() ?: &quot;empty&quot;}&quot;)
-}
-```
-
-&lt;/details&gt;
-
-&lt;br&gt;
-
-Everything from model downloading to inference configuration is handled automatically. Refer to the [documentation](https://docs.trymirai.com) for more examples and details on how to customize each step of the process.
-
-## Development
-
-`uzu` is a Rust crate with bindings for Swift and Kotlin ([uniffi-rs](https://github.com/mozilla/uniffi-rs)), Python ([pyo3](https://github.com/PyO3/pyo3)) and TypeScript ([napi-rs](https://github.com/napi-rs/napi-rs)). It runs on Metal, Vulkan (experimental) and CPU.
-
-`cargo tools` covers setup, builds, tests and examples for every language:
-
-```bash
-cargo tools setup                        # rustup, uv, pnpm, Rust targets, Metal toolchain, ...
-cargo tools install typescript           # language-specific dependencies
-cargo tools build rust --targets apple
-cargo tools test python
-cargo tools example swift chat
-cargo run --release -p cli               # the CLI from source, same arguments as mirai
-```
-
-&lt;details&gt;
-&lt;summary&gt;Vulkan on Linux and Windows&lt;/summary&gt;
-
-The Vulkan backend does not yet match the quality and stability of the Metal backend. It needs:
-
-- the [Vulkan SDK](https://vulkan.lunarg.com/sdk/home) through `VULKAN_SDK`, or Slang 2026.17 or newer through `SLANG_DIR`, or `SLANG_INCLUDE_DIR` and `SLANG_LIB_DIR`
-- libclang, which Windows finds through `LIBCLANG_PATH`
-- a Vulkan 1.3 driver: a GPU&#039;s, or Mesa&#039;s lavapipe, which runs Vulkan on the CPU
-- `VK_LAYER_KHRONOS_validation` (part of the SDK) for the library tests
-
-On Linux, `nix develop` provides everything but the GPU driver.
-
-&lt;/details&gt;
-
-## Troubleshooting
-
-If you experience any problems, please contact us via [Discord](https://discord.com/invite/trymirai) or [email](mailto:contact@getmirai.co).
-
-## License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[donutbrowser/donutbrowser]]></title>
-            <link>https://github.com/donutbrowser/donutbrowser</link>
-            <guid>https://github.com/donutbrowser/donutbrowser</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:44 GMT</pubDate>
-            <description><![CDATA[The Most Private Anti-Detect Browser 🍩]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/donutbrowser/donutbrowser">donutbrowser/donutbrowser</a></h1>
-            <p>The Most Private Anti-Detect Browser 🍩</p>
-            <p>Language: Rust</p>
-            <p>Stars: 4,875</p>
-            <p>Forks: 529</p>
-            <p>Stars today: 95 stars today</p>
-            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/logo.png&quot; alt=&quot;Donut Browser logo&quot; width=&quot;120&quot;&gt;
-  &lt;h1&gt;Donut Browser&lt;/h1&gt;
-  &lt;p&gt;
-    The open source anti-detect browser for macOS, Windows and Linux.&lt;br&gt;
-    Unlimited browser profiles, each with its own fingerprint, cookies and proxy.
-  &lt;/p&gt;
-  &lt;p&gt;
-    &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/latest&quot;&gt;&lt;img alt=&quot;Latest release&quot; src=&quot;https://img.shields.io/github/v/release/donutbrowser/donutbrowser?label=release&quot;&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases&quot;&gt;&lt;img alt=&quot;Total downloads&quot; src=&quot;https://img.shields.io/github/downloads/donutbrowser/donutbrowser/total?label=downloads&quot;&gt;&lt;/a&gt;
-    &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/stargazers&quot;&gt;&lt;img alt=&quot;GitHub stars&quot; src=&quot;https://img.shields.io/github/stars/donutbrowser/donutbrowser?label=stars&quot;&gt;&lt;/a&gt;
-    &lt;a href=&quot;LICENSE&quot;&gt;&lt;img alt=&quot;License: AGPL-3.0&quot; src=&quot;https://img.shields.io/badge/license-AGPL--3.0-blue&quot;&gt;&lt;/a&gt;
-  &lt;/p&gt;
-  &lt;p&gt;
-    &lt;a href=&quot;#install&quot;&gt;Install&lt;/a&gt; ·
-    &lt;a href=&quot;#features&quot;&gt;Features&lt;/a&gt; ·
-    &lt;a href=&quot;#automation-and-ai-agents&quot;&gt;Automation&lt;/a&gt; ·
-    &lt;a href=&quot;#privacy&quot;&gt;Privacy&lt;/a&gt; ·
-    &lt;a href=&quot;https://donutbrowser.com/docs/quickstart&quot;&gt;Docs&lt;/a&gt; ·
-    &lt;a href=&quot;https://donutbrowser.com&quot;&gt;Website&lt;/a&gt;
-  &lt;/p&gt;
-&lt;/div&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/welcome-dark.webp&quot;&gt;
-  &lt;img alt=&quot;The profile list of Donut Browser. Five profiles start one after the other, and each row shows its status, its proxy location and its live traffic.&quot; src=&quot;public/clips/welcome-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;/p&gt;
-
-Websites link accounts that come from the same device, and then one ban can take all of them. In Donut Browser, each account runs in its own profile, and each profile shows websites a different device. The fingerprints come from [Wayfern](https://wayfern.com), a Chromium fork that sets them in the engine, with no scripts on the page.
-
-## Install
-
-&lt;!-- install-links-start --&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_aarch64.dmg&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.1 for macOS (Apple Silicon, DMG)&quot; src=&quot;https://img.shields.io/badge/macOS-Apple_Silicon_.dmg-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x64-setup.exe&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.1 for Windows (x64 installer)&quot; src=&quot;https://img.shields.io/badge/Windows-x64_installer-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.deb&quot;&gt;&lt;img alt=&quot;Download Donut Browser 0.37.1 for Linux (x64, deb)&quot; src=&quot;https://img.shields.io/badge/Linux-x64_.deb-1f6feb?style=for-the-badge&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-| OS | Package | x64 | ARM64 |
-|---|---|---|---|
-| macOS | DMG | | [Apple Silicon](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_aarch64.dmg) |
-| Windows | Installer | [setup.exe](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x64-setup.exe) | |
-| Windows | Portable | [zip](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x64-portable.zip) | |
-| Linux | deb | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.deb) | [arm64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_arm64.deb) |
-| Linux | rpm | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut-0.37.1-1.x86_64.rpm) | [aarch64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut-0.37.1-1.aarch64.rpm) |
-| Linux | AppImage | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.AppImage) | [aarch64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_aarch64.AppImage) |
-| Linux | Flatpak | [x86_64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_x86_64.flatpak) | |
-| Linux | Snap | [amd64](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/Donut_0.37.1_amd64.snap) | |
-
-Version 0.37.1. Verify a download with [SHA256SUMS.txt](https://github.com/donutbrowser/donutbrowser/releases/download/v0.37.1/SHA256SUMS.txt).
-&lt;!-- install-links-end --&gt;
-
-Or use a package manager:
-
-```bash
-brew install --cask donut                             # macOS
-curl -fsSL https://donutbrowser.com/install.sh | sh   # Linux: apt or dnf repository
-nix run github:donutbrowser/donutbrowser#release-start
-```
-
-&gt; [!TIP]
-&gt; Nightly builds of `main` are in the [releases](https://github.com/donutbrowser/donutbrowser/releases).
-
-&lt;details&gt;
-&lt;summary&gt;AppImage does not start&lt;/summary&gt;
-
-If the AppImage segfaults on launch, install libfuse2 (`sudo apt install libfuse2`, `yay -S libfuse2` or `sudo dnf install fuse-libs`), or run it without FUSE:
-
-```bash
-APPIMAGE_EXTRACT_AND_RUN=1 ./Donut_x.x.x_amd64.AppImage
-```
-
-If that gives an EGL display error, add `WEBKIT_DISABLE_DMABUF_RENDERER=1` or `GDK_BACKEND=x11` to the command. If it still fails, use the deb or rpm package.
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Flatpak and Snap&lt;/summary&gt;
-
-Each is built from the deb and tested in its sandbox by the [Linux Packages](https://github.com/donutbrowser/donutbrowser/actions/workflows/linux-packages.yml) workflow.
-
-```bash
-flatpak install --user Donut_*_x86_64.flatpak
-sudo snap install --dangerous Donut_*_amd64.snap
-```
-
-The Snap leaves the microphone, the camera and the keyring (used by profile import) disconnected until you run `sudo snap connect donutbrowser:audio-record`, `donutbrowser:camera` or `donutbrowser:password-manager-service`. The Flatpak cannot change the default browser, so select Donut in your system settings.
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;Windows portable&lt;/summary&gt;
-
-The portable version keeps its profiles, logins and settings in the `data` folder next to `Donut.exe`, and updates itself like the installed app. An update does not change `data`, `cache` or `logs`.
-
-Portable copies of v0.35.5 and older cannot update themselves. To update one, quit Donut and run this in PowerShell with the path of your portable folder:
-
-```powershell
-&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/donutbrowser/donutbrowser/main/scripts/update-portable.ps1))) -Path &quot;D:\Donut-Portable&quot;
-```
-
-Or download [update-portable.ps1](scripts/update-portable.ps1), right-click it and select &lt;kbd&gt;Run with PowerShell&lt;/kbd&gt;. It asks for the folder.
-
-&lt;/details&gt;
-
-## Features
-
-Each recording below shows the app itself.
-
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/crossOs-dark.webp&quot;&gt;
-  &lt;img alt=&quot;The Create new profile dialog in Donut Browser. The operating system of the fingerprint changes from macOS to Windows.&quot; src=&quot;public/clips/crossOs-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;br&gt;
-&lt;b&gt;A fingerprint for each profile&lt;/b&gt;
-&lt;br&gt;
-Each profile shows websites a different device. A profile can report macOS, Windows or Linux on any computer.
-&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/vpn-dark.webp&quot;&gt;
-  &lt;img alt=&quot;A profile row in Donut Browser. The network picker opens, a search finds a WireGuard VPN named Zurich, and the profile gets it.&quot; src=&quot;public/clips/vpn-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;br&gt;
-&lt;b&gt;A proxy or VPN for each profile&lt;/b&gt;
-&lt;br&gt;
-HTTP, HTTPS, HTTP over TLS, SOCKS4, SOCKS5 and Shadowsocks proxies. WireGuard files and VLESS, VMess, Trojan and Hysteria2 links. Only that profile uses the route. [All types and options](https://donutbrowser.com/docs/proxies).
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/fingerprintGate-dark.webp&quot;&gt;
-  &lt;img alt=&quot;A launch stops in Donut Browser because the proxy exit is in Tokyo and the fingerprint reports the New York timezone. A button matches the fingerprint to the proxy.&quot; src=&quot;public/clips/fingerprintGate-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;br&gt;
-&lt;b&gt;A check before each launch&lt;/b&gt;
-&lt;br&gt;
-Donut compares the timezone and language of the proxy exit with the fingerprint and stops a mismatch.
-&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/synchronizer-dark.webp&quot;&gt;
-  &lt;img alt=&quot;The Synchronizer dialog in Donut Browser. A click in the leader profile goes to two follower profiles.&quot; src=&quot;public/clips/synchronizer-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;br&gt;
-&lt;b&gt;Many profiles at the same time&lt;/b&gt;
-&lt;br&gt;
-The Synchronizer repeats each click and keystroke of one profile in the profiles that follow it.
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/automation-dark.webp&quot;&gt;
-  &lt;img alt=&quot;A running profile in Donut Browser shows its debugging port, its WebSocket URL and a Playwright example to copy.&quot; src=&quot;public/clips/automation-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;br&gt;
-&lt;b&gt;Playwright, Puppeteer and Selenium&lt;/b&gt;
-&lt;br&gt;
-Start a profile from the local REST API, then connect to it over the Chrome DevTools Protocol (CDP).
-&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/agent-chat-dark.webp&quot;&gt;
-  &lt;img alt=&quot;The Agent page in Donut Browser. A person writes a task, and the agent does it in a profile while a live view shows the page.&quot; src=&quot;public/clips/agent-chat-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-&lt;br&gt;
-&lt;b&gt;AI agents&lt;/b&gt;
-&lt;br&gt;
-Connect Claude, Cursor, Codex or another MCP client, or give a task to the built-in agent. You see each step and can take over.
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-| Area | What you get |
-|---|---|
-| Profiles | Unlimited local profiles, groups, tags, statuses, templates, bulk create, and a trash that keeps a deleted profile for 30 days |
-| Fingerprints | Set in the Chromium engine by [Wayfern](https://wayfern.com), with an optional macOS, Windows or Linux identity on any computer |
-| Network | A proxy or VPN for each profile, a connection check with exit IP, country, latency and UDP, and a setting that blocks a launch with no proxy or VPN |
-| Ad blocking | A DNS blocklist for each profile that stops ads, trackers and malware domains |
-| Accounts | Cookie import and export, 2FA codes kept with the profile, and extension groups shared by many profiles |
-| Import | Bring cookies, logins and extensions from Chrome, Edge, Brave or another Chromium browser |
-| Default browser | Each link from another app asks which profile opens it |
-| Sync and teams | Optional sync of profiles, proxies and groups between devices, through Donut cloud or your own server, and team profiles that lock while a member uses them |
-| Keyboard | A command palette on &lt;kbd&gt;Ctrl&lt;/kbd&gt;/&lt;kbd&gt;⌘&lt;/kbd&gt; &lt;kbd&gt;K&lt;/kbd&gt;, a shortcut for each page, and search by field such as `tag:work` |
-| Languages | English, German, Spanish, French, Japanese, Korean, Portuguese, Russian, Turkish, Vietnamese and Chinese |
-
-## Automation and AI agents
-
-The local REST API on `127.0.0.1:10108` lists, creates and configures profiles. With a paid plan it also starts and stops them, and each started profile gives a CDP endpoint:
-
-```ts
-import { chromium } from &quot;playwright&quot;;
-
-const browser = await chromium.connectOverCDP(&quot;http://127.0.0.1:9222&quot;); // the port of the profile
-const page = browser.contexts()[0].pages()[0];
-await page.goto(&quot;https://example.com&quot;);
-```
-
-AI agents connect over the [Model Context Protocol](https://modelcontextprotocol.io) (MCP). Donut shows what each agent does, lets it ask you a question, and lets you take over a profile and give it back.
-
-&gt; [!NOTE]
-&gt; Profile management through the API is free. Browser automation, remote MCP and the built-in agent need a paid plan.
-
-Guides: [quickstart](https://donutbrowser.com/docs/quickstart), [Playwright with Wayfern](https://donutbrowser.com/docs/wayfern), [MCP](https://donutbrowser.com/docs/mcp). Clients for the REST API: [Python](sdk/python) and [Node.js](sdk/node).
-
-## Privacy
-
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;public/clips/selfHostedSync-dark.webp&quot;&gt;
-  &lt;img alt=&quot;The sync settings of Donut Browser. A self-hosted donut-sync server URL and token are saved, and the connection test passes.&quot; src=&quot;public/clips/selfHostedSync-light.webp&quot; width=&quot;100%&quot;&gt;
-&lt;/picture&gt;
-
-- No account is necessary. Profiles, cookies, logins and history stay on your computer.
-- The app sends no telemetry and no analytics.
-- A profile can have a password, which encrypts it on disk, or be ephemeral, which leaves no data when it closes.
-- Sync is optional. With an end-to-end password, the server stores only ciphertext.
-- You can [host the sync server yourself](https://donutbrowser.com/docs/self-hosting) with Docker, free of charge.
-- The source is open under AGPL-3.0.
-
-## Contributing
-
-Donut Browser is built by the people who use it, and plenty of the most useful help involves no code at all.
-
-- Tell other people about Donut. Word of mouth is how most users find the project, so talking about it is a real contribution.
-- Report bugs and request features in [GitHub Issues](https://github.com/donutbrowser/donutbrowser/issues).
-- Answer questions in [GitHub Discussions](https://github.com/donutbrowser/donutbrowser/discussions).
-- Fix and improve translations in `src/i18n/locales`.
-- Write code. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
-- Star the repo so more people see it.
-
-## Star History
-
-&lt;a href=&quot;https://gitdebt.com/donutbrowser/donutbrowser?ref=readme&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.gitdebt.com/api/repos/donutbrowser/donutbrowser/chart.svg?theme=dark&amp;animate=1&quot; /&gt;
-    &lt;img alt=&quot;Cumulative GitHub stars for donutbrowser/donutbrowser over time&quot; src=&quot;https://api.gitdebt.com/api/repos/donutbrowser/donutbrowser/chart.svg?theme=light&amp;animate=1&quot; /&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-
-## Contributors
-
-&lt;a href=&quot;https://gitdebt.com/donutbrowser/donutbrowser?ref=readme&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.gitdebt.com/api/repos/donutbrowser/donutbrowser/stats/contributors.svg?theme=dark&amp;animate=1&quot; /&gt;
-    &lt;img alt=&quot;Everyone who has landed commits in donutbrowser/donutbrowser, ranked by commit count&quot; src=&quot;https://api.gitdebt.com/api/repos/donutbrowser/donutbrowser/stats/contributors.svg?theme=light&amp;animate=1&quot; /&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-
-## Contact
-
-For urgent questions or security vulnerability reports, email [contact@donutbrowser.com](mailto:contact@donutbrowser.com).
-
-## License
-
-This project is licensed under the AGPL-3.0 License. See the [LICENSE](LICENSE) file for details.
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[storytold/photocraft]]></title>
-            <link>https://github.com/storytold/photocraft</link>
-            <guid>https://github.com/storytold/photocraft</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:43 GMT</pubDate>
-            <description><![CDATA[PhotoCraft: An open-source photo editor written from scratch in pure Rust]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/storytold/photocraft">storytold/photocraft</a></h1>
-            <p>PhotoCraft: An open-source photo editor written from scratch in pure Rust</p>
-            <p>Language: Rust</p>
-            <p>Stars: 83,550</p>
-            <p>Forks: 14,609</p>
-            <p>Stars today: 221 stars today</p>
+            <p>Stars: 31,453</p>
+            <p>Forks: 2,520</p>
+            <p>Stars today: 15 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://getartcraft.com/&quot;&gt;
+  &lt;a href=&quot;https://turborepo.dev&quot;&gt;
     &lt;picture&gt;
-      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/brand/artcraft-logo-white.svg&quot;&gt;
-      &lt;img alt=&quot;ArtCraft&quot; src=&quot;docs/brand/artcraft-logo.svg&quot; width=&quot;200&quot;&gt;
+      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://user-images.githubusercontent.com/4060187/196936123-f6e1db90-784d-4174-b774-92502b718836.png&quot;&gt;
+      &lt;img src=&quot;https://user-images.githubusercontent.com/4060187/196936104-5797972c-ab10-4834-bd61-0d1e5f442c9c.png&quot; height=&quot;128&quot;&gt;
     &lt;/picture&gt;
+    &lt;h1 align=&quot;center&quot;&gt;Turborepo&lt;/h1&gt;
   &lt;/a&gt;
 &lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/app-icon/hicolor/256x256/apps/ai.storyteller.photocraft.png&quot; width=&quot;128&quot; height=&quot;128&quot; alt=&quot;PhotoCraft icon: an engraved nine-tailed fox on a blue tile&quot;&gt;
+  &lt;a aria-label=&quot;Vercel logo&quot; href=&quot;https://vercel.com/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/MADE%20BY%20Vercel-000000.svg?style=for-the-badge&amp;logo=Vercel&amp;labelColor=000&quot;&gt;&lt;/a&gt;
+  &lt;a aria-label=&quot;NPM version&quot; href=&quot;https://www.npmjs.com/package/turbo&quot;&gt;&lt;img alt=&quot;&quot; src=&quot;https://img.shields.io/npm/v/turbo.svg?style=for-the-badge&amp;labelColor=000000&quot;&gt;&lt;/a&gt;
+  &lt;a aria-label=&quot;License&quot; href=&quot;https://github.com/vercel/turborepo/blob/main/LICENSE&quot;&gt;&lt;img alt=&quot;&quot; src=&quot;https://img.shields.io/npm/l/turbo.svg?style=for-the-badge&amp;labelColor=000000&amp;color=&quot;&gt;&lt;/a&gt;
+  &lt;a aria-label=&quot;Join the community on GitHub&quot; href=&quot;https://github.com/vercel/turborepo/discussions&quot;&gt;&lt;img alt=&quot;&quot; src=&quot;https://img.shields.io/badge/Join%20the%20community-blueviolet.svg?style=for-the-badge&amp;logo=turborepo&amp;labelColor=000000&amp;logoWidth=20&amp;logoColor=white&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
 
-&lt;h1 align=&quot;center&quot;&gt;PhotoCraft&lt;/h1&gt;
+Turborepo is the build system for coding agents.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;Image editing; an open-source, clean-room reimplementation of Adobe Photoshop, rebuilt in pure Rust.&lt;/b&gt;&lt;br&gt;
-  Layers, masks, adjustment layers, layer styles, type, vectors, brushes and real PSD files,&lt;br&gt;
-  in a native app written entirely in Rust. Open source, offline, and yours.
-&lt;/p&gt;
+## Getting Started
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;100% Rust&quot; src=&quot;https://img.shields.io/badge/100%25-Rust-b7410e?style=flat-square&amp;logo=rust&quot;&gt;
-  &lt;img alt=&quot;macOS · Windows · Linux · FreeBSD · Web&quot; src=&quot;https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20FreeBSD%20%C2%B7%20Web-native-2f7bf5?style=flat-square&quot;&gt;
-  &lt;img alt=&quot;License: MIT OR Apache-2.0&quot; src=&quot;https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-3a3a3a?style=flat-square&quot;&gt;
-  &lt;img alt=&quot;Status: early alpha&quot; src=&quot;https://img.shields.io/badge/status-early%20alpha-d69e2e?style=flat-square&quot;&gt;
-  &lt;br&gt;
-  &lt;a href=&quot;https://sonarcloud.io/project/overview?id=storytold_photocraft&quot;&gt;&lt;img alt=&quot;Scanned by SonarCloud&quot; src=&quot;https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&amp;logo=sonarqubecloud&amp;logoColor=white&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://coderabbit.ai&quot;&gt;&lt;img alt=&quot;Reviewed by CodeRabbit&quot; src=&quot;https://img.shields.io/coderabbit/prs/github/storytold/photocraft?style=flat-square&amp;label=Reviewed%20by%20CodeRabbit&amp;logo=coderabbit&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+Visit https://turborepo.dev to get started with Turborepo.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://discord.gg/artcraft&quot;&gt;&lt;img alt=&quot;Join the ArtCraft community on Discord&quot; src=&quot;https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+## Contributing
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://getartcraft.com/apps/photocraft&quot;&gt;&lt;b&gt;PhotoCraft on getartcraft.com&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://getartcraft.com/&quot;&gt;ArtCraft&lt;/a&gt; ·
-  &lt;a href=&quot;https://getartcraft.com/apps&quot;&gt;All Crafting Apps&lt;/a&gt;
-&lt;/p&gt;
+See [CONTRIBUTING.md](https://github.com/vercel/turborepo/blob/main/CONTRIBUTING.md) for more information.
 
-&lt;br&gt;
+## Community
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/images/photocraft-demo.jpg&quot; alt=&quot;PhotoCraft editing Hokusai&#039;s The Great Wave: a caption card with a drop shadow, Title and Credit type layers, Vibrance and Curves adjustment layers, and the Curves editor drawn over the image&#039;s histogram&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;
-  &lt;sub&gt;A caption card with a drop shadow, live type, and Vibrance and Curves adjustment layers, with the Curves editor open.&lt;br&gt;
-  &lt;i&gt;The Great Wave off Kanagawa&lt;/i&gt;, Katsushika Hokusai, c. 1831&lt;/sub&gt;
-&lt;/p&gt;
+The Turborepo community can be found on [GitHub Discussions](https://github.com/vercel/turborepo/discussions), where you can ask questions, voice ideas, and share your projects.
 
-&gt; [!NOTE]
-&gt; **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-&gt; games &amp;mdash; if you make things, you&#039;re one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
+To chat with other community members, you can join [Vercel Community&#039;s `#turborepo` tag](https://vercel.community/tag/turborepo).
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#features&quot;&gt;Features&lt;/a&gt; ·
-  &lt;a href=&quot;#everything-in-the-box&quot;&gt;Everything in the box&lt;/a&gt; ·
-  &lt;a href=&quot;#psd-without-compromise&quot;&gt;PSD&lt;/a&gt; ·
-  &lt;a href=&quot;#built-for-agents&quot;&gt;Agents&lt;/a&gt; ·
-  &lt;a href=&quot;#under-the-hood&quot;&gt;Under the hood&lt;/a&gt; ·
-  &lt;a href=&quot;#get-started&quot;&gt;Get started&lt;/a&gt; ·
-  &lt;a href=&quot;#downloads&quot;&gt;Downloads&lt;/a&gt; ·
-  &lt;a href=&quot;#the-crafting-apps&quot;&gt;Crafting Apps&lt;/a&gt; ·
-  &lt;a href=&quot;https://discord.gg/artcraft&quot;&gt;Discord&lt;/a&gt;
-&lt;/p&gt;
+Our [Code of Conduct](https://github.com/vercel/turborepo/blob/main/CODE_OF_CONDUCT.md) applies to all Turborepo community channels.
 
-&lt;br&gt;
+## Who is using Turborepo?
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;25%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;🎛️ Familiar by design&lt;/h3&gt;
-      The menus, shortcuts, panels and tools are where your hands expect them, from ⌘J to ⇧⌘D. If you know Photoshop, you already know PhotoCraft.
-    &lt;/td&gt;
-    &lt;td width=&quot;25%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;⚡ Native and fast&lt;/h3&gt;
-      A GPU compositor on wgpu (Metal, Vulkan, DX12, WebGPU), copy-on-write tiles and multithreaded filters. No Electron, no web view, no waiting.
-    &lt;/td&gt;
-    &lt;td width=&quot;25%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;🗂️ Real PSD files&lt;/h3&gt;
-      Open, edit and save layered Photoshop documents. Re-saving keeps the render of 307 of the 309 psd-tools test files.
-    &lt;/td&gt;
-    &lt;td width=&quot;25%&quot; valign=&quot;top&quot;&gt;
-      &lt;h3&gt;🤖 Agent-ready&lt;/h3&gt;
-      Every action is a command, so you can drive the same engine from the UI, the CLI, a JSON control channel or an MCP server.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+Turborepo is used by the world&#039;s leading companies. Check out the [Turborepo Showcase](https://turborepo.dev/showcase) to learn more.
 
-&lt;br&gt;
+## Updates
 
-## Features
+Follow [@turborepo](https://x.com/turborepo) on X for project updates.
 
-Every screenshot here is the real app at work on public-domain art, rendered offscreen through its control channel.
+## Security
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-adjustments.jpg&quot; alt=&quot;Monet&#039;s Impression, Sunrise with Levels and Vibrance adjustment layers; the Levels editor and the Histogram panel with mean, standard deviation and median are open on the right&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;Levels and Vibrance adjustment layers, with the live Histogram panel.&lt;br&gt;&lt;i&gt;Impression, Sunrise&lt;/i&gt;, Claude Monet, 1872&lt;/sub&gt;
-      &lt;h3&gt;Edit without regret&lt;/h3&gt;
-      Adjustment layers keep every edit live. Stack Levels, Curves, Vibrance, Hue/Saturation and a dozen more, mask them to an area, reorder them, or turn them off, and your original pixels never change.
-      &lt;br&gt;&lt;br&gt;
-      &lt;b&gt;16 adjustment layers&lt;/b&gt; that also apply directly to pixels, including Curves with per-channel editing, Levels with a live histogram, Black &amp;amp; White, Channel Mixer, Gradient Map, Photo Filter, Selective Color and Color Lookup (.cube, .3dl, .look). Plus Shadows/Highlights, Replace Color, Match Color, HDR Toning, Desaturate and Equalize.
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-layer-styles.jpg&quot; alt=&quot;The Layer Style dialog editing an Outer Glow on the EARTHRISE type layer, with Stroke also enabled, over the Apollo 8 Earthrise photograph&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;Outer Glow and Stroke on a live type layer, in the Layer Style dialog.&lt;br&gt;&lt;i&gt;Earthrise&lt;/i&gt;, William Anders / NASA, 1968&lt;/sub&gt;
-      &lt;h3&gt;Styles that sell the shot&lt;/h3&gt;
-      Drop Shadow, Inner Shadow, Outer and Inner Glow, Bevel &amp;amp; Emboss, Satin, Stroke, and Color, Gradient and Pattern Overlay, live on any layer, including type. Patterns come from a library (built-ins, Edit › Define Pattern, &lt;code&gt;.pat&lt;/code&gt; import/export) and PSD &lt;code&gt;Patt&lt;/code&gt; blocks.
-      &lt;br&gt;&lt;br&gt;
-      Copy and paste styles between layers, hide all effects at once, and open styles straight from your PSDs, rendered to match Photoshop.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-masks.jpg&quot; alt=&quot;Vermeer&#039;s Girl with a Pearl Earring: an elliptical selection around the face, and a Hue/Saturation layer with an elliptical mask that turns everything outside the face gray&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;An elliptical selection becomes the mask of a Hue/Saturation layer, so only the face keeps its color.&lt;br&gt;&lt;i&gt;Girl with a Pearl Earring&lt;/i&gt;, Johannes Vermeer, c. 1665&lt;/sub&gt;
-      &lt;h3&gt;Selections that understand your image&lt;/h3&gt;
-      Marquees, lassos and the Magic Wand for precision; Quick Selection, Object Selection and Select Subject when you want the computer to do the tracing; Select and Mask to refine hair-fine edges.
-      &lt;br&gt;&lt;br&gt;
-      Feather, expand, contract, smooth, grow, reselect. Turn any selection into a layer mask, a vector path or a shape. Smart selection runs on your machine, with no cloud and no account.
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-type.jpg&quot; alt=&quot;Bierstadt&#039;s Among the Sierra Nevada with the headline SIERRA NEVADA being edited on the canvas in Georgia, a byline, and a paragraph caption; the Character and Paragraph controls are open&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;A headline edited in place, with a byline and a paragraph of body text.&lt;br&gt;&lt;i&gt;Among the Sierra Nevada, California&lt;/i&gt;, Albert Bierstadt, 1868&lt;/sub&gt;
-      &lt;h3&gt;Type that sets beautifully&lt;/h3&gt;
-      Point and paragraph text, edited right on the canvas, with full Character and Paragraph controls: font, weight, size, leading, tracking, alignment and colour. The &lt;a href=&quot;docs/color-picker.md&quot;&gt;full Type Color Picker&lt;/a&gt; also supports screen sampling with a pixel loupe.
-      &lt;br&gt;&lt;br&gt;
-      Type layers stay editable, take layer styles, and round-trip through PSD.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-vector.jpg&quot; alt=&quot;A lotus badge built from shape layers (Lotus, Water, Sun, Badge and Dotted Ring) over Monet&#039;s Water Lilies, with the lotus path&#039;s anchor points selected&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;A badge made of shape layers: a gradient-filled lotus, a star and a dotted ring.&lt;br&gt;&lt;i&gt;Water Lilies&lt;/i&gt;, Claude Monet, 1906&lt;/sub&gt;
-      &lt;h3&gt;Pixel-perfect vectors&lt;/h3&gt;
-      Rectangle, Ellipse, Triangle, Polygon, Line and the Pen, Freeform Pen and Curvature Pen tools, with resolution-independent shape layers, gradient fills, and dashed, aligned strokes.
-      &lt;br&gt;&lt;br&gt;
-      Combine shapes (unite, subtract, intersect, exclude), keep paths in the Paths panel, use them as vector masks, or stroke and fill them. 116 of 116 shape layers in our PSD corpus match Photoshop&#039;s pixels.
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-filters.jpg&quot; alt=&quot;The Twirl filter dialog at a 320 degree angle, previewing live inside an elliptical selection on Van Gogh&#039;s The Starry Night&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;Twirl previews live on the canvas, only inside the selection.&lt;br&gt;&lt;i&gt;The Starry Night&lt;/i&gt;, Vincent van Gogh, 1889&lt;/sub&gt;
-      &lt;h3&gt;See it before you commit&lt;/h3&gt;
-      Every filter dialog previews live on the canvas, through your selection. Blurs (Gaussian, Box, Motion, Radial, Surface, Smart, Lens, Shape, and the Blur Gallery: Tilt-Shift, Iris, Field, Spin, Path), sharpening, Reduce Noise, distortions (Twirl, Wave, Ripple, Displace, Shear, Zig Zag…), Pixelate, Stylize (Oil Paint, Wind, Extrude…), Render (Clouds, Fibers, Lens Flare, Lighting Effects) and more.
-      &lt;br&gt;&lt;br&gt;
-      Run filters on a smart object and they stay editable: change, hide, reorder or mask them at any time.
-      &lt;br&gt;&lt;br&gt;
-      Large-radius blurs use running-sum box passes across all cores: a radius-180 Gaussian on 3.6 MP takes under a second.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-transform.jpg&quot; alt=&quot;Free Transform handles around a rotated copy of Ansel Adams&#039; The Tetons and the Snake River, with the History panel listing Open, Duplicate Layer, Free Transform and other steps&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;Free Transform on a rotated print, with every step listed in History.&lt;br&gt;&lt;i&gt;The Tetons and the Snake River&lt;/i&gt;, Ansel Adams, 1942&lt;/sub&gt;
-      &lt;h3&gt;Shape it any way you like&lt;/h3&gt;
-      Free Transform with scale, rotate, skew, distort and perspective; exact 90° and 180° rotations and flips; Transform Again. Layers, type, shapes, masks and selections all transform together.
-      &lt;br&gt;&lt;br&gt;
-      Full history, Toggle Last State and the History Brush mean every step can be undone, even one brush stroke at a time.
-    &lt;/td&gt;
-    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-      &lt;img src=&quot;docs/images/photocraft-export-light.jpg&quot; alt=&quot;The Export As dialog in the light theme over Klimt&#039;s The Kiss: JPG at quality 90, scaled to 50 percent, with a preview and an estimated size of about 684K&quot; width=&quot;100%&quot;&gt;
-      &lt;br&gt;
-      &lt;sub&gt;Export As in the light theme, with a preview and a file-size estimate.&lt;br&gt;&lt;i&gt;The Kiss&lt;/i&gt;, Gustav Klimt, 1907–1908&lt;/sub&gt;
-      &lt;h3&gt;Ship it anywhere&lt;/h3&gt;
-      Export As with format, quality, transparency and scale, plus a preview and an instant file-size estimate. Quick Export to PNG in one click.
-      &lt;br&gt;&lt;br&gt;
-      Choose a dark Pro theme, the airy Studio themes, or a Classic look.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
+If you believe you have found a security vulnerability in Turborepo, we encourage you to responsibly disclose this and not open a public issue. We will investigate all legitimate reports. Email `security@vercel.com` to disclose any security vulnerabilities.
 
-&lt;br&gt;
+https://security.vercel.com/
 
-## Everything in the box
+## Telemetry and data collection
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-      &lt;h4&gt;🧰 71 tools&lt;/h4&gt;
-      Move · Artboard · Rectangular and Elliptical Marquee · Single Row Marquee · Single Column Marquee · Selection Brush · Lasso · Polygonal Lasso · Magnetic Lasso · Object Selection · Quick Selection · Magic Wand · Crop · Perspective Crop · Slice · Slice Select · Frame · Eyedropper · Color Sampler · Ruler · Note · Count · Remove · Spot Healing Brush · Healing Brush · Patch · Content-Aware Move · Red Eye · Brush · Pencil · Mixer Brush · Color Replacement · Clone Stamp · Pattern Stamp · History Brush · Art History Brush · Eraser · Background Eraser · Magic Eraser · Gradient · Paint Bucket · Blur · Sharpen · Smudge · Adjustment Brush · Dodge · Burn · Sponge · Pen · Freeform Pen · Curvature Pen · Add Anchor Point · Delete Anchor Point · Convert Point · Horizontal and Vertical Type · Horizontal and Vertical Type Mask · Path Selection · Direct Selection · Rectangle · Ellipse · Triangle · Polygon · Star · Line · Custom Shape · Hand · Rotate View · Zoom
-    &lt;/td&gt;
-    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-      &lt;h4&gt;🖌️ A real brush engine&lt;/h4&gt;
-      Shape Dynamics, Scattering, Texture, Dual Brush, Color Dynamics, Transfer, Brush Pose, Wet Edges, Build-up and Smoothing (including Pulled String), driven by pen pressure, tilt, rotation and direction. Brush presets, Define Brush from Selection, and deterministic, replayable strokes.
-    &lt;/td&gt;
-    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-      &lt;h4&gt;🗃️ Layers, done properly&lt;/h4&gt;
-      Groups, clipping masks, pixel and vector masks, fill layers (solid, gradient and pattern), adjustment layers, live smart objects with smart filters and lossless transforms and warps, multi-layer selection with align, distribute and link, alpha channels and Quick Mask, 27 Photoshop blend modes plus six Paint.NET variants, opacity and fill, locks, colour labels, a layer kind filter, merge, flatten, rasterize, Layer via Copy/Cut, Paste Into.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-      &lt;h4&gt;🎨 Any colour, any depth&lt;/h4&gt;
-      RGB, Grayscale, CMYK and Lab documents at 8, 16 and 32 bits per channel. Bit depth and colour model are runtime data, so every tool works at every depth.
-      &lt;br&gt;&lt;br&gt;
-      Real ICC colour management in pure Rust: embedded profiles, Assign and Convert to Profile with all four rendering intents and black point compensation, soft proofing (⌘Y) and Gamut Warning (⇧⌘Y) on the GPU.
-    &lt;/td&gt;
-    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-      &lt;h4&gt;🗂️ Formats&lt;/h4&gt;
-      PSD and PSB, layered TIFF (Photoshop&#039;s layer data in the TIFF, read and written in either byte order), &lt;a href=&quot;docs/pdn.md&quot;&gt;Paint.NET PDN3 (read, with editable layers and all 14 blend modes)&lt;/a&gt;, &lt;a href=&quot;docs/ora.md&quot;&gt;OpenRaster (read and write, with layers, groups and blend modes, for Krita, MyPaint and GIMP)&lt;/a&gt;, &lt;a href=&quot;docs/xcf.md&quot;&gt;GIMP XCF (read, with layers, groups, masks, blend modes, channels and the selection)&lt;/a&gt;, &lt;a href=&quot;docs/kra.md&quot;&gt;Krita .kra (read, with paint layers, groups, blend modes and transparency masks)&lt;/a&gt;, SVG (opens as shape layers, places as a vector Smart Object), plus flat PNG, JPEG, TIFF, WebP (lossy and lossless), GIF, BMP, TGA, ICO, QOI, PNM, OpenEXR, Radiance HDR and FITS (astronomy images: 8/16-bit and 32-bit float, gray or RGB, header kept), and the native &lt;code&gt;.pcraft&lt;/code&gt; format. Flat formats retain the depths they support: PNG keeps 8/16-bit samples, TIFF keeps 8/16-bit and 32-bit float samples, and OpenEXR keeps half/float samples; JPEG, WebP and the other 8-bit formats reduce higher-depth samples with an export warning. See the &lt;a href=&quot;https://github.com/storytold/craft-libs/tree/main/crates/image-codecs#capability-matrix-default-build&quot;&gt;codec capability matrix&lt;/a&gt; for each format. HEIC photos from iPhone and Mac are read-only (included in official builds; optional &lt;code&gt;--features heif&lt;/code&gt; for source builds). AVIF is write-only with the optional &lt;code&gt;avif&lt;/code&gt; build feature; AVIF decoding and JPEG XL are unavailable. Affinity documents (&lt;code&gt;.af&lt;/code&gt;, &lt;code&gt;.afdesign&lt;/code&gt;, &lt;code&gt;.afphoto&lt;/code&gt;, &lt;code&gt;.afpub&lt;/code&gt;) open natively, read only, with artboards, layers, vectors, text, images and masks; effects, adjustments and other unsupported parts are listed in a warning, and Affinity export is unavailable.
-    &lt;/td&gt;
-    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
-      &lt;h4&gt;🪄 The everyday essentials&lt;/h4&gt;
-      Auto Tone, Contrast and Color · Equalize · Image and Canvas Size · Crop and Trim · Reveal All · Edit › Fill and Stroke · Copy Merged · Paste in Place · guides, rulers, grid and snapping · Actions record and replay · a command palette (⌘F).
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;br&gt;
-
-## PSD without compromise
-
-PhotoCraft&#039;s PSD support is a standalone crate written from Adobe&#039;s public specification and tested against a corpus of real-world files.
-
-- **Faithful round trips:** opening and re-saving a document renders the same for 307 of the 309 files in the psd-tools test set and 169 of 170 in our mixed ag-psd/psd-tools set (`crates/io/tests/it/corpus.rs`; fetch the psd-tools set with `cargo xtask corpus --psd-tools`), and anything we don&#039;t model yet (raw blocks, descriptors, extras) is carried over instead of being dropped. A re-saved file is not byte-identical to its source: PhotoCraft rewrites image resources, layer records and the composite. Only the standalone `craft-psd` crate, parsing and writing a file without the document model, reproduces every parseable corpus file byte for byte (`craft-psd/tests/it/corpus.rs`).
-- **Pixels that match:** a composite oracle compares our render with Photoshop&#039;s own merged image, covering gradient interpolation (Classic, Perceptual and Linear), layer effects, shape strokes, clipping and fill opacity.
-- **Large documents:** PSB, 16 and 32-bit files, and CMYK and Lab documents open natively.
-
-## Built for agents
-
-Every menu item, tool and dialog runs a command from one registry of 500+ commands. The UI, the CLI, the JSON control channel and the MCP server all call the same commands, so anything you can click, a script or an AI agent can do too.
-
-```sh
-# Headless: open, edit, save
-photocraft-cli run wave.psd \
-  --cmd filter.sharpen.smartSharpen     --params &#039;{&quot;amount&quot;:80}&#039; \
-  --cmd layer.newAdjustmentLayer.curves --params &#039;{&quot;points&quot;:[[0,0],[64,48],[192,212],[255,255]]}&#039; \
-  --out wave-final.png
-
-# Apply one action list to a folder of images
-photocraft-cli batch --actions grade.json --in ./raw --out ./graded
-
-# Every subcommand explains itself
-photocraft-cli batch --help
-
-# Let an agent drive it over MCP (headless, or bridged to the running app)
-photocraft-cli mcp
-```
-
-The desktop app also offers an authenticated, loopback-only control channel (`photocraft --control`) for inspecting UI state, driving tools with pointer events, and taking offscreen screenshots. Every image in this README was rendered that way. See [`docs/control-protocol.md`](docs/control-protocol.md).
-
-## Under the hood
-
-- **Engine first:** a pure-data document model and a command engine, with a thin egui UI on top. Layering is enforced at build time across 24 crates.
-- **Two compositors:** a CPU compositor serves as the reference oracle, and a wgpu compositor puts the canvas on the GPU. They are tested against each other.
-- **Copy-on-write tiles:** 256² sparse tiles make undo cheap and huge canvases light, and effect maps are cached per layer state.
-- **Runs in the browser:** the whole engine and UI compile to WebAssembly.
-- **Clean-room:** implemented from public specs and observed behaviour only. No proprietary code, shaders or assets.
-- **Tested:** more than 1,700 tests, including PSD round trips, synthetic generators, compositor oracles and multi-depth checks.
-
-## Get started
-
-```sh
-git clone https://github.com/storytold/photocraft
-cd photocraft
-cargo run --release -p photocraft -- image.psd   # the desktop app
-cargo test --workspace                           # the test suite
-```
-
-Japanese fonts for the UI and Type tool come from [craft-fonts](https://github.com/storytold/craft-fonts), an optional build input (desktop release builds always include it). Withou
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[dmtrKovalenko/fframes]]></title>
-            <link>https://github.com/dmtrKovalenko/fframes</link>
-            <guid>https://github.com/dmtrKovalenko/fframes</guid>
-            <pubDate>Tue, 08 Dec 2026 00:03:42 GMT</pubDate>
-            <description><![CDATA[programmatic video rendering framework that is actually fast]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/dmtrKovalenko/fframes">dmtrKovalenko/fframes</a></h1>
-            <p>programmatic video rendering framework that is actually fast</p>
-            <p>Language: Rust</p>
-            <p>Stars: 6,314</p>
-            <p>Forks: 196</p>
-            <p>Stars today: 252 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;landing/brand/fframes-wordmark-dark.svg&quot; /&gt;
-    &lt;img alt=&quot;fframes&quot; src=&quot;landing/brand/fframes-wordmark.svg&quot; width=&quot;290&quot; align=&quot;bottom&quot; /&gt;
-  &lt;/picture&gt;&amp;emsp;&amp;emsp;&lt;a href=&quot;https://trendshift.io/repositories/266160?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-266160&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/266160&quot; alt=&quot;fframes on Trendshift&quot; width=&quot;180&quot; align=&quot;bottom&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;Video vibe coding framework that is actually fast.&lt;/b&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://crates.io/crates/fframes&quot;&gt;&lt;img alt=&quot;crates.io&quot; src=&quot;https://img.shields.io/crates/v/fframes.svg&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://docs.rs/fframes&quot;&gt;&lt;img alt=&quot;docs.rs&quot; src=&quot;https://img.shields.io/docsrs/fframes&quot; /&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://x.com/fframes_rust&quot;&gt;&lt;img alt=&quot;@fframes_rust on X&quot; src=&quot;https://img.shields.io/badge/X-@fframes__rust-black.svg&quot; /&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5
-
----
-
-## What is it for 
-
-fframes is a framework for rendering videos from code. Assuming you are not going to write the thousands lines of code fora video yourself our goal is **quick and efficient** iteration speed for your AI agent, **great and useful real time preview for you**, and **fastest in industry rendering speed** (we are over 30x faster than remotion).
-
-## Get started 
-
-Start with a skill and ask your favorite AI agent to make something you want. Then iterate.
-
-```sh
-npx skills add https://fframes.studio
-```
-
-## Here is how your videos composed in the code 
-
-Every frame is an SVG tree returned by a Rust function, written with the `svgr!` macro. From
-[examples/hello-world](examples/hello-world/src/hello_world.rs), shortened: a square moves along a timeline and a line
-of text prints the current frame.
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Show the code&lt;/b&gt;&lt;/summary&gt;
-
-```rust
-impl Video for HelloWorldVideo&lt;&#039;_&gt; {
-    const FPS: usize = 30;
-    const WIDTH: usize = 1920;
-    const HEIGHT: usize = 1080;
-
-    fn duration(&amp;self) -&gt; fframes::Duration&lt;&#039;_&gt; {
-        fframes::Duration::Seconds(30.)
-    }
-
-    fn audio(&amp;self) -&gt; AudioMap&lt;&#039;_&gt; {
-        AudioMap::none()
-    }
-
-    fn render_frame(&amp;self, frame: Frame, ctx: &amp;FFramesContext) -&gt; fframes::Svgr&lt;&#039;_&gt; {
-        fframes::svgr!(
-            &lt;svg
-                xmlns=&quot;http://www.w3.org/2000/svg&quot;
-                viewBox=&quot;0 0 1920 1080&quot;
-                width={ctx.current_video_size.width}
-                height={ctx.current_video_size.height}
-            &gt;
-                &lt;rect
-                    x=&quot;400&quot;
-                    y=&quot;400&quot;
-                    width=&quot;200&quot;
-                    height=&quot;200&quot;
-                    fill=&quot;blue&quot;
-                    transform={frame.animate(fframes::timeline!(
-                        at 0., animate Transform::translate(0, 0) =&gt; Transform::translate(200, 480), Easing::Linear,
-                        at 2. =&gt; 6.0, animate Transform::translate(200, 480) =&gt; Transform::translate(750, -400), Easing::Linear,
-                        at 6.0 =&gt; 10.0, animate Transform::translate(750, -400) =&gt; Transform::translate(1310, 480), Easing::Linear,
-                    ))}
-                /&gt;
-
-                &lt;text
-                    x=&quot;100&quot;
-                    y=&quot;440&quot;
-                    font-family=&quot;JetBrains Mono&quot;
-                    font-size=&quot;74&quot;
-                    font-weight=&quot;500&quot;
-                    fill=&quot;#3b5563&quot;
-                &gt;
-                    {format!(&quot;This frame index: {}, second: {:.2}&quot;, frame.index, frame.seconds())}
-                &lt;/text&gt;
-            &lt;/svg&gt;
-        )
-    }
-}
-```
-
-&lt;/details&gt;
-
-## Inspiration
-
-Here is a list of some of the examples we store in the repo. Feel free to ~~inspire~~ steal them for your videos. Click an example name to browse its source, or a poster for a preview.
-
-#### [fframes-intro](examples/fframes-intro)
-
-The 128 second [launch video](https://x.com/0xfflock/status/2104432561200279774), everything placed on the beat grid of its soundtrack.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/9fdfd7b6-121b-4b49-bbf4-6f34d240f3a5&quot;&gt;
-  &lt;img alt=&quot;Watch fframes-intro&quot; src=&quot;examples/_previews/fframes-intro.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [made-of-motion](examples/made-of-motion)
-
-A 20 second promo with pixel objects, a perspective carousel, thermal shaders and per-exposure vector ink, an adaptation of a reference film.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/3c51ccae-3541-4c79-817c-f544cf83e415&quot;&gt;
-  &lt;img alt=&quot;Watch made-of-motion&quot; src=&quot;examples/_previews/made-of-motion.jpg&quot; width=&quot;480&quot; /&gt;
-&lt;/a&gt;
-
-#### [hello-world](examples/hello-world)
-
-A simple &quot;hello world&quot; video. A good start if you want to really read the code.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/4731c533-c120-44d0-8022-e09600d0c52f&quot;&gt;
-  &lt;img alt=&quot;Watch hello-world&quot; src=&quot;examples/_previews/hello-world.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [arm](examples/arm)
-
-An animated robo arm movement video using 3D capabilities.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/f752ebc6-6d7c-4304-abb6-27becc64801c&quot;&gt;
-  &lt;img alt=&quot;Watch arm&quot; src=&quot;examples/_previews/arm.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [signal-lab](examples/signal-lab)
-
-A 24 second motion study: product UI, data storytelling and a technical explainer.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/d03e5fe7-4782-4a67-9571-e435ed367477&quot;&gt;
-  &lt;img alt=&quot;Watch signal-lab&quot; src=&quot;examples/_previews/signal-lab.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-
-#### [beta](examples/beta)
-
-A complicated multi-scene example (our beta announce video).
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/fee736cc-e6e4-4ad6-b2a8-ca2ad287ab53&quot;&gt;
-  &lt;img alt=&quot;Watch beta&quot; src=&quot;examples/_previews/beta.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [marketing](examples/marketing)
-
-Our announcement video from 2021. With audio visualization.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/963e7f80-e13a-44a2-95de-63684e175006&quot;&gt;
-  &lt;img alt=&quot;Watch marketing&quot; src=&quot;examples/_previews/marketing.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [shaders](examples/shaders)
-
-GPU shader layers composed with SVG: an SkSL background and a Shadertoy raymarcher clipped into a card.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/2a97f8d0-abb9-4b24-9149-cde560b1efcb&quot;&gt;
-  &lt;img alt=&quot;Watch shaders&quot; src=&quot;examples/_previews/shaders.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [shader-mode](examples/shader-mode)
-
-A 31-second shader promo with reference audio, a moving panel wall, native preview footage and 18 GPU shader programs, rendered with Skia on Metal or Vulkan.
-
-The preview is silent: its soundtrack is not in the repository.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/53bed61f-6478-471b-81c1-125a3054ee18&quot;&gt;
-  &lt;img alt=&quot;Watch shader-mode&quot; src=&quot;examples/_previews/shader-mode.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [neon-triangle](examples/neon-triangle)
-
-A minimal shader clip built to make banding and motion artifacts easy to spot.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/8f15791f-0dc4-4589-bec4-c63e4ec0f912&quot;&gt;
-  &lt;img alt=&quot;Watch neon-triangle&quot; src=&quot;examples/_previews/neon-triangle.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-
-#### [svg-in-3d](examples/svg-in-3d)
-
-An svgr UI on the screen of a turning 3D monitor, showing a 3D cube with the svgr logo: four nested levels of SVG and 3D that never leave the GPU.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/09432a37-4bd9-42ac-b068-ce92f59695af&quot;&gt;
-  &lt;img alt=&quot;Watch svg-in-3d&quot; src=&quot;examples/_previews/svg-in-3d.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [captions](examples/captions)
-
-A showcase of different effects available for `Captions` module in fframes
-
-&lt;a href=&quot;examples/_previews/captions.png&quot;&gt;
-  &lt;img alt=&quot;Caption presets and custom word highlights&quot; src=&quot;examples/_previews/captions.png&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [audio-announce](examples/audio-announce)
-
-Beautiful sound waves audio visualization + subtitles for your video.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/2b6706b8-562d-41fe-97aa-cc8198980001&quot;&gt;
-  &lt;img alt=&quot;Watch audio-announce&quot; src=&quot;examples/_previews/audio-announce.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [podcast](examples/podcast)
-
-An audio visualization for a podcast placeholder video.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/602f32c6-4c4c-4d07-b5e9-da5e9dfe80ad&quot;&gt;
-  &lt;img alt=&quot;Watch podcast&quot; src=&quot;examples/_previews/podcast.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [teej-podcast](examples/teej-podcast)
-
-Teej&#039;s podcast with 2 speakers video and chapters visualization.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/fb57ae04-f908-4787-9ef0-bd440d36b1a4&quot;&gt;
-  &lt;img alt=&quot;Watch teej-podcast&quot; src=&quot;examples/_previews/teej-podcast.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-
-#### [tiktok](examples/tiktok)
-
-A TikTok-like vertical video with audio visualization 
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/20dda3c9-8c44-4ea9-9663-860527d635be&quot;&gt;
-  &lt;img alt=&quot;Watch tiktok&quot; src=&quot;examples/_previews/tiktok.jpg&quot; width=&quot;240&quot; /&gt;
-&lt;/a&gt;
-
-#### [lottie](examples/lottie)
-
-An 18 second vertical launch video for Lottie support: every animation is a Lottie file and the music is synthesized in Rust.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/3736d334-624b-42b5-870d-0afd39cfe3ff&quot;&gt;
-  &lt;img alt=&quot;Watch lottie&quot; src=&quot;examples/_previews/lottie.jpg&quot; width=&quot;240&quot; /&gt;
-&lt;/a&gt;
-
-#### [conference-splash-screen](examples/conference-splash-screen)
-
-One splash screen per conference talk, rendered in batch.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/066d349e-aad6-4d03-b76b-25ad8ccdf8eb&quot;&gt;
-  &lt;img alt=&quot;Watch conference-splash-screen&quot; src=&quot;examples/_previews/conference-splash-screen.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [low-poly-art](examples/low-poly-art)
-
-A renderer stress test: animal art with a lot of polygons.
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/71f0b506-e37b-4e56-8064-b9bbc57cdfad&quot;&gt;
-  &lt;img alt=&quot;Watch low-poly-art&quot; src=&quot;examples/_previews/low-poly-art.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-#### [pixel-memory](examples/pixel-memory)
-
-My dog&#039;s memorial video generator (totally randomized).
-
-&lt;a href=&quot;https://github.com/user-attachments/assets/fdddfc5e-72f2-4e5f-8ebe-892b9025ee1f&quot;&gt;
-  &lt;img alt=&quot;Watch pixel-memory&quot; src=&quot;examples/_previews/pixel-memory.jpg&quot; width=&quot;640&quot; /&gt;
-&lt;/a&gt;
-
-## Without an agent
-
-```sh
-cargo install --locked cargo-fframes
-cargo fframes new my-video
-cd my-video &amp;&amp; cargo run --release -- preview
-```
-
-From this repository, preview any example with `just preview &lt;example&gt;`:
-
-```sh
-just preview hello-world
-just preview teej-podcast --software-decode
-```
-
-The preview timeline sits below landscape and square videos and to the left of portrait videos.
-Drag the filmstrip to scrub, or click a scene marker to pause on its first frame. Use `[` and `]`
-to jump between scenes and `,` and `.` to step one frame. Press `Space` to play or pause, or `T`
-to hide the timeline and expand the video.
-
-On macOS the studio tries VideoToolbox for supported source videos and falls back to software
-for unsupported formats. `preview --software-decode` uses the CPU for decoding while keeping
-the selected drawing backend. Playback and filmstrip workers release idle source decoders.
-The GPU preview draws each scene through Skia directly into the window drawable or swapchain.
-The default buffer holds up to four prepared scene trees, and only the frame under the pointer
-is prepared while you drag the timeline. Decoders reuse the pixel buffers of frames that no
-scene tree holds any more. The native player can also draw through Skia on the CPU, directly
-into the window buffer. This is separate from the tiny-skia project backend selected by
-`cargo fframes new --backend cpu`.
-
-`cargo fframes new` takes `--template single-scene|multi-scene`, `--format landscape|portrait|square|uhd`, `--fps`,
-`--title` and `--backend`. On macOS and Linux (arm64, x86_64) the first build downloads prebuilt Skia and ffmpeg
-libraries and takes under a minute on a fast machine; other targets and feature combinations
-compile them from source (up to ~20 minutes). Later builds take seconds. To track `main`, install with
-`--git https://github.com/dmtrKovalenko/fframes`.
-
-A project generated with `--backend cpu` skips Skia and does not include the `preview` command.
-To inspect a frame without the preview window, run:
-
-```sh
-cargo fframes new my-cpu-video --backend cpu --yes
-cd my-cpu-video &amp;&amp; cargo run --release -- frame 1s
-```
-
-## Requirements
-
-[Rust](https://www.rust-lang.org/learn/get-started) and, for working on the editor, [NodeJS](https://nodejs.org/en/download/).
-fframes links ffmpeg&#039;s libav libraries statically. A prebuilt build is downloaded for macOS and Linux (arm64 and x86_64) and
-compiled from source for other targets or `FFMPEG_FORCE_BUILD=1`; either way the system encoders they link against have to be installed.
-
-The examples enable `fframes/build-portable` on native non-Windows targets. CI builds the
-whole workspace, combining the examples&#039; x264, x265, VPX and Opus features; no published
-FFmpeg archive currently matches that combination, so it falls back to a source build.
-Without `build-portable`, that build uses `-march=native -mtune=native`. Caching it and
-restoring it on a runner with a different CPU can cause `SIGILL` (illegal instruction).
-The feature omits those flags for source builds while keeping matching prebuilt downloads
-enabled, and also applies to FFmpeg used by the compile-time media macro.
-
-Within this workspace, use the same setting for native builds that will be cached or run on
-other machines:
-
-```toml
-[target.&#039;cfg(not(any(target_arch = &quot;wasm32&quot;, windows)))&#039;.dependencies]
-fframes = { workspace = true, features = [&quot;build-portable&quot;] }
-```
-
-`build-portable` also enables FFmpeg&#039;s source-build support, so the examples exclude Windows
-(which links a shared FFmpeg installation) and browser targets. Setting `FFMPEG_MARCH` or
-`FFMPEG_MTUNE`, even to an empty string, bypasses prebuilt downloads; prefer the feature when
-you want portable source fallbacks and prebuilt downloads.
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;macOS&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-brew install pkg-config ffmpeg x264 x265 opus nasm ninja
-```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Linux&lt;/b&gt;&lt;/summary&gt;
-
-for debian based distros:
-```sh
-sudo apt-get install -y yasm nasm ffmpeg libx264-dev libx265-dev libopus-dev libclang-dev clang ninja-build libvpx-dev libasound2-dev
-```
-
-for arch based distros:
-```sh
-sudo pacman -S ninja yasm nasm ffmpeg x264 x265 opus clang
-```
-
-for nix users:
-```sh
-nix-shell
-```
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Windows&lt;/b&gt;&lt;/summary&gt;
-
-On Windows ffmpeg is not compiled from source. Instead fframes links a prebuilt **FFmpeg 9.0** shared build
-(for example `ffmpeg-n9.0-latest-win64-gpl-shared-9.0.zip` from [BtbN/FFmpeg-Builds](https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest))
-and needs LLVM for bindgen:
-
-```powershell
-winget install LLVM.LLVM
-# unzip the ffmpeg build somewhere, then point the build to it:
-$env:FFMPEG_DIR = &quot;C:\ffmpeg-n9.0-latest-win64-gpl-shared-9.0&quot;
-$env:LIBCLANG_PATH = &quot;C:\Program Files\LLVM\bin&quot;
-# the ffmpeg DLLs must be reachable when building (proc macros load them) and running
-$env:PATH = &quot;$env:FFMPEG_DIR\bin;$env:PATH&quot;
-```
-
-`vcpkg install ffmpeg` works as well instead of `FFMPEG_DIR`. Codecs come from the prebuilt build, so leave the
-codec features (`h264`, `h265`, ...) off: they request a from-source ffmpeg build which is not supported on Windows.
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Codecs&lt;/b&gt;&lt;/summary&gt;
-
-Cargo features of the `fframes` crate choose which codecs and hardware acceleration libraries are linked:
-
-```toml
-[dependencies]
-# this will enable and try to link libx264 during the build
-fframes = { version = &quot;1&quot;, features = [&quot;h264&quot;, &quot;libav-agree-gpl&quot;] }
-```
-
-All the build and linking of codecs and other system libs are leveraging the ffmpeg build system, so for
-troubleshooting please refer the [ffmpeg compilation guide](https://trac.ffmpeg.org/wiki/CompilationGuide).
-
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;Troubleshooting&lt;/b&gt;&lt;/summary&gt;
-
-- **Build fails in `ffmpeg-sys-fframes`:** a system library from the list above is missing (`nasm`, `pkg-config`, the codec packages).
-- **Build fails in the Skia bindings with a bindgen or libclang error** (only when Skia is compiled from source, e.g. with
-  both `metal` and `vulkan` enabled): point `LIBCLANG_PATH` at a working libclang,
-  on macOS Xcode&#039;s: `export LIBCLANG_PATH=$(xcode-select -p)/Toolchains/XcodeDefault.xctoolchain/usr/lib`.
-- **Text renders in the wrong font:** `inspect` reports `No match for ... font-family`; put the font file in the
-  project&#039;s `media/` folder and use its exact family name.
-
-&lt;/details&gt;
-
-## Working on fframes
-
-Agents working on fframes itself should start from [AGENTS.md](AGENTS.md). For humans, install the
-[just](https://github.com/casey/just) command runner and init the repo:
-
-```bash
-npm install --global pnpm # the package manager for the nodejs based editor
-cargo install --locked just cargo-watch wasm-bindgen-cli wasm-pack
-just init-repo
-just watch-editor # in a separate terminal, to work on the editor
-```
-
-## License
-
-fframes is released under the [MIT License](./LICENSE.txt).
+Turborepo collects telemetry regarding usage of Turborepo. This information is used to shape the Turborepo roadmap and prioritize features. You can learn more about the data collected, how it&#039;s used, and how to opt out at https://turborepo.dev/docs/telemetry.
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
