@@ -4,24 +4,124 @@
         <title>GitHub Trending Today for rust - Rust Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for rust.</description>
-        <lastBuildDate>Fri, 11 Dec 2026 00:04:50 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 00:04:15 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
         <copyright>All rights reserved 2026, GitHub</copyright>
         <item>
+            <title><![CDATA[zed-industries/gpui]]></title>
+            <link>https://github.com/zed-industries/gpui</link>
+            <guid>https://github.com/zed-industries/gpui</guid>
+            <pubDate>Sat, 12 Dec 2026 00:04:15 GMT</pubDate>
+            <description><![CDATA[A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a></h1>
+            <p>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p>
+            <p>Language: Rust</p>
+            <p>Stars: 5,387</p>
+            <p>Forks: 255</p>
+            <p>Stars today: 1,080 stars today</p>
+            <h2>README</h2><pre># GPUI
+
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)
+[![Crates.io](https://img.shields.io/crates/v/gpui.svg)](https://crates.io/crates/gpui)
+[![Downloads](https://img.shields.io/crates/d/gpui.svg)](https://crates.io/crates/gpui)
+[![Docs](https://docs.rs/gpui/badge.svg)](https://docs.rs/gpui)
+[![Discord](https://img.shields.io/badge/discord-%23gpui-7389D8.svg?logo=discord&amp;logoColor=ffffff)](https://discord.com/invite/zedindustries)
+
+## What is GPUI?
+
+GPUI is a GPU-accelerated UI framework for Rust from the creators of [Zed](https://zed.dev) and [Delta](https://delta.dev). It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.
+
+## Pre-1.0 Status
+
+GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes.
+
+**Rust version:** GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (`rustup update stable`).
+
+## Design Goals
+
+* **Fast:** Draws directly on each platform&#039;s graphics API (`Metal`, `DirectX 11`, `wgpu`, WebAssembly) at 120fps.
+* **Familiar layout &amp; styling:** Flexbox layout alongside spacing, colors, borders, and hover states written as Rust method calls that read like Tailwind classes.
+* **Declarative views, explicit state:** Views build element trees from state like React, without a Virtual DOM or hooks: update a plain Rust struct, call `cx.notify()`, and GPUI draws the next frame.
+* **Proven in production:** Powers [Zed](https://zed.dev) and [Delta](https://delta.dev) every millisecond across desktop and the web.
+
+## Docs
+
+* **[Get Started Guide](https://gpui.rs/get-started):** Set up your platform toolchain and open your first interactive window.
+* **[Documentation](https://gpui.rs/docs/):** Guides on entities, contexts, views and elements, actions, async, accessibility, and testing.
+* **[GPUI Rust API Docs (`docs.rs`)](https://docs.rs/gpui):** Searchable reference for every GPUI type, trait, and styling method.
+* **[Official Examples](https://github.com/zed-industries/gpui/tree/main/crates/gpui/examples):** Runnable examples covering layout, text input, virtualized lists, custom shaders, menus, and AccessKit (`cargo run -p gpui --example hello_world`).
+
+## Optional Dependency Patches
+
+Some of GPUI&#039;s transitive dependencies have bugs that are fixed in forks but not in any release GPUI can use yet. GPUI doesn&#039;t apply these fixes itself, because Cargo ignores `[patch]` sections from dependencies. If you need a fix, add the matching entry to your application&#039;s root `Cargo.toml`:
+
+```toml
+[patch.crates-io]
+# Linux: limits idle callbacks to about 10 ms per event-loop dispatch, so a flood
+# of them can&#039;t starve input and display events. Not in any calloop release.
+calloop = { git = &quot;https://github.com/zed-industries/calloop&quot;, rev = &quot;3759371fee14c40066d64777e2a36b6ffcc22590&quot; }
+
+# Linux and other EGL users: returns an error instead of panicking when an EGL call
+# fails but eglGetError reports EGL_SUCCESS, which some drivers do. Not upstream.
+khronos-egl = { git = &quot;https://github.com/zed-industries/khronos-egl&quot;, rev = &quot;42214b36347b108fd9630ca6254b96dde59e04fe&quot; }
+
+# Windows with the `screen-capture` feature, GPUI 0.3.0 and earlier only: fixes
+# monitor names in the screen capture source list. Upstream fixed this in
+# windows-capture 2.x (NiiightmareXD/windows-capture#148), but scap still depends
+# on 1.x. Later GPUI versions don&#039;t include screen capture.
+windows-capture = { git = &quot;https://github.com/zed-industries/windows-capture.git&quot;, rev = &quot;f0d6c1b6691db75461b732f6d5ff56eed002eeb9&quot; }
+
+# Web with the `multithreaded` feature, GPUI 0.3.0 and earlier only: silences
+# wasm-bindgen&#039;s &quot;using deprecated parameters for the initialization function&quot;
+# warning that each worker thread logs at startup. Threads work the same without
+# it. Later GPUI versions depend on the fork directly.
+wasm_thread = { git = &quot;https://github.com/zed-industries/wasm_thread&quot;, rev = &quot;0cf96c7708dfb97ccf3da50347e25edcf75d6937&quot; }
+```
+
+## Community
+
+Before contributing or participating in community spaces, please read the **[Zed Code of Conduct](https://zed.dev/code-of-conduct)**.
+
+* **[Discord (`#gpui`)](https://discord.com/invite/zedindustries):** Chat with other builders and the Zed team, ask questions, and share screenshots.
+* **[GitHub Discussions](https://github.com/zed-industries/gpui/discussions):** Suggest ideas, ask architectural questions, and share projects.
+* **[Showcase &amp; Ecosystem (`gpui.rs`)](https://gpui.rs/community):** Explore apps, libraries, and tools built with or for GPUI in [Awesome GPUI](https://zed-industries.github.io/awesome-gpui/) or [add your own project](https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md).
+
+### Contributing
+
+If you&#039;d like to help improve GPUI, read the **[Contributing Guide](https://github.com/zed-industries/gpui/blob/main/CONTRIBUTING.md)**:
+
+* For bug fixes, docs, and examples, [open an issue](https://github.com/zed-industries/gpui/issues) and link your pull request to it.
+* For new core features or architectural changes, start a [GitHub Discussion](https://github.com/zed-industries/gpui/discussions) first to align with maintainers.
+
+## Thanks
+
+GPUI is the work of the team at Zed alongside everyone in the community who has contributed code, platform fixes, bug reports, docs, and ecosystem crates.
+
+## License
+
+GPUI is free, open source, and licensed under **[Apache-2.0](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)**.
+
+Bundled fonts have their own licenses in [assets/fonts](https://github.com/zed-industries/gpui/tree/main/assets/fonts). The [SVG example artwork](https://github.com/zed-industries/gpui/blob/main/crates/gpui/examples/svg/dragon.svg) is from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dragon_clip_art.svg) and is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The color-channel fixture is adapted from [Lucide Grip](https://lucide.dev/icons/grip); see its [license notice](https://github.com/zed-industries/gpui/blob/main/crates/gpui/examples/image/color.svg.LICENSE).
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
             <title><![CDATA[magnitudedev/magnitude]]></title>
             <link>https://github.com/magnitudedev/magnitude</link>
             <guid>https://github.com/magnitudedev/magnitude</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:50 GMT</pubDate>
+            <pubDate>Sat, 12 Dec 2026 00:04:14 GMT</pubDate>
             <description><![CDATA[Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/magnitudedev/magnitude">magnitudedev/magnitude</a></h1>
             <p>Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.</p>
             <p>Language: Rust</p>
-            <p>Stars: 16,429</p>
-            <p>Forks: 1,381</p>
-            <p>Stars today: 1,741 stars today</p>
+            <p>Stars: 17,561</p>
+            <p>Forks: 1,499</p>
+            <p>Stars today: 1,422 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/brand/icon-dark.svg&quot;&gt;
@@ -119,393 +219,423 @@ Yes. Magnitude is 100% free and open source under Apache 2.0. Prompts, files, an
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[zed-industries/gpui]]></title>
-            <link>https://github.com/zed-industries/gpui</link>
-            <guid>https://github.com/zed-industries/gpui</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:49 GMT</pubDate>
-            <description><![CDATA[A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀]]></description>
+            <title><![CDATA[ruvnet/RuView]]></title>
+            <link>https://github.com/ruvnet/RuView</link>
+            <guid>https://github.com/ruvnet/RuView</guid>
+            <pubDate>Sat, 12 Dec 2026 00:04:13 GMT</pubDate>
+            <description><![CDATA[π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a></h1>
-            <p>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p>
+            <h1><a href="https://github.com/ruvnet/RuView">ruvnet/RuView</a></h1>
+            <p>π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.</p>
             <p>Language: Rust</p>
-            <p>Stars: 4,509</p>
-            <p>Forks: 145</p>
-            <p>Stars today: 948 stars today</p>
-            <h2>README</h2><pre># GPUI
+            <p>Stars: 107,051</p>
+            <p>Forks: 13,936</p>
+            <p>Stars today: 211 stars today</p>
+            <h2>README</h2><pre># π RuView
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)
-[![Crates.io](https://img.shields.io/crates/v/gpui.svg)](https://crates.io/crates/gpui)
-[![Downloads](https://img.shields.io/crates/d/gpui.svg)](https://crates.io/crates/gpui)
-[![Docs](https://docs.rs/gpui/badge.svg)](https://docs.rs/gpui)
-[![Discord](https://img.shields.io/badge/discord-%23gpui-7389D8.svg?logo=discord&amp;logoColor=ffffff)](https://discord.com/invite/zedindustries)
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://cognitum.one/seed&quot;&gt;
+    &lt;img src=&quot;assets/ruview-hero-h3-v3.gif&quot; alt=&quot;RuView - WiFi DensePose — animated visualization of real-time pose estimation, breathing, and heart-rate sensing through WiFi&quot; width=&quot;100%&quot;&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 
-## What is GPUI?
+[![RuView: spaces become signals, with an animated conceptual RF field](assets/readme/hero-spatial-v6.svg)](docs/user-guide.md)
 
-GPUI is a GPU-accelerated UI framework for Rust from the creators of [Zed](https://zed.dev) and [Delta](https://delta.dev). It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.
+&lt;table&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot; width=&quot;33%&quot;&gt;&lt;a href=&quot;docs/user-guide.md&quot;&gt;&lt;img src=&quot;assets/readme/nav-start-spatial-v4.svg&quot; width=&quot;180&quot; alt=&quot;Start here&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;docs/user-guide.md&quot;&gt;Start here&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot; width=&quot;33%&quot;&gt;&lt;a href=&quot;firmware/esp32-csi-node/README.md&quot;&gt;&lt;img src=&quot;assets/readme/nav-hardware-spatial-v4.svg&quot; width=&quot;180&quot; alt=&quot;Hardware&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;firmware/esp32-csi-node/README.md&quot;&gt;Hardware&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot; width=&quot;33%&quot;&gt;&lt;a href=&quot;https://huggingface.co/ruvnet/wifi-densepose-pretrained&quot;&gt;&lt;img src=&quot;assets/readme/nav-models-spatial-v4.svg&quot; width=&quot;180&quot; alt=&quot;Models&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;https://huggingface.co/ruvnet/wifi-densepose-pretrained&quot;&gt;Models&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td align=&quot;center&quot; width=&quot;33%&quot;&gt;&lt;a href=&quot;harness/ruview/README.md&quot;&gt;&lt;img src=&quot;assets/readme/nav-agents-spatial-v4.svg&quot; width=&quot;180&quot; alt=&quot;AI toolkit&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;harness/ruview/README.md&quot;&gt;AI toolkit&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot; width=&quot;33%&quot;&gt;&lt;a href=&quot;docs/integrations/home-assistant.md&quot;&gt;&lt;img src=&quot;assets/readme/nav-home-spatial-v4.svg&quot; width=&quot;180&quot; alt=&quot;Smart home&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;docs/integrations/home-assistant.md&quot;&gt;Smart home&lt;/a&gt;&lt;/td&gt;
+&lt;td align=&quot;center&quot; width=&quot;33%&quot;&gt;&lt;a href=&quot;https://cognitum.one/seed&quot;&gt;&lt;img src=&quot;assets/readme/nav-seed-spatial-v4.svg&quot; width=&quot;180&quot; alt=&quot;Cognitum Seed&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;https://cognitum.one/seed&quot;&gt;Cognitum Seed&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
 
-## Pre-1.0 Status
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://ruos.cognitum.one&quot;&gt;
+    &lt;img src=&quot;assets/ruos-animated.svg&quot; alt=&quot;RuView — WiFi becomes spatial awareness, with Ruflo coordination and a ruOS sensing workspace&quot; width=&quot;100%&quot;&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 
-GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes.
 
-**Rust version:** GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (`rustup update stable`).
+## **See through walls with WiFi** ##
 
-## Design Goals
+**Turn ordinary WiFi into a spatial intelligence / sensing system.** Detect people, measure breathing and heart rate, track movement, and monitor rooms — through walls, in the dark, with no cameras or wearables. Just physics.
 
-* **Fast:** Draws directly on each platform&#039;s graphics API (`Metal`, `DirectX 11`, `wgpu`, WebAssembly) at 120fps.
-* **Familiar layout &amp; styling:** Flexbox layout alongside spacing, colors, borders, and hover states written as Rust method calls that read like Tailwind classes.
-* **Declarative views, explicit state:** Views build element trees from state like React, without a Virtual DOM or hooks: update a plain Rust struct, call `cx.notify()`, and GPUI draws the next frame.
-* **Proven in production:** Powers [Zed](https://zed.dev) and [Delta](https://delta.dev) every millisecond across desktop and the web.
+Works natively with the four major smart-home ecosystems: **[Home Assistant](docs/integrations/home-assistant.md)** via the HA-DISCO MQTT publisher, **[Apple Home &amp; HomePod](docs/user-guide-apple-homepod.md)** as a discoverable HAP-1.1 bridge, **[Google Home](docs/integrations/home-assistant.md)** + **[Amazon Alexa](docs/integrations/home-assistant.md)** via the same HA bridge or a [Matter](docs/adr/ADR-122-bfld-ruview-ha-matter-exposure.md) endpoint. Siri, Google Assistant, and Alexa can voice presence and vitals by room with zero custom skills.
 
-## Docs
+[![Works with Home Assistant](https://img.shields.io/badge/Works%20with-Home%20Assistant-blue?logo=home-assistant&amp;logoColor=white&amp;labelColor=41BDF5)](docs/integrations/home-assistant.md) [![Works with Matter](https://img.shields.io/badge/Works%20with-Matter-blue?labelColor=4285F4)](docs/adr/ADR-122-bfld-ruview-ha-matter-exposure.md) [![Works with Apple Home](https://img.shields.io/badge/Works%20with-Apple%20Home-black?logo=apple)](docs/user-guide-apple-homepod.md) [![Works with Google Home](https://img.shields.io/badge/Works%20with-Google%20Home-blue?logo=googlehome)](docs/integrations/home-assistant.md) [![Works with Alexa](https://img.shields.io/badge/Works%20with-Alexa-blue?logo=amazon&amp;logoColor=white&amp;labelColor=00CAFF)](docs/integrations/home-assistant.md)
 
-* **[Get Started Guide](https://gpui.rs/get-started):** Set up your platform toolchain and open your first interactive window.
-* **[Documentation](https://gpui.rs/docs/):** Guides on entities, contexts, views and elements, actions, async, accessibility, and testing.
-* **[GPUI Rust API Docs (`docs.rs`)](https://docs.rs/gpui):** Searchable reference for every GPUI type, trait, and styling method.
-* **[Official Examples](https://github.com/zed-industries/gpui/tree/main/crates/gpui/examples):** Runnable examples covering layout, text input, virtualized lists, custom shaders, menus, and AccessKit (`cargo run -p gpui --example hello_world`).
+&gt; Drop into any **Home Assistant** install with one `--mqtt` flag. Or pair into **Apple Home / Google Home / Alexa / SmartThings** as a Matter Bridge. Ships 21 entities per node (11 raw signals + 10 inferred semantic states: someone-sleeping, possible-distress, room-active, elderly-inactivity-anomaly, meeting-in-progress, bathroom-occupied, fall-risk-elevated, bed-exit, no-movement, multi-room-transition) plus 3 starter HA Blueprints. See [`docs/integrations/home-assistant.md`](docs/integrations/home-assistant.md) · [ADR-115](docs/adr/ADR-115-home-assistant-integration.md).
 
-## Optional Dependency Patches
+### π RuView is a WiFi sensing platform that turns radio signals into spatial intelligence.
 
-Some of GPUI&#039;s transitive dependencies have bugs that are fixed in forks but not in any release GPUI can use yet. GPUI doesn&#039;t apply these fixes itself, because Cargo ignores `[patch]` sections from dependencies. If you need a fix, add the matching entry to your application&#039;s root `Cargo.toml`:
+Every WiFi router already fills your space with radio waves. When people move, breathe, or even sit still, they disturb those waves in measurable ways. RuView captures these disturbances using Channel State Information (CSI) from low-cost ESP32 sensors and turns them into actionable data: who&#039;s there, what they&#039;re doing, and whether they&#039;re okay.
 
-```toml
-[patch.crates-io]
-# Linux: limits idle callbacks to about 10 ms per event-loop dispatch, so a flood
-# of them can&#039;t starve input and display events. Not in any calloop release.
-calloop = { git = &quot;https://github.com/zed-industries/calloop&quot;, rev = &quot;3759371fee14c40066d64777e2a36b6ffcc22590&quot; }
+[![Explore RuView sensing, models and automation](assets/readme/header-features-spatial-v4.svg)](docs/user-guide.md)
 
-# Linux and other EGL users: returns an error instead of panicking when an EGL call
-# fails but eglGetError reports EGL_SUCCESS, which some drivers do. Not upstream.
-khronos-egl = { git = &quot;https://github.com/zed-industries/khronos-egl&quot;, rev = &quot;42214b36347b108fd9630ca6254b96dde59e04fe&quot; }
+**What it senses:**
+- **Presence and occupancy** — detect people through walls, count them, track entries and exits
+- **Vital signs** — breathing rate and heart rate, contactless, while sleeping or sitting
+- **Activity recognition** — walking, sitting, gestures, falls — from temporal CSI patterns
+- **Environment mapping** — RF fingerprinting identifies rooms, detects moved furniture, spots new objects
+- **Sleep quality** — overnight monitoring with sleep stage classification and apnea screening
 
-# Windows with the `screen-capture` feature: fixes monitor names in the screen
-# capture source list. Upstream fixed this in windows-capture 2.x
-# (NiiightmareXD/windows-capture#148), but scap still depends on 1.x.
-windows-capture = { git = &quot;https://github.com/zed-industries/windows-capture.git&quot;, rev = &quot;f0d6c1b6691db75461b732f6d5ff56eed002eeb9&quot; }
+**Also included:**
 
-# Web with the `multithreaded` feature: silences wasm-bindgen&#039;s &quot;using deprecated
-# parameters for the initialization function&quot; warning that each worker thread
-# logs at startup. Threads work the same without it. Not upstream.
-wasm_thread = { git = &quot;https://github.com/zed-industries/wasm_thread&quot;, rev = &quot;0cf96c7708dfb97ccf3da50347e25edcf75d6937&quot; }
+- **Camera-free pose** — estimate 17 body keypoints from WiFi CSI
+- **Built-in model workflow** — record CSI, train models, load RVF files, and switch LoRA profiles
+- **Local automation** — HOMECORE provides state, history, automations, signed Wasm plugins, voice hooks, and HomeKit support
+- **Unified RF world model** — combine WiFi CSI, radar, UWB, and cellular sensing in one privacy-bounded scene model; accuracy is still synthetic until real-data validation
+- **Governed evidence** — attach privacy policy, uncertainty, provenance, and witness records to sensing events
+- **RuView MetaHarness** — use an AI operator to onboard, calibrate, train, verify, and check sensing claims
+
+&lt;!-- ruview-capability-cards --&gt;
+&lt;table&gt;
+&lt;tr&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;docs/user-guide.md&quot;&gt;&lt;img src=&quot;assets/readme/feature-presence-spatial-v4.svg&quot; width=&quot;580&quot; alt=&quot;Presence and motion: open documentation and current limitations&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;docs/user-guide.md&quot;&gt;Presence and motion&lt;/a&gt;&lt;/td&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;v2/crates/wifi-densepose-signal/README.md&quot;&gt;&lt;img src=&quot;assets/readme/feature-vitals-spatial-v4.svg&quot; width=&quot;580&quot; alt=&quot;Breathing and vital signals: open documentation and current limitations&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;v2/crates/wifi-densepose-signal/README.md&quot;&gt;Breathing and vital signals&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;docs/benchmarks/pose-estimation-cog.md&quot;&gt;&lt;img src=&quot;assets/readme/feature-pose-spatial-v6.svg&quot; width=&quot;580&quot; alt=&quot;Pose research and limitations: open documentation and current limitations&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;docs/benchmarks/pose-estimation-cog.md&quot;&gt;Pose research and limitations&lt;/a&gt;&lt;/td&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;firmware/esp32-csi-node/README.md&quot;&gt;&lt;img src=&quot;assets/readme/feature-edge-spatial-v4.svg&quot; width=&quot;580&quot; alt=&quot;Edge sensor mesh: open documentation and current limitations&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;firmware/esp32-csi-node/README.md&quot;&gt;Edge sensor mesh&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;docs/integrations/home-assistant.md&quot;&gt;&lt;img src=&quot;assets/readme/feature-automation-spatial-v4.svg&quot; width=&quot;580&quot; alt=&quot;Local automation: open documentation and current limitations&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;docs/integrations/home-assistant.md&quot;&gt;Local automation&lt;/a&gt;&lt;/td&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;harness/ruview/README.md&quot;&gt;&lt;img src=&quot;assets/readme/feature-agents-spatial-v4.svg&quot; width=&quot;580&quot; alt=&quot;Guided AI operator: open documentation and current limitations&quot; /&gt;&lt;/a&gt;&lt;br/&gt;&lt;a href=&quot;harness/ruview/README.md&quot;&gt;Guided AI operator&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;RuView MetaHarness&lt;/strong&gt; — guided operation for humans and AI agents&lt;/summary&gt;
+
+The RuView-specific metaharness we created is published as [`@ruvnet/ruview`](harness/ruview/README.md). It provides:
+- source-cited guidance;
+- device access for CSI nodes, radar and LiDAR;
+- firmware flashing with boot evidence;
+- one MCP server, usable over stdio or HTTP for ChatGPT, with a live console widget;
+- a Claude Code mod;
+- guarded Claude Code/Codex agents;
+- deterministic verification;
+- an honesty check for accuracy claims.
+
+Companion packages: [`homecore`](harness/homecore/README.md) (Homecore developer metaharness) and [`@ruvnet/ruview-kernel`](harness/ruview-kernel/README.md) (the vitals pipeline as WASM).
+
+```bash
+# Check the local setup and get source-cited guidance
+npx @ruvnet/ruview@0.9.1 doctor
+npx @ruvnet/ruview@0.9.1 guidance --topic sensing --query &quot;model loading&quot;
+
+# Hardware: what is plugged in, live CSI from your nodes, a 60 GHz radar kit
+npx @ruvnet/ruview@0.9.1 devices
+npx @ruvnet/ruview@0.9.1 esp32 --watch                       # ESP32 + Realtek RAC1 nodes, live view
+npx @ruvnet/ruview@0.9.1 esp32 --seconds 45 --analyze        # live CSI through the vitals kernel
+npx @ruvnet/ruview@0.9.1 mmwave --source esphome --host &lt;kit-ip&gt;
+
+# Agents: MCP over stdio, or over HTTP for ChatGPT (token-protected, read tools only)
+npx @ruvnet/ruview@0.9.1 mcp start
+RUVIEW_MCP_GRANTS=device-access npx @ruvnet/ruview@0.9.1 mcp start --http
+
+# Claude Code: a live sensing pane (/ruview), shipped in the package
+npx @ruvnet/ruview@0.9.1 mod
+
+# Run a read-only RuView agent through Codex
+npx @ruvnet/ruview@0.9.1 agent run --host codex --repo . \
+  --prompt &quot;Find the nearest tests and cite the source files&quot;
+
+# Check claims, replay the deterministic proof, search the reviewed brain
+npx @ruvnet/ruview@0.9.1 claim-check --file REPORT.md
+npx @ruvnet/ruview@0.9.1 verify
+npx @ruvnet/ruview@0.9.1 brain search --query &quot;calibration&quot;
 ```
 
-## Community
+**Safety:**
+- Agent runs are read-only by default. Workspace writes require both `--allow-write` and `--confirm`.
+- Hardware reads need the `device-access` grant.
+- Flashing and calibration never run over the HTTP transport.
+- Device-reported vitals are labelled as unvalidated.
+- Retrieved brain content is evidence, not authority.
 
-Before contributing or participating in community spaces, please read the **[Zed Code of Conduct](https://zed.dev/code-of-conduct)**.
+A single `npx ruview` package bundling all of this is ready (ADR-376). It is waiting on npm to release the unscoped name.
 
-* **[Discord (`#gpui`)](https://discord.com/invite/zedindustries):** Chat with other builders and the Zed team, ask questions, and share screenshots.
-* **[GitHub Discussions](https://github.com/zed-industries/gpui/discussions):** Suggest ideas, ask architectural questions, and share projects.
-* **[Showcase &amp; Ecosystem (`gpui.rs`)](https://gpui.rs/community):** Browse apps and community crates built with GPUI, or [add your own to awesome-gpui](https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md).
+Full walkthrough: [user guide → RuView npm toolkit](docs/user-guide.md#ruview-npm-toolkit-ruvnetruview).
 
-### Contributing
+&lt;/details&gt;
 
-If you&#039;d like to help improve GPUI, read the **[Contributing Guide](https://github.com/zed-industries/gpui/blob/main/CONTRIBUTING.md)**:
+Built on [RuVector](https://github.com/ruvnet/ruvector/) and [Cognitum Seed](https://cognitum.one), RuView runs entirely on edge hardware — an ESP32 mesh (as low as $9 per node) paired with a Cognitum Seed for persistent memory, cryptographic attestation, and AI integration. No cloud, no cameras, no internet required.
 
-* For bug fixes, docs, and examples, [open an issue](https://github.com/zed-industries/gpui/issues) and link your pull request to it.
-* For new core features or architectural changes, start a [GitHub Discussion](https://github.com/zed-industries/gpui/discussions) first to align with maintainers.
+The system learns each environment locally using spiking neural networks that adapt in under 30 seconds, with multi-frequency mesh scanning across 6 WiFi channels that uses your neighbors&#039; routers as free radar illuminators. Every measurement is cryptographically attested via an Ed25519 witness chain.
 
-## Thanks
+RuView turns ordinary WiFi into a contactless sensor. A $9 ESP32 board reads the radio reflections off the people in a room, and a small pretrained model — published on Hugging Face at [`ruvnet/wifi-densepose-pretrained`](https://huggingface.co/ruvnet/wifi-densepose-pretrained) — tells you who&#039;s there, how they&#039;re breathing, and how their heart rate is trending. The model fits in 8 KB (4-bit quantized) and runs in microseconds on a Raspberry Pi. (The [v2 encoder](https://huggingface.co/ruvnet/wifi-densepose-pretrained) reports an honest, label-free held-out **temporal-triplet accuracy of 82.3%** — up from 66.4% raw; the older &quot;100% presence&quot; figure was measured on a single-class recording and has been retracted in favor of this.) No cameras, no wearables, no app on the user&#039;s phone.
 
-GPUI is the work of the team at Zed alongside everyone in the community who has contributed code, platform fixes, bug reports, docs, and ecosystem crates.
+### Built for low-power edge applications
 
-## License
+[Edge modules](#edge-intelligence-adr-041) are small programs that run directly on the ESP32 sensor — no internet needed, no cloud fees, instant response.
 
-GPUI is free, open source, and licensed under **[Apache-2.0](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)**.
+[![Rust 1.85+](https://img.shields.io/badge/rust-1.85+-orange.svg)](https://www.rust-lang.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Tests: 1463](https://img.shields.io/badge/tests-1463%20passed-brightgreen.svg)](https://github.com/ruvnet/RuView)
+[![Docker: multi-arch](https://img.shields.io/badge/docker-amd64%20%2B%20arm64-blue.svg)](https://hub.docker.com/r/ruvnet/wifi-densepose)
+[![Vital Signs](https://img.shields.io/badge/vital%20signs-breathing%20%2B%20heartbeat-red.svg)](#vital-sign-detection)
+[![ESP32 Ready](https://img.shields.io/badge/ESP32--S3-CSI%20streaming-purple.svg)](#esp32-s3-hardware-pipeline)
+[![crates.io](https://img.shields.io/crates/v/wifi-densepose-ruvector.svg)](https://crates.io/crates/wifi-densepose-ruvector)
+[![Downloads](https://img.shields.io/badge/downloads-10M%2B-brightgreen.svg)](#-edge-module-catalog)
 
-Bundled fonts have their own licenses in [assets/fonts](https://github.com/zed-industries/gpui/tree/main/assets/fonts). The [SVG example artwork](https://github.com/zed-industries/gpui/blob/main/crates/gpui/examples/svg/dragon.svg) is from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dragon_clip_art.svg) and is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The color-channel fixture is adapted from [Lucide Grip](https://lucide.dev/icons/grip); see its [license notice](https://github.com/zed-industries/gpui/blob/main/crates/gpui/examples/image/color.svg.LICENSE).
-</pre>
+ 
+&gt; | What | How | Speed / scale |
+&gt; |------|-----|---------------|
+&gt; | 🫁 **Breathing rate** | Bandpass 0.1–0.5 Hz on wrapped phase, circular variance, zero-crossing BPM ([#593](https://github.com/ruvnet/RuView/issues/593)) | 6–30 BPM, real-time |
+&gt; | 💓 **Heart rate** | Bandpass 0.8–2.0 Hz, zero-crossing BPM | 40–120 BPM, real-time |
+&gt; | 👤 **Presence detection** | Trained head on Hugging Face ([`ruvnet/wifi-densepose-pretrained`](https://huggingface.co/ruvnet/wifi-densepose-pretrained); v2 encoder = 82.3% held-out temporal-triplet acc, honestly re-benchmarked) + a phase-variance fallback that needs no model | &lt; 1 ms, ~30 s ambient calibration |
+&gt; | 🧬 **CSI embeddings** | 128-dim contrastive encoder shipped on Hugging Face, 4-bit quantised variant fits in 8 KB | **164,183 emb/s** on M4 Pro |
+&gt; | 🦴 **17-keypoint pose estimation** | `cog-pose-estimation` Cog v0.0.1 — signed aarch64 + x86_64 binaries on GCS, loads `pose_v1.safetensors` via Candle (the committed `pose_v1` is a **first-cut** on-device model: PCK@20 = 3.0%, below the ADR-079 ≥35% target, and its runtime path is still a `confidence=0` stub — see [Model weights: what&#039;s real, what&#039;s not](#model-weights-whats-real-whats-not); the **82.69%** figure below is the separate published MM-Fi benchmark, not this live cog). Train your own from paired data in 2.1 s on an RTX 5080 ([ADR-101](docs/adr/ADR-101-pose-estimation-cog.md), [benchmarks](docs/benchmarks/pose-estimation-cog.md)). **SOTA on MM-Fi:** [`ruvnet/wifi-densepose-mmfi-pose`](https://huggingface.co/ruvnet/wifi-densepose-mmfi-pose) hits **82.69% torso-PCK@20** (ensemble 83.59%), beating MultiFormer (72.25%) and CSI2Pose (68.41%) on the matched MM-Fi `random_split` protocol — self-corrected and auditable on [AetherArena](https://huggingface.co/spaces/ruvnet/aether-arena) | 8.4 ms cold-start on a Pi 5 |
+&gt; | 🚶 **Motion / activity** | Motion-band power + phase acceleration | Real-time |
+&gt; | 🤸 **Fall detection** | Phase-acceleration threshold + 3-frame debounce + 5 s cooldown ([#263](https://github.com/ruvnet/RuView/issues/263)) | &lt; 200 ms |
+&gt; | 🧮 **Multi-person count** | Adaptive P95 normalisation + runtime-tunable dedup factor (`/api/v1/config/dedup-factor`, [#491](https://github.com/ruvnet/RuView/pull/491)). Six specialised learned counters available as Cogs: `occupancy-zones`, `elevator-count`, `queue-length`, `customer-flow`, `clean-room`, `person-matching` | Real-time, self-calibrating |
+&gt; | 🌍 **World model prediction** | OccWorld TransVQVAE — 15-frame future occupancy prediction, 209 ms inference, 3.4 GB VRAM on RTX 5080; fine-tune on your space with `occworld_retrain.py` ([ADR-147](docs/adr/ADR-147-nvidia-cosmos-world-foundation-model-integration.md)) | 15 frames × 200×200×16 vox |
+&gt; | 🧱 **Through-wall sensing** | Fresnel-zone geometry + multipath modeling | Up to ~5 m, signal-dependent |
+&gt; | 🧠 **Edge intelligence** | **105-cog catalog** ([ADR-102](docs/adr/ADR-102-edge-module-registry.md)) live from `app-registry.json` — health, security, building, retail, industrial, research, AI, swarm, signal, network, and developer modules. Optional Cognitum Seed adds persistent vector store + kNN + witness chain | $140 total BOM |
+&gt; | 🎯 **Camera-free pre-training** | Self-supervised contrastive encoder, 12.2M training steps on 60K frames, shipped on Hugging Face | 84 s/epoch retrain on M4 Pro |
+&gt; | 📷 **Camera-supervised fine-tune** | MediaPipe + ESP32 CSI paired training, end-to-end Candle pipeline on RTX 5080 ([ADR-079](docs/adr/ADR-079-camera-ground-truth-training.md)) | 2.1 s for 400 epochs (~5 ms/epoch) |
+&gt; | 📡 **Multi-frequency mesh** | Channel hopping across 6 bands, TDM slot scheduling ([ADR-029](docs/adr/ADR-029-ruvsense-multistatic-sensing-mode.md)) | 3× sensing bandwidth |
+&gt; | 🌐 **3D point cloud fusion** | Camera depth (MiDaS) + WiFi CSI + mmWave radar → unified spatial model | 22 ms pipeline · 19K+ points/frame |
+&gt;
+&gt; Browse the full 105-module catalog (with practical descriptions, sizes, and difficulty) below in [🧩 Edge Module Catalog](#-edge-module-catalog), or visit [seed.cognitum.one/store](https://seed.cognitum.one/store).
+&gt;
+&gt; 🤗 **Pretrained weights**: download from [`ruvnet/wifi-densepose-pretrained`](https://huggingface.co/ruvnet/wifi-densepose-pretrained) — see [Loading the pretrained model](#loading-the-pretrained-model) below for one-command setup.
+
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;Quick start options&lt;/strong&gt; — Docker, ESP32-S3/C6, Cognitum Seed, and Python&lt;/summary&gt;
+
+```bash
+# Option 1: Docker (simulated data, no hardware needed)
+docker pull ruvnet/wifi-densepose:latest
+export RUVIEW_API_TOKEN=$(openssl rand -hex 32)   # required; the container exits 64 without it
+docker run -p 127.0.0.1:3000:3000 -e RUVIEW_API_TOKEN ruvnet/wifi-densepose:latest
+# Open http://localhost:3000
+# ESP32 nodes in Docker also need a UDP source guard (RUVIEW_UDP_ALLOW);
+# see docs/user-guide.md &quot;Receiving ESP32 frames in Docker&quot;.
+
+# Option 2a: Live sensing with ESP32-S3 hardware ($9)
+# Flash firmware, provision WiFi, and start sensing:
+python -m esptool --chip esp32s3 --port COM9 --baud 460800 \
+  write_flash 0x0 bootloader.bin 0x8000 partition-table.bin \
+  0xf000 ota_data_initial.bin 0x20000 esp32-csi-node.bin
+python firmware/esp32-csi-node/provision.py --port COM9 \
+  --ssid &quot;YourWiFi&quot; --password &quot;secret&quot; --target-ip 192.168.1.20
+
+# Option 2b: WiFi 6 + 802.15.4 research sensing with ESP32-C6 ($6-10, ADR-110)
+# Same csi-node firmware compiled for the C6 target — picks up the C6
+# overlay (sdkconfig.defaults.esp32c6) automatically.
+cd firmware/esp32-csi-node
+idf.py set-target esp32c6 &amp;&amp; idf.py build
+idf.py -p COM6 flash
+# C6 boot extras (vs S3): HE-LTF subcarrier tagging in ADR-018 bytes 18-19,
+#   802.15.4 mesh time-sync on channel 15, TWT setup when the AP supports it,
+#   opt-in LP-core wake-on-motion for ~5 µA battery seed nodes.
+# v0.6.7 adds: real LP-core RISC-V motion-gate program (debounce + motion
+#   counter) and a Wi-Fi 6 soft-AP with TWT Responder so two C6 boards can
+#   benchmark real iTWT without buying an 11ax router. Both default off,
+#   flip CONFIG_C6_{LP_CORE,SOFTAP_HE}_ENABLE to turn them on.
+
+# Option 3: Full system with Cognitum Seed ($140)
+# ESP32 streams CSI → bridge forwards to Seed for persistent storage + kNN + witness chain
+node scripts/rf-scan.js --port 5006           # Live RF room scan
+node scripts/snn-csi-processor.js --port 5006  # SNN real-time learning
+node scripts/mincut-person-counter.js --port 5006  # Correct person counting
+
+# Option 4: Python — live on PyPI (ADR-117)
+pip install ruview                        # or: pip install wifi-densepose
+# Both ship the same compiled PyO3 wheel (~250 KB, abi3-py310, Linux/macOS/Windows).
+# Add [client] for the asyncio WebSocket + paho-mqtt clients:
+pip install &quot;ruview[client]&quot;              # or: pip install &quot;wifi-densepose[client]&quot;
+
+# from ruview import BreathingExtractor, HeartRateExtractor   # equivalent to:
+# from wifi_densepose import BreathingExtractor, HeartRateExtractor
+# from ruview.client import SensingClient, RuViewMqttClient
+```
+
+&lt;/details&gt;
+
+[![PyPI ruview](https://img.shields.io/pypi/v/ruview?label=ruview)](https://pypi.org/project/ruvie
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[juspay/hyperswitch]]></title>
-            <link>https://github.com/juspay/hyperswitch</link>
-            <guid>https://github.com/juspay/hyperswitch</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:48 GMT</pubDate>
-            <description><![CDATA[Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation]]></description>
+            <title><![CDATA[jub0t/Concat]]></title>
+            <link>https://github.com/jub0t/Concat</link>
+            <guid>https://github.com/jub0t/Concat</guid>
+            <pubDate>Sat, 12 Dec 2026 00:04:12 GMT</pubDate>
+            <description><![CDATA[The open-source CapCut alternative (with MCP).]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/juspay/hyperswitch">juspay/hyperswitch</a></h1>
-            <p>Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation</p>
+            <h1><a href="https://github.com/jub0t/Concat">jub0t/Concat</a></h1>
+            <p>The open-source CapCut alternative (with MCP).</p>
             <p>Language: Rust</p>
-            <p>Stars: 46,473</p>
-            <p>Forks: 7,089</p>
-            <p>Stars today: 164 stars today</p>
+            <p>Stars: 26,506</p>
+            <p>Forks: 3,290</p>
+            <p>Stars today: 379 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;./docs/imgs/hyperswitch-logo-dark.svg#gh-dark-mode-only&quot; alt=&quot;Hyperswitch-Logo&quot; width=&quot;40%&quot; /&gt;
-  &lt;img src=&quot;./docs/imgs/hyperswitch-logo-light.svg#gh-light-mode-only&quot; alt=&quot;Hyperswitch-Logo&quot; width=&quot;40%&quot; /&gt;
+  &lt;img src=&quot;https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/concat-mark-dark.png&quot; alt=&quot;Concat&quot; width=&quot;100&quot; /&gt;
 &lt;/p&gt;
 
-&lt;h1 align=&quot;center&quot;&gt;Composable Open-Source Payments Infrastructure&lt;/h1&gt;
+&lt;h1 align=&quot;center&quot;&gt;Concat&lt;/h1&gt;
+&lt;h3 align=&quot;center&quot;&gt;The free, open-source, cross-platform video editor.&lt;/h3&gt;
+
+&lt;div align=&quot;center&quot;&gt;
+
+&lt;img src=&quot;https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/editor.png&quot; alt=&quot;Concat editor&quot; width=&quot;100%&quot; /&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;https://raw.githubusercontent.com/juspay/hyperswitch/main/docs/gifs/quickstart.gif&quot; alt=&quot;Quickstart demo&quot; /&gt;
-&lt;/p&gt;
-
-
-&lt;!-- @import &quot;[TOC]&quot; {cmd=&quot;toc&quot; depthFrom=1 depthTo=6 orderedList=false} --&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/juspay/hyperswitch/actions?query=workflow%3ACI+branch%3Amain&quot;&gt;
-    &lt;img src=&quot;https://github.com/juspay/hyperswitch/workflows/CI-push/badge.svg&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://github.com/juspay/hyperswitch/blob/main/LICENSE&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/github/license/juspay/hyperswitch&quot; /&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://github.com/juspay/hyperswitch/blob/main/LICENSE&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/Made_in-Rust-orange&quot; /&gt;
-  &lt;/a&gt;
+  &lt;a href=&quot;https://github.com/jub0t/Concat/releases&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/downloads/jub0t/concat/total?style=flat&amp;logo=github&amp;logoColor=F8F8F8&amp;label=Downloads&amp;labelColor=212123&amp;color=0568FD&quot; alt=&quot;Total Downloads&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/jub0t/Concat/actions/workflows/ci.yml&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/actions/workflow/status/jub0t/Concat/ci.yml?style=flat&amp;logo=githubactions&amp;logoColor=F8F8F8&amp;label=Build&amp;labelColor=000000&quot; alt=&quot;Build Status&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/jub0t/Concat/releases&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Version-0.2.14-0568FD?style=flat&amp;logo=semver&amp;logoColor=F8F8F8&amp;labelColor=212123&quot; alt=&quot;Concat Version 0.2.14&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://discord.gg/DVuPfpXfqP&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Discord-Join%20the%20server-5865F2?style=flat&amp;logo=discord&amp;logoColor=F8F8F8&amp;labelColor=000000&quot; alt=&quot;Join Concat Discord&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-AGPL%20v3-0568FD?style=flat&amp;logo=gnu&amp;logoColor=F8F8F8&amp;labelColor=212123&quot; alt=&quot;License: AGPL-3.0-or-later&quot; /&gt;&lt;/a&gt;
 &lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://www.linkedin.com/company/hyperswitch/&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/follow-hyperswitch-blue?logo=linkedin&amp;labelColor=grey&quot;/&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://x.com/hyperswitchio&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/follow-%40hyperswitchio-white?logo=x&amp;labelColor=grey&quot;/&gt;
-  &lt;/a&gt;
-  &lt;a href=&quot;https://inviter.co/hyperswitch-slack&quot;&gt;
-    &lt;img src=&quot;https://img.shields.io/badge/chat-on_slack-blue?logo=slack&amp;labelColor=grey&amp;color=%233f0e40&quot;/&gt;
-  &lt;/a&gt;
+  &lt;a href=&quot;https://www.star-history.com/jub0t/concat&quot;&gt;&lt;img src=&quot;https://api.star-history.com/badge?repo=jub0t/concat&amp;type=rank&quot; alt=&quot;Star History Rank&quot; height=&quot;62&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://concatapp.com/&quot;&gt;&lt;img src=&quot;assets/download_button.svg&quot; alt=&quot;Download Concat&quot; width=&quot;251&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://trendshift.io/repositories/191379?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-191379&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/191379&quot; alt=&quot;jub0t%2FConcat | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
 &lt;/p&gt;
 
-&lt;hr/&gt;
+**🇬🇧 English** · [🇩🇪 Deutsch](docs/README.de.md) · [🇪🇸 Español](docs/README.es.md) · [🇫🇷 Français](docs/README.fr.md) · [🇮🇹 Italiano](docs/README.it.md) · [🇳🇱 Nederlands](docs/README.nl.md) · [🇵🇱 Polski](docs/README.pl.md) · [🇧🇷 Português (Brasil)](docs/README.pt-BR.md) · [🇷🇺 Русский](docs/README.ru.md) · [🇺🇦 Українська](docs/README.uk.md) · [🇹🇷 Türkçe](docs/README.tr.md) · [🇦🇿 Azərbaycanca](docs/README.az.md) · [🇭🇷 Hrvatski](docs/README.hr.md) · [🇭🇺 Magyar](docs/README.hu.md) · [🇮🇩 Bahasa Indonesia](docs/README.id.md) · [🇻🇳 Tiếng Việt](docs/README.vi.md) · [🇹🇭 ไทย](docs/README.th.md) · [🇯🇵 日本語](docs/README.ja.md) · [🇰🇷 한국어](docs/README.ko.md) · [🇨🇳 简体中文](docs/README.zh-Hans.md) · [🇹🇼 繁體中文](docs/README.zh-TW.md) · [🇸🇦 العربية](docs/README.ar.md) · [🇮🇱 עברית](docs/README.he.md) · [🇮🇷 فارسی](docs/README.fa.md) · [🇮🇳 हिन्दी](docs/README.hi.md) · [🇵🇰 اردو](docs/README.ur.md) · [🇧🇩 বাংলা](docs/README.bn.md)
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;📁 Table of Contents&lt;/strong&gt;&lt;/summary&gt;
+## Paid Sponsors
 
-- [What Can I Do with Hyperswitch?](#-what-can-i-do-with-hyperswitch)
-- [Quickstart (Local Setup)](#-quickstart-local-setup)
-- [Cloud Deployment](#cloud-deployment)
-- [Hosted Sandbox (No Setup Required)](#hosted-sandbox-no-setup-required)
-- [Why Hyperswitch?](#-why-hyperswitch)
-- [Architectural Overview](#architectural-overview)
-- [Load Testing](loadtest/README.md)
-- [Our Vision](#our-vision)
-- [Community &amp; Contributions](#community--contributions)
-- [Feature Requests &amp; Bugs](#feature-requests--bugs)
-- [Versioning](#versioning)
-- [License](#copyright-and-license)
-- [Team Behind Hyperswitch](#team-behind-hyperswitch)
+&lt;table width=&quot;100%&quot;&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot;&gt;
+      &lt;a href=&quot;https://proxyon.io/?ref=RyT0teOs&quot;&gt;&lt;img src=&quot;https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/proxyon_sponsor_logo.png&quot; alt=&quot;Proxyon&quot; width=&quot;80&quot; /&gt;&lt;/a&gt;&lt;br /&gt;
+      &lt;a href=&quot;https://proxyon.io/?ref=RyT0teOs&quot;&gt;&lt;b&gt;Proxyon&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
+      &lt;sub&gt;Pay-as-you-go proxies for developers&lt;br /&gt;Use code &lt;code&gt;JUB0T&lt;/code&gt; for 20% off&lt;/sub&gt;
+    &lt;/td&gt;
+      &lt;td align=&quot;center&quot;&gt;
+      &lt;a href=&quot;mailto:jub0trd@gmail.com&quot;&gt;&lt;b&gt;Contact to advertise&lt;/b&gt;&lt;/a&gt;&lt;br /&gt;
+      &lt;sub&gt;Put your product in front of the people who edit with Concat.&lt;br /&gt;&lt;a href=&quot;mailto:jub0trd@gmail.com&quot;&gt;jub0trd@gmail.com&lt;/a&gt;&lt;/sub&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
 
-&lt;/details&gt;
-
-&lt;summary&gt;&lt;h2&gt;What Can I Do with Hyperswitch?&lt;/h2&gt;&lt;/summary&gt;
-
-Hyperswitch offers a modular, open-source payments infrastructure designed for flexibility and control. Apart from our Payment Suite offering, this solution allows businesses to pick and integrate only the modules they need on top of their existing payment stack — without unnecessary complexity or vendor lock-in.
-
-Each module is independent and purpose-built to optimize different aspects of payment processing.
-
-&lt;h3&gt; Learn More About The Payment Modules &lt;/h3&gt;
-&lt;details&gt;
-
-- **Cost Observability**  
-  Advanced observability tools to audit, monitor, and optimize your payment costs. Detect hidden fees, downgrades, and penalties with self-serve dashboards and actionable insights.  
-  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/ai-powered-cost-observability)_
-
-- **Revenue Recovery**  
-  Combat passive churn with intelligent retry strategies tuned by card bin, region, method, and more. Offers fine-grained control over retry algorithms, penalty budgets, and recovery transparency.  
-  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/revenue-recovery)_
-
-- **Vault**  
-  A PCI-compliant vault service to store cards, tokens, wallets, and bank credentials. Provides a unified, secure, and reusable store of customer-linked payment methods. Also supports bring-your-own-vault to connect existing providers including VGS and TokenEx without re-tokenizing or migrating stored cards.  
-  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/vault)_
-
-- **Intelligent Routing**  
-  Route each transaction across Stripe, Adyen, Braintree, Worldpay, Checkout.com, and 120+ others to the PSP with the highest predicted auth rate. Reduce retries, avoid downtime, and minimize latency while maximizing first attempt success. 
-  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/intelligent-routing)_
-
-- **Reconciliation**  
-  Automate 2-way and 3-way reconciliation with backdated support, staggered scheduling, and customizable outputs. Reduces manual ops effort and increases audit confidence.  
-  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/reconciliation)_
-
-- **Alternate Payment Methods**  
-  Drop-in widgets for PayPal, Apple Pay, Google Pay, Samsung Pay, Pay by Bank, and BNPL providers like Klarna. Maximizes conversions with seamless one-click checkout.  
-  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/enable-alternate-payment-method-widgets)_
-
-&lt;/details&gt;
-
-## Quickstart 
-
-&lt;h3&gt; Local Setup via Docker &lt;/h3&gt;
-
-```bash
-# One-click local setup
-
-git clone --depth 1 --branch latest https://github.com/juspay/hyperswitch
-
-cd hyperswitch
-
-scripts/setup.sh
-```
-&lt;details&gt;
-  &lt;summary&gt;&lt;strong&gt;This script: &lt;/strong&gt;&lt;/summary&gt;
-
-  - Detects Docker/Podman  
-  - Offers multiple deployment profiles:
-    - **Standard**: App server + Control Center  
-    - **Full**: Includes monitoring + schedulers  
-    - **Minimal**: Standalone App server  
-  - Provides access links when done
-
-  If you need further help, check out our [video tutorial](https://docs.hyperswitch.io/hyperswitch-open-source/overview/unified-local-setup-using-docker).  
-
-  👉 After setup, [configure a connector](https://docs.hyperswitch.io/hyperswitch-open-source/account-setup/using-hyperswitch-control-center#add-a-payment-processor) and [test a payment](https://docs.hyperswitch.io/hyperswitch-open-source/account-setup/test-a-payment).
-&lt;/details&gt;
-
-
-&lt;h3&gt;Hosted Sandbox (No Setup Required)&lt;/h3&gt;
-
-Hyperswitch offers a fully hosted sandbox environment that requires no setup. You can explore the Control Center, configure payment connectors, and test payments directly from the UI.
-
-   &lt;a href=&quot;https://app.hyperswitch.io&quot;&gt;
-     &lt;img src=&quot;https://github.com/juspay/hyperswitch/blob/main/docs/imgs/try-the-sandbox.png?raw=true&quot; height=&quot;35&quot;&gt;
-   &lt;/a&gt;
-
-
-&lt;details&gt;
-  &lt;summary&gt;&lt;strong&gt; What you can do in the Hosted Sandbox&lt;/strong&gt;&lt;/summary&gt;
-
-  - Access the full Control Center  
-  - Configure payment connectors  
-  - View logs, routing rules, and retry strategies  
-  - Try payments directly from the UI  
-&lt;/details&gt;
-
-&lt;h3&gt;&lt;strong&gt;Cloud Deployment&lt;/strong&gt;&lt;/h3&gt;
-
-You can deploy to AWS, GCP, or Azure using Helm Charts.
-
-&lt;a href=&quot;https://docs.hyperswitch.io/hyperswitch-open-source/deploy-on-kubernetes-using-helm&quot;&gt;Cloud Deployment Instructions&lt;/a&gt;.
-
-
-&lt;a href=&quot;#architectural-overview&quot;&gt;
-  &lt;h2 id=&quot;architectural-overview&quot;&gt;Architectural Overview&lt;/h2&gt;
-&lt;/a&gt;
-&lt;img src=&quot;./docs/imgs/features.png&quot; /&gt;
-&lt;img src=&quot;./docs/imgs/non-functional-features.png&quot; /&gt;
-&lt;img src=&quot;./docs/imgs/hyperswitch-architecture-v1.png&quot; /&gt;
-
-## Why Hyperswitch?
-
-Hyperswitch is a commercial open-source payments stack purpose-built for scale, flexibility, and developer experience. Designed with a modular architecture, Hyperswitch lets you pick only the components you need—whether it’s routing, retries, vaulting, or observability—without vendor lock-in or bloated integrations.
-
-Built in Rust for performance and reliability, Hyperswitch connects to Stripe, Adyen, Braintree, Worldpay, Checkout.com, Cybersource, and 120+ processors — exposing smart routing and retry logic, and provides a visual workflow builder in the Control Center. Whether you&#039;re integrating a full payment suite or augmenting an existing stack with a single module, Hyperswitch meets you where you are.
-
-Common starting points: teams moving from a single Stripe/ Stripe connect or Braintree integration to multi-PSP routing, merchants replacing a payment gateway with direct acquirer connections to TSYS, JP Morgan Payments, or other acquirers, and merchants rearchitecting their payments platform through Hyperswitch while keeping their existing VGS, TokenEx or other existing vault intact.
-
-&lt;strong&gt;“Linux for Payments”&lt;/strong&gt; — Hyperswitch is a well-architected reference for teams who want to own their payments stack.
-
-We believe in:
-
-- &lt;strong&gt; Embracing Payment Diversity:&lt;/strong&gt; Innovation comes from enabling choice—across payment methods, processors, and flows.
-
-- &lt;strong&gt; Open Source by Default:&lt;/strong&gt; Transparency drives trust and builds better, reusable software.
-
-- &lt;strong&gt; Community-Driven Development:&lt;/strong&gt; Our roadmap is shaped by real-world use cases and contributors. 
-
-- &lt;strong&gt; Systems-Level Engineering:&lt;/strong&gt; We hold ourselves to a high bar for reliability, security, and performance.
-
-- &lt;strong&gt; Maximizing Value Creation:&lt;/strong&gt; For developers, customers, and partners alike.
-
-- &lt;strong&gt; Community-Driven, Enterprise-Tested:&lt;/strong&gt; Hyperswitch is built in the open with real-world feedback from developers and contributors, and maintained by Juspay, the team powering payment infrastructure for 400+ leading enterprises worldwide.
-
-## Supported Connectors
-
-Hyperswitch integrates with 100+ payment processors out of the box. Each connector has a dedicated guide covering credentials setup, webhook configuration, supported payment methods, and common failure modes.
-
-| Processor | Type | Guide |
-|-----------|------|-------|
-| Global Payments | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/globalpayments) |
-| Stripe | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/stripe) |
-| Paypal | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/paypal) |
-| Adyen | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/adyen) |
-| Bank of America | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/boa) |
-
-👉 [Browse all available connectors →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors)
-
-## Hyperswitch Ecosystem Mapping
-Hyperswitch is built as a set of modular services and SDKs that work together. The Rust app server in this repo is the core, and the repositories below extend it with dashboards, client SDKs, and deployment tooling.
-
-### 1. Core backend services
-
-The Rust services that process payments. The app server is the center of gravity; the vault and encryption service handle sensitive-data operations alongside it. [`hyperswitch-prism`](https://github.com/juspay/hyperswitch-prism) is a separate, lighter entry point: a unified connector library that can be used directly against payment processors without running the full switch. [`decision-engine`](https://github.com/juspay/decision-engine) is another standalone service: a routing control plane that selects the best gateway per transaction and can run independently of any orchestrator.
-|  | [hyperswitch](https://github.com/juspay/hyperswitch) | [card-vault](https://github.com/juspay/hyperswitch-card-vault) | [encryption-service](https://github.com/juspay/hyperswitch-encryption-service) | [prism](https://github.com/juspay/hyperswitch-prism) | [decision-engine](https://github.com/juspay/decision-engine) |
-| :--- | :---: | :---: | :---: | :---: | :---: |
-| **Language** | Rust | Rust | Rust | Rust | Rust |
-| **Role** | App server. Routing, retries, vaulting, observability. | PCI-compliant card storage. | Encryption, decryption, KMS. | Unified connector library, 100+ processors. | Routing control plane. Rule-based and success-rate gateway selection. Standalone, works with any orchestrator. |
-| **Depends on** | card-vault, encryption-service | encryption-service | None | None | None |
-
-### 2. Dashboard
-
-Merchant-facing UIs for configuring connectors, routing, and viewing transactions. Both require the `hyperswitch` backend to be running.
-
-|  | [control-center](https://github.com/juspay/hyperswitch-control-center) | [control-center-embedded](https://github.com/juspay/hyperswitch-control-center-embedded) |
-| :--- | :---: | :---: |
-| **Language** | ReScript | TypeScript |
-| **Role** | Full merchant dashboard. Connectors, routing rules, analytics, API keys. | Embeddable Hyperswitch components for partners and merchants surfacing Hyperswitch UI inside their own apps. |
-| **Depends on** | hyperswitch backend | hyperswitch backend |
-
-### 3. Web checkout SDKs
-
-How a browser talks to Hyperswitch. [`hyperswitch-client-core`](https://github.com/juspay/hyperswitch-client-core) is the shared core, pulled in as a git submodule by every client SDK (web and mobile). [`hyperswitch-sdk-utils`](https://github.com/juspay/hyperswitch-sdk-utils) holds shared assets that merchants doing Headless Implementations consume directly.
-
-|  | [hyperswitch-web](https://github.com/juspay/hyperswitch-web) | [client-core](https://github.com/juspay/hyperswitch-client-core) | [react-hyper-js](https://github.com/juspay/react-hyper-js) | [sdk-utils](https://github.com/juspay/hyperswitch-sdk-utils) |
-| :--- | :---: | :---: | :---: | :---: |
-| **Language** | ReScript | ReScript | ReScript | ReScript |
-| **Distribution** | npm | git submodule | [npm](https://www.npmjs.com/package/@juspay-tech/react-hyper-js) | git submodule |
-| **Role** | Primary web SDK. ReScript-built React library for unified checkout. | Shared SDK core consumed transitively by every client SDK. | Idiomatic React wrapper around the Hyper JS loader. | Shared utilities and assets used across client-core and hyperswitch-web. |
-| **Depends on** | hyperswitch backend | None | hyperswitch-web | None |
-
-### 4. Mobile SDKs
-
-Native SDKs for embedding Hyperswitch checkout into mobile apps. All are built on top of [`hyperswitch-client-core`](https://github.com/juspay/hyperswitch-client-core), pulled in as a git submodule.
-
-|  | [Android](https://github.com/juspay/hyperswitch-sdk-android) | [iOS](https://github.com/juspay/hyperswitch-sdk-ios) | [React Native](https://github.com/juspay/react-native-hyperswitch) | [Flutter](https://github.com/juspay/flutter_hyperswitch) |
-| :--- | :---: | :---: | :---: | :---: |
-| **Repository** | hyperswitch-sdk-android | hyperswitch-sdk-ios | react-native-hyperswitch | flutter_hyperswitch |
-| **Language** | Kotlin | Swift | TypeScript | Dart |
-| **Distribution** | Maven | CocoaPods (SPM in progress) | npm | pub.dev |
-| **Status** | Officially supported | Officially supported | Officially supported | Officially supported |
+&lt;/div&gt;
 
 &gt; [!IMPORTANT]
-&gt; An older repo, `hyperswitch-sdk-react-native`, is being deprecated and has already been removed from npm. Use [`react-native-hyperswitch`](https://github.com/juspay/react-native-hyperswitch) instead.
+&gt; **The official Concat website is [concatapp.com](https://concatapp.com/).** Official builds come only from there and from [GitHub Releases](https://github.com/jub0t/Concat/releases). Concat is free and has no ads, so a copy that costs money or shows ads is not from us.
 
-### 5. Deployment &amp; infrastructure
+## About
 
-Tooling for running Hyperswitch, from local development through production.
+Concat is a free, open-source video editor for macOS, Windows, Linux and Android. It covers what most edits need: auto-captions, voice isolation, text-to-speech, background removal, animations and keyframes, effects and titles, multi-track cutting, 4K export. With none of the catches: no watermark, no account, no subscription, no upload.
 
-|  | [hyperswitch-suite](https://github.com/juspay/hyperswitch-suite) | [hyperswitch-helm](https://github.com/juspay/hyperswitch-helm) |
-| :--- | :---: | :---: |
-| **Tooling** | Terraform (HCL) | Helm charts |
-| **Role** | Umbrella full-suite deployment that wires the core, vault, control-center, and web together. Recommended starting point for the full stack. | Kubernetes deployments for GCP, Azure, or any K8s-compatible platform. |
+Everything runs on your machine. Install it, drop in footage, cut. The AI models for captions, voices and cutout download once from Settings and work offline after that. Your footage never leaves your disk.
 
+**Good for:** TikTok, Reels and Shorts, YouTube videos, tutorials and screen recordings, podcast clips, memes.
 
-## Contributing
+**Also for machines:** a built-in MCP server for AI agents (`concat --mcp`, [set up](docs/MCP.md)) and a JSON-RPC API for scripts, so they can cut video with it too.
 
-We welcome contributors from around the world to help build Hyperswitch. Whether you&#039;re fixing bugs, improving documentation, or adding new features, your help is appreciated.
+## Highlights
 
-Please read our [contributing guidelines](https://github.com/juspay/hyperswitch/blob/main/docs/CONTRIBUTING.md) to get started.
+- 🚫 **No watermarks. No account. No paywall.** Ever.
+- 🔒 **100% local.** Nothing uploads, the AI included. Works offline.
+- 💬 **Auto-captions.** In the language you speak, made on your machine, styled and on the timeline.
+- 🎤 **Voice isolation.** Pull a voice out of its music or its noise, or take it out, each part at its own level.
+- 🗣️ **Text-to-speech + voice cloning.** A free local voice, or any voice from a few seconds of a recording. On the desktop.
+- 🧍 **Background removal, chroma key and masks.** People and objects cut out for you, a green screen that keys itself, and a stack of masks on every clip, each with its own mode and keyframes.
+- 🌀 **In, Out and Loop animations.** For clips, pictures, titles and shapes. Every one plays on its card before you pick it.
+- ✨ **100+ effects, filters and transitions, 25 sound effects.** Cinematic looks, shakes and impacts, retro, wipes, all live in the preview. A transition is a clip you move and trim like any other.
+- 🎞️ **Keyframes.** Position, scale, size, rotation, opacity, volume, effect parameters. Curve editor built in.
+- 🏃 **Speed ramps and curves.** Constant or drawn, smooth or straight. Freeze frames and reverse.
+- 🪄 **Enhance and Stabilize.** Restore soft or old footage, up to 2K. Steady a shaky shot.
+- ✂️ **Cut fast, cut exact.** Split, trim, ripple, merge, linked captions and overlays, a magnetic timeline if you want it. Every cut lands on the frame, the same in the preview and the export.
+- 🎚️ **Multi-track, multi-timeline.** Stack video, stills, titles and shapes on as many tracks as you like. Several cuts in one project. Blend modes, crop, flips.
+- 📝 **Titles and shapes.** Fonts, stroke, shadow, plates, colour emoji, and presets for Arabic, Chinese, Hindi, Thai and eight more languages. Shapes with gradients, stars, outlines and shadows.
+- 🎙️ **Voiceover and one-switch voice cleanup.** Record over your cut. Denoise, enhance voice, level the loudness. Plus chipmunk, robot, telephone and friends.
+- 📤 **Export.** H.264, HEVC, AV1, on your computer&#039;s own encoder. Up to 4K 60, 10-bit colour.
+- ⚡ **Fast.** Proxies built in, so 4K scrubs smoothly. Titles paint on every core, and every effect is ready the moment the window opens.
+- 🛟 **Keeps going on any machine.** When the graphics chip gives up, the preview keeps drawing.
+- 🤖 **Scriptable.** An MCP server built in, so Claude and other AI agents can edit with it ([one line to set up](docs/MCP.md)), and a JSON-RPC API for scripts. A build from source adds a command-line tool.
+- 🖥️ **macOS, Windows, Linux, Android.** 27 languages. Same app, same project files.
 
-Join the conversation on [Slack](https://inviter.co/hyperswitch-slack) or explore open issues on [GitHub](https://github.com/juspay/hyperswitch/issues).
+## Download
 
-&lt;a href=&quot;#feature-requests&quot;&gt;
-  &lt;h2 id=&quot;feature-requests&quot;&gt;Feature requests &amp; Bugs&lt;/h2&gt;
+Two ways in:
+
+1. **[The website](https://concatapp.com/)** hands you the right build for your machine. Start here.
+2. **[GitHub Releases](https://github.com/jub0t/Concat/releases)** has every build for every platform, with installers, packages and checksums. For when you want to pick.
+
+Concat is in **beta**: it works, and it still has edges. [Say so](https://github.com/jub0t/Concat/issues) when you find one.
+
+**Platforms**
+
+- ✅ **Windows** · x86_64 (ARM builds are paused, see [#326](https://github.com/jub0t/Concat/issues/326)). A setup and an `.msi`. If SmartScreen stops an unsigned build: **More info** › **Run anyway**
+- ✅ **macOS** · Intel and Apple silicon. If macOS refuses to open an unsigned build: `xattr -dr com.apple.quarantine /Applications/Concat.app`
+- ✅ **Linux** · x86_64 and ARM. `.deb`, `.rpm`, `.AppImage` and an Arch package. Also a Flatpak on **[Flatpark](https://flatpark.org/apps/app.concat.editor/)**, a community Flatpak remote that wraps the x86_64 `.deb` of each release and updates with it
+- ✅ **Android** · phones and tablets
+
+✅ Supported · 🚧 Work in progress · 🧪 To be tested
+
+**System requirements** and the optional model sizes are on [the website](https://concatapp.com/guides/system-requirements).
+
+**[Code signing policy](CODE_SIGNING.md)**: why the Windows builds are not signed yet, and what Concat sends over the network (nothing you did not ask for).
+
+## Build from source
+
+You need Rust 1.93 or newer (see `rust-version` in `src/Cargo.toml`), the FFmpeg 7+ development libraries, cmake and a C++ compiler.
+
+- **macOS:** `brew install ffmpeg`
+- **Windows:** from [FFmpeg&#039;s Windows downloads](https://ffmpeg.org/download.html#build-windows), take BtbN&#039;s `win64-gpl-shared` build (the one CI uses), unpack it and point `FFMPEG_DIR` at it
+- **Linux:** use your distro&#039;s FFmpeg if it is version 7 or newer, otherwise use a BtbN `shared` build with `FFMPEG_DIR` like on Windows
+
+Then:
+
+```sh
+cd src
+cargo run -p concat          # the editor window
+```
+
+Other useful commands:
+
+```sh
+cargo build --profile app -p concat   # the shipping binary (fat LTO, stripped)
+cargo test                            # run the test suite
+cargo fmt --check &amp;&amp; cargo clippy --all-targets -- -D warnings   # what CI checks
+```
+
+If you change text the interface shows, run `python3 scripts/locales.py` from the repo root so the string inventory stays in sync. Full details live in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## How to Contribute
+
+&gt; [!IMPORTANT]
+&gt; The best way to contribute is to grab a build from the [Releases](https://github.com/jub0t/Concat/releases) page and use it: find where it breaks, and say where it could be better.
+&gt;
+&gt; Ready to write code? [CONTRIBUTING.md](./CONTRIBUTING.md) covers setup, the layout of the tree, the checks to run, and how contributions are licensed. Driving Concat from a script, a service or an agent? [The developer docs](https://concatapp.com/docs) cover the Concat API over JSON-RPC; [docs/MCP.md](docs/MCP.md) connects an AI agent over MCP. [This Discussion](https://github.com/jub0t/Concat/discussions/3) is where the project was announced.
+&gt; 
+&gt; Contributors can claim a `@Contributor` role in the Discord server: just ask.
+
+## Star History
+
+&lt;a href=&quot;https://www.star-history.com/?repos=jub0t%2Fconcat&amp;type=date&amp;releases=&amp;legend=bottom-right&quot;&gt;
+ &lt;img alt=&quot;Star History Chart&quot; src=&quot;https://api.star-history.com/chart?repos=jub0t/concat&amp;type=date&amp;legend=bottom-right&quot; /&gt;
 &lt;/a&gt;
 
-For new product features, enhancements, roadmap discussions, or to share queries and ideas, visit our [GitHub Discussions](https://github.com/juspay/hyperswitch/discussions)
+## Contributors
 
-For reporting a bug, please read the issue guidelines and search for [existing and closed issues](https://github.com/juspay/hyperswitch/issues). If your problem or idea is not addressed yet, please [open a new issue](https://github.com/juspay/hyperswitch/issues/new/choose).
-
-&lt;a href=&quot;#versioning&quot;&gt;
-  &lt;h2 id=&quot;versioning&quot;&gt;Versioning&lt;/h2&gt;
+&lt;a href=&quot;https://github.com/jub0t/Concat/graphs/contributors&quot;&gt;
+  &lt;img alt=&quot;Contributors&quot; src=&quot;https://contrib.rocks/image?repo=jub0t/concat&quot;&gt;
 &lt;/a&gt;
 
-Check the [CHANGELOG.md](./CHANGELOG.md) file for details.
+## Licence
 
-&lt;a href=&quot;#copyright-and-license&quot;&gt;
-  &lt;h2 id=&quot;copyright-and-license&quot;&gt;Copyright and License&lt;/h2&gt;
-&lt;/a&gt;
+- Concat is free software under [AGPL-3.0-or-later](LICENSE).
+- A commercial licence is available for closed-source use; see [LICENSING.md](LICENSING.md).
 
-This product is licensed under the [Apache 2.0 License](LICENSE).
+## DMCA
+
+If you believe something in this repository, its releases, or a package or model it distributes infringes your copyright, email [jub0trd@gmail.com](mailto:jub0trd@gmail.com) with a description of the work you own, a link to where the infringing material appears here, your contact details, a statement that you believe in good faith the use is not authorised by you, your agent, or the law, and a statement, under penalty of perjury, that the notice is accurate and that you are the owner or authorised to act for the owner, signed with your physical or electronic signature; valid notices are acted on promptly, and anyone whose material is removed may send a counter-notice to the same address.
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
@@ -514,15 +644,15 @@ This product is licensed under the [Apache 2.0 License](LICENSE).
             <title><![CDATA[GeorgeXie2333/usque-app]]></title>
             <link>https://github.com/GeorgeXie2333/usque-app</link>
             <guid>https://github.com/GeorgeXie2333/usque-app</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:47 GMT</pubDate>
+            <pubDate>Sat, 12 Dec 2026 00:04:11 GMT</pubDate>
             <description><![CDATA[Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/GeorgeXie2333/usque-app">GeorgeXie2333/usque-app</a></h1>
             <p>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</p>
             <p>Language: Rust</p>
-            <p>Stars: 909</p>
-            <p>Forks: 153</p>
-            <p>Stars today: 127 stars today</p>
+            <p>Stars: 981</p>
+            <p>Forks: 165</p>
+            <p>Stars today: 72 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/branding/usque-readme-banner-dark.png&quot;&gt;
@@ -769,17 +899,310 @@ VPN/TUN (on Windows, Linux, Android, and macOS once its background service is in
             <category>Rust</category>
         </item>
         <item>
+            <title><![CDATA[ai-dynamo/dynamo]]></title>
+            <link>https://github.com/ai-dynamo/dynamo</link>
+            <guid>https://github.com/ai-dynamo/dynamo</guid>
+            <pubDate>Sat, 12 Dec 2026 00:04:10 GMT</pubDate>
+            <description><![CDATA[A Datacenter Scale Distributed Inference Serving Framework]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/ai-dynamo/dynamo">ai-dynamo/dynamo</a></h1>
+            <p>A Datacenter Scale Distributed Inference Serving Framework</p>
+            <p>Language: Rust</p>
+            <p>Stars: 8,665</p>
+            <p>Forks: 1,990</p>
+            <p>Stars today: 9 stars today</p>
+            <h2>README</h2><pre>&lt;!--
+SPDX-FileCopyrightText: Copyright (c) 2024-2026 NVIDIA CORPORATION &amp; AFFILIATES. All rights reserved.
+SPDX-License-Identifier: Apache-2.0
+
+Licensed under the Apache License, Version 2.0 (the &quot;License&quot;);
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an &quot;AS IS&quot; BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+--&gt;
+
+![Dynamo banner](./docs/fern/assets/img/dynamo-frontpage-banner.png)
+
+[![License](https://img.shields.io/badge/License-Apache_2.0-76B900.svg)](https://opensource.org/licenses/Apache-2.0)
+[![GitHub Release](https://img.shields.io/github/v/release/ai-dynamo/dynamo?color=76B900)](https://github.com/ai-dynamo/dynamo/releases/latest)
+[![PyPI](https://img.shields.io/pypi/v/ai-dynamo?color=76B900)](https://pypi.org/project/ai-dynamo/)
+[![Ask DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-76B900)](https://deepwiki.com/ai-dynamo/dynamo)
+[![Slack](https://img.shields.io/badge/Slack-Join%20ai--dynamo%20workspace-76B900?labelColor=4A154B&amp;logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjU2IDI1NiI+PHBhdGggZmlsbD0iI2UwMWU1YSIgZD0iTTUzLjg0MSAxNjEuMzJjMCAxNC44MzItMTEuOTg3IDI2LjgyLTI2LjgxOSAyNi44MlMuMjAzIDE3Ni4xNTIuMjAzIDE2MS4zMmMwLTE0LjgzMSAxMS45ODctMjYuODE4IDI2LjgyLTI2LjgxOEg1My44NHptMTMuNDEgMGMwLTE0LjgzMSAxMS45ODctMjYuODE4IDI2LjgxOS0yNi44MThzMjYuODE5IDExLjk4NyAyNi44MTkgMjYuODE5djY3LjA0N2MwIDE0LjgzMi0xMS45ODcgMjYuODItMjYuODIgMjYuODJjLTE0LjgzIDAtMjYuODE4LTExLjk4OC0yNi44MTgtMjYuODJ6Ii8+PHBhdGggZmlsbD0iIzM2YzVmMCIgZD0iTTk0LjA3IDUzLjYzOGMtMTQuODMyIDAtMjYuODItMTEuOTg3LTI2LjgyLTI2LjgxOVM3OS4yMzkgMCA5NC4wNyAwczI2LjgxOSAxMS45ODcgMjYuODE5IDI2LjgxOXYyNi44MnptMCAxMy42MTNjMTQuODMyIDAgMjYuODE5IDExLjk4NyAyNi44MTkgMjYuODE5cy0xMS45ODcgMjYuODE5LTI2LjgyIDI2LjgxOUgyNi44MkMxMS45ODcgMTIwLjg4OSAwIDEwOC45MDIgMCA5NC4wNjljMC0xNC44MyAxMS45ODctMjYuODE4IDI2LjgxOS0yNi44MTh6Ii8+PHBhdGggZmlsbD0iIzJlYjY3ZCIgZD0iTTIwMS41NSA5NC4wN2MwLTE0LjgzMiAxMS45ODctMjYuODIgMjYuODE4LTI2LjgyczI2LjgyIDExLjk4OCAyNi44MiAyNi44MnMtMTEuOTg4IDI2LjgxOS0yNi44MiAyNi44MTlIMjAxLjU1em0tMTMuNDEgMGMwIDE0LjgzMi0xMS45ODggMjYuODE5LTI2LjgyIDI2LjgxOWMtMTQuODMxIDAtMjYuODE4LTExLjk4Ny0yNi44MTgtMjYuODJWMjYuODJDMTM0LjUwMiAxMS45ODcgMTQ2LjQ4OSAwIDE2MS4zMiAwczI2LjgxOSAxMS45ODcgMjYuODE5IDI2LjgxOXoiLz48cGF0aCBmaWxsPSIjZWNiMjJlIiBkPSJNMTYxLjMyIDIwMS41NWMxNC44MzIgMCAyNi44MiAxMS45ODcgMjYuODIgMjYuODE4cy0xMS45ODggMjYuODItMjYuODIgMjYuODJjLTE0LjgzMSAwLTI2LjgxOC0xMS45ODgtMjYuODE4LTI2LjgyVjIwMS41NXptMC0xMy40MWMtMTQuODMxIDAtMjYuODE4LTExLjk4OC0yNi44MTgtMjYuODJjMC0xNC44MzEgMTEuOTg3LTI2LjgxOCAyNi44MTktMjYuODE4aDY3LjI1YzE0LjgzMiAwIDI2LjgyIDExLjk4NyAyNi44MiAyNi44MTlzLTExLjk4OCAyNi44MTktMjYuODIgMjYuODE5eiIvPjwvc3ZnPg==)](https://ai-dynamo.org/slack)
+![Community Contributors](https://img.shields.io/badge/community_contributors-160%2B-76B900)
+
+| **[Docs](https://docs.nvidia.com/dynamo/)** | **[Roadmap](https://github.com/ai-dynamo/dynamo/issues/14124)** | **[Recipes](https://github.com/ai-dynamo/dynamo/tree/main/recipes)** | **[Examples](https://github.com/ai-dynamo/dynamo/tree/main/examples)** | **[Containers](https://catalog.ngc.nvidia.com/orgs/nvidia/teams/ai-dynamo/collections/ai-dynamo)** | **[Digest](docs/fern/pages/blog/latest.mdx)** | **[Design Proposals](https://github.com/ai-dynamo/dynamo/issues?q=is%3Aissue+label%3A%22dep%3Adraft%22%2C%22dep%3Aproposed%22%2C%22dep%3Aapproved%22%2C%22dep%3Aimplementing%22%2C%22dep%3Acompleted%22%2C%22dep%3Adeferred%22%2C%22dep%3Asuperseeded%22)** | **[How to Contribute](#community-and-contributing)** | **[Slack](https://ai-dynamo.org/slack)** |
+
+&lt;!-- GitHub does not support browser-language negotiation for repository README rendering. Keep explicit alternate-language links in sync. --&gt;
+&lt;p align=&quot;right&quot;&gt;
+  &lt;strong&gt;English&lt;/strong&gt; | &lt;a href=&quot;./README.zh-CN.md&quot; hreflang=&quot;zh-CN&quot;&gt;简体中文&lt;/a&gt;
+&lt;/p&gt;
+
+# Dynamo
+
+**The open-source, datacenter-scale inference stack.** Dynamo is the orchestration layer above inference engines — it doesn&#039;t replace SGLang, TensorRT-LLM, or vLLM, it turns them into a coordinated multi-node inference system. Disaggregated serving, intelligent routing, multi-tier KV caching, and automatic scaling work together to maximize throughput and minimize latency for LLM, reasoning, multimodal, and video generation workloads.
+
+Built in Rust for performance, Python for extensibility.
+
+## Community Events
+
+&lt;!-- EVENTS:START --&gt;
+| Date | Event | Location |
+|:-----|:------|:---------|
+| Thu, Nov 19, 2026 | ~~[SIG Frontend — Biweekly Sync](https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=SIG+Frontend+%E2%80%94+Biweekly+Sync&amp;dates=20261119T210000Z%2F20261119T220000Z&amp;details=Join+with+Google+Meet%3A+https%3A%2F%2Fmeet.google.com%2Fkuz-iapc-efd%0AOr+dial%3A+%28US%29+%2B1+929-333-4713+PIN%3A+602380682%23%0AMore+phone+numbers%3A+https%3A%2F%2Ftel.meet%2Fkuz-iapc-efd%3Fpin%3D5046305483125%26hs%3D7%0A%0ALearn+more+about+Meet+at%3A+https%3A%2F%2Fsupport.google.com%2Fa%2Fusers%2Fanswer%2F9282720)~~ | – |
+| Thu, Nov 19, 2026 | ~~[SIG Router](https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=SIG+Router&amp;dates=20261119T163000Z%2F20261119T173000Z&amp;details=Join+with+Google+Meet%3A+https%3A%2F%2Fmeet.google.com%2Fwan-wzmn-zfz%0AOr+dial%3A+%28US%29+%2B1+316-789-6527+PIN%3A+316996382%23%0AMore+phone+numbers%3A+https%3A%2F%2Ftel.meet%2Fwan-wzmn-zfz%3Fpin%3D8174162176244%26hs%3D7%0A%0ALearn+more+about+Meet+at%3A+https%3A%2F%2Fsupport.google.com%2Fa%2Fusers%2Fanswer%2F9282720)~~ | – |
+&lt;!-- EVENTS:END --&gt;
+
+&gt; Events are updated automatically. Subscribe to our [public calendar](https://calendar.google.com/calendar/embed?src=c_c2448d2efb09eac2ddee1f34524124135bd3f4554868769059105e18e1b97e8f%40group.calendar.google.com).
+
+## When to use Dynamo
+
+- You&#039;re serving LLMs across **multiple GPUs or nodes** and need to coordinate them
+- You want **KV-aware routing** to avoid redundant prefill computation
+- You need to **independently scale prefill and decode** (disaggregated serving)
+- You want **automatic scaling** that meets latency SLAs at minimum total cost of ownership (TCO)
+- You need **fast cold-starts** when spinning up new replicas
+
+If you&#039;re running a single model on a single GPU, your inference engine alone is probably sufficient.
+
+**Feature support at a glance:**
+
+| | [SGLang](https://docs.nvidia.com/dynamo/backends/sg-lang) | [TensorRT-LLM](https://docs.nvidia.com/dynamo/backends/tensor-rt-llm) | [vLLM](https://docs.nvidia.com/dynamo/backends/v-llm) |
+|---|:----:|:----------:|:--:|
+| [**Disaggregated Serving**](https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving) | ✅ | ✅ | ✅ |
+| [**KV-Aware Routing**](https://docs.nvidia.com/dynamo/components/router) | ✅ | ✅ | ✅ |
+| [**SLA-Based Planner**](https://docs.nvidia.com/dynamo/components/planner/planner-guide) | ✅ | ✅ | ✅ |
+| [**Multimodal**](https://docs.nvidia.com/dynamo/user-guides/multimodal) | ✅ | ✅ | ✅ |
+| [**Tool Calling**](docs/fern/pages/use-cases/tool-calling-and-reasoning/tool-call-parsing.mdx) | ✅ | ✅ | ✅ |
+
+&gt; **[Full Feature Matrix →](https://docs.nvidia.com/dynamo/resources/feature-matrix)** — LoRA, request migration, speculative decoding, and feature interactions.
+
+## Key Results
+
+| Result | Context |
+|--------|---------|
+| **7x** higher throughput per GPU | DeepSeek R1 on GB200 NVL72 w/ Dynamo vs B200 without ([InferenceX](https://inferencex.semianalysis.com/)) |
+| **7x** faster model startup | ModelExpress weight streaming (DeepSeek-V3 on H200) |
+| **2x** faster time to first token | KV-aware routing, Qwen3-Coder 480B ([Baseten benchmark](https://www.baseten.co/blog/how-baseten-achieved-2x-faster-inference-with-nvidia-dynamo/)) |
+| **80%** fewer SLA breaches | Planner autoscaling at 5% lower TCO ([Alibaba APSARA 2025 @ 2:50:00](https://yunqi.aliyun.com/2025/session?agendaId=6062)) |
+| **750x** higher throughput | DeepSeek-R1 on GB300 NVL72 ([InferenceXv2](https://inferencex.semianalysis.com/)) |
+
+
+## What Dynamo Does
+
+Most inference engines optimize a single GPU or a single node. Dynamo is the **orchestration layer above them** — it turns a cluster of GPUs into a coordinated inference system.
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;./docs/fern/assets/img/dynamo-readme-overview.svg&quot; alt=&quot;Dynamo architecture overview&quot; width=&quot;600&quot; /&gt;
+&lt;/p&gt;
+
+**[Architecture Deep Dive →](https://docs.nvidia.com/dynamo/design-docs/overall-architecture)**
+
+### Core Capabilities
+
+| Capability | What it does | Why it matters |
+|------------|-------------|----------------|
+| [**Disaggregated Prefill/Decode**](https://docs.nvidia.com/dynamo/dev/knowledge-base/concepts/system-architecture/disaggregated-serving) | Separates prefill and decode into independently scalable GPU pools | Maximizes GPU utilization; each phase runs on hardware tuned for its workload |
+| [**KV-Aware Routing**](https://docs.nvidia.com/dynamo/components/router) | Routes requests based on worker load and KV cache overlap | Eliminates redundant prefill computation — 2x faster TTFT |
+| [**ModelExpress**](https://github.com/ai-dynamo/modelexpress) | Streams model weights GPU-to-GPU via NIXL/NVLink | 7x faster cold-start for new replicas |
+| [**Planner**](https://docs.nvidia.com/dynamo/components/planner/planner-guide) | SLA-driven autoscaler that profiles workloads and right-sizes pools | Meets latency targets at minimum total cost of ownership (TCO) |
+| [**Grove**](https://github.com/ai-dynamo/grove) | K8s operator for topology-aware gang scheduling (NVL72) | Places workloads optimally across racks, hosts, and NUMA nodes |
+| [**AISimulate**](https://pypi.org/project/aisim/) | Predicts serving behavior and searches deployment configurations offline | Finds a strong serving configuration without bringing up a GPU cluster |
+| [**Fault Tolerance**](https://docs.nvidia.com/dynamo/user-guides/fault-tolerance/request-migration) | Canary health checks + in-flight request migration | Workers fail; user requests don&#039;t |
+
+### New in 1.0
+
+- **Zero-config deploy ([DGDR](https://docs.nvidia.com/dynamo/kubernetes-deployment/deploy-models/dgdr-reference))** *(beta):* Specify model, HW, and SLA in one YAML — AISimulate performance models estimate candidate configurations, Planner optimizes the topology, and Dynamo deploys
+- **Agentic inference:** Per-request hints for priority, expected output length, and speculative prefill, plus session metadata for tracing and SGLang subagent KV isolation. [LangChain](https://docs.langchain.com/oss/python/integrations/chat/nvidia_ai_endpoints#use-with-nvidia-dynamo) + [NeMo Agent Toolkit](https://github.com/NVIDIA/NeMo-Agent-Toolkit) integrations
+- **Multimodal E/P/D:** Disaggregated encode/prefill/decode with embedding cache — 30% faster TTFT on image workloads
+- **Video generation:** Native [FastVideo](https://github.com/hao-ai-lab/FastVideo) + [SGLang Diffusion](https://lmsys.org/blog/2026-02-16-sglang-diffusion-advanced-optimizations/) support — real-time 1080p on single B200
+- **K8s Inference Gateway plugin:** KV-aware routing inside the standard Kubernetes gateway
+- **Storage-tier KV offload:** S3/Azure blob support + global KV events for cluster-wide cache visibility
+
+## Request Routing Topologies
+
+Dynamo can expose traffic through two Kubernetes request routing topologies. Both expose an
+OpenAI-compatible API and support the same backends, disaggregated serving, and KV-aware routing.
+
+| Topology | What it is | When to use |
+|------|------------|-------------|
+| **Dynamo-native Frontend routing** | The Dynamo Frontend serves HTTP and the integrated Dynamo Router makes worker-selection decisions. No external gateway is required. | Local development, single-cluster deployments, and environments where Dynamo should own the request entry point end to end. |
+| **Gateway API routing with GAIE** | A Kubernetes [Gateway API Inference Extension](https://github.com/kubernetes-sigs/gateway-api-inference-extension) gateway calls the Dynamo Endpoint Picker Plugin (EPP) before forwarding to the selected worker&#039;s Frontend sidecar in `--router-mode direct`. | Kubernetes platforms that standardize on Gateway API, or deployments where gateway-level policy, auth, rate limiting, and observability should sit at the cluster edge. |
+
+Request flow for the Dynamo-native path is `client → Frontend → Router → workers`. Request flow for
+the Gateway API path is `client → Gateway → EPP → Frontend sidecar (direct) → workers`.
+
+See the [Gateway API Inference Extension (GAIE) guide](docs/fern/pages/kubernetes/kv-aware-routing/gateway-api.mdx) for
+the Gateway API setup, supported features, and configuration.
+
+## Quick Start
+
+&gt; This repo ships agent skills: if you work with an AI coding agent (Claude Code, Codex,
+&gt; Cursor), clone the repo and ask it to deploy, troubleshoot, benchmark, or optimize a Dynamo
+&gt; deployment. The skills activate automatically; no setup required.
+
+### Option A: Container (fastest)
+
+Choose either vLLM or SGLang:
+
+#### vLLM
+
+```bash
+# Pull a prebuilt container
+docker run --gpus all --network host --rm -it nvcr.io/nvidia/ai-dynamo/vllm-runtime:1.7.1
+
+# Inside the container — start frontend and worker
+python3 -m dynamo.frontend --http-port 8000 --discovery-backend file &gt; /dev/null 2&gt;&amp;1 &amp;
+python3 -m dynamo.vllm --model Qwen/Qwen3-0.6B --discovery-backend file &amp;
+
+# Once the worker is ready, send a request
+curl -s localhost:8000/v1/chat/completions -H &quot;Content-Type: application/json&quot; -d &#039;{
+  &quot;model&quot;: &quot;Qwen/Qwen3-0.6B&quot;,
+  &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Hello!&quot;}],
+  &quot;max_tokens&quot;: 100
+}&#039; | jq
+```
+
+#### SGLang
+
+```bash
+# Pull a prebuilt container
+docker run --gpus all --network host --rm -it nvcr.io/nvidia/ai-dynamo/sglang-runtime:1.7.1
+
+# Inside the container — start frontend and worker
+python3 -m dynamo.frontend --http-port 8000 --discovery-backend file &gt; /dev/null 2&gt;&amp;1 &amp;
+python3 -m dynamo.sglang --model-path Qwen/Qwen3-0.6B --discovery-backend file &amp;
+
+# Once the worker is ready, send a request
+curl -s localhost:8000/v1/chat/completions -H &quot;Content-Type: application/json&quot; -d &#039;{
+  &quot;model&quot;: &quot;Qwen/Qwen3-0.6B&quot;,
+  &quot;messages&quot;: [{&quot;role&quot;: &quot;user&quot;, &quot;content&quot;: &quot;Hello!&quot;}],
+  &quot;max_tokens&quot;: 100
+}&#039; | jq
+```
+
+Also available: [`tensorrtllm-runtime:1.7.1`](https://docs.nvidia.com/dynamo/resources/release-artifacts).
+
+### Option B: Install from PyPI
+
+Install [uv](https://github.com/astral-sh/uv) (`curl -LsSf https://astral.sh/uv/install.sh | sh`), then choose your backend:
+
+#### vLLM
+
+```bash
+uv pip install --prerelease=allow &quot;ai-dynamo[vllm]&quot;
+```
+
+#### SGLang
+
+```bash
+uv pip install --prerelease=allow &quot;ai-dynamo[sglang]&quot;
+```
+
+&gt; **Note:** TensorRT-LLM requires `pip` with `--extra-index-url https://pypi.nvidia.com`. See the [install guide](docs/fern/pages/cli/installation/install-dynamo.mdx) for TRT-LLM-specific instructions.
+
+Then start the frontend and the matching worker as shown above. See the [full installation guide](docs/fern/pages/cli/installation/install-dynamo.mdx) for system dependencies and backend-specific notes.
+
+### Option C: Kubernetes (recommended)
+
+For production multi-node clusters, install the [Dynamo Platform](https://docs.nvidia.com/dynamo/kubernetes-deployment/start-here/installation-guide) and deploy with a single manifest:
+
+```yaml
+# Zero-config deploy: specify model + SLA, Dynamo handles the rest
+apiVersion: nvidia.com/v1beta1
+kind: DynamoGraphDeploymentRequest
+metadata:
+  name: my-model
+spec:
+  model: Qwen/Qwen3-0.6B
+  backend: vllm
+  sla:
+    ttft: 200.0   # ms
+    itl: 20.0     # ms
+  autoApply: true
+```
+
+Pre-built recipes for common models:
+
+| Model | Framework | Mode | Recipe |
+|-------|-----------|------|--------|
+| Qwen3-32B-FP8 | TensorRT-LLM | Aggregated | [View](recipes/qwen3-32b-fp8/trtllm/) |
+| DeepSeek-R1 | SGLang | Disaggregated | [View](recipes/deepseek-r1/sglang/) |
+| Kimi-K3 | vLLM | Aggregated | [View](recipes/kimi-k3/vllm/) |
+
+See [recipes/](recipes/README.md) for the full list. Cloud-specific guides: [AWS EKS](docs/fern/pages/kubernetes/installation/managed-kubernetes/eks/eks-setup.mdx) · [Google GKE](docs/fern/pages/kubernetes/installation/managed-kubernetes/gcp/gke-setup.mdx) · [Azure AKS](docs/fern/pages/kubernetes/installation/managed-kubernetes/azure/aks-setup.mdx) · [Amazon ECS](docs/fern/pages/kubernetes/installation/managed-kubernetes/eks/ecs.mdx)
+
+## Building from Source
+
+For contributors who want to build and develop locally. See the [full build guide](docs/fern/pages/developer-guide/advanced-customizations/building-from-source.md) for details.
+
+```bash
+# Install system deps (Ubuntu 24.04)
+sudo apt install -y build-essential libhwloc-dev libudev-dev pkg-config libclang-dev protobuf-compiler python3-dev cmake
+
+# Install Rust
+curl --proto &#039;=https&#039; --tlsv1.2 -sSf https://sh.rustup.rs | sh &amp;&amp; source $HOME/.cargo/env
+
+# Create venv and build
+uv venv dynamo &amp;&amp; source dynamo/bin/activate
+uv pip install pip &#039;maturin[patchelf]&#039;
+cd lib/bindings/python &amp;&amp; maturin develop --uv &amp;&amp; cd $PROJECT_ROOT
+uv pip install -e lib/gpu_memory_service
+uv pip install -e .
+```
+
+&gt; VSCode/Cursor users: see the [`.devcontainer`](.devcontainer/README.md) for a pre-configured dev environment.
+
+## Community and Contributing
+
+Dynamo is built in the open with an OSS-first development model. We welcome contributions of all kinds.
+
+- **[Contribution Guide](https://docs.nvidia.com/dynamo/getting-started/contribution-guide)** — How to contribute code, docs, and recipes
+- **[Design Proposals](https://github.com/ai-dynamo/dynamo/issues?q=is%3Aissue+label%3A%22dep%3Adraft%22%2C%22dep%3Aproposed%22%2C%22dep%3Aapproved%22%2C%22dep%3Aimplementing%22%2C%22dep%3Acompleted%22%2C%22dep%3Adeferred%22%2C%22dep%3Asuperseeded%22)** — RFCs for major features, tracked as `dep:*` labeled GitHub issues
+- **[Office Hours](https://www.youtube.com/playlist?list=PL5B692fm6--tgryKu94h2Zb7jTFM3Go4X)** — Biweekly calls
+- **[Community Meetings](https://docs.google.com/document/d/1uR8xD_hlYGwV6QspvSc36k1H-wo1BUcVmFbHH9xlXd8/view)** ([Youtube](https://www.youtube.com/@ai-dynamo-community)) – Weekly (Tue 9:00 AM PT) development community meetings
+- **[Slack](https://ai-dynamo.org/slack)** — Chat with the team and community
+- **[Dynamo Day Recordings](https://nvevents.nvidia.com/dynamoday)** — Deep dives from production users
+
+## Latest News
+
+- [03/15] [Dynamo 1.0 is here — production-ready with strong community adoption](https://developer.nvidia.com/blog/introducing-nvidia-dynamo-a-low-latency-distributed-inference-framework-for-scaling-reasoning-ai-models/)
+- [03/15] [NVIDIA Blackwell Ultra sets new inference records in MLPerf](https://developer.nvidia.com/blog/nvidia-blackwell-ultra-sets-new-inference-records-in-mlperf-debut/)
+- [03/15] [NVIDIA Blackwell leads on SemiAnalysis InferenceMax benchmarks](https://developer.nvidia.com/blog/nvidia-blackwell-leads-on-new-semianalysis-inferencemax-benchmarks/)
+- [12/05] [Moonshot AI&#039;s Kimi K2 achieves 10x inference speedup with Dynamo on GB200](https://quantumzeitgeist.com/kimi-k2-nvidia-ai-ai-breakthrough/)
+- [12/02] [Mistral AI runs Mistral Large 3 with 10x faster inference using Dynamo](https://www.marktechpost.com/2025/12/02/nvidia-and-mistral-ai-bring-10x-faster-inference-for-the-mistral-3-family-on-gb200-nvl72-gpu-systems/)
+- [11/20] [Dell integrates PowerScale with NIXL for 19x faster TTFT](https://www.dell.com/en-us/dt/corporate/newsroom/announcements/detailpage.press-releases~usa~2025~11~dell-technologies-and-nvidia-advance-enterprise-ai-innovation.htm)
+
+&lt;details&gt;
+&lt;summary&gt;Older news&lt;/summary&gt;
+
+Dynamo provides comprehensive benchmarking tools:
+
+- **[Benchmarking Guide](docs/fern/pages/recipes/feature-benchmarks/benchmarking-guide.md)** – Compare deployment topologies using AIPerf
+- **[SLA-Driven Deployments](docs/fern/pages/developer-guide/knowle
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
             <title><![CDATA[longbridge/gpui-kit]]></title>
             <link>https://github.com/longbridge/gpui-kit</link>
             <guid>https://github.com/longbridge/gpui-kit</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:46 GMT</pubDate>
+            <pubDate>Sat, 12 Dec 2026 00:04:09 GMT</pubDate>
             <description><![CDATA[Rust GUI components for building fantastic cross-platform desktop application by using GPUI.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/longbridge/gpui-kit">longbridge/gpui-kit</a></h1>
             <p>Rust GUI components for building fantastic cross-platform desktop application by using GPUI.</p>
             <p>Language: Rust</p>
-            <p>Stars: 22,249</p>
-            <p>Forks: 1,417</p>
+            <p>Stars: 22,318</p>
+            <p>Forks: 1,422</p>
             <p>Stars today: 74 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;https://raw.githubusercontent.com/longbridge/gpui-kit/main/website/public/logo.svg&quot; width=&quot;112&quot; alt=&quot;GPUI Kit logo&quot; /&gt;
@@ -1069,594 +1492,536 @@ Documentation prose and original illustrations in the Docs, Base, Component, and
 - Built on [GPUI](https://github.com/zed-industries/gpui), the UI framework from Zed Industries, also Apache-2.0. The `gpui-pre-*` crates are snapshots of it, published with Zed&#039;s license and notices intact.
 - UI design based on [shadcn/ui](https://ui.shadcn.com), some from [Reui](https://reui.io).
 - Icons from [Lucide](https://lucide.dev).
+
+Button pressed-style contribution.[^ai-curated]
+
+[^ai-curated]: The `Button::active` builder, its pressed-style rendering changes, regression tests, story example, and English/Chinese documentation were curated with AI assistance: Anthropic for the original proposal, and OpenAI for the corrected implementation, expanded tests, and documentation.
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[xai-org/x-algorithm]]></title>
-            <link>https://github.com/xai-org/x-algorithm</link>
-            <guid>https://github.com/xai-org/x-algorithm</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:45 GMT</pubDate>
-            <description><![CDATA[Algorithm powering the For You feed on X]]></description>
+            <title><![CDATA[juspay/hyperswitch]]></title>
+            <link>https://github.com/juspay/hyperswitch</link>
+            <guid>https://github.com/juspay/hyperswitch</guid>
+            <pubDate>Sat, 12 Dec 2026 00:04:08 GMT</pubDate>
+            <description><![CDATA[Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/xai-org/x-algorithm">xai-org/x-algorithm</a></h1>
-            <p>Algorithm powering the For You feed on X</p>
+            <h1><a href="https://github.com/juspay/hyperswitch">juspay/hyperswitch</a></h1>
+            <p>Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation</p>
             <p>Language: Rust</p>
-            <p>Stars: 34,726</p>
-            <p>Forks: 5,571</p>
-            <p>Stars today: 23 stars today</p>
-            <h2>README</h2><pre># X For You Feed Algorithm
+            <p>Stars: 46,570</p>
+            <p>Forks: 7,167</p>
+            <p>Stars today: 106 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;./docs/imgs/hyperswitch-logo-dark.svg#gh-dark-mode-only&quot; alt=&quot;Hyperswitch-Logo&quot; width=&quot;40%&quot; /&gt;
+  &lt;img src=&quot;./docs/imgs/hyperswitch-logo-light.svg#gh-light-mode-only&quot; alt=&quot;Hyperswitch-Logo&quot; width=&quot;40%&quot; /&gt;
+&lt;/p&gt;
 
-This repository contains the core code that determines which posts a viewer sees in the **For You** feed on X. It combines in-network content (from accounts the viewer follows) with out-of-network content (discovered through ML-based retrieval and other mechanisms), filters content based on a variety of inputs, and ranks posts using a transformer model.
-
-## Table of Contents
-
-- [Notable Updates](#notable-updates)
-  - [October 26th, 2026](#october-26th-2026)
-  - [October 13th, 2026](#october-13th-2026)
-  - [October 8th, 2026](#october-8th-2026)
-  - [September 18th, 2026](#september-18th-2026)
-  - [August 14th, 2026](#august-14th-2026)
-  - [August 13th, 2026](#august-13th-2026)
-- [Overview](#overview)
-- [System Architecture](#system-architecture)
-  - [Request Path](#request-path)
-  - [Labeling Path](#labeling-path)
-- [Components](#components)
-- [How It Works](#how-it-works)
-  - [Scoring and Ranking](#scoring-and-ranking)
-  - [Filtering](#filtering)
-- [Experiments and Configuration](#experiments-and-configuration)
-- [What&#039;s not in this repo?](#whats-not-in-this-repo)
-- [Under the Hood Label Transparency Tool](#under-the-hood-label-transparency-tool)
-- [Key Design Decisions](#key-design-decisions)
-- [License](#license)
-
----
-
-
-
-## Notable Updates
-
-### October 26th, 2026
-
-- **Brazil 2026 Elections filter removed.** With the 2026 Brazilian elections over, we have removed `Brazil2026ElectionFilter` from For You. Posts from the accounts it covered are no longer filtered out because of it. See the [August 14th, 2026](#august-14th-2026) update for what the filter did.
-
-### October 13th, 2026
-
-- ***Retrieval trained to surface posts people read all the way through.*** [Phoenix retrieval](phoenix/xrex/models/recsys_two_tower_model.py) is now also trained to surface posts that people read all the way through.
-
-### October 8th, 2026
-
-- ***Ranking predicts time spent much better.*** The [Phoenix ranking model](phoenix/xrex/models/recsys_model.py) now does a better job of estimating how long you&#039;ll spend on each post: see the [code](phoenix/xrex/models/loss_recsys.py).
-
-### September 18th, 2026
-
-- **[Under the Hood](#under-the-hood-label-transparency-tool).** Reports now include information about whether one&#039;s account or posts have had their visibility limited because of required compliance with law(s). For example, you&#039;ll be able to see if any of your posts were withheld from showing in a country following a legal demand — and which country.
-
-### August 14th, 2026
-
-Notable updates:
-
-- **How weights work.** There&#039;s a common misconception about how weights related to actions (e.g. Like, Share, Block, Report, etc) work in ranking. The weights scale the predicted probabilities of such actions (or predicted continuous values, e.g. dwell time) — they do *not* scale the raw engagement counts, so e.g. it&#039;d be incorrect to see that a report has 468 times higher weight than a like and conclude that e.g. &quot;1 report cancels out 468 likes&quot;. The weights are a multiple on your own predicted probability of Liking, Reporting, etc, which is substantially driven by your own behavior. We&#039;ve [added comments](home-mixer/params/param.rs) [to the code](xai-value-model/scoring.rs) so that LLMs or people reading it are more likely to understand it correctly.
-- **Brazil 2026 Elections.** As [announced by X](https://x.com/XBR/status/2088341967864320507?s=20), in accordance with Brazilian electoral law, For You began running `Brazil2026ElectionFilter`, which removed posts from accounts reported to Brazil&#039;s Electoral Court for the 2026 election, unless the viewer explicitly follows the account. *(Removed after the election; see the [October 26th, 2026](#october-26th-2026) update.)*
-
-### August 13th, 2026
-
-This release:
-
-- Adds key configuration parameters (including weights used to blend predicted action values into a score for a post)
-- Adds code for systems that impact whether a post is filtered from the For You feed
-- Replaces the Phoenix demonstration model with the code used to train the models the feed uses, as well as synthetic data generation code so one can run a proof-of-concept training run of Phoenix.
-
-Among new systems included are:
-
-1. **Visibility filtering:** [`visibility-filtering/`](visibility-filtering/) determines whether to show a post, drop it, or show it behind an interstitial.
-2. **The systems that produce labels that drive visibility filtering&#039;s responses:** rules that apply labels ([`botmaker/`](botmaker/), [`botmaker-rules/`](botmaker-rules/), [`scarecrow/`](scarecrow/)), models that score accounts on various dimensions ([`agatha/`](agatha/), [`bdsm/`](bdsm/), [`user-cred-v2/`](user-cred-v2/)), models that examine images and video ([`media-model-proxy/`](media-model-proxy/), [`clip/`](clip/)), and enforcement ([`abuse-enforcement-service/`](abuse-enforcement-service/)).
-3. **Phoenix model code:** [`phoenix/`](phoenix/) now contains code that trains and runs the model, plus synthetic data generation.
-4. **SimClusters:** [`simclusters/`](simclusters/), an additional source of posts from accounts the viewer does not follow that is called in retrieval alongside Thunder and Phoenix retrieval.
-
-This update is also paired with a new [**Under the Hood**](#under-the-hood-label-transparency-tool) transparency tool that allows people to see aggregate statistics about the labels on their account and posts that can limit visibility.
-
----
-
-
-
-## Overview
-
-The For You feed is assembled per request. Posts come from two places:
-
-1. **In-Network** — [`thunder/`](thunder/) keeps recent posts from the accounts a viewer follows in memory
-2. **Out-of-Network** — [`phoenix/`](phoenix/) retrieval and [`simclusters/`](simclusters/) find posts from accounts the viewer does not follow. [`popular_posts_source`](home-mixer/sources/popular_posts_source.rs) adds a shared list of popular recent posts.
-
-Both are ranked together by the same model. **Phoenix** reads the viewer&#039;s recent engagement history and predicts, for each post, how likely the viewer is to take each action on it. Those predictions are combined into one score using weights held in the code — see [Scoring and Ranking](#scoring-and-ranking).
-
-Two pipelines do the work. The **Post Pipeline** finds, ranks and filters posts. The **Blending Pipeline** wraps it and adds what the model does not rank: ads, Who to Follow recommendations, prompts.
-
-Ranking sets the order. Whether a post can be shown at all is decided separately, by [`visibility-filtering/`](visibility-filtering/), from the viewer&#039;s own actions such as blocks and mutes and from labels that other systems here attach to posts and accounts.
-
----
-
-
-
-## System Architecture
-
-
-
-### Request Path
-
-&lt;pre&gt;
-┌──────────────────────────────────────────────────────────────────────────────────────────┐
-│                                   FOR YOU FEED REQUEST                                   │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────── HOME MIXER   &lt;a href=&quot;home-mixer/&quot;&gt;home-mixer/&lt;/a&gt; ────────────────────────────────┐
-│                                                                                          │
-├───────────────────────  POST PIPELINE   &lt;a href=&quot;home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs&quot;&gt;PhoenixCandidatePipeline&lt;/a&gt;  ───────────────────────┤
-│                                                                                          │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 1. &lt;a href=&quot;home-mixer/query_hydrators/&quot;&gt;QUERY HYDRATION&lt;/a&gt;                                                                 │  │
-│  │    user action sequence — the viewer&#039;s recent engagements, and the                 │  │
-│  │    main input to the model · following list · blocks and mutes · muted             │  │
-│  │    keywords · posts already seen and served · followed topics, etc.                │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 2. &lt;a href=&quot;home-mixer/sources/&quot;&gt;CANDIDATE SOURCES&lt;/a&gt; — queried in parallel                                         │  │
-│  │    ┌───────────────────────────────┐ ┌────────────────────────────────────────┐    │  │
-│  │    │ IN-NETWORK                    │ │ OUT-OF-NETWORK                         │    │  │
-│  │    │ &lt;a href=&quot;thunder/&quot;&gt;Thunder&lt;/a&gt;                       │ │ &lt;a href=&quot;phoenix/&quot;&gt;Phoenix retrieval&lt;/a&gt;   retrieval model    │    │  │
-│  │    │   recent posts from the       │ │ &lt;a href=&quot;simclusters/&quot;&gt;SimClusters&lt;/a&gt;         cluster similarity │    │  │
-│  │    │   accounts the viewer follows │ │ &lt;a href=&quot;home-mixer/sources/popular_posts_source.rs&quot;&gt;Popular posts&lt;/a&gt;       shared list        │    │  │
-│  │    └───────────────────────────────┘ └────────────────────────────────────────┘    │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 3. &lt;a href=&quot;home-mixer/candidate_hydrators/&quot;&gt;CANDIDATE HYDRATION&lt;/a&gt;                                                             │  │
-│  │    post text and media · author details and account labels · quoted post ·         │  │
-│  │    language · engagement counts · subscription status, etc.                        │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 4. &lt;a href=&quot;home-mixer/filters/&quot;&gt;PRE-SCORING FILTERS&lt;/a&gt;                                                             │  │
-│  │    duplicates across sources · older than 48 hours · the viewer&#039;s own              │  │
-│  │    posts · blocked and muted accounts · muted keywords · already seen              │  │
-│  │    or served · subscriber-only posts the viewer cannot access, etc.                │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 5. SCORING                                                                         │  │
-│  │    &lt;a href=&quot;home-mixer/scorers/phoenix_scorer.rs&quot;&gt;PhoenixScorer&lt;/a&gt;   a probability for each action the viewer might take             │  │
-│  │    &lt;a href=&quot;home-mixer/scorers/value_model.rs&quot;&gt;RankingScorer&lt;/a&gt;   weighted sum, then repeated-author decay, an                    │  │
-│  │                    out-of-network discount, a new-author boost                     │  │
-│  │    &lt;a href=&quot;home-mixer/scorers/vm_ranker.rs&quot;&gt;VMRanker&lt;/a&gt;        calls the scoring/reranking service in &lt;a href=&quot;vm-ranker/&quot;&gt;vm-ranker/&lt;/a&gt;               │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 6. SELECTION — &lt;a href=&quot;home-mixer/selectors/top_k_score_selector.rs&quot;&gt;TopKScoreSelector&lt;/a&gt;                                                   │  │
-│  │    sort by final score, keep the top K                                             │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ 7. &lt;a href=&quot;home-mixer/filters/&quot;&gt;POST-SELECTION FILTERS&lt;/a&gt; — after the order is fixed                               │  │
-│  │    &lt;a href=&quot;home-mixer/candidate_hydrators/vf_candidate_hydrator.rs&quot;&gt;VFCandidateHydrator&lt;/a&gt;  asks &lt;a href=&quot;visibility-filtering/&quot;&gt;visibility-filtering/&lt;/a&gt; per post and viewer             │  │
-│  │    &lt;a href=&quot;home-mixer/filters/vf_filter.rs&quot;&gt;VFFilter&lt;/a&gt;             removes the posts it said to drop                          │  │
-│  │    &lt;a href=&quot;home-mixer/filters/dedup_conversation_filter.rs&quot;&gt;DedupConversationFilter&lt;/a&gt;  collapses branches of one conversation                 │  │
-│  │                         ◄── these labels come from the Labeling Path               │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                                                                          │
-├─────────────────────  BLENDING PIPELINE   &lt;a href=&quot;home-mixer/candidate_pipeline/for_you_candidate_pipeline.rs&quot;&gt;ForYouCandidatePipeline&lt;/a&gt;  ──────────────────────┤
-│                                                                                          │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ the ranked posts are one source here; the others add non-post items:               │  │
-│  │    ads · Who to Follow · prompts · push-to-home, etc.                              │  │
-│  │                                                                                    │  │
-│  │ &lt;a href=&quot;home-mixer/selectors/blender_selector.rs&quot;&gt;BlenderSelector&lt;/a&gt; interleaves them. The default &lt;a href=&quot;home-mixer/ads/partition_organic_blender.rs&quot;&gt;ads blender&lt;/a&gt; reorders                 │  │
-│  │ posts for ad adjacency. Who to Follow and prompts go at fixed positions.           │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                            ▼                                             │
-│  ┌────────────────────────────────────────────────────────────────────────────────────┐  │
-│  │ &lt;a href=&quot;home-mixer/side_effects/&quot;&gt;SIDE EFFECTS&lt;/a&gt; — after the response is sent                                          │  │
-│  │    record which posts were served · refresh the post cache · log ad                │  │
-│  │    and client events, etc.                                                         │  │
-│  └────────────────────────────────────────────────────────────────────────────────────┘  │
-│                                                                                          │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────────────────────────────────────────────────────────────────┐
-│                                 RANKED FOR YOU TIMELINE                                  │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-&lt;/pre&gt;
-
-Stages can be switched on and off individually, with defaults in [`home-mixer/params/param.rs`](home-mixer/params/param.rs) — see [Experiments and Configuration](#experiments-and-configuration) for how those defaults relate to what runs in production.
-
-### Labeling Path
-
-&lt;pre&gt;
-┌───────  1. CONTENT UNDERSTANDING — happens continuously, not on the request path  ───────┐
-│                                                                                          │
-│    POSTS AND MEDIA                    ACCOUNTS                                           │
-│    &lt;a href=&quot;grox/&quot;&gt;grox/&lt;/a&gt;          classifiers for     &lt;a href=&quot;agatha/&quot;&gt;agatha/&lt;/a&gt;        blocks and reports                  │
-│                   text and media                     relative to favorites               │
-│    &lt;a href=&quot;media-model-proxy/&quot;&gt;media-model-&lt;/a&gt;   image and video     &lt;a href=&quot;bdsm/&quot;&gt;bdsm/&lt;/a&gt;          inauthentic behavior                │
-│      &lt;a href=&quot;media-model-proxy/&quot;&gt;proxy/&lt;/a&gt;       models              &lt;a href=&quot;user-cred-v2/&quot;&gt;user-cred-v2/&lt;/a&gt;  PageRank over follow                │
-│    &lt;a href=&quot;clip/&quot;&gt;clip/&lt;/a&gt;          image and text                     and engagement edges                │
-│                   embeddings the                                                         │
-│                   media models use                                                       │
-│                                                                                          │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────────  2. LABELING RULES  ───────────────────────────────────┐
-│                                                                                          │
-│    &lt;a href=&quot;scarecrow/&quot;&gt;scarecrow/&lt;/a&gt;  reacts to events as they happen. Embeds &lt;a href=&quot;botmaker/&quot;&gt;botmaker/&lt;/a&gt; as its                  │
-│       rule engine and loads rules from &lt;a href=&quot;botmaker-rules/scarecrow/&quot;&gt;botmaker-rules/scarecrow/&lt;/a&gt;. A rule                 │
-│       reads: on this event, if these conditions hold, apply this label.                  │
-│                                                                                          │
-│    &lt;a href=&quot;abuse-enforcement-service/&quot;&gt;abuse-enforcement-service/&lt;/a&gt;  reads model scores about an account. Its                  │
-│       rules label the account or its posts, challenge it, or suspend it.                 │
-│       It does not re-apply an action overturned on appeal (&lt;a href=&quot;abuse-ledger-service/&quot;&gt;abuse-ledger-service/&lt;/a&gt;).       │
-│                                                                                          │
-│    &lt;a href=&quot;safety-label-user-agg/&quot;&gt;safety-label-user-agg/&lt;/a&gt;  labels an account for what its posts collected.               │
-│                                                                                          │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌──────────────────────────────────────  3. STORAGE  ──────────────────────────────────────┐
-│             labels are written to storage, and read back on the request path             │
-└──────────────────────────────────────────────────────────────────────────────────────────┘
-                                             ▼
-┌───────────────────  4. VISIBILITY FILTERING   &lt;a href=&quot;visibility-filtering/&quot;&gt;visibility-filtering/&lt;/a&gt;  ────────────────────┐
-│                                                                                          │
-│    for each post and viewer, one of four answers:                                        │
-│                                                                                          │
-│       ALLOW          show the post normally                                              │
-│       NOTICE         show the post with a notice attached to it                          │
-│       INTERSTITIAL   show it behind an interstitial the viewer can tap                   │
-│                      through, e.g. for adult or graphic media                            │
-│       DROP           do not show it                                                      │
-│                                                                                          │
-│    the rules read the labels above, plus whether the viewer blocks, mutes                │
-│    or follows the author, whether that account is protected, suspended or                │
-│    deactivated, subscriber-only status, and the viewer&#039;s settings and                    │
-│    country. Some rules drop a post only when it is a recommendation from                 │
-│    an account the viewer does not follow — spam caught at high recall, for               │
-│  
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[martin-olivier/airgorah]]></title>
-            <link>https://github.com/martin-olivier/airgorah</link>
-            <guid>https://github.com/martin-olivier/airgorah</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:44 GMT</pubDate>
-            <description><![CDATA[A WiFi security auditing software]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/martin-olivier/airgorah">martin-olivier/airgorah</a></h1>
-            <p>A WiFi security auditing software</p>
-            <p>Language: Rust</p>
-            <p>Stars: 7,621</p>
-            <p>Forks: 1,150</p>
-            <p>Stars today: 90 stars today</p>
-            <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;
-  &lt;img src=&quot;crates/gui/icons/app_icon.png&quot; width=100 height=100/&gt;&lt;br&gt;
-Airgorah&lt;/h1&gt;
+&lt;h1 align=&quot;center&quot;&gt;Composable Open-Source Payments Infrastructure&lt;/h1&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;span&gt;A WiFi security auditing software&lt;/span&gt;
+  &lt;img src=&quot;https://raw.githubusercontent.com/juspay/hyperswitch/main/docs/gifs/quickstart.gif&quot; alt=&quot;Quickstart demo&quot; /&gt;
+&lt;/p&gt;
+
+
+&lt;!-- @import &quot;[TOC]&quot; {cmd=&quot;toc&quot; depthFrom=1 depthTo=6 orderedList=false} --&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/juspay/hyperswitch/actions?query=workflow%3ACI+branch%3Amain&quot;&gt;
+    &lt;img src=&quot;https://github.com/juspay/hyperswitch/workflows/CI-push/badge.svg&quot; /&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://github.com/juspay/hyperswitch/blob/main/LICENSE&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/github/license/juspay/hyperswitch&quot; /&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://github.com/juspay/hyperswitch/blob/main/LICENSE&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/Made_in-Rust-orange&quot; /&gt;
+  &lt;/a&gt;
 &lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/martin-olivier/airgorah/wiki/Installation&quot;&gt;Installation&lt;/a&gt;
-  &amp;nbsp;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/martin-olivier/airgorah/wiki/Usage&quot;&gt;Usage&lt;/a&gt;
-  &amp;nbsp;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/martin-olivier/airgorah/wiki/Credits&quot;&gt;Credits&lt;/a&gt;
+  &lt;a href=&quot;https://www.linkedin.com/company/hyperswitch/&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/follow-hyperswitch-blue?logo=linkedin&amp;labelColor=grey&quot;/&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://x.com/hyperswitchio&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/follow-%40hyperswitchio-white?logo=x&amp;labelColor=grey&quot;/&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://inviter.co/hyperswitch-slack&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/chat-on_slack-blue?logo=slack&amp;labelColor=grey&amp;color=%233f0e40&quot;/&gt;
+  &lt;/a&gt;
 &lt;/p&gt;
 
-![illustration](.github/assets/illustration.png)
+&lt;hr/&gt;
 
-[![crates](https://img.shields.io/crates/v/airgorah.svg)](https://crates.io/crates/airgorah)
-[![aur](https://img.shields.io/aur/version/airgorah)](https://aur.archlinux.org/packages/airgorah)
-[![ci](https://github.com/martin-olivier/airgorah/actions/workflows/CI.yml/badge.svg)](https://github.com/martin-olivier/airgorah/actions/workflows/CI.yml)
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;📁 Table of Contents&lt;/strong&gt;&lt;/summary&gt;
 
-`Airgorah` is a WiFi security auditing software that can capture nearby WiFi traffic, discover clients connected to access points, perform deauthentication attacks, capture handshakes and PMKIDs, and crack the password of access points.
+- [What Can I Do with Hyperswitch?](#-what-can-i-do-with-hyperswitch)
+- [Quickstart (Local Setup)](#-quickstart-local-setup)
+- [Cloud Deployment](#cloud-deployment)
+- [Hosted Sandbox (No Setup Required)](#hosted-sandbox-no-setup-required)
+- [Why Hyperswitch?](#-why-hyperswitch)
+- [Architectural Overview](#architectural-overview)
+- [Load Testing](loadtest/README.md)
+- [Our Vision](#our-vision)
+- [Community &amp; Contributions](#community--contributions)
+- [Feature Requests &amp; Bugs](#feature-requests--bugs)
+- [Versioning](#versioning)
+- [License](#copyright-and-license)
+- [Team Behind Hyperswitch](#team-behind-hyperswitch)
 
-It is written in Rust and uses [GTK4](https://github.com/gtk-rs/gtk4-rs) for the graphical part.
+&lt;/details&gt;
 
-`⭐ Don&#039;t forget to put a star if you like the project!`
+&lt;summary&gt;&lt;h2&gt;What Can I Do with Hyperswitch?&lt;/h2&gt;&lt;/summary&gt;
 
-## Legal
+Hyperswitch offers a modular, open-source payments infrastructure designed for flexibility and control. Apart from our Payment Suite offering, this solution allows businesses to pick and integrate only the modules they need on top of their existing payment stack — without unnecessary complexity or vendor lock-in.
 
-⚠️ Airgorah is designed to be used in testing and discovering flaws in networks you are owner of. Performing attacks on WiFi networks you are not owner of is illegal in almost all countries. I am not responsible for whatever damage you may cause by using this software.
+Each module is independent and purpose-built to optimize different aspects of payment processing.
 
-## Requirements
+&lt;h3&gt; Learn More About The Payment Modules &lt;/h3&gt;
+&lt;details&gt;
 
-This software only works on `linux`. The graphical interface runs as a normal
-user (so it works under both `X11` and `Wayland`). When a privileged operation is
-needed, it launches a small privileged agent (`airgorah-agent`) via `polkit`,
-which will prompt for authentication once.
+- **Cost Observability**  
+  Advanced observability tools to audit, monitor, and optimize your payment costs. Detect hidden fees, downgrades, and penalties with self-serve dashboards and actionable insights.  
+  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/ai-powered-cost-observability)_
 
-You will also need a wireless network card that supports `monitor mode` and `packet injection`.
+- **Revenue Recovery**  
+  Combat passive churn with intelligent retry strategies tuned by card bin, region, method, and more. Offers fine-grained control over retry algorithms, penalty budgets, and recovery transparency.  
+  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/revenue-recovery)_
 
-## Installation
+- **Vault**  
+  A PCI-compliant vault service to store cards, tokens, wallets, and bank credentials. Provides a unified, secure, and reusable store of customer-linked payment methods. Also supports bring-your-own-vault to connect existing providers including VGS and TokenEx without re-tokenizing or migrating stored cards.  
+  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/vault)_
 
-The installation instructions are available [here](https://github.com/martin-olivier/airgorah/wiki/Installation).
+- **Intelligent Routing**  
+  Route each transaction across Stripe, Adyen, Braintree, Worldpay, Checkout.com, and 120+ others to the PSP with the highest predicted auth rate. Reduce retries, avoid downtime, and minimize latency while maximizing first attempt success. 
+  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/intelligent-routing)_
 
-## Usage
+- **Reconciliation**  
+  Automate 2-way and 3-way reconciliation with backdated support, staggered scheduling, and customizable outputs. Reduces manual ops effort and increases audit confidence.  
+  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/reconciliation)_
 
-The documentation about the usage of the application is available [here](https://github.com/martin-olivier/airgorah/wiki/Usage).
+- **Alternate Payment Methods**  
+  Drop-in widgets for PayPal, Apple Pay, Google Pay, Samsung Pay, Pay by Bank, and BNPL providers like Klarna. Maximizes conversions with seamless one-click checkout.  
+  _[Read more](https://docs.hyperswitch.io/about-hyperswitch/payments-modules/enable-alternate-payment-method-widgets)_
 
-## License
+&lt;/details&gt;
 
-This project is released under [MIT](LICENSE) license.
+## Quickstart 
+
+&lt;h3&gt; Local Setup via Docker &lt;/h3&gt;
+
+```bash
+# One-click local setup
+
+git clone --depth 1 --branch latest https://github.com/juspay/hyperswitch
+
+cd hyperswitch
+
+scripts/setup.sh
+```
+&lt;details&gt;
+  &lt;summary&gt;&lt;strong&gt;This script: &lt;/strong&gt;&lt;/summary&gt;
+
+  - Detects Docker/Podman  
+  - Offers multiple deployment profiles:
+    - **Standard**: App server + Control Center  
+    - **Full**: Includes monitoring + schedulers  
+    - **Minimal**: Standalone App server  
+  - Provides access links when done
+
+  If you need further help, check out our [video tutorial](https://docs.hyperswitch.io/hyperswitch-open-source/overview/unified-local-setup-using-docker).  
+
+  👉 After setup, [configure a connector](https://docs.hyperswitch.io/hyperswitch-open-source/account-setup/using-hyperswitch-control-center#add-a-payment-processor) and [test a payment](https://docs.hyperswitch.io/hyperswitch-open-source/account-setup/test-a-payment).
+&lt;/details&gt;
+
+
+&lt;h3&gt;Hosted Sandbox (No Setup Required)&lt;/h3&gt;
+
+Hyperswitch offers a fully hosted sandbox environment that requires no setup. You can explore the Control Center, configure payment connectors, and test payments directly from the UI.
+
+   &lt;a href=&quot;https://app.hyperswitch.io&quot;&gt;
+     &lt;img src=&quot;https://github.com/juspay/hyperswitch/blob/main/docs/imgs/try-the-sandbox.png?raw=true&quot; height=&quot;35&quot;&gt;
+   &lt;/a&gt;
+
+
+&lt;details&gt;
+  &lt;summary&gt;&lt;strong&gt; What you can do in the Hosted Sandbox&lt;/strong&gt;&lt;/summary&gt;
+
+  - Access the full Control Center  
+  - Configure payment connectors  
+  - View logs, routing rules, and retry strategies  
+  - Try payments directly from the UI  
+&lt;/details&gt;
+
+&lt;h3&gt;&lt;strong&gt;Cloud Deployment&lt;/strong&gt;&lt;/h3&gt;
+
+You can deploy to AWS, GCP, or Azure using Helm Charts.
+
+&lt;a href=&quot;https://docs.hyperswitch.io/hyperswitch-open-source/deploy-on-kubernetes-using-helm&quot;&gt;Cloud Deployment Instructions&lt;/a&gt;.
+
+
+&lt;a href=&quot;#architectural-overview&quot;&gt;
+  &lt;h2 id=&quot;architectural-overview&quot;&gt;Architectural Overview&lt;/h2&gt;
+&lt;/a&gt;
+&lt;img src=&quot;./docs/imgs/features.png&quot; /&gt;
+&lt;img src=&quot;./docs/imgs/non-functional-features.png&quot; /&gt;
+&lt;img src=&quot;./docs/imgs/hyperswitch-architecture-v1.png&quot; /&gt;
+
+## Why Hyperswitch?
+
+Hyperswitch is a commercial open-source payments stack purpose-built for scale, flexibility, and developer experience. Designed with a modular architecture, Hyperswitch lets you pick only the components you need—whether it’s routing, retries, vaulting, or observability—without vendor lock-in or bloated integrations.
+
+Built in Rust for performance and reliability, Hyperswitch connects to Stripe, Adyen, Braintree, Worldpay, Checkout.com, Cybersource, and 120+ processors — exposing smart routing and retry logic, and provides a visual workflow builder in the Control Center. Whether you&#039;re integrating a full payment suite or augmenting an existing stack with a single module, Hyperswitch meets you where you are.
+
+Common starting points: teams moving from a single Stripe/ Stripe connect or Braintree integration to multi-PSP routing, merchants replacing a payment gateway with direct acquirer connections to TSYS, JP Morgan Payments, or other acquirers, and merchants rearchitecting their payments platform through Hyperswitch while keeping their existing VGS, TokenEx or other existing vault intact.
+
+&lt;strong&gt;“Linux for Payments”&lt;/strong&gt; — Hyperswitch is a well-architected reference for teams who want to own their payments stack.
+
+We believe in:
+
+- &lt;strong&gt; Embracing Payment Diversity:&lt;/strong&gt; Innovation comes from enabling choice—across payment methods, processors, and flows.
+
+- &lt;strong&gt; Open Source by Default:&lt;/strong&gt; Transparency drives trust and builds better, reusable software.
+
+- &lt;strong&gt; Community-Driven Development:&lt;/strong&gt; Our roadmap is shaped by real-world use cases and contributors. 
+
+- &lt;strong&gt; Systems-Level Engineering:&lt;/strong&gt; We hold ourselves to a high bar for reliability, security, and performance.
+
+- &lt;strong&gt; Maximizing Value Creation:&lt;/strong&gt; For developers, customers, and partners alike.
+
+- &lt;strong&gt; Community-Driven, Enterprise-Tested:&lt;/strong&gt; Hyperswitch is built in the open with real-world feedback from developers and contributors, and maintained by Juspay, the team powering payment infrastructure for 400+ leading enterprises worldwide.
+
+## Supported Connectors
+
+Hyperswitch integrates with 100+ payment processors out of the box. Each connector has a dedicated guide covering credentials setup, webhook configuration, supported payment methods, and common failure modes.
+
+| Processor | Type | Guide |
+|-----------|------|-------|
+| Global Payments | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/globalpayments) |
+| Stripe | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/stripe) |
+| Paypal | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/paypal) |
+| Adyen | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/adyen) |
+| Bank of America | Payment Gateway | [View →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors/boa) |
+
+👉 [Browse all available connectors →](https://docs.hyperswitch.io/integrations/connectors-integrations/payment-processor-capabilities/available-connectors)
+
+## Hyperswitch Ecosystem Mapping
+Hyperswitch is built as a set of modular services and SDKs that work together. The Rust app server in this repo is the core, and the repositories below extend it with dashboards, client SDKs, and deployment tooling.
+
+### 1. Core backend services
+
+The Rust services that process payments. The app server is the center of gravity; the vault and encryption service handle sensitive-data operations alongside it. [`hyperswitch-prism`](https://github.com/juspay/hyperswitch-prism) is a separate, lighter entry point: a unified connector library that can be used directly against payment processors without running the full switch. [`decision-engine`](https://github.com/juspay/decision-engine) is another standalone service: a routing control plane that selects the best gateway per transaction and can run independently of any orchestrator.
+|  | [hyperswitch](https://github.com/juspay/hyperswitch) | [card-vault](https://github.com/juspay/hyperswitch-card-vault) | [encryption-service](https://github.com/juspay/hyperswitch-encryption-service) | [prism](https://github.com/juspay/hyperswitch-prism) | [decision-engine](https://github.com/juspay/decision-engine) |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **Language** | Rust | Rust | Rust | Rust | Rust |
+| **Role** | App server. Routing, retries, vaulting, observability. | PCI-compliant card storage. | Encryption, decryption, KMS. | Unified connector library, 100+ processors. | Routing control plane. Rule-based and success-rate gateway selection. Standalone, works with any orchestrator. |
+| **Depends on** | card-vault, encryption-service | encryption-service | None | None | None |
+
+### 2. Dashboard
+
+Merchant-facing UIs for configuring connectors, routing, and viewing transactions. Both require the `hyperswitch` backend to be running.
+
+|  | [control-center](https://github.com/juspay/hyperswitch-control-center) | [control-center-embedded](https://github.com/juspay/hyperswitch-control-center-embedded) |
+| :--- | :---: | :---: |
+| **Language** | ReScript | TypeScript |
+| **Role** | Full merchant dashboard. Connectors, routing rules, analytics, API keys. | Embeddable Hyperswitch components for partners and merchants surfacing Hyperswitch UI inside their own apps. |
+| **Depends on** | hyperswitch backend | hyperswitch backend |
+
+### 3. Web checkout SDKs
+
+How a browser talks to Hyperswitch. [`hyperswitch-client-core`](https://github.com/juspay/hyperswitch-client-core) is the shared core, pulled in as a git submodule by every client SDK (web and mobile). [`hyperswitch-sdk-utils`](https://github.com/juspay/hyperswitch-sdk-utils) holds shared assets that merchants doing Headless Implementations consume directly.
+
+|  | [hyperswitch-web](https://github.com/juspay/hyperswitch-web) | [client-core](https://github.com/juspay/hyperswitch-client-core) | [react-hyper-js](https://github.com/juspay/react-hyper-js) | [sdk-utils](https://github.com/juspay/hyperswitch-sdk-utils) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Language** | ReScript | ReScript | ReScript | ReScript |
+| **Distribution** | npm | git submodule | [npm](https://www.npmjs.com/package/@juspay-tech/react-hyper-js) | git submodule |
+| **Role** | Primary web SDK. ReScript-built React library for unified checkout. | Shared SDK core consumed transitively by every client SDK. | Idiomatic React wrapper around the Hyper JS loader. | Shared utilities and assets used across client-core and hyperswitch-web. |
+| **Depends on** | hyperswitch backend | None | hyperswitch-web | None |
+
+### 4. Mobile SDKs
+
+Native SDKs for embedding Hyperswitch checkout into mobile apps. All are built on top of [`hyperswitch-client-core`](https://github.com/juspay/hyperswitch-client-core), pulled in as a git submodule.
+
+|  | [Android](https://github.com/juspay/hyperswitch-sdk-android) | [iOS](https://github.com/juspay/hyperswitch-sdk-ios) | [React Native](https://github.com/juspay/react-native-hyperswitch) | [Flutter](https://github.com/juspay/flutter_hyperswitch) |
+| :--- | :---: | :---: | :---: | :---: |
+| **Repository** | hyperswitch-sdk-android | hyperswitch-sdk-ios | react-native-hyperswitch | flutter_hyperswitch |
+| **Language** | Kotlin | Swift | TypeScript | Dart |
+| **Distribution** | Maven | CocoaPods (SPM in progress) | npm | pub.dev |
+| **Status** | Officially supported | Officially supported | Officially supported | Officially supported |
+
+&gt; [!IMPORTANT]
+&gt; An older repo, `hyperswitch-sdk-react-native`, is being deprecated and has already been removed from npm. Use [`react-native-hyperswitch`](https://github.com/juspay/react-native-hyperswitch) instead.
+
+### 5. Deployment &amp; infrastructure
+
+Tooling for running Hyperswitch, from local development through production.
+
+|  | [hyperswitch-suite](https://github.com/juspay/hyperswitch-suite) | [hyperswitch-helm](https://github.com/juspay/hyperswitch-helm) |
+| :--- | :---: | :---: |
+| **Tooling** | Terraform (HCL) | Helm charts |
+| **Role** | Umbrella full-suite deployment that wires the core, vault, control-center, and web together. Recommended starting point for the full stack. | Kubernetes deployments for GCP, Azure, or any K8s-compatible platform. |
+
 
 ## Contributing
 
-If you have any question about the usage of the application, do not hesitate to open a [discussion](https://github.com/martin-olivier/airgorah/discussions)
+We welcome contributors from around the world to help build Hyperswitch. Whether you&#039;re fixing bugs, improving documentation, or adding new features, your help is appreciated.
 
-If you want to report a bug or provide a feature, do not hesitate to open an [issue](https://github.com/martin-olivier/airgorah/issues) or submit a [pull request](https://github.com/martin-olivier/airgorah/pulls)
+Please read our [contributing guidelines](https://github.com/juspay/hyperswitch/blob/main/docs/CONTRIBUTING.md) to get started.
+
+Join the conversation on [Slack](https://inviter.co/hyperswitch-slack) or explore open issues on [GitHub](https://github.com/juspay/hyperswitch/issues).
+
+&lt;a href=&quot;#feature-requests&quot;&gt;
+  &lt;h2 id=&quot;feature-requests&quot;&gt;Feature requests &amp; Bugs&lt;/h2&gt;
+&lt;/a&gt;
+
+For new product features, enhancements, roadmap discussions, or to share queries and ideas, visit our [GitHub Discussions](https://github.com/juspay/hyperswitch/discussions)
+
+For reporting a bug, please read the issue guidelines and search for [existing and closed issues](https://github.com/juspay/hyperswitch/issues). If your problem or idea is not addressed yet, please [open a new issue](https://github.com/juspay/hyperswitch/issues/new/choose).
+
+&lt;a href=&quot;#versioning&quot;&gt;
+  &lt;h2 id=&quot;versioning&quot;&gt;Versioning&lt;/h2&gt;
+&lt;/a&gt;
+
+Check the [CHANGELOG.md](./CHANGELOG.md) file for details.
+
+&lt;a href=&quot;#copyright-and-license&quot;&gt;
+  &lt;h2 id=&quot;copyright-and-license&quot;&gt;Copyright and License&lt;/h2&gt;
+&lt;/a&gt;
+
+This product is licensed under the [Apache 2.0 License](LICENSE).
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[slint-ui/slint]]></title>
-            <link>https://github.com/slint-ui/slint</link>
-            <guid>https://github.com/slint-ui/slint</guid>
-            <pubDate>Fri, 11 Dec 2026 00:04:43 GMT</pubDate>
-            <description><![CDATA[Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.]]></description>
+            <title><![CDATA[ShayanAbbas1/dbdelve]]></title>
+            <link>https://github.com/ShayanAbbas1/dbdelve</link>
+            <guid>https://github.com/ShayanAbbas1/dbdelve</guid>
+            <pubDate>Sat, 12 Dec 2026 00:04:07 GMT</pubDate>
+            <description><![CDATA[Fast and lightweight DB Client made in Rust and GPUI.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/slint-ui/slint">slint-ui/slint</a></h1>
-            <p>Slint is an open-source declarative GUI toolkit to build native user interfaces for Rust, C++, JavaScript, or Python apps.</p>
+            <h1><a href="https://github.com/ShayanAbbas1/dbdelve">ShayanAbbas1/dbdelve</a></h1>
+            <p>Fast and lightweight DB Client made in Rust and GPUI.</p>
             <p>Language: Rust</p>
-            <p>Stars: 24,937</p>
-            <p>Forks: 1,099</p>
-            <p>Stars today: 35 stars today</p>
-            <h2>README</h2><pre>
-![Slint](./logo/slint-logo-full-light.svg#gh-light-mode-only) ![Slint](./logo/slint-logo-full-dark.svg#gh-dark-mode-only)
+            <p>Stars: 2,450</p>
+            <p>Forks: 135</p>
+            <p>Stars today: 49 stars today</p>
+            <h2>README</h2><pre># &lt;img src=&quot;assets/icon/dbdelve.svg&quot; alt=&quot;&quot; width=&quot;48&quot; align=&quot;absmiddle&quot;&gt; DBDelve
 
-[![Build Status](https://github.com/slint-ui/slint/actions/workflows/ci.yaml/badge.svg?branch=master)](https://github.com/slint-ui/slint/actions/workflows/ci.yaml)
-[![REUSE status](https://api.reuse.software/badge/github.com/slint-ui/slint)](https://api.reuse.software/info/github.com/slint-ui/slint)
-[![Discussions](https://img.shields.io/github/discussions/slint-ui/slint)](https://github.com/slint-ui/slint/discussions)
+A fast, native, cross-platform, multi-engine database client. Written in Rust
+with GPUI, no Electron and no JVM: instant startup, friendly on your memory,
+and smooth scrolling through large tables where other clients crash or
+introduce limits.
 
-**Slint** is an open-source declarative GUI toolkit to build native user interfaces for any device.
-Write your UI in `.slint`, a simple markup language, and connect it to business logic written in Rust, C++, JavaScript, or Python.
-Slint scales from desktop apps to mobile apps on Android and iOS,
-and down to embedded Linux and microcontrollers such as STM32, ESP32, and RP2040.
 
-## Why Slint?
+## Community
 
-The name *Slint* is derived from our design goals:
+Ideas and discussion on [Discord](https://discord.gg/7PegWzwqCm).
 
-- **Scalable**: Slint should support responsive UI design, allow cross-platform
-    usage across operating systems and processor architectures and support
-    multiple programming languages.
-- **Lightweight**: Slint should require minimal resources, in terms of memory
-    and processing power, and yet deliver a smooth, smartphone-like user
-    experience on any device.
-- **Intuitive**: Designers and developers should feel productive while enjoying
-    the GUI design and development process. The design creation tools should be
-    intuitive to use for the designers. Similarly for the developers, the APIs
-    should be consistent and easy to use, no matter which programming language
-    they choose.
-- **Native**: GUI built with Slint should match the end users&#039; expectations of a
-    native application irrespective of the platform - desktop, mobile, web or
-    embedded system. The UI design should be compiled to machine code and provide
-    flexibility that only a native application can offer: Access full operating
-    system APIs, utilize all CPU and GPU cores, connect to any peripheral.
 
-Beyond the design goals, here’s what makes Slint stand out:
+![DBDelve in Gruvbox Dark Glass: a SELECT on the events table in the editor and its result grid below](assets/screenshots/query-dark.png)
 
-- **Independent UI Design**: Use a declarative language to separate your UI from business logic. Designers can work in parallel with developers.
-- **Tooling**: Iterate quickly with our Live Preview &amp; editor integrations. Integrate from Figma with the [Figma to Slint plugin](https://www.figma.com/community/plugin/1474418299182276871/figma-to-slint).
-- **Stable APIs**: Slint follows a stable 1.x API. We evolve carefully without breaking your code.
+![DBDelve in Gruvbox Light Glass: a join in the editor and its result grid below](assets/screenshots/query-light.png)
 
-See what others have built: [#MadeWithSlint](https://madewithslint.com)
+Scrolling a million rows:
 
-## Examples
+https://github.com/user-attachments/assets/6e15d566-a110-46c6-a236-52af7d877d4c
 
-### Embedded
+Launching, with the last results already there:
 
-| RaspberryPi                          | STM32                         | RP2040                         |
-| ------------------------------------ | ----------------------------- | ------------------------------ |
-| [Video of Slint on Raspberry Pi][#1] | [Video of Slint on STM32][#2] | [Video of Slint on RP2040][#3] |
+https://github.com/user-attachments/assets/9e55da56-8577-43e0-812a-c77eb5d0e701
 
-### Desktop
+## Why
 
-| Windows                                     | macOS                                     | Linux                                     |
-| ------------------------------------------- | ----------------------------------------- | ----------------------------------------- |
-| ![Screenshot of the Gallery on Windows][#4] | ![Screenshot of the Gallery on macOS][#5] | ![Screenshot of the Gallery on Linux][#6] |
+I wanted something which is performant, modern and consumes little ram. The existing DB clients are either filled with bloat (Electron and JVM) or paid. This is an alternative to them. No feature is ever going behind a paywall and with time we will have complete parity on features with those too.
 
-### Web using WebAssembly
+## Install
 
-| Printer Demo                                | Slide Puzzle                                 | Energy Monitor                                       | Widget Gallery                                | Weather demo                                  |
-| ------------------------------------------- | -------------------------------------------- | ---------------------------------------------------- | --------------------------------------------- | --------------------------------------------- |
-| [![Screenshot of the Printer Demo][#7]][#8] | [![Screenshot of the Slide Puzzle][#9]][#10] | [![Screenshot of the Energy Monitor Demo][#11]][#12] | [![Screenshot of the Gallery Demo][#13]][#14] | [![Screenshot of the weather Demo][#29]][#30] |
+**macOS** (Apple Silicon, macOS 12 or later):
 
-More examples and demos in the [examples folder](examples#examples)
-
-## Get Started
-
-### Hello World
-
-The UI is defined in a Domain Specific Language that is declarative, easy to use,
-intuitive, and provides a powerful way to describe graphical elements, their
-placement, their hierarchy, property bindings, and the flow of data through the
-different states.
-
-Here&#039;s the obligatory &quot;Hello World&quot;:
-
-```slint
-export component HelloWorld inherits Window {
-    width: 400px;
-    height: 400px;
-
-    Text {
-       y: parent.width / 2;
-       x: parent.x + 200px;
-       text: &quot;Hello, world&quot;;
-       color: blue;
-    }
-}
+```sh
+brew install --cask ShayanAbbas1/dbdelve/dbdelve
 ```
 
-### Documentation
+The app isn&#039;t notarized, so the cask clears the quarantine flag macOS would
+otherwise refuse it over. Without Homebrew:
 
-For more details, check out the [Slint Documentation](https://docs.slint.dev).
+```sh
+curl -fsSL https://raw.githubusercontent.com/ShayanAbbas1/dbdelve/main/install.sh | sh
+```
 
-The [examples](examples) folder contains examples and demos, showing how to
-use the Slint markup language and how to interact with a Slint user interface
-from supported programming languages.
+**Linux** (x86_64 or aarch64): the same one-liner installs it under `~/.local`
+with no root, or `yay -S dbdelve-bin` from the AUR, or the tarball or AppImage
+from [the latest release][releases].
 
-The `docs` folder contains a lot more information, including
-[build instructions](docs/building.md), and
-[internal developer docs](docs/development.md).
+**Windows** (x86_64): run the installer from [the latest release][releases],
+or unzip the zip and run `dbdelve.exe`. The installer asks for AppData (just
+for you) or Program Files (all users).
 
-Refer to the README of each language directory in the `api` folder:
+**Nix** (NixOS, or Nix on Linux or Apple Silicon macOS): the repo is a flake.
 
-- [C++](api/cpp) ([Documentation][#15] | [Getting Started Template][#17])
-- [Rust](api/rs/slint) [![Crates.io][#18]][#19] ([Documentation][#20] | [Tutorial Video][#22] | [Getting Started Template][#23])
-- [JavaScript/NodeJS (Beta)](api/node) [![npm][#24]][#25] ([Documentation][#26] | [Getting Started Template][#28])
-- [Python (Beta)](api/python/slint) [![pypi][#31]][#32] ([Documentation][#33] | [Getting Started Template][#34])
+```sh
+nix profile install github:ShayanAbbas1/dbdelve
+```
 
-## Architecture
+Updating, the `.dmg`, Linux requirements, the Nix flake&#039;s other uses, building
+from source and where your data lives are all in [docs/install.md](docs/install.md).
 
-An application is composed of the business logic written in Rust, C++, Python, or
-JavaScript and the `.slint` user interface design markup, which is compiled to
-native code.
+[releases]: https://github.com/ShayanAbbas1/dbdelve/releases/latest
 
-![Architecture Overview](https://slint.dev/resources/slint_architecture_block_diagram.svg)
+## Supported databases
 
-### Compiler
+Postgres, MySQL, MariaDB, SQLite, Turso, DuckDB, Snowflake, SQL Server, MongoDB,
+Redis (and Valkey, KeyDB, Dragonfly) and ClickHouse.
 
-The `.slint` files are compiled ahead of time. The expressions in the `.slint`
-are pure functions that the compiler can optimize. For example, the compiler
-could choose to &quot;inline&quot; properties and remove those that are constant or
-unchanged.
+Any other database with an ODBC driver is reachable through the bundled ODBC
+bridge, with that driver installed: IBM Db2, Oracle, SAP HANA, SAP ASE
+(Sybase), Informix, Teradata, Vertica, Exasol, Firebird, Amazon Redshift,
+Google BigQuery, Databricks, Apache Hive, Trino and Presto, Dremio,
+InterSystems IRIS, Microsoft Access and more. See
+[Connecting through ODBC](docs/odbc.md).
 
-The compiler uses the typical compiler phases of lexing, parsing, optimization,
-and finally code generation. It provides different back-ends for code generation
-in the target language. The C++ code generator produces a C++ header file, the
-Rust generator produces Rust code, and so on. An interpreter for dynamic
-languages is also included.
 
-### Runtime
+![The welcome screen: paste a connection URL or pick one of the engines, import from DBeaver or TablePlus, or pick a theme](assets/screenshots/welcome.png)
 
-The runtime library consists of an engine that supports properties declared in
-the `.slint` language. Components with their elements, items, and properties are
-laid out in a single memory region, to reduce memory allocations.
+## What it does
 
-Rendering backends and styles are configurable at compile time:
+- **Make it yours.** The app&#039;s own themes alongside Catppuccin, Tokyo Night,
+  Gruvbox and Dracula, each in dark, light and glass. Import themes from Zed or
+  VS Code, or [write your own](docs/themes.md).
 
-- The `femtovg` renderer uses OpenGL ES 2.0 for rendering.
-- The `skia` renderer uses [Skia](https://skia.org) for rendering.
-- The `software` renderer uses the CPU with no additional dependencies.
+  ![The theme picker, with themes imported from Zed and VS Code and the import commands below them](assets/screenshots/themes.png)
 
-NOTE: When Qt is installed on the system, the `qt` style becomes available,
-using Qt&#039;s QStyle to achieve native looking widgets.
+- **Bring your connections with you.** Import every saved connection,
+  passwords and SSH settings included, from DBeaver or TablePlus on macOS,
+  and DBeaver&#039;s SOCKS proxy too.
+- **Organize your connections into projects,** and jump to any of them from
+  the palette, or disconnect back to a home screen that lists them all.
 
-### Tooling
+  ![The palette scoped to connections, grouped into two projects, with the current connection marked](assets/screenshots/projects.png)
 
-We have a few tools to help with the development of .slint files:
+- **Never mistake prod for staging.** Every connection is isolated and can
+  color the title bar. Run it read-only, read-write or with full access, and
+  DBDelve asks before anything destructive.
 
-- A [**LSP Server**](./tools/lsp) that adds features like auto-complete and live
-  preview of the .slint files to many editors.
-- It is bundled in a [**Visual Studio Code Extension**](./editors/vscode)
-  available from the market place.
-- A [**slint-viewer**](./tools/viewer) tool which displays the .slint files. The
-  `--auto-reload` argument makes it easy to preview your UI while you are
-  working on it (when using the LSP preview is not possible).
-- [**SlintPad**](https://slintpad.com/), an online editor to try out .slint syntax
-  without installing anything ([sources](./tools/slintpad)).
-- A [**Figma to Slint**](https://www.figma.com/community/plugin/1474418299182276871/figma-to-slint) plugin.
+  ![The connection form, grouped into connection, security and behaviour, with a color and a project for the connection](assets/screenshots/connection-form.png)
 
-Please check our [Editors README](./editors/README.md) for tips on how to
-configure your favorite editor to work well with Slint.
+- **Edits you can read first.** Change a cell and DBDelve writes the `UPDATE`
+  for you to check before it runs.
+- **Keep the columns you need.** Hide or pin columns, and the layout survives
+  a restart.
+- **Read a row in full** in the row panel, with JSON highlighted, and edit long
+  values there.
+
+  ![A table open in the grid, with the row panel showing one row&#039;s values and its JSON highlighted](assets/screenshots/table-dark.png)
+
+- **Import rows** from CSV, TSV or JSON, with every row checked and every
+  statement shown before anything runs.
+
+  ![Importing events.csv: format options on the left, each file column mapped to a table column, and a preview of the rows](assets/screenshots/import.png)
+
+- **Open a data file** by dropping it on the window: a CSV, Excel, Parquet or
+  JSON file opens in DuckDB, held in memory, as a query you can change. A
+  `.sql` file opens in a new query tab on the connection you&#039;re on, and runs
+  only when you run it.
+
+- **See the query plan** highlighted in its own pane, with bad row estimates
+  called out.
+
+  ![An Explain Analyze plan for a join: each node with its actual and estimated rows and time, and a ×76 misestimate flagged](assets/screenshots/query-plan.png)
+
+- **Completion that knows your schema:** tables, and a table&#039;s columns after
+  its name and a dot. A table is written with an alias, and after `JOIN` with
+  the condition its foreign keys imply.
+
+  ![Completing accounts. to its columns in a join](assets/screenshots/completion.png)
+
+- **Keyboard-first.** One palette for commands, tables, saved queries, history
+  and connections, and every shortcut rebindable.
+
+  &lt;img src=&quot;assets/screenshots/shortcuts.png&quot; width=&quot;360&quot; alt=&quot;The Shortcuts page in Settings: every action with its key binding and an Edit button&quot;&gt;
+
+- **Your SSH, not a reimplementation.** Tunnels run through your own `ssh`, so
+  your config, agent and hardware keys just work.
+  For Postgres, a Host that is a directory (`/var/run/postgresql`) reaches that
+  Unix socket on the SSH host, optionally as another user (Run as); the server
+  needs `socat`, and passwordless `sudo` for it when Run as is set. TLS modes
+  other than `disable` and `prefer` are refused there.
+- **Reach private databases through AWS SSM.** Choose AWS SSM in the connection
+  form to use your installed AWS CLI and Session Manager plugin, with profile
+  and region settings and automatic local port selection. See
+  [SSM tunnels](docs/ssm-tunnels.md) for setup and TLS restrictions.
+- **Go through a SOCKS5 or HTTP proxy.** Choose Proxy in the connection form;
+  the proxy resolves the database&#039;s name, so a host only its network knows
+  works. See [Proxies](docs/proxy.md) for which connections take one and its
+  limits.
+- **Sign in with a short-lived token.** On Postgres, MySQL, MariaDB, SQL
+  Server, Redis and ClickHouse, a profile&#039;s Password command prints the
+  password at every login, so cloud IAM auth keeps working after the token
+  expires. For Amazon RDS:
+
+  ```sh
+  /opt/homebrew/bin/aws rds generate-db-auth-token --hostname %HOSTNAME% --port %PORT% --username %USERNAME% --region &lt;region&gt;
+  ```
+
+  `%HOSTNAME%`, `%PORT%` and `%USERNAME%` are the profile&#039;s own. DBDelve
+  quotes them itself, so write them unquoted: one inside quotes stops the
+  command from running. Give the program&#039;s full path (`which aws` prints it):
+  an app opened from the Finder or a desktop launcher does not see the PATH
+  your shell sets. Expires after
+  reuses the output for that many seconds, in memory only; blank runs the
+  command at every login.
+
+Free and open source, nothing behind a paywall, and no telemetry: the only
+request DBDelve makes on its own is an update check, which you can turn off.
+
+## Benchmarks
+
+DBDelve 0.3.6 against DBeaver 25.3.1 on the same Postgres table, median of 5
+runs each (2026-10-11, M1 Pro, 32 GB):
+
+|                   | DBDelve | DBeaver |
+| ----------------- | ------- | ------- |
+| Launch            | 1.1 s   | 5.2 s   |
+| Idle memory       | 133 MB  | 606 MB  |
+| 1,000-row query   | 0.21 s  | 1.96 s  |
+| 1M rows, time     | 56 s    | 208 s   |
+| 1M rows, memory\* | 4.9 GB  | 17 GB   |
+
+\* The whole 1M-row table pulled into memory on purpose, with the row limit
+off. Method and full results in [BENCHMARKS.md](BENCHMARKS.md).
+
+## Logs and bug reports
+
+DBDelve keeps a diagnostic log on your machine and never sends it anywhere. To
+attach it to an issue, use **Help → Copy Diagnostics** and paste; **Help → Open
+Logs Folder** shows the files. If the default log doesn&#039;t show the problem, turn
+on **Verbose logging** in Settings and reproduce it.
+
+Read a log before you post it and remove anything sensitive. A verbose one can
+hold hostnames, database names and anything a database driver logs.
 
 ## License
 
-See [LICENSE.md](LICENSE.md) for the licensing terms of the whole repository, including documentation and examples.
+Copyright (C) 2026 Shayan Abbas and contributors, licensed under the
+[GPL-3.0](LICENSE). Code contributed before the switch was released under the
+[MIT License](licenses/MIT-dbdelve.txt), and that notice still applies to it.
+Third-party font and theme licenses are in [NOTICES.md](NOTICES.md).
 
-You can use Slint under ***any*** of the following licenses, at your choice:
+## Sponsors
 
-1. Build proprietary desktop, mobile, or web applications for free with the [Royalty-free License](LICENSES/LicenseRef-Slint-Royalty-free-2.0.md),
-2. Build open source embedded, desktop, mobile, or web applications for free with the [GNU GPLv3](LICENSES/GPL-3.0-only.txt),
-3. Build proprietary embedded, desktop, mobile, or web applications with the [Commercial license](LICENSES/LicenseRef-Slint-Software-3.0.md).
+Support DBDelve on [Patreon](https://www.patreon.com/membership/30003257).
 
-See the [Slint licensing options on the website](https://slint.dev/pricing) and the [Licensing FAQ](FAQ.md#licensing).
+&lt;a href=&quot;https://dbdelve.github.io/#sponsors&quot;&gt;&lt;img src=&quot;https://dbdelve.github.io/sponsors/sponsors.svg&quot; alt=&quot;DBDelve&#039;s sponsors&quot;&gt;&lt;/a&gt;
 
-## Contributions
+## Contributors
 
-We welcome your contributions: in the form of code, bug reports or feedback.
-For contribution guidelines see [CONTRIBUTING.md](CONTRIBUTING.md).
+Thank you to everyone who has contributed to DBDelve.
 
-## Frequently Asked Questions
+&lt;a href=&quot;https://github.com/ShayanAbbas1/dbdelve/graphs/contributors&quot;&gt;&lt;img src=&quot;https://contrib.rocks/image?repo=ShayanAbbas1/dbdelve&quot; alt=&quot;DBDelve&#039;s contributors&quot;&gt;&lt;/a&gt;
 
-Please see our separate [FAQ](FAQ.md).
-
-## About us (SixtyFPS GmbH)
-
-We are passionate about software - API design, cross-platform software
-development and user interface components. Our aim is to make developing user
-interfaces fun for everyone: from Python, JavaScript, C++, or Rust developers all the
-way to UI/UX designers. We believe that software grows organically and keeping
-it open source is the best way to sustain that growth. Our team members are
-located remotely in Germany, Finland, and US.
-
-### Stay up to date
-
-- Follow [@slint_ui](https://twitter.com/slint_ui) on X/Twitter.
-- Follow [@slint@fosstodon.org](https://fosstodon.org/@slint) on Mastodon.
-- Follow [@slint-ui](https://www.linkedin.com/company/slint-ui/) on LinkedIn.
-- Follow [@slint.dev](https://bsky.app/profile/slint.dev) on Bluesky
-- Subscribe to our [YouTube channel](https://www.youtube.com/@Slint-UI)
-
-### Contact us
-
-Feel free to join [Github discussions](https://github.com/slint-ui/slint/discussions)
-for general chat or questions. Use [Github issues](https://github.com/slint-ui/slint/issues)
-to report public suggestions or bugs.
-
-We chat in [our Mattermost instance](https://chat.slint.dev) where you are
-welcome to listen in or ask your questions.
-
-You can of course also contact us privately via email to [info@slint.dev](mailto:info@slint.dev).
-
-&lt;a href=&quot;https://www.blacksmith.sh&quot;&gt;&lt;img src=&quot;https://github.com/user-attachments/assets/427b8763-2f4d-4816-80fa-aa6e1e4106f5&quot; alt=&quot;CI powered by Blacksmith&quot; width=&quot;368&quot;&gt;&lt;/a&gt;
-
-[#1]: https://www.youtube.com/watch?v=_BDbNHrjK7g
-[#2]: https://www.youtube.com/watch?v=NNNOJJsOAis
-[#3]: https://www.youtube.com/watch?v=dkBwNocItGs
-[#4]: https://slint.dev/resources/gallery_win_screenshot.png &quot;Gallery&quot;
-[#5]: https://slint.dev/resources/gallery_mac_screenshot.png &quot;Gallery&quot;
-[#6]: https://slint.dev/resources/gallery_linux_screenshot.png &quot;Gallery&quot;
-[#7]: https://slint.dev/resources/printerdemo_screenshot.png &quot;Printer Demo&quot;
-[#8]: https://slint.dev/demos/printerdemo/
-[#9]: https://slint.dev/resources/puzzle_screenshot.png &quot;Slide Puzzle&quot;
-[#10]: https://slint.dev/demos/slide_puzzle/
-[#11]: https://slint.dev/resources/energy-monitor-screenshot.png &quot;Energy Monitor Demo&quot;
-[#12]: https://slint.dev/demos/energy-monitor/
-[#13]: https://slint.dev/resources/gallery_screenshot.png &quot;Gallery Demo&quot;
-[#14]: https://slint.dev/demos/gallery/
-[#15]: https://docs.slint.dev/latest/docs/cpp/
-[#17]: https://github.com/slint-ui/slint-cpp-template
-[#18]: https://img.shields.io/crates/v/slint
-[#19]: https://crates.io/crates/slint
-[#20]: https://docs.slint.dev/latest/docs/rust/slint/
-[#22]: https://youtu.be/WBcv4V-whHk
-[#23]: https://github.com/slint-ui/slint-rust-template
-[#24]: https://img.shields.io/npm/v/slint-ui
-[#25]: https://www.npmjs.com/package/slint-ui
-[#26]: https://docs.slint.dev/latest/docs/node/
-[#28]: https://github.com/slint-ui/slint-nodejs-template
-[#29]: ./demos/weather-demo/docs/img/desktop-preview.png &quot;Weather Demo&quot;
-[#30]: https://slint.dev/demos/weather-demo/
-[#31]: https://img.shields.io/pypi/v/slint
-[#32]: https://pypi.org/project/slint/
-[#33]: https://docs.slint.dev/latest/docs/python/slint/
-[#34]: https://github.com/slint-ui/slint-python-template
+Want to join them? Read [CONTRIBUTING.md](CONTRIBUTING.md).
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
