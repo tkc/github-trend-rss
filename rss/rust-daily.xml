@@ -4,7 +4,7 @@
         <title>GitHub Trending Today for rust - Rust Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for rust.</description>
-        <lastBuildDate>Tue, 15 Dec 2026 00:04:40 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 00:04:23 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
@@ -13,15 +13,15 @@
             <title><![CDATA[horizon-rust/horizon]]></title>
             <link>https://github.com/horizon-rust/horizon</link>
             <guid>https://github.com/horizon-rust/horizon</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:40 GMT</pubDate>
+            <pubDate>Wed, 16 Dec 2026 00:04:23 GMT</pubDate>
             <description><![CDATA[Minecraft 26.3 rewritten in Rust.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/horizon-rust/horizon">horizon-rust/horizon</a></h1>
             <p>Minecraft 26.3 rewritten in Rust.</p>
             <p>Language: Rust</p>
-            <p>Stars: 12,864</p>
-            <p>Forks: 2,508</p>
-            <p>Stars today: 85 stars today</p>
+            <p>Stars: 13,954</p>
+            <p>Forks: 2,552</p>
+            <p>Stars today: 1,216 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/media/readme/title-dark.png&quot;&gt;
@@ -119,18 +119,276 @@
             <category>Rust</category>
         </item>
         <item>
+            <title><![CDATA[danieldaeschle/rusty-teams]]></title>
+            <link>https://github.com/danieldaeschle/rusty-teams</link>
+            <guid>https://github.com/danieldaeschle/rusty-teams</guid>
+            <pubDate>Wed, 16 Dec 2026 00:04:22 GMT</pubDate>
+            <description><![CDATA[A fast, native Microsoft Teams chat client.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/danieldaeschle/rusty-teams">danieldaeschle/rusty-teams</a></h1>
+            <p>A fast, native Microsoft Teams chat client.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 1,848</p>
+            <p>Forks: 217</p>
+            <p>Stars today: 621 stars today</p>
+            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
+
+&lt;img src=&quot;crates/app/assets/icon/teams-fast-256.png&quot; alt=&quot;Rusty Teams logo&quot; width=&quot;112&quot;&gt;
+
+# Rusty Teams
+
+**A native Microsoft Teams client, written in Rust. Runs on Windows, Linux and macOS. Just sign in.**
+
+[![Rust](https://img.shields.io/badge/Rust-2024-dea584?logo=rust&amp;logoColor=white)](https://www.rust-lang.org/)
+[![GPUI](https://img.shields.io/badge/UI-GPUI-c4642d)](https://www.gpui.rs/)
+[![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20Linux%20%7C%20macOS-3b3b3b)](#platforms)
+[![License: MIT](https://img.shields.io/badge/license-MIT-2ea043)](LICENSE)
+[![Discord](https://img.shields.io/badge/chat-Discord-5865f2?logo=discord&amp;logoColor=white)](https://discord.gg/SPQQp3DCH)
+
+[Install](#install) · [Features](#features) · [How it works](#how-it-works) · [Roadmap](ROADMAP.md) · [Discord](https://discord.gg/SPQQp3DCH)
+
+&lt;a href=&quot;https://youtu.be/TbThfI_MqEI&quot;&gt;&lt;img src=&quot;site/assets/img/promo-youtube.jpg&quot; alt=&quot;Rusty Teams product tour on YouTube&quot; width=&quot;800&quot;&gt;&lt;/a&gt;
+
+&lt;/div&gt;
+
+&gt; [!NOTE]
+&gt; Unofficial, not affiliated with Microsoft. It uses the same web APIs as the Teams web app, which can change at any time.
+
+## Install
+
+Download the build for your platform from [Releases](https://github.com/danieldaeschle/rusty-teams/releases) and sign in with your work account.
+
+- Works in company tenants: just sign in with your work account. Nothing to register, it uses the Teams web app your account may already use.
+- Starts from a local cache, then syncs live over the Teams realtime socket.
+- Never sees your password. The Microsoft session stays in the sign-in browser profile; Google Calendar refresh tokens go to the OS keyring.
+
+Nightly builds of `main` are pre-releases tagged `v&lt;next version&gt;-nightly.&lt;date&gt;`. A nightly updates to newer nightlies and then to the next release.
+
+## Features
+
+**Chats and channels**
+
+- Pin order, chat folders, hidden teams, Muted and Meeting chats sections
+- Channel posts as in Teams: one card per post, latest replies, inline reply, posts with a subject
+- Channel tabs, Shared tab, per-channel notifications
+- Read receipts, typing indicator, presence, own status and status message
+- Activity feed for messages, @mentions and reactions
+- Offline full-text search, `Ctrl+K` switcher
+
+**Messages and composer**
+
+- Send, edit, delete, react, quote-reply, forward, save, pin, @mentions
+- Images, files, link previews, GIFs, stickers, Adaptive Cards
+- Rich text with Markdown shortcuts, emoji picker, `:thumbsup:`-style shortcodes
+- Scheduled send (`Ctrl+Shift+Enter`), drafts survive a restart
+- Teams keyboard shortcuts, `Ctrl+.` lists them all
+
+**Calls and meetings**
+
+- 1:1 and group calls, incoming call toast, missed calls in Activity
+- Join meetings from their chat: lobby, roster, speaking indicator
+- Video, screen sharing, background blur, live captions
+- Organizer controls: admit, mute, pin, spotlight, remove
+- Mini window while you read other chats
+
+**Calendar**
+
+- Outlook calendar, optionally merged with Google Calendar accounts
+
+**Agents (MCP)**
+
+- Local MCP server, off by default (Settings &gt; MCP)
+- Agents read the chats you allow and propose replies or reactions. You send them, agents never do.
+- One-click setup for Claude Code, Codex CLI, Copilot CLI, VS Code and Cursor
+- Hand a message to a coding-agent CLI from the message toolbar
+
+**App**
+
+- Automatic updates on Windows, opt-in on Linux
+- Guest orgs: switch between your home and guest tenants, with unread counts
+- Single instance, tray icon
+
+After each call, a pseudonymized call report is saved to the app data folder `call-reports` (newest 30). Settings &gt; Devices turns it off.
+
+## Platforms
+
+| | Windows | Linux | macOS |
+|---|---|---|---|
+| Download | `.exe` (x64, ARM64) | `.tar.gz`, AppImage, deb, rpm, Arch package, Flatpak | `.app` (Apple Silicon, macOS 14+) |
+| Sign-in | Embedded WebView2 | Your browser, headless | Your browser, headless |
+| Tray | Yes | StatusNotifierItem | Menu bar |
+| Updates | Download in the background, restart when idle | Asks, when installed under `~/.local`. Flatpak does not check | Opens the release page |
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Sign-in on Linux and macOS&lt;/b&gt;&lt;/summary&gt;
+
+- Uses your default browser if it is Chromium- or Firefox-based, else the first one installed: Chrome, Chromium, Edge, Brave, Helium, Vivaldi, Firefox, Zen, LibreWolf, Floorp.
+- Settings &gt; General &gt; Teams session browser picks another one.
+- The browser runs headless with its own profile and only shows a window when Teams asks you to sign in.
+- `--endpoint` connects to a Chrome you started yourself.
+
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Linux details&lt;/b&gt;&lt;/summary&gt;
+
+- **Install:** on first start the app offers to install itself to `~/.local/share/rusty-teams/teams` and add a menu entry. Settings &gt; General can install, replace or remove it. A deb, rpm, Flatpak, Nix or AppImage install brings its own menu entry, so the app neither offers nor shows the install there; a copy installed before can still be removed.
+- **Tray:** any StatusNotifierItem host, also from the Flatpak: KDE Plasma natively, GNOME with the AppIndicator extension, a Quickshell bar on Hyprland.
+- **Window id:** `rusty-teams`, for window manager rules.
+- **Screen sharing on Wayland:** uses the desktop ScreenCast portal (KDE, GNOME, Hyprland).
+- **Runtime:** calls need glib.
+
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Google Calendar&lt;/b&gt;&lt;/summary&gt;
+
+1. Settings &gt; Calendar accounts &gt; Connect Google.
+2. Finish sign-in in the browser. If Google says the app is not verified, choose Advanced, then continue.
+3. Pick the home calendar and optional extra calendars to write new meetings to.
+
+Release builds include an OAuth client. To use your own, paste its client ID and secret on the same page. Local builds without a built-in client read `TEAMS_GOOGLE_CLIENT_ID` and `TEAMS_GOOGLE_CLIENT_SECRET`.
+
+&lt;/details&gt;
+
+## How it works
+
+Rusty Teams signs you in through a hidden Teams web page and borrows that page&#039;s tokens for its API calls.
+
+```
++--------------------------- Rusty Teams (Rust) ---------------------------+
+|  app        window: sidebar, conversation, composer, calls               |
+|  app-state  session that window reads and writes                         |
+|  core       sync engine and the draft model                              |
+|  store      SQLite cache and search                                      |
+|  calling    signaling and libwebrtc                                      |
+|  graph      Microsoft Graph                                              |
+|  chatsvc    realtime, pins, folders, receipts                            |
+|  session    requests inside the Teams page                               |
+|  mcp        local MCP server                                             |
++------------------------------------|-------------------------------------+
+                                     | DevTools protocol (CDP)
++------------------------------------v-------------------------------------+
+|  Hidden browser page on teams.cloud.microsoft, own profile               |
+|  webview: WebView2 (Windows)   or   browser: Chrome with a debug port    |
++------------------------------------|-------------------------------------+
+                                     | HTTPS with the page&#039;s own MSAL tokens
+               Graph  |  chat service (ic3)  |  presence  |  Trouter socket
+```
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Sign-in and tokens&lt;/b&gt;&lt;/summary&gt;
+
+1. A hidden browser page loads Teams web with its own profile. On Windows this is WebView2, so single sign-on with the Windows account usually just works. On Linux, an identity broker on the session bus (Intune broker or Himmelblau) provides SSO, so device-based conditional access passes.
+2. If Teams asks for a login, the login window shows itself. Afterwards the page stays parked in the background.
+3. A small script (`crates/session/assets/fetch.js`) picks the matching token from the page&#039;s MSAL cache and refreshes it when needed.
+4. Rust sends the requests itself and keeps access tokens in memory only, never logged. The Microsoft session persists in the sign-in browser profile: its MSAL cache is on disk and its cache-key cookie is kept for 90 days (`crates/session/src/msal_key.rs`). `TEAMS_PAGE_FETCH=1` sends everything through the page instead.
+5. The Trouter socket is opened from Rust too, so the page can stay parked during a call.
+
+Google Calendar refresh tokens use the OS keyring, keyed by account id; access tokens stay in memory. Existing plaintext Google tokens are removed from calendar metadata only after their keyring write succeeds. If the keyring is unavailable, the existing tokens remain in the private database and migration retries after restart. Inactive organizations keep their legacy plaintext tokens until that organization&#039;s calendar accounts are loaded. Connecting a Google account requires an available keyring.
+
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Data flow&lt;/b&gt;&lt;/summary&gt;
+
+| Step | What happens |
+|---|---|
+| Start | The UI renders from the SQLite cache right away |
+| Sync | `core` fetches chats and channels from Graph with delta queries, pins and folders from the chat service |
+| Live | `chatsvc` keeps the Trouter socket open. An event only says &quot;something changed&quot;, the content is then fetched fresh |
+| Write | Sends, edits and reactions go out through Graph or the chat service, then the cache updates |
+| Search | Local FTS5 index over cached messages |
+
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Crates&lt;/b&gt;&lt;/summary&gt;
+
+| Crate | Job |
+|---|---|
+| `app` | GPUI desktop app, binary `teams` |
+| `app-state` | Session the window reads and writes: chats, rows, call actions |
+| `app-call-model` | Call window state: tiles, roster, stage, captions |
+| `app-ui-kit` | Shared widgets: message text, layout, settings controls |
+| `app-base` | Theme, formatting, diagnostics, images, updater |
+| `agents` | Local coding-agent CLIs: profiles, actions, running a prompt |
+| `core` | Sync engine, draft model, people ranking, cards |
+| `store` | SQLite cache, migrations, search, image file cache |
+| `calling` | Native calls: Teams signaling, SDP translation, libwebrtc audio and video |
+| `mcp` | Local MCP server |
+| `graph` | Typed Microsoft Graph client with batching and paging |
+| `chatsvc` | Teams chat service: Trouter realtime, pins, folders, receipts |
+| `session` | `Transport` trait, CDP session, in-page fetch |
+| `webview` | Hidden WebView2 host (Windows only) |
+| `browser` | Chrome lifecycle and watchdog for the CDP transport |
+| `cli` | `teams-probe`, a read-only end-to-end check |
+
+&lt;/details&gt;
+
+## Build from source
+
+```bash
+cargo run --release -p app
+```
+
+`cargo run -p app -- --demo` starts with demo data and no account.
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;Build dependencies and scripts&lt;/b&gt;&lt;/summary&gt;
+
+Linux needs clang 21+ (from [apt.llvm.org](https://apt.llvm.org) if your distro ships an older one), mold and these libraries:
+
+```bash
+sudo apt install clang mold sccache pkg-config libclang-dev libglib2.0-dev libfontconfig-dev \
+  libasound2-dev libpulse-dev libva-dev libxkbcommon-dev libxkbcommon-x11-dev libx11-dev \
+  libxcb1-dev libxext-dev libxfixes-dev libxdamage-dev libxrandr-dev libxcomposite-dev \
+  libwayland-dev libpipewire-0.3-dev
+```
+
+| Task | Command |
+|---|---|
+| Tests | `cargo test` |
+| Windows `.exe` from WSL or Linux | `scripts/build-windows.sh crates/app teams` |
+| macOS `.app` for Apple Silicon (Xcode CLT only) | `scripts/build-macos.sh crates/app teams` |
+| macOS `.app` for Intel Macs (Xcode CLT only) | `MACOS_TARGET=x86_64-apple-darwin scripts/build-macos.sh crates/app teams` |
+| Linux packages in `dist/release` (deb and rpm need [nfpm](https://nfpm.goreleaser.com)) | `packaging/linux/package.sh` |
+| Against Chrome on a debug port | `cargo run -p app -- --endpoint http://127.0.0.1:9222` |
+
+&lt;/details&gt;
+
+Contributing: see [CONTRIBUTING.md](CONTRIBUTING.md). [AGENTS.md](AGENTS.md) maps each area to its files.
+
+## License
+
+[MIT](LICENSE)
+
+## Star History
+
+&lt;a href=&quot;https://www.star-history.com/?repos=danieldaeschle%2Frusty-teams&amp;type=date&amp;legend=bottom-right&quot;&gt;
+ &lt;picture&gt;
+   &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/chart?repos=danieldaeschle/rusty-teams&amp;type=date&amp;theme=dark&amp;legend=bottom-right&quot; /&gt;
+   &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://api.star-history.com/chart?repos=danieldaeschle/rusty-teams&amp;type=date&amp;legend=bottom-right&quot; /&gt;
+   &lt;img alt=&quot;Star History Chart&quot; src=&quot;https://api.star-history.com/chart?repos=danieldaeschle/rusty-teams&amp;type=date&amp;legend=bottom-right&quot; /&gt;
+ &lt;/picture&gt;
+&lt;/a&gt;
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
             <title><![CDATA[AlexsJones/llmfit]]></title>
             <link>https://github.com/AlexsJones/llmfit</link>
             <guid>https://github.com/AlexsJones/llmfit</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:39 GMT</pubDate>
+            <pubDate>Wed, 16 Dec 2026 00:04:21 GMT</pubDate>
             <description><![CDATA[Hundreds of models & providers. One command to find what runs on your hardware.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/AlexsJones/llmfit">AlexsJones/llmfit</a></h1>
             <p>Hundreds of models & providers. One command to find what runs on your hardware.</p>
             <p>Language: Rust</p>
-            <p>Stars: 40,736</p>
-            <p>Forks: 2,930</p>
-            <p>Stars today: 547 stars today</p>
+            <p>Stars: 41,143</p>
+            <p>Forks: 2,956</p>
+            <p>Stars today: 486 stars today</p>
             <h2>README</h2><pre># llmfit
 
 &lt;p align=&quot;center&quot;&gt;
@@ -187,13 +445,10 @@ Ships with an interactive TUI (default) and a classic CLI mode. Supports multi-G
 
 ## Sister projects
 
+- [narsil](https://github.com/AlexsJones/narsil) — an agent session engine that keeps your agents working through crashes, reboots and closed terminals, on any model.
 - [sympozium](https://github.com/sympozium-ai/sympozium/) — managing agents in Kubernetes.
 - [llmserve](https://github.com/AlexsJones/llmserve) — a simple TUI for serving local LLM models. Pick a model, pick a backend, serve it.
 - [llama-panel](https://github.com/AlexsJones/llama-panel) — a native macOS app for managing local llama-server instances.
-
-## Community
-
-- [llmfit-gui](https://github.com/raiyyan729-cloud/llmfit-gui) — a community-maintained Windows beta (PowerShell + WinForms). The llmfit project does not maintain it. It browses recommendations, downloads models into LM Studio or Ollama, and runs benchmarks from a desktop window.
 
 ---
 
@@ -395,7 +650,7 @@ Full reference: [CLI &amp; automation](docs/cli.md).
 
 ### Cluster mode
 
-Check what fits across several machines before you start vLLM on them. llmfit reads a Kubernetes cluster, a Ray dashboard or a hand-written `cluster.toml`, and never launches or schedules anything.
+Check what fits across several machines before you start vLLM on them. llmfit reads a Kubernetes cluster, a Ray dashboard or a hand-written `cluster.toml`, and never launches or schedules anything. For now it plans in whole GPUs: no fractional GPUs (MIG, time-slicing, MPS), and no two models on one GPU.
 
 ```sh
 llmfit cluster init --kubernetes     # or --ray-url http://&lt;head&gt;:8265
@@ -466,18 +721,1149 @@ MIT
             <category>Rust</category>
         </item>
         <item>
+            <title><![CDATA[malisper/pgrust]]></title>
+            <link>https://github.com/malisper/pgrust</link>
+            <guid>https://github.com/malisper/pgrust</guid>
+            <pubDate>Wed, 16 Dec 2026 00:04:20 GMT</pubDate>
+            <description><![CDATA[Postgres rewritten in Rust, now faster than Postgres and Clickhouse]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/malisper/pgrust">malisper/pgrust</a></h1>
+            <p>Postgres rewritten in Rust, now faster than Postgres and Clickhouse</p>
+            <p>Language: Rust</p>
+            <p>Stars: 6,691</p>
+            <p>Forks: 277</p>
+            <p>Stars today: 35 stars today</p>
+            <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;pgrust&lt;/h1&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;strong&gt;A Postgres-compatible database, rewritten in Rust, built for fast analytics on your Postgres data.&lt;/strong&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img alt=&quot;Postgres 18.6&quot; src=&quot;https://img.shields.io/badge/Postgres-18.6-336791&quot;&gt;
+  &lt;img alt=&quot;Version: v0.4-beta&quot; src=&quot;https://img.shields.io/badge/version-v0.4--beta-blue&quot;&gt;
+  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img alt=&quot;License: AGPL-3.0&quot; src=&quot;https://img.shields.io/badge/license-AGPL--3.0-blue&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;div align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://pgrust.com&quot;&gt;&lt;strong&gt;Try pgrust in your browser →&lt;/strong&gt;&lt;/a&gt;
+  &lt;span&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;/span&gt;
+  &lt;a href=&quot;https://discord.gg/FZZ4dbdvwU&quot;&gt;Discord&lt;/a&gt;
+  &lt;span&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;/span&gt;
+  &lt;a href=&quot;https://pgrust.com/#updates&quot;&gt;Updates&lt;/a&gt;
+  &lt;span&gt;&amp;nbsp;&amp;nbsp;|&amp;nbsp;&amp;nbsp;&lt;/span&gt;
+  &lt;a href=&quot;https://github.com/malisper/pgrust/issues&quot;&gt;Issues&lt;/a&gt;
+&lt;/div&gt;
+
+&lt;br /&gt;
+
+&gt; **New:** [Video of Michael&#039;s talk at PlanetScale on pgrust](https://www.youtube.com/watch?v=7L_nG3EBjck) — and the [slides](https://drive.google.com/file/d/1_wDk4HPE9-MuiPBo_X-QdJUmFtVV0p8p/view).
+&gt;
+&gt; [How AI Changes the Economics of JIT Compilers](https://malisper.me/how-ai-changes-the-economics-of-jit-compilers/)
+&gt;
+&gt; **v0.4-beta is out:** [the release post](https://pgrust.com/blog/pgrust-v0-4-beta/) and [what&#039;s new](#whats-new-in-v04-beta).
+
+pgrust is a drop-in replacement for Postgres built for fast analytics. It is
+wire compatible and SQL dialect compatible with Postgres 18, so your existing
+drivers, ORMs, `psql` and tools work unchanged. It is Postgres rebuilt the way
+it would be built in 2026.
+
+Every line is Rust, written to match the behavior of the C implementation.
+Rust makes it easy to re-architect several core Postgres pieces. pgrust has:
+
+- Gravity, a new vectorized push-based, JIT compiled query engine
+- A thread based concurrency model
+- A query scheduler designed to keep any individual query from taking down
+  your database
+- An automatic memory manager: one memory budget, sized from the machine,
+  covers the buffer pool, the columnar caches and running queries, and gives
+  pgrust control of what happens when you&#039;re running low on memory, greatly
+  reducing the chance of your whole DB being taken down by the OS OOM killer
+
+and many other really awesome pieces. The scheduler and the memory manager go
+after two of
+[the four horsemen behind thousands of Postgres outages](https://malisper.me/the-four-horsemen-behind-thousands-of-postgres-outages/).
+
+## Quickstart
+
+**In your browser:** &lt;https://pgrust.com&gt;, a full pgrust server compiled to
+WebAssembly, no install.
+
+**On your machine:** download a release tarball from
+&lt;https://pgrust.com/downloads/v0.4-beta/&gt;. Each one is self-contained: it
+carries pgrust&#039;s own `bin/postgres`, `bin/initdb` and `bin/psql` plus the
+share files they read, so you do not need a PostgreSQL install. The Linux
+binaries need glibc 2.34 or newer (Debian 12, Ubuntu 22.04, RHEL/Rocky 9 and
+later); the macOS binaries need macOS 11 or newer.
+
+| Tarball | Runs on |
+|---|---|
+| [`pgrust-0.4-beta-linux-x86_64.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-x86_64.tar.gz) | any x86-64 CPU |
+| [`pgrust-0.4-beta-linux-aarch64.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-aarch64.tar.gz) | any 64-bit Arm CPU |
+| [`pgrust-0.4-beta-linux-x86_64-znver3.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-x86_64-znver3.tar.gz) | tuned for AMD Zen 3 and newer |
+| [`pgrust-0.4-beta-linux-aarch64-neoverse-v2.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-linux-aarch64-neoverse-v2.tar.gz) | tuned for Neoverse-V2 (AWS Graviton4, NVIDIA Grace) |
+| [`pgrust-0.4-beta-macos-arm64.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-macos-arm64.tar.gz) | macOS on Apple Silicon |
+| [`pgrust-0.4-beta-macos-x86_64.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-macos-x86_64.tar.gz) | macOS on Intel |
+| [`pgrust-0.4-beta-macos-universal.tar.gz`](https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-macos-universal.tar.gz) | macOS, either (both architectures in one binary) |
+
+The Linux builds are profile-guided optimized. The tuned builds use
+instructions only those CPUs (and newer ones) have; when in doubt, take the
+generic build. Every tarball has a `.sha256` file next to it, and
+[`MANIFEST.txt`](https://pgrust.com/downloads/v0.4-beta/MANIFEST.txt) lists
+them all.
+
+### Linux
+
+```bash
+# Pick your build: linux-x86_64, linux-aarch64, linux-x86_64-znver3 or
+# linux-aarch64-neoverse-v2 (see the table above).
+PLATFORM=linux-x86_64
+
+# Download pgrust, verify the checksum and unpack it.
+curl -LO &quot;https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-$PLATFORM.tar.gz&quot;
+curl -LO &quot;https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-$PLATFORM.tar.gz.sha256&quot;
+sha256sum -c &quot;pgrust-0.4-beta-$PLATFORM.tar.gz.sha256&quot;
+tar xzf &quot;pgrust-0.4-beta-$PLATFORM.tar.gz&quot;
+cd pgrust-0.4-beta-linux-*/
+
+# Create a data directory with pgrust&#039;s initdb.
+bin/initdb -D /tmp/pgrust-data --no-locale --encoding UTF8 -U postgres
+
+# Start the server. It runs in the foreground and logs to this terminal.
+ulimit -s 65520
+RUST_MIN_STACK=33554432 bin/postgres \
+  -D /tmp/pgrust-data \
+  -k /tmp -p 5432 \
+  -c listen_addresses= \
+  -c io_method=sync \
+  -c max_stack_depth=60000
+```
+
+Leave the server running and connect from a second terminal, in the same
+directory:
+
+```bash
+bin/psql -h /tmp -p 5432 -U postgres -c &quot;select version()&quot;
+```
+
+You should see `PostgreSQL 18.6 (pgrust 0.4-beta, build &lt;commit&gt;) on ...`,
+where `&lt;commit&gt;` is the short commit the binary was built from.
+`bin/postgres --version` prints `pgrust 0.4-beta (PostgreSQL 18.6 compatible)`.
+
+### Docker
+
+The prebuilt image on Docker Hub,
+[`malisper/pgrust`](https://hub.docker.com/r/malisper/pgrust), is a drop-in
+replacement for the official `postgres` image: same env vars
+(`POSTGRES_PASSWORD`, `POSTGRES_USER`, `POSTGRES_DB`, `PGDATA`, ...), same
+`/docker-entrypoint-initdb.d` init scripts, same data volume at
+`/var/lib/postgresql/data`. It carries the same `postgres` and `initdb`
+binaries as the Linux release tarballs above, and initializes the cluster with
+pgrust&#039;s own `initdb`; the only C PostgreSQL component in the image is `psql`
+for the init scripts. `malisper/pgrust:v0.4-beta` is multi-arch (amd64 +
+arm64); `v0.4-beta-amd64` and `v0.4-beta-arm64` pin one architecture.
+
+```bash
+docker run -d --name pgrust -e POSTGRES_PASSWORD=secret -p 5432:5432 malisper/pgrust:v0.4-beta
+```
+
+Then connect, with your own `psql` or the one in the image:
+
+```bash
+psql -h localhost -p 5432 -U postgres
+docker exec -it pgrust psql -U postgres
+```
+
+`malisper/pgrust:latest` still points at v0.3; use the `v0.4-beta` tag to get
+this release. A data volume written by v0.3 holding columnar tables needs the
+dump and restore described under
+[Stopping, restarting, cleaning up](#stopping-restarting-cleaning-up).
+
+### macOS
+
+```bash
+# Pick your build: macos-arm64 (Apple Silicon), macos-x86_64 (Intel) or
+# macos-universal (both).
+PLATFORM=macos-arm64
+
+# Download pgrust, verify the checksum and unpack it. Download with curl: curl
+# does not set the quarantine flag a browser download gets, so Gatekeeper stays
+# out of the way (see the note below).
+curl -LO &quot;https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-$PLATFORM.tar.gz&quot;
+curl -LO &quot;https://pgrust.com/downloads/v0.4-beta/pgrust-0.4-beta-$PLATFORM.tar.gz.sha256&quot;
+shasum -a 256 -c &quot;pgrust-0.4-beta-$PLATFORM.tar.gz.sha256&quot;
+tar xzf &quot;pgrust-0.4-beta-$PLATFORM.tar.gz&quot;
+cd &quot;pgrust-0.4-beta-$PLATFORM&quot;
+
+# Create a data directory with pgrust&#039;s initdb.
+bin/initdb -D /tmp/pgrust-data --no-locale --encoding UTF8 -U postgres
+
+# Start the server. It runs in the foreground and logs to this terminal.
+ulimit -s 65520
+RUST_MIN_STACK=33554432 bin/postgres \
+  -D /tmp/pgrust-data \
+  -k /tmp -p 5432 \
+  -c listen_addresses= \
+  -c io_method=sync \
+  -c max_stack_depth=60000
+```
+
+Leave the server running and connect from a second terminal, in the same
+directory:
+
+```bash
+bin/psql -h /tmp -p 5432 -U postgres -c &quot;select version()&quot;
+```
+
+**A note on Gatekeeper:** the macOS binaries are signed ad hoc, not notarized
+by Apple. Downloaded with curl as above, they are never quarantined and none
+of this comes up. If you download with a browser instead, macOS refuses to run
+them with &quot;Apple could not verify ... is free of malware&quot;. Clear the flag with
+`xattr -dr com.apple.quarantine pgrust-0.4-beta-$PLATFORM`, or approve each
+binary under System Settings &gt; Privacy &amp; Security &gt; &quot;Open Anyway&quot;.
+
+### Columnar tables
+
+Columnar storage (`pgrcolumnar`) is a table access method. Register it once in
+each database, then create tables with `USING pgrcolumnar`:
+
+```sql
+CREATE ACCESS METHOD pgrcolumnar TYPE TABLE HANDLER heap_tableam_handler;
+
+CREATE TABLE events (id bigint, kind text, val double precision, at timestamp)
+  USING pgrcolumnar;
+```
+
+### Stopping, restarting, cleaning up
+
+- **Stop the server** with Ctrl-C in its terminal, or `kill -INT &lt;pid&gt;`. That
+  is Postgres&#039; fast shutdown and it is safe.
+- **Start it again** by rerunning the same server command with the same data
+  directory. Your data is preserved across restarts.
+- **Start over** by deleting the data directory: `rm -rf /tmp/pgrust-data`.
+  This deletes all data in it.
+- **If startup fails with** `FATAL: lock file &quot;/tmp/.s.PGSQL.5432.lock&quot;
+  already exists`, another server, most likely an existing Postgres install,
+  is already using port 5432. Start pgrust on a different port with `-p 5433`
+  and connect with `psql -h /tmp -p 5433 -U postgres`. Whenever a regular
+  Postgres is running on the same machine, check `select version()` after
+  connecting; it is easy to silently connect to the wrong server and wonder
+  why nothing behaves like pgrust.
+- **If startup fails with** `could not open directory
+  &quot;/usr/local/pgsql/share/timezone&quot;`, the server cannot find its share files.
+  It reads them from the `share` directory beside the binary, so run
+  `bin/postgres` from the unpacked tarball as is, without moving the binary
+  away from `bin/share`. `PGRUST_PGSHAREDIR` and `PGRUST_TZDIR` point it
+  elsewhere.
+- **Columnar tables from v0.3** (`USING pgrcolumnar`) are refused with an
+  error saying the table is in the v0.3.x columnar format. Dump them with the
+  v0.3 binary (`pg_dump`) and restore them into v0.4-beta.
+
+## When to use pgrust
+
+- **Analytics on your Postgres data without a separate warehouse.** Put
+  large tables in `pgrcolumnar` and query them with the same SQL, in the same
+  database as your application data.
+- **Speeding up slow Postgres queries** with large scans, joins and
+  aggregations, such as dashboards and reporting.
+- **One database for transactions and analytics**, instead of Postgres plus
+  ClickHouse or a warehouse kept in sync by a pipeline.
+
+## Status
+
+We&#039;re working with a few early design partners and are targeting
+production readiness in Q1 2027. Testing and reliability are our top
+priority; see [Testing](#testing) for how we verify pgrust against
+Postgres. We run pgrust ourselves internally today.
+
+## Extensions
+
+pgrust ships the most-used Postgres extensions built in: pgvector, pg_cron,
+pg_stat_statements, pg_trgm, hstore, pgcrypto, postgres_fdw and most of
+contrib. Install them with `CREATE EXTENSION` as usual.
+
+pgrust doesn&#039;t load C extension binaries compiled for Postgres, but porting an
+existing extension to pgrust is straightforward, and we add new ones
+regularly. If you need an extension that isn&#039;t listed,
+[open an issue](https://github.com/malisper/pgrust/issues) and we&#039;ll
+prioritize it. PL/Python, PL/Perl and PL/Tcl are not supported yet.
+
+## Performance
+
+Measured on `c8g.4xlarge` (AWS Graviton4), pgrust with pgrcolumnar, its
+builtin columnar layout, runs ClickBench&#039;s analytical queries up to 1,600x
+faster than PostgreSQL (per query, cold runs, against PostgreSQL&#039;s published
+results on the same instance type).
+
+For a code-level walkthrough of one part of that speedup, read
+[how batching, operator fusion, and SIMD speed up the query engine](https://malisper.me/how-we-made-postgres-hundreds-of-times-faster-the-query-engine/).
+
+## Writing
+
+- [How AI Changes the Economics of JIT Compilers](https://malisper.me/how-ai-changes-the-economics-of-jit-compilers/):
+  building a copy-and-patch ARM64 JIT in Rust.
+- [pgrust: Rebuilding Postgres in Rust with AI](https://malisper.me/pgrust-rebuilding-postgres-in-rust-with-ai/):
+  why we started the project.
+
+## Testing
+
+The most common question we get about pgrust is: how can anyone trust it?
+Passing a test suite doesn&#039;t mean our code is correct.
+Getting to the point where people can trust pgrust is our number one priority
+today.
+
+To achieve that goal, we&#039;re taking several different approaches:
+
+1. Of the 3,400 user facing Postgres functions, we&#039;ve formally verified
+   that 1,397 have identical behavior in pgrust with
+   [Kani](https://github.com/model-checking/kani); 466 more are tested
+   against Postgres. The ledger is
+   [`proofs/USER_FACING_FUNCTIONS.tsv`](proofs/USER_FACING_FUNCTIONS.tsv).
+2. We&#039;re engaging with [Antithesis](https://antithesis.com) to do simulation
+   testing of pgrust to battle test pgrust.
+3. We&#039;re doing aggressive differential fuzz testing to ensure pgrust&#039;s
+   behavior is identical to Postgres&#039;s.
+
+## Unsafe Code
+
+pgrust uses unsafe code, but only for the specific things that need it.
+Postgres represents every internal value as a Datum, an untyped 8 byte
+value, and Rust has no safe equivalent, so the code that packs and unpacks
+internal values is unsafe. The same goes for the places where pgrust must
+match Postgres&#039; memory layouts byte for byte.
+
+If there are particular unsafes that are not necessary and removing them
+would not have an impact on performance, let us know, as we would love to
+remove more unsafes.
+
+## Building from source
+
+You need the Rust toolchain (any [rustup](https://rustup.rs) install works;
+`rust-toolchain.toml` pins the build to Rust 1.96.0 and rustup fetches it
+automatically) and the RE2 regex library:
+
+- Debian/Ubuntu: `sudo apt-get install -y build-essential pkg-config libre2-dev`
+- macOS: `brew install re2 pkg-config`
+
+```bash
+cargo build --release --locked -p main_main -p initdb
+```
+
+`select version()` names the build: a build in a git checkout prints its short
+commit (`PostgreSQL 18.6 (pgrust 0.4-beta, build 1a2b3c4) on ...`); set
+`PGRUST_BUILD_ID` at build time to choose the id, or build outside git for none.
+`postgres --version` prints `pgrust 0.4-beta (PostgreSQL 18.6 compatible)`;
+`postgres -V` prints `postgres (PostgreSQL) 18.6`, the line PostgreSQL&#039;s own
+`pg_ctl`, `initdb` and `pg_upgrade` check.
+
+The server binary lands at `target/release/postgres`, pgrust&#039;s `initdb` beside
+it, and the share tree it needs (`postgres.bki`, the setup SQL, `timezone`,
+`timezonesets`, tsearch data, extension files) is staged at `target/release/share/`. No C
+PostgreSQL is involved in creating or running a cluster:
+
+```bash
+target/release/initdb -D /tmp/pgrust-data --no-locale --encoding UTF8 -U postgres
+ulimit -s 65520
+RUST_MIN_STACK=33554432 target/release/postgres -D /tmp/pgrust-data \
+  -k /tmp -p 5432 -c listen_addresses= -c io_method=sync -c max_stack_depth=60000
+```
+
+The time zone database is PostgreSQL 18.6&#039;s own compiled tzdata, read from
+`share/timezone` beside the binary (never the host `zoneinfo`, like C built
+without `--with-system-tzdata`). To use the system zoneinfo instead, build with
+`PGRUST_SYSTEM_TZDATA=/usr/share/zoneinfo` (C&#039;s `--with-system-tzdata`);
+`PGRUST_TZDIR` and `PGRUST_PGSHAREDIR` remain runtime overrides, not
+requirements. A data directory made
+by stock PostgreSQL 18 `initdb` still works too (same on-disk format).
+Release builds refuse to compile without RE2 on purpose: a
+build with only the fallback regex engine is drastically slower on regex
+heavy workloads. The binaries we publish additionally use `--profile dist`,
+which turns on fat LTO; it produces a faster binary but takes much longer to
+compile.
+
+## What&#039;s new in v0.4-beta
+
+- **Gravity, a new query engine.** Gravity runs every query and every kind
+  of statement (DML with ON CONFLICT and RETURNING, triggers, row locks,
+  cursors, PL/pgSQL and SPI, COPY) with PostgreSQL&#039;s semantics, on columnar
+  tables and on the ordinary row store alike. It replaces our previous
+  engine and runs analytical queries as much as 3x faster than ClickHouse. Its JIT
+  was rewritten around a new low-level IR: it compiles each plan to AArch64
+  or x86-64 machine code, and to WebAssembly in the browser build, or
+  interprets it when compiling would not pay off.
+- **pgrcolumnar grows up.** `pgrcolumnar` stores compressed, immutable parts
+  with zone maps, delete vectors and background compaction. Reads see
+  PostgreSQL MVCC snapshots, and writes are transactional: they roll back
+  with the transaction. Small inserts land in a row-store front that is
+  folded into columnar parts in the background, and UPDATE and DELETE mark
+  rows in delete vectors instead of rewriting parts (ON CONFLICT and MERGE
+  are not supported on columnar tables yet). Columnar tables take
+  non-unique B-tree, hash, GiST, SP-GiST and GIN indexes, are written to
+  WAL, so they survive crashes and replicate to standbys, and support row
+  locks and a `sorted_by` table option.
+- **One memory budget** covers the buffer pool, the columnar caches and
+  running queries. Near the memory limit pgrust cancels the statement holding
+  the most memory instead of letting the OS kill the server.
+- **jsonb statistics.** `ANALYZE` collects statistics on the keys and values
+  inside `jsonb` columns, and the planner uses them for `-&gt;`, `-&gt;&gt;`, `#&gt;`,
+  `#&gt;&gt;` and `?`, `?|`, `?&amp;`, so it estimates jsonb filters instead of
+  guessing. On by default (`pgrust.jsonb_path_stats`).
+- **The condition cache.** Filter results on columnar tables are reused
+  across statements over the same immutable data. `full` is the default
+  (also spelled `on`) and stores match counts too. `rows` keeps row
+  selections and per-dictionary-code filter tables without counts;
+  `granule` keeps only empty-granule verdicts; `off` disables predicate
+  reuse. `pgrust.dict_filter_cache` and `pgrust.zone_store` turn off the
+  per-dictionary-code filter tables and the zone-map result store on their
+  own. Sizing feedback, data caches, and startup prewarm have separate
+  controls.
+- **pgrust&#039;s own `initdb`**, and `pg_cron` 1.6 is included.
+- **Upgrading:** columnar tables from v0.3 must be dumped and restored. UTF8 is
+  the only server encoding.
+
+v0.4-beta is a beta: it shows what is coming in v0.4 while we finish
+stabilizing the rest.
+
+## Developing in the open
+
+Up to v0.3 we developed pgrust privately and published it in large monthly
+releases. Starting with v0.4-beta, development happens in this repository:
+features, optimizations and bug fixes are pushed here as soon as they are
+ready, instead of being held back for the next release.
+
+## Implementation
+
+**Executor**
+
+- Gravity, a vectorized, push-based executor that compiles plans to machine
+  code (AArch64 and x86-64) with a JIT that emits code directly.
+
+**Parallelism**
+
+- Threads instead of processes, for both connections and parallel query.
+- A query scheduler, new to Postgres. Queries get a priority, and
+  long-running queries have theirs lowered, so heavy queries interfere less
+  with fast ones.
+- Parallel query rebuilt around work stealing: idle threads are assigned
+  dynamically to speed up queries already in flight.
+
+**Storage**
+
+- `pgrcolumnar`, a column-oriented format with dictionary encoding and
+  several other compression schemes, WAL-logged.
+- Pipelined `fsync`. A worker releases its locks after calling `fsync` but
+  before it completes. This is safe because the query is not acknowledged,
+  and none of its effects are observable, until the `fsync` finishes.
+
+**Other**
+
+- The automatic memory manager. Near the machine&#039;s memory limit, pgrust
+  cancels the statement holding the most memory, so that one query dies and
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[longbridge/gpui-kit]]></title>
+            <link>https://github.com/longbridge/gpui-kit</link>
+            <guid>https://github.com/longbridge/gpui-kit</guid>
+            <pubDate>Wed, 16 Dec 2026 00:04:19 GMT</pubDate>
+            <description><![CDATA[Rust GUI components for building fantastic cross-platform desktop application by using GPUI.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/longbridge/gpui-kit">longbridge/gpui-kit</a></h1>
+            <p>Rust GUI components for building fantastic cross-platform desktop application by using GPUI.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 22,981</p>
+            <p>Forks: 1,443</p>
+            <p>Stars today: 467 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://raw.githubusercontent.com/longbridge/gpui-kit/main/website/public/logo.svg&quot; width=&quot;112&quot; alt=&quot;GPUI Kit logo&quot; /&gt;
+  &lt;br&gt;
+  &lt;strong&gt;GPUI Kit&lt;/strong&gt;
+&lt;/p&gt;
+
+[English](./README.md) | [简体中文](./README.zh-CN.md)
+
+[![Build Status](https://github.com/longbridge/gpui-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/longbridge/gpui-kit/actions/workflows/ci.yml) [![Docs](https://docs.rs/gpui-kit/badge.svg)](https://docs.rs/gpui-kit/) [![Crates.io](https://img.shields.io/crates/v/gpui-kit.svg)](https://crates.io/crates/gpui-kit)
+
+Build fantastic, high-performance desktop apps with Rust and GPUI.
+
+GPUI Kit is a comprehensive Rust desktop application framework. It combines a
+production-ready UI system with application-grade data, layout, and editing
+capabilities, all built on a reusable foundation of behavior, state, and
+infrastructure. GPUI Kit ships 75+ documented components and primitives,
+WebAssembly support, AccessKit accessibility, UI integration testing, and an
+optional JavaScript extension runtime.
+
+Documentation: &lt;https://gpui-kit.com&gt;
+
+```text
+gpui-kit             The one crate applications depend on
+├── gpui-base        Unstyled behavior, state, and infrastructure
+└── gpui-component   GPUI Component: the complete styled UI system
+```
+
+`gpui-kit` pins the matching GPUI release and re-exports GPUI, base, component,
+and assets, so a Rust application lists a single dependency. JavaScript extension
+hosts add `gpui-shell` separately; its default `components` feature supplies the styled catalog.
+
+See the [executable application recipe and AI-assisted development acceptance checks](examples/ai_recipes/README.md) for a tested starting point and verification commands.
+
+## Features
+
+- **75+ Components and Primitives**: Forms, navigation, overlays, data display, editing, feedback, and layout, with polished interactions and productive defaults.
+- **Production Ready**: Used to build Longbridge Pro from day one and continuously refined in a publicly shipped commercial desktop application.
+- **WebAssembly**: Run applications and the same component showcases on the web with `wasm32-unknown-unknown`.
+- **Accessibility**: AccessKit roles, names, states, relationships, and actions are built into the interaction layer and covered by tests.
+- **UI Integration Testing**: Render real components in headless windows, drive pointer and keyboard input, and assert state, focus, layout, and accessibility.
+- **Native Feel**: Modern controls inspired by macOS and Windows, backed by semantic themes and multiple sizes.
+- **120 FPS**: GPU-accelerated interfaces that remain smooth under load.
+- **Data Tables**: Virtual scrolling, fixed and resizable columns, sorting, and cell selection across hundreds of thousands of rows.
+- **Virtual Lists**: Render only the visible range, including lists whose items have different sizes.
+- **Code Editor**: Stable performance at 200K lines with Tree-sitter highlighting and LSP diagnostics, completion, and hover.
+- **Dock Layout**: Resizable panels, draggable tabs, nested splits, and edge docks — all serializable.
+- **Rich Content**: Native Markdown and HTML rendering, syntax highlighting, and built-in charts.
+- **Design Freedom**: Use the complete visual system or build your own on the behavior and infrastructure in `gpui-base`.
+- **JavaScript Extensions**: `gpui-shell` lets a shipped Rust host load panels and business logic as scripts, with every capability granted explicitly.
+- **Cross Platform**: Ship one Rust codebase to macOS, Windows, and Linux.
+
+## Framework Architecture
+
+### Three layers. One ecosystem.
+
+Use `gpui-component` to keep the application coherent with one complete visual
+and interaction system. Use `gpui-base` when your product needs to create and
+own that system itself. Use `gpui-shell` when the application should be
+extensible in JavaScript after it ships.
+
+| **`gpui-component`**             | **`gpui-base`**                               | **`gpui-shell`**                           |
+| -------------------------------- | --------------------------------------------- | ------------------------------------------ |
+| Complete, styled components      | Unstyled behavior and infrastructure          | JavaScript runtime hosted by Rust          |
+| Productive defaults with theming | Full control over structure and visual design | Capabilities granted one at a time         |
+| Best for building applications   | Best for building design systems              | Best for plugins and scripted applications |
+
+```text
+                             APPLICATION
+                                  │
+              ┌───────────────────┼───────────────────┐
+              │                   │                   │
+              ▼                   ▼                   ▼
+    ┌──────────────────┐ ┌──────────────────┐ ┌──────────────────┐
+    │  gpui-component  │ │ Your Design      │ │    gpui-shell    │
+    │    Styled UI     │ │ System           │ │  JS extensions   │
+    └────────┬─────────┘ └────────┬─────────┘ └────────┬─────────┘
+             │                    │                    │
+             └────────────────────┼────────────────────┘
+                                  ▼
+                        ┌──────────────────┐
+                        │    gpui-base     │
+                        │ Behavior · State │
+                        │ Infrastructure   │
+                        └────────┬─────────┘
+                                 ▼
+                               GPUI
+```
+
+&gt; **Behavior belongs to the foundation. Presentation belongs to the application.**
+
+Use **`gpui-component`** when you want polished controls ready to ship. Build on
+**`gpui-base`** when your application should own its component source, layout,
+styling, and motion while reusing difficult interaction behavior. Add
+**`gpui-shell`** when contributors should extend the product without a fork or
+a release.
+
+The layering follows the same separation that makes the
+[shadcn](https://ui.shadcn.com) ecosystem flexible:
+
+| GPUI Kit ecosystem                   | Web ecosystem                   |
+| ------------------------------------ | ------------------------------- |
+| GPUI                                 | HTML + Tailwind CSS             |
+| [`gpui-base`](crates/base/README.md) | [Base UI](https://base-ui.com)  |
+| `gpui-component`                     | shadcn&#039;s styled component layer |
+
+[Explore the architecture →](docs/ARCHITECTURE.md)
+
+## Showcase
+
+GPUI Kit has powered [Longbridge Pro](https://longbridge.com/desktop)
+from day one. The framework is extracted from the demands of a publicly shipped
+commercial desktop application rather than designed in isolation.
+
+&gt; **GPUI provides the rendering foundation. Longbridge provides the production foundation.**
+
+&lt;img width=&quot;1763&quot; alt=&quot;Image&quot; src=&quot;https://github.com/user-attachments/assets/e1ecb9c3-2dd3-431e-bd97-5a819c30e551&quot; /&gt;
+
+## Usage
+
+```toml
+[dependencies]
+gpui-kit = &quot;1&quot;
+```
+
+`gpui-kit` always brings in GPUI and `gpui-base`; `gpui-component` and the
+default icon set are on by default. To turn default features off, select a
+backend (`gpui-pre` or `gpui-fast`) and the layers you use. The `gpui-component` features (`inspector`, `decimal`,
+`tree-sitter`, and each `tree-sitter-&lt;language&gt;`) are available under the same
+names.
+
+### GPUI Fast
+
+Enable the optional `gpui-fast` feature to select [GPUI Fast](https://github.com/longbridge/gpui-fast)
+for the core, native platforms, WebAssembly, and every enabled Kit layer:
+
+```toml
+[dependencies]
+gpui-kit = { version = &quot;1&quot;, features = [&quot;gpui-fast&quot;] }
+```
+
+Keep the same imports, initialization, and test macros; no application `[patch]`
+or crate alias is needed. The default backend uses the pinned [standalone GPUI](https://github.com/zed-industries/gpui) release.
+The `gpui-pre` feature keeps its existing name for compatibility. To build on Fast alone and
+skip compiling upstream GPUI, turn default features off and list the ones you use:
+
+```toml
+[dependencies]
+gpui-kit = { version = &quot;1&quot;, default-features = false, features = [&quot;gpui-fast&quot;, &quot;component&quot;, &quot;assets&quot;, &quot;x11&quot;] }
+```
+
+Upstream GPUI still compiles if any crate in your graph enables `gpui-pre`, for
+example by depending on a Kit crate with default features. See [Getting Started](https://gpui-kit.com/docs/getting-started)
+for feature combinations and comparison commands.
+
+### Basic Example
+
+```rs
+use gpui_kit::component::button::*;
+use gpui_kit::component::*;
+use gpui_kit::component::label::Label;
+use gpui_kit::*;
+
+pub struct HelloWorld;
+impl Render for HelloWorld {
+    fn render(&amp;mut self, _: &amp;mut Window, _: &amp;mut Context&lt;Self&gt;) -&gt; impl IntoElement {
+        div()
+            .v_flex()
+            .gap_2()
+            .size_full()
+            .items_center()
+            .justify_center()
+            .child(Label::new(&quot;Hello, World!&quot;))
+            .child(
+                Button::new(&quot;ok&quot;)
+                    .primary()
+                    .label(&quot;Let&#039;s Go!&quot;)
+                    .on_click(|_, _, _| println!(&quot;Clicked!&quot;)),
+            )
+    }
+}
+
+fn main() {
+    gpui_kit::application().run(move |cx| {
+        // This must be called before using any GPUI Component features.
+        gpui_kit::init(cx);
+
+        gpui_kit::open_window(WindowOptions::default(), cx, |_, cx| {
+            cx.new(|_| HelloWorld)
+        })
+        .detach_and_log_err(cx);
+    });
+}
+```
+
+`gpui_kit::open_window` is the application window entry point and always mounts a Base `Root`. Component initialization registers styled window facilities; Cargo features do not select a different root type.
+
+### Icons
+
+The default `assets` feature bundles the [Lucide](https://lucide.dev) icon set
+as `gpui-kit-assets`; pass it to the application with
+`gpui_kit::application().with_assets(gpui_kit::assets::Assets)`. To ship your
+own icons instead, leave that feature out and name the SVG files as defined in
+[IconName](https://github.com/longbridge/gpui-kit/blob/main/crates/component/src/icon.rs#L86).
+
+## Skills for AI Coding Agents
+
+Install the GPUI Kit skills for your AI coding agent (Cursor, Claude Code, Gemini CLI, Codex, etc.):
+
+```bash
+npx skills add longbridge/gpui-kit
+```
+
+| Skill                    | Description                                                                                                                         |
+| ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------- |
+| `gpui-kit`               | Setup, component catalog, usage patterns, GPUI mechanics (elements, entities, async, focus, actions, tests), and the Coding Guides. |
+| `gpui-kit-design-guides` | The Design Guides: layout, spacing, hierarchy, interaction states, overlays, and interface copy.                                    |
+
+### Claude Code plugin
+
+Claude Code users can install both skills as one plugin instead:
+
+```text
+/plugin marketplace add longbridge/gpui-kit
+/plugin install gpui-kit@gpui-kit
+```
+
+The skills are then available as `/gpui-kit:gpui-kit` and `/gpui-kit:gpui-kit-design-guides`. The plugin uses the `skills/` directory on `main`, so it tracks the latest GPUI Kit API; run `/plugin marketplace update gpui-kit` to update and `/plugin uninstall gpui-kit@gpui-kit` to remove it.
+
+## Development
+
+### Desktop Gallery (Story)
+
+The `story` crate is a gallery application that showcases all available components. Run it with:
+
+```bash
+cargo run
+```
+
+### Examples
+
+Some larger examples reuse the `story` gallery components and run as standalone packages:
+
+```bash
+# Dock layout system (panels, split views, tabs)
+cargo run -p example-dock
+
+# Markdown rendering
+cargo run -p example-markdown
+
+# HTML rendering
+cargo run -p example-html
+```
+
+The `examples` directory also contains standalone examples, each focused on a single feature. Each example is a separate crate, run them with `cargo run -p &lt;name&gt;`:
+
+```bash
+# Code editor with LSP support and syntax highlighting
+cargo run -p example-editor
+
+# Basic hello world
+cargo run -p hello_world
+
+# System monitor (real-time charts with CPU/memory data)
+cargo run -p system_monitor
+
+# Window title customization
+cargo run -p window_title
+```
+
+Check out [CONTRIBUTING.md](CONTRIBUTING.md) for more details.
+
+## Compare to others
+
+See the [comparison with Iced, egui and Qt 6](https://gpui-kit.com/docs/comparison) on the site.
+
+## Related project: Native Shell
+
+[Native Shell](https://nsh.dev) ([source](https://github.com/longbridge/native-shell)) is a sibling project that lets AI generate UI and renders it natively on iOS, Android, Linux (GTK) and macOS (AppKit). Its GPUI desktop backend is in development and will be built on GPUI Kit.
+
+## License
+
+Software source and documentation code examples: [Apache-2.0](LICENSE-APACHE).
+
+Documentation prose and original illustrations in the Docs, Base, Component, and Shell sections (including Chinese translations) for which GPUI Kit holds licensing rights are also offered under [CC BY 4.0](LICENSE-DOCS.md). When copying or adapting that material, credit **GPUI Kit**, link to the source page and [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/), and indicate changes. Existing Apache-2.0 permissions remain; earlier revisions retain their prior terms, and third-party contributions keep their own licenses unless separately authorized. Using facts or ideas without copying protected expression does not require attribution under CC BY 4.0.
+
+- Built on [GPUI](https://github.com/zed-industries/gpui), the UI framework from Zed Industries, also Apache-2.0. The `gpui-pre-*` crates are snapshots of it, published with Zed&#039;s license and notices intact.
+- UI design based on [shadcn/ui](https://ui.shadcn.com), some from [Reui](https://reui.io).
+- Icons from [Lucide](https://lucide.dev).
+
+Button pressed-style contribution.[^ai-curated]
+
+[^ai-curated]: The `Button::active` builder, its pressed-style rendering changes, regression tests, story example, and English/Chinese documentation were curated with AI assistance: Anthropic for the original proposal, and OpenAI for the corrected implementation, expanded tests, and documentation.
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[cjpais/Handy]]></title>
+            <link>https://github.com/cjpais/Handy</link>
+            <guid>https://github.com/cjpais/Handy</guid>
+            <pubDate>Wed, 16 Dec 2026 00:04:18 GMT</pubDate>
+            <description><![CDATA[A free, open source, and extensible speech-to-text application that works completely offline.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/cjpais/Handy">cjpais/Handy</a></h1>
+            <p>A free, open source, and extensible speech-to-text application that works completely offline.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 42,737</p>
+            <p>Forks: 4,087</p>
+            <p>Stars today: 159 stars today</p>
+            <h2>README</h2><pre># Handy
+
+[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&amp;logo=discord&amp;logoColor=white)](https://discord.com/invite/WVBeWsNXK4)
+
+**A free, open source, and extensible speech-to-text application that works completely offline.**
+
+Handy is a cross-platform desktop application that provides simple, privacy-focused speech transcription. Press a shortcut, speak, and have your words appear in any text field. This happens on your own computer without sending any information to the cloud.
+
+## Why Handy?
+
+Handy was created to fill the gap for a truly open source, extensible speech-to-text tool. As stated on [handy.computer](https://handy.computer):
+
+- **Free**: Accessibility tooling belongs in everyone&#039;s hands, not behind a paywall
+- **Open Source**: Together we can build further. Extend Handy for yourself and contribute to something bigger
+- **Private**: Your voice stays on your computer. Get transcriptions without sending audio to the cloud
+- **Simple**: One tool, one job. Transcribe what you say and put it into a text box
+
+## How It Works
+
+1. **Press** a configurable keyboard shortcut: hold it to record and release to stop, or tap it to toggle recording on and off (Hold-only and Toggle-only modes are also available)
+2. **Speak** your words while the shortcut is active
+3. **Release** and Handy processes your speech using Whisper
+4. **Get** your transcribed text pasted directly into whatever app you&#039;re using
+
+The process is entirely local:
+
+- Silence is filtered using VAD (Voice Activity Detection) with Silero
+- Transcription uses your choice of models:
+  - **Whisper models** (Small/Medium/Turbo/Large) with GPU acceleration when available
+  - **Parakeet V3** - CPU-optimized model with excellent performance and automatic language detection
+- Works on Windows, macOS, and Linux
+
+## Quick Start
+
+### Installation
+
+1. Download the latest release from the [releases page](https://github.com/cjpais/Handy/releases) or the [website](https://handy.computer)
+   - **macOS**: Also available via [Homebrew cask](https://formulae.brew.sh/cask/handy): `brew install --cask handy`
+   - **Windows**: Also available via [winget](https://github.com/microsoft/winget-pkgs): `winget install cjpais.Handy` \
+     **Note:** The Homebrew cask and winget package are not maintained by the Handy developers.
+   - **Debian/Ubuntu**: Install the downloaded `.deb` with APT so required dependencies are installed automatically:
+     ```bash
+     sudo apt install ./Handy_*.deb
+     ```
+     Do not use `dpkg -i` unless the dependencies are already installed. If you already used it, run `sudo apt --fix-broken install`.
+2. Install the application
+3. Launch Handy and grant necessary system permissions (microphone, accessibility)
+4. Configure your preferred keyboard shortcuts in Settings
+5. Start transcribing!
+
+### Development Setup
+
+For detailed build instructions including platform-specific requirements, see [BUILD.md](BUILD.md).
+
+## Sponsors
+
+&lt;div align=&quot;center&quot;&gt;
+  We&#039;re grateful for the support of our sponsors who help make Handy possible:
+  &lt;br&gt;&lt;br&gt;
+  &lt;a href=&quot;https://wordcab.com&quot;&gt;
+    &lt;img src=&quot;sponsor-images/wordcab.png&quot; alt=&quot;Wordcab&quot; width=&quot;120&quot; height=&quot;120&quot;&gt;
+  &lt;/a&gt;
+  &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/epicenter-so/epicenter&quot;&gt;
+    &lt;img src=&quot;sponsor-images/epicenter.png&quot; alt=&quot;Epicenter&quot; width=&quot;120&quot; height=&quot;120&quot;&gt;
+  &lt;/a&gt;
+  &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://boltai.com?utm_source=handy&quot;&gt;
+    &lt;img src=&quot;sponsor-images/boltai.jpg&quot; alt=&quot;Bolt AI&quot; width=&quot;120&quot; height=&quot;120&quot;&gt;
+  &lt;/a&gt;
+  &amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://cantydigital.com.au/&quot;&gt;
+    &lt;img src=&quot;sponsor-images/cantydigital.png&quot; alt=&quot;Canty Digital&quot; width=&quot;120&quot; height=&quot;120&quot;&gt;
+  &lt;/a&gt;
+&lt;/div&gt;
+
+## Integrations
+
+&lt;a href=&quot;https://www.raycast.com/mattiacolombomc/handy&quot; title=&quot;Install Handy Raycast Extension&quot;&gt;&lt;img src=&quot;https://www.raycast.com/mattiacolombomc/handy/install_button@2x.png?v=1.1&quot; height=&quot;64&quot; style=&quot;height: 64px;&quot; alt=&quot;Install handy Raycast Extension&quot; /&gt;&lt;/a&gt;
+
+Control Handy from [Raycast](https://www.raycast.com) — start/stop recording, browse transcript history, manage dictionary, switch models and languages.
+
+[Source](https://github.com/mattiacolombomc/raycast-handy) · by [@mattiacolombomc](https://github.com/mattiacolombomc)
+
+### Debug Mode
+
+Handy includes an advanced debug mode for development and troubleshooting. Access it by pressing:
+
+- **macOS**: `Cmd+Shift+D`
+- **Windows/Linux**: `Ctrl+Shift+D`
+
+### CLI Parameters
+
+Handy supports command-line flags for controlling a running instance and customizing startup behavior. These work on all platforms (macOS, Windows, Linux). Largely this is a beta feature.
+
+**Remote control flags** (sent to an already-running instance via the single-instance plugin; if Handy isn&#039;t running, the toggle flags start it and begin recording):
+
+```bash
+handy --toggle-transcription    # Toggle recording on/off
+handy --toggle-post-process     # Toggle recording with post-processing on/off
+handy --cancel                  # Cancel the current operation
+```
+
+**Startup flags:**
+
+```bash
+handy --start-hidden            # Start without showing the main window
+handy --no-tray                 # Start without the system tray icon
+handy --debug                   # Enable debug mode with verbose logging
+handy --help                    # Show all available flags
+```
+
+Flags can be combined for autostart scenarios:
+
+```bash
+handy --start-hidden --no-tray
+```
+
+This runs Handy with no window and no tray icon; control it with your shortcut or `--toggle-transcription`, and launch Handy again to open its window. Without a tray icon, closing the window quits Handy on Windows and Linux (on macOS it stays in the Dock).
+
+&gt; **macOS tip:** When Handy is installed as an app bundle, invoke the binary directly:
+&gt;
+&gt; ```bash
+&gt; /Applications/Handy.app/Contents/MacOS/Handy --toggle-transcription
+&gt; ```
+
+### Transcription hook
+
+Advanced users on macOS and Linux can rewrite text right before Handy pastes it. Put an executable at `hooks/transcription` in Handy&#039;s app data folder (`~/Library/Application Support/com.pais.handy/` on macOS, `~/.local/share/com.pais.handy/` on Linux). Handy writes the text to its stdin, after any LLM post-processing, and pastes its stdout. One trailing newline is removed, and empty output pastes nothing. If the hook fails or runs longer than 30 seconds, the original text is pasted.
+
+The hook doesn&#039;t get your shell&#039;s `PATH`: on macOS, Handy started from the Dock or Finder only sees `/usr/bin:/bin:/usr/sbin:/sbin`. Use absolute paths for anything else, such as `/opt/homebrew/bin/opencc`.
+
+Example that prefixes `#` when Terminal is the frontmost app (macOS):
+
+```bash
+mkdir -p ~/Library/Application\ Support/com.pais.handy/hooks
+cd ~/Library/Application\ Support/com.pais.handy/hooks
+cat &gt; transcription &lt;&lt; &#039;EOF&#039;
+#!/bin/bash
+app=$(osascript -e &#039;tell application &quot;System Events&quot; to get name of first application process whose frontmost is true&#039;)
+if [ &quot;$app&quot; = &quot;Terminal&quot; ]; then echo &quot;# $(cat)&quot;; else cat; fi
+EOF
+chmod +x transcription
+```
+
+## Known Issues &amp; Current Limitations
+
+This project is actively being developed and has some [known issues](https://github.com/cjpais/Handy/issues). We believe in transparency about the current state:
+
+### Bluetooth Headset Microphones (macOS)
+
+Using a Bluetooth headset microphone on macOS may temporarily reduce playback quality or volume while recording because Bluetooth switches to bidirectional audio. Keep your headphones as the output device and select your Mac&#039;s built-in or an external microphone in Handy to avoid this.
+
+### fn and Globe Key Shortcuts (macOS)
+
+Shortcuts that include the `fn` (Globe) key **only work on Apple keyboards** — your Mac&#039;s built-in keyboard or an Apple external keyboard. They will never trigger on a third-party keyboard, even while it is connected to the same Mac.
+
+This is a hardware limitation rather than a Handy bug. `fn` is not part of the standard USB HID keyboard specification: Apple reports it through a vendor-specific usage that macOS honors only from Apple devices, while third-party keyboards handle their `Fn` key entirely in firmware and send nothing to the computer. There is no event for Handy to listen for.
+
+If you switch between a MacBook keyboard and an external one, pick a shortcut built from standard modifiers (`ctrl`, `option`, `shift`, `command`) or a regular key instead.
+
+### Administrator Apps (Windows)
+
+Windows doesn&#039;t let Handy paste into apps that are running as administrator, so Handy shows an error and the transcript is saved in History. With the Handy Keys keyboard implementation, the shortcut also won&#039;t work while an administrator app is focused. This is expected. To use Handy with these apps, run Handy as administrator too.
+
+### Linux Notes
+
+**Installing the RPM (Fedora, openSUSE):**
+
+The `.rpm` is signed with Handy&#039;s release key (fingerprint `2B9F 17EB C8F4 4A76 EE2A 65D0 2398 061D ABE4 AC2D`). RPM 6, the default from Fedora 45, refuses packages whose signature it can&#039;t verify, so import the key once before installing:
+
+```bash
+sudo rpm --import https://raw.githubusercontent.com/cjpais/Handy/main/handy-rpm.asc
+sudo rpm -i Handy-*.rpm
+```
+
+**Paste Method:**
+
+On Linux, new installs paste with **Shift+Insert** (**Clipboard (Shift+Insert)** in **Advanced → Paste Method**). It puts the transcript on both the clipboard and the primary selection, so the same key pastes in GUI apps (which read the clipboard) and in terminals such as kitty, Ghostty, Alacritty and GNOME Terminal (which read the primary selection), then restores both. **Direct** typing is still available, but it depends on your keyboard layout: it can drop capitals and accented characters or type the wrong characters on non-US layouts.
+
+**Text Input Tools:**
+
+Handy needs a tool to send the paste key (or to type, with Direct). Install the appropriate one for your display server:
+
+| Display Server | Recommended Tool | Install Command                                    |
+| -------------- | ---------------- | -------------------------------------------------- |
+| X11            | `xdotool`        | `sudo apt install xdotool`                         |
+| Wayland        | `wtype`          | `sudo apt install wtype`                           |
+| Both           | `dotool`         | `sudo apt install dotool` (requires `input` group) |
+
+- **X11**: Install `xdotool` for both direct typing and clipboard paste shortcuts
+- **Ubuntu 26.04**: Has Wayland display server by default. `wtype` does not work, you need to install `ydotool` and configure systemd as described [here](https://github.com/cjpais/Handy/pull/557#issuecomment-3781249267).
+- **Wayland**: Install `wtype` (preferred) or `dotool` for text input to work correctly
+- **dotool setup**: Requires adding your user to the `input` group: `sudo usermod -aG input $USER` (then log out and back in)
+
+Without these tools, Handy falls back to enigo which may have limited compatibility, especially on Wayland.
+
+**Wayland Support (Linux):**
+
+- Limited support for Wayland display server
+- Requires [`wtype`](https://github.com/atx/wtype) or [`dotool`](https://sr.ht/~geb/dotool/) for text input to work correctly (see [Linux Notes](#linux-notes) below for installation)
+
+**Other Notes:**
+
+- **Runtime library dependency (`libgtk-layer-shell.so.0`)**:
+  - Handy links `gtk-layer-shell` on Linux. If startup fails with `error while loading shared libraries: libgtk-layer-shell.so.0`, install the runtime package for your distro:
+
+    | Distro        | Package to install    | Example command                        |
+    | ------------- | --------------------- | -------------------------------------- |
+    | Ubuntu/Debian | `libgtk-layer-shell0` | `sudo apt install libgtk-layer-shell0` |
+    | Fedora/RHEL   | `gtk-layer-shell`     | `sudo dnf install gtk-layer-shell`     |
+    | Arch Linux    | `gtk-layer-shell`     | `sudo pacman -S gtk-layer-shell`       |
+
+  - For building from source on Ubuntu/Debian, you may also need `libgtk-layer-shell-dev`.
+
+- The recording overlay is disabled by default on Linux (`Overlay Position: None`) because certain compositors treat it as the active window. When the overlay is visible it can steal focus, which prevents Handy from pasting back into the application that triggered transcription. If you enable the overlay anyway, be aware that clipboard-based pasting might fail or end up in the wrong window.
+- Handy picks the WebKit renderer on Linux from the linked WebKitGTK version: 2.54 and newer keep the compositor on shared memory (`WEBKIT_DMABUF_RENDERER_FORCE_SHM=1`), older releases disable DMA-BUF rendering (`WEBKIT_DISABLE_DMABUF_RENDERER=1`). Explicit values for either variable are preserved. For rendering workarounds, see [Troubleshooting → Configure the WebKit renderer](#3-configure-the-webkit-renderer).
+- If Handy fails to start reliably on Linux, see [Troubleshooting → Linux Startup Crashes or Instability](#linux-startup-crashes-or-instability).
+- **Global keyboard shortcuts (Wayland):** On Wayland, system-level shortcuts must be configured through your desktop environment or window manager. Use the [CLI flags](#cli-parameters) as the command for your custom shortcut.
+
+  **GNOME:**
+  1. Open **Settings &gt; Keyboard &gt; Keyboard Shortcuts &gt; Custom Shortcuts**
+  2. Click the **+** button to add a new shortcut
+  3. Set the **Name** to `Toggle Handy Transcription`
+  4. Set the **Command** to `handy --toggle-transcription`
+  5. Click **Set Shortcut** and press your desired key combination (e.g., `Super+O`)
+
+  **KDE Plasma:**
+  1. Open **System Settings &gt; Shortcuts &gt; Custom Shortcuts**
+  2. Click **Edit &gt; New &gt; Global Shortcut &gt; Command/URL**
+  3. Name it `Toggle Handy Transcription`
+  4. In the **Trigger** tab, set your desired key combination
+  5. In the **Action** tab, set the command to `handy --toggle-transcription`
+
+  **Sway / i3:**
+
+  Add to your config file (`~/.config/sway/config` or `~/.config/i3/config`):
+
+  ```ini
+  bindsym $mod+o exec handy --toggle-transcription
+  ```
+
+  **Hyprland:**
+
+  Add to your config file (`~/.config/hypr/hyprland.conf`):
+
+  ```ini
+  bind = $mainMod, O, exec, handy --toggle-transcription
+  ```
+
+- You can also trigger Handy externally via Unix signals or the CLI flags, which lets Wayland window managers or other hotkey daemons keep ownership of keybindings:
+
+  | Action                                    | Trigger                                                  |
+  | ----------------------------------------- | -------------------------------------------------------- |
+  | Toggle transcription                      | `pkill -USR2 -n handy` or `handy --toggle-transcription` |
+  | Toggle transcription with post-processing | `handy --toggle-post-process`                            |
+
+  Example Sway config:
+
+  ```ini
+  bindsym $mod+o exec pkill -USR2 -n handy
+  bindsym $mod+p exec handy --toggle-post-process
+  ```
+
+  `pkill` here simply delivers the signal—it does not terminate the process.
+
+  &gt; **Behavior change:** older releases also accepted `SIGUSR1` for toggling transcription with post-processing. WebKitGTK — the webview engine embedded in Handy on Linux — uses SIGUSR1 internally to coordinate JavaScript garbage collection, so listening for it caused phantom recordings and interrupted dictations every few minutes ([#1660](https://github.com/cjpais/Handy/issues/1660)). Handy no longer listens for SIGUSR1 on Linux; the post-processing toggle is still available via `handy --toggle-post-process`. **Remove any `pkill -USR1` bindings**: the signal is now delivered straight to WebKit&#039;s internal handler and can crash the app.
+
+**Overlay &amp; Pasting Issues (Linux):**
+
+- The recording overlay window can interfere with pasting transcribed text into target applications on Linux (X11)
+- **Solution:** Open **Settings &gt; Advanced** and set **&quot;Overlay Position&quot;** to **&quot;None&quot;** to disable the overlay
+- Enable **&quot;Audio Feedback&quot;** (also in Advanced) if you still want audible confirmation of recording state
+- Users who upgrade from older versions or import settings from other platforms may need to manually apply this change
+
+## Verify Release Signatures
+
+Handy release artifacts are signed with Tauri&#039;s updater signature format. The public key is stored in [`src-tauri/tauri.conf.json`](src-tauri/tauri.conf.json) under `plugins.updater.pubkey`.
+
+To verify a release manually, set `ARTIFACT` to the filename you downloaded, save the `pubkey` value from `src-tauri/tauri.conf.json` to `handy.pub.b64`, then decode the public key and matching `.sig` file from base64 and verify the artifact with `minisign`:
+
+```bash
+# Replace with the file you downloaded
+ARTIFACT=&quot;Handy_0.8.1_amd64.AppImage&quot;
+
+python3 - &quot;$ARTIFACT&quot; &lt;&lt;&#039;PY&#039;
+import base64, pathlib, sys
+
+artifact = sys.argv[1]
+
+pub = pathlib.Path(&quot;handy.pub.b64&quot;).read_text().strip()
+pathlib.Path(&quot;handy.pub&quot;).write_bytes(base64.b64decode(pub))
+
+sig = pathlib.Path(f&quot;{artifact}.sig&quot;).read_text().strip()
+pathlib.Path(f&quot;{artifact}.minisig&quot;).write_bytes(base64.b64decode(sig))
+PY
+
+minisign -Vm &quot;$ARTIFACT&quot; \
+  -p handy.pub \
+  -x &quot;$ARTIFACT.minisig&quot;
+```
+
+On success, `minisign` prints:
+
+```text
+Signature and comment signature verified
+```
+
+Do not use `gpg` for these `.sig` files.
+
+## Troubleshooting
+
+### Previous Clipboard Content Is Pasted Instead of the Transcription
+
+If the transcription is correct in **History** but Handy inserts text you copied earlier, see [issue #502](https://github.com/cjpais/Handy/issues/502). With the standard clipboard paste method, Handy restores your previous clipboard after a fixed delay. Under load, the receiving application may read the clipboard only after that restoration.
+
+1. Open Handy&#039;s settings window and press `Cmd+Shift+D` (macOS) or `Ctrl+Shift+D` (Windows/Linux) to reveal **Debug**.
+2. On **macOS and Windows**, try **Reliable Paste (Beta)** in Debug with a clipboard paste method selected. It uses clipboard read notifications to delay restoration instead of relying on the standard fixed delay. Test it in the application where the problem occurs; it is still experimental.
+3. If Reliable Paste is disabled or unavailable, increase **Paste Delay (After)** in Debug and test again. This controls the wait before restoring your previous clipboard. **Paste Delay (Before)** controls the wait before sending the paste keystroke and addresses a different part of the operation. These delay settings apply to the standard paste path, not Reliable Paste.
+
+If the problem persists, add your Handy version, operating system, receiving application, paste method, Reliable Paste setting, and before/after delays to the existing issue. Redact private dictated text before sharing logs.
+
+### Manual Model Installation (For Proxy Users or Network Restrictions)
+
+If you&#039;re behind a proxy, firewall, or in a restricted network environment where Handy cannot download models automatically, you can manually download and install them. The URLs are publicly accessible from any browser.
+
+#### Step 1: Find Your App Data Directory
+
+1. Open Handy settings
+2. Navigate to the **About** section
+3. Copy the &quot;App Data Directory&quot; path shown there, or use the shortcuts:
+   - **macOS**: `Cmd+Shift+D` to open debug menu
+   - **Windows/Linux**: `Ctrl+Shift+D` to open debug menu
+
+The typical paths are:
+
+- **macOS**: `~/Library/Application Support/com.pais.handy/`
+- **Windows**: `C:\Users\{username}\AppData\Roaming\com.pais.handy\`
+- **Linux**: `~/.config/com.pais.handy/`
+
+#### Step 2: Create Models Directory
+
+Inside your app data directory, create a `models` folder if it doesn&#039;t already exist:
+
+```bash
+# macOS/Linux
+mkdir -p ~/Library/Application\ Support/com.pais.handy/models
+
+# Windows (PowerShell)
+New-Item -ItemType Directory -Force -Path &quot;$env:APPDATA\com.pais.handy\models&quot;
+```
+
+#### Step 3: Download Model Files
+
+Download the models you want from below
+
+**Whisper Models (single .bin files):**
+
+- Small (487 MB): `https://blob.handy.computer/ggml-small.bin`
+- Medium (492 MB):
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
             <title><![CDATA[openai/codex]]></title>
             <link>https://github.com/openai/codex</link>
             <guid>https://github.com/openai/codex</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:38 GMT</pubDate>
-            <description><![CDATA[Lightweight coding agent that runs in your terminal]]></description>
+            <pubDate>Wed, 16 Dec 2026 00:04:17 GMT</pubDate>
+            <description><![CDATA[Coding agent that runs in your terminal]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/openai/codex">openai/codex</a></h1>
-            <p>Lightweight coding agent that runs in your terminal</p>
+            <p>Coding agent that runs in your terminal</p>
             <p>Language: Rust</p>
-            <p>Stars: 138,489</p>
-            <p>Forks: 21,925</p>
-            <p>Stars today: 263 stars today</p>
+            <p>Stars: 138,666</p>
+            <p>Forks: 21,949</p>
+            <p>Stars today: 193 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;Codex CLI&lt;/strong&gt; is a coding agent from OpenAI that runs locally on your computer.
 &lt;p align=&quot;center&quot;&gt;
   &lt;img src=&quot;https://github.com/openai/codex/blob/main/.github/codex-cli-splash.png&quot; alt=&quot;Codex CLI splash&quot; width=&quot;80%&quot; /&gt;
@@ -564,1032 +1950,606 @@ This repository is licensed under the [Apache-2.0 License](LICENSE).
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[Ray-lea/Argus]]></title>
-            <link>https://github.com/Ray-lea/Argus</link>
-            <guid>https://github.com/Ray-lea/Argus</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:37 GMT</pubDate>
-            <description><![CDATA[现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.]]></description>
+            <title><![CDATA[rust-lang/rust]]></title>
+            <link>https://github.com/rust-lang/rust</link>
+            <guid>https://github.com/rust-lang/rust</guid>
+            <pubDate>Wed, 16 Dec 2026 00:04:16 GMT</pubDate>
+            <description><![CDATA[Empowering everyone to build reliable and efficient software.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/Ray-lea/Argus">Ray-lea/Argus</a></h1>
-            <p>现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p>
+            <h1><a href="https://github.com/rust-lang/rust">rust-lang/rust</a></h1>
+            <p>Empowering everyone to build reliable and efficient software.</p>
             <p>Language: Rust</p>
-            <p>Stars: 19,783</p>
-            <p>Forks: 659</p>
-            <p>Stars today: 1,902 stars today</p>
+            <p>Stars: 121,527</p>
+            <p>Forks: 16,539</p>
+            <p>Stars today: 68 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-dark.svg&quot;&gt;
+    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-light.svg&quot;&gt;
+    &lt;img alt=&quot;The Rust Programming Language: A language empowering everyone to build reliable and efficient software&quot;
+         src=&quot;https://raw.githubusercontent.com/rust-lang/www.rust-lang.org/master/static/images/rust-social-wide-light.svg&quot;
+         width=&quot;50%&quot;&gt;
+  &lt;/picture&gt;
 
-&lt;img src=&quot;resources/logo.svg&quot; width=&quot;112&quot; height=&quot;112&quot; alt=&quot;Argus 标志&quot;&gt;
-
-# Argus
-
-**快速、现代、信息丰富的 Windows 任务管理器**
-
-&lt;!-- languages:start · node scripts/lang-bar.mjs --&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#argus&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/zh-CN-active-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/zh-CN-active-light.svg&quot; alt=&quot;简体中文&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.zh-TW.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/zh-TW-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/zh-TW-inactive-light.svg&quot; alt=&quot;繁體中文&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.en.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/en-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/en-inactive-light.svg&quot; alt=&quot;English&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.es.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/es-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/es-inactive-light.svg&quot; alt=&quot;Español&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.de.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/de-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/de-inactive-light.svg&quot; alt=&quot;Deutsch&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ja.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ja-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ja-inactive-light.svg&quot; alt=&quot;日本語&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ko.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ko-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ko-inactive-light.svg&quot; alt=&quot;한국어&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;br&gt;
-  &lt;a href=&quot;readme/README.fr.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/fr-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/fr-inactive-light.svg&quot; alt=&quot;Français&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ru.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ru-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ru-inactive-light.svg&quot; alt=&quot;Русский&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.tr.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/tr-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/tr-inactive-light.svg&quot; alt=&quot;Türkçe&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.pt-BR.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/pt-BR-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/pt-BR-inactive-light.svg&quot; alt=&quot;Português (Brasil)&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.uk.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/uk-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/uk-inactive-light.svg&quot; alt=&quot;Українська&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-  &lt;a href=&quot;readme/README.ar.md&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/languages/ar-inactive-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/languages/ar-inactive-light.svg&quot; alt=&quot;العربية&quot; height=&quot;32&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-&lt;/p&gt;
-&lt;!-- languages:end --&gt;
-
-&lt;a href=&quot;https://argustask.com/&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/website/zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/website/zh-CN-light.svg&quot; alt=&quot;官网与在线体验&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-
-[![最新版本](https://img.shields.io/github/v/release/Ray-lea/Argus?include_prereleases&amp;sort=semver&amp;label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&amp;color=2f80ed)](https://github.com/Ray-lea/Argus/releases)
-[![下载量](https://img.shields.io/github/downloads/Ray-lea/Argus/total?label=%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;color=2ea44f)](https://github.com/Ray-lea/Argus/releases)
-[![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%2010%20%2F%2011%20(x64%20%C2%B7%20ARM64)-0078D4)](#-系统要求)
-[![许可证](https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF%E8%AF%81-AGPL--3.0--or--later-A42E2B?logo=gnu&amp;logoColor=white)](LICENSE)
-
-&lt;a href=&quot;https://trendshift.io/repositories/310031?utm_source=trendshift-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-trendshift-310031&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/310031/daily&quot; alt=&quot;Ray-lea/Argus | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-&lt;a href=&quot;https://trendshift.io/repositories/310031?utm_source=trendshift-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-trendshift-310031&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/310031/daily?language=Rust&quot; alt=&quot;Ray-lea/Argus | Trendshift Rust&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-&lt;a href=&quot;https://upstar.dev/r/Ray-lea/Argus&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://upstar.dev/badge/Ray-lea/Argus/day/windows-dark.svg&quot;&gt;&lt;img alt=&quot;Upstar: #1 Riser Of The Day in Windows, December 6, 2026&quot; src=&quot;https://upstar.dev/badge/Ray-lea/Argus/day/windows.svg&quot; width=&quot;250&quot; height=&quot;55&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-
-[特性](#-特性) · [对比](#-与系统任务管理器对比) · [下载](#-下载) · [文档](#-文档) · [交流与反馈](#-交流与反馈)
-
+[Website][Rust] | [Getting started] | [Learn] | [Documentation] | [Contributing]
 &lt;/div&gt;
 
-&lt;br&gt;
+This is the main source code repository for [Rust]. It contains the compiler,
+standard library, and documentation.
 
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/screenshot-dark.png&quot;&gt;
-  &lt;img src=&quot;docs/images/screenshot-light.png&quot; alt=&quot;Argus 进程页，按名称升序排列的应用及其资源占用。上方曲线展示最近一分钟的 CPU、内存、磁盘、网络与 GPU 负载。&quot;&gt;
-&lt;/picture&gt;
+[Rust]: https://www.rust-lang.org/
+[Getting Started]: https://www.rust-lang.org/learn/get-started
+[Learn]: https://www.rust-lang.org/learn
+[Documentation]: https://www.rust-lang.org/learn#learn-use
+[Contributing]: CONTRIBUTING.md
 
-&lt;br&gt;
+## Why Rust?
 
-Argus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。
+- **Performance:** Fast and memory-efficient, suitable for critical services, embedded devices, and easily integrated with other languages.
 
-## ⚡ 与系统任务管理器对比
+- **Reliability:** Our rich type system and ownership model ensure memory and thread safety, reducing bugs at compile-time.
 
-| | Argus | 系统任务管理器 |
-| --- | --- | --- |
-| 页面切换与排序 | 28–52 ms | 127–871 ms |
-| 冷启动 | 739 ms | 2970 ms |
-| 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 |
-| 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 |
-| 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 |
+- **Productivity:** Comprehensive documentation, a compiler committed to providing great diagnostics, and advanced tooling including package manager and build tool ([Cargo]), auto-formatter ([rustfmt]), linter ([Clippy]) and editor support ([rust-analyzer]).
 
-表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见[与系统任务管理器对比](docs/start/comparison.md)。
+[Cargo]: https://github.com/rust-lang/cargo
+[rustfmt]: https://github.com/rust-lang/rustfmt
+[Clippy]: https://github.com/rust-lang/rust-clippy
+[rust-analyzer]: https://github.com/rust-lang/rust-analyzer
 
-## ✨ 特性
+## Quick Start
 
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/processes-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/processes-zh-CN-light.svg&quot; width=&quot;390&quot; alt=&quot;进程页从按应用视图切换到进程树，再搜索 code，筛选出 Visual Studio Code 及其子进程&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;进程&lt;/b&gt;：按应用、进程树或列表查看，支持搜索、排序与结束进程树。可多选进程并批量结束或调整优先级。可能泄漏句柄或进程的程序会单独标出。&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/performance-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/performance-zh-CN-light.svg&quot; width=&quot;390&quot; alt=&quot;性能页显示 CPU 利用率、速度、温度与功耗，以及每个性能核与能效核的曲线&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;性能&lt;/b&gt;：CPU 每核心、频率、温度与功耗，以及内存、磁盘（含健康状况与 SMART 属性）、网络与 GPU&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/history-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/history-zh-CN-light.svg&quot; width=&quot;390&quot; alt=&quot;在历史页的时间范围列表中选择 3 天，再先后单击曲线上的两个时段，下方列出各时段最忙的进程&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;历史回溯&lt;/b&gt;：选择时间范围后单击曲线上的任意时刻，查看当时最忙的进程&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/files-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/files-zh-CN-light.svg&quot; width=&quot;390&quot; alt=&quot;将表格文件拖入窗口后，对话框列出占用它的 Excel 与资源管理器，并结束其中一个进程&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;文件占用&lt;/b&gt;：将文件或文件夹拖入窗口，列出占用它的进程&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/rules-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/rules-zh-CN-light.svg&quot; width=&quot;390&quot; alt=&quot;右键单击 HandBrake，将优先级设为低，再开启效率模式&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;右键调整&lt;/b&gt;：设置优先级、开启效率模式，或添加规则在每次启动时应用&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/ports-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/ports-zh-CN-light.svg&quot; width=&quot;390&quot; alt=&quot;在连接页搜索 8080，找到监听该端口与连接该端口的进程，并断开连接&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;连接与端口&lt;/b&gt;：按端口查找连接及所属进程，可直接断开&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td colspan=&quot;2&quot; valign=&quot;top&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/features/ai-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/features/ai-zh-CN-light.svg&quot; width=&quot;806&quot; alt=&quot;AI 客户端询问昨天下午电脑为何变卡，经 MCP 调用 Argus 的两个工具后作答；旁边的 Argus 历史页标出 15:05–15:20，并列出这段时间最忙的进程&quot;&gt;&lt;/picture&gt;&lt;br&gt;&lt;b&gt;AI 访问&lt;/b&gt;：本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项，默认关闭（&lt;a href=&quot;docs/guide/settings/ai-access.md&quot;&gt;使用说明&lt;/a&gt;）&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
+Read [&quot;Installation&quot;] from [The Book].
 
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;b&gt;服务与启动项&lt;/b&gt;&lt;br&gt;启停、删除服务，修改启动类型；启用、禁用或删除启动项。启动页包含非系统计划任务，可按位置筛选。&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;b&gt;托盘与监控&lt;/b&gt;&lt;br&gt;托盘图标实时显示 CPU 占用，桌面监控与任务栏监控常驻显示读数；&lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;Esc&lt;/kbd&gt; 随时显示或隐藏窗口&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;b&gt;替换任务管理器&lt;/b&gt;&lt;br&gt;可&lt;a href=&quot;docs/architecture/task-manager.md&quot;&gt;替换系统任务管理器&lt;/a&gt;并响应 &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;Shift&lt;/kbd&gt;+&lt;kbd&gt;Esc&lt;/kbd&gt;；可运行新任务、重新启动资源管理器。运行新任务时可选择五种运行身份。&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;b&gt;外观与语言&lt;/b&gt;&lt;br&gt;Mica 材质，跟随系统强调色与深浅主题；支持 11 种界面语言&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;b&gt;应用内更新&lt;/b&gt;&lt;br&gt;稳定版与测试版通道，后台下载，可查看更新说明&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;&lt;b&gt;权限与隐私&lt;/b&gt;&lt;br&gt;标准权限即可查看全部进程；特权服务与管理员运行可按需开启。不含使用遥测与自动崩溃上报（&lt;a href=&quot;PRIVACY.md#简体中文&quot;&gt;隐私策略&lt;/a&gt;）&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
+[&quot;Installation&quot;]: https://doc.rust-lang.org/book/ch01-01-installation.html
+[The Book]: https://doc.rust-lang.org/book/index.html
 
-&lt;details&gt;
-&lt;summary&gt;&lt;b&gt;在 AI 客户端中添加 Argus&lt;/b&gt;&lt;/summary&gt;
+## Installing from Source
 
-先在设置页的 **AI 访问**分组中开启**允许 AI 客户端访问**，再按以下任一方式添加：
+If you really want to install from source (though this is not recommended), see
+[INSTALL.md](INSTALL.md).
 
-- **交给 AI 客户端**：单击**交给 AI 配置**卡片中的**复制指令**，发送给可执行命令或编辑文件的 AI 客户端（例如编程助手），由其写入自身的 MCP 配置。
-- **手动添加**：单击**客户端配置**卡片中的**复制配置**，合并到 AI 客户端的 MCP 配置文件中。内容与以下示例类似，程序路径以卡片中显示的为准：
+## Getting Help
 
-```json
-{
-  &quot;mcpServers&quot;: {
-    &quot;argus&quot;: {
-      &quot;command&quot;: &quot;C:\\Program Files\\Argus\\argus.exe&quot;,
-      &quot;args&quot;: [&quot;--mcp&quot;]
-    }
-  }
-}
-```
-
-AI 客户端只能读取数据，不能结束进程或更改设置；命令行、窗口标题、账户名、网络连接与地址不对其提供。AI 客户端可能把查询结果发送给其使用的模型服务，开启前请确认该客户端的隐私规则。详见 [AI 访问](docs/guide/settings/ai-access.md)。
-
-&lt;/details&gt;
-
-&lt;sub&gt;受 README 篇幅与图片格式所限，以上演示为依据程序界面重新绘制的简化示意，所示进程与数据均为示例，仅供参考；实际界面与功能以程序为准。在 [官方网站](https://argustask.com/) 可直接在浏览器中交互体验完整界面与功能导览，无需下载安装。&lt;/sub&gt;
-
-## 📦 下载
-
-可在 [GitHub Releases](https://github.com/Ray-lea/Argus/releases/latest) 或[官网下载页](https://argustask.com/download/)获取最新版本。
-
-安装版与免安装版的区别、下载校验与更新方法见[安装与更新](docs/start/install.md)。
-
-## 💻 系统要求
-
-- **操作系统**：Windows 10 22H2（内部版本 19045）及以上版本（含 Windows 11），支持 x64 与 ARM64 架构
-- **图形**：支持 DirectX 11 的图形设备与驱动
-
-已验证的系统版本、功能差异与权限要求详见[兼容范围](docs/guide/hardware-data.md#系统兼容范围)。
-
-## 🔑 快捷键
-
-| 操作 | 按键 |
-| --- | --- |
-| 切换页面 | &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;1&lt;/kbd&gt; … &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;9&lt;/kbd&gt; |
-| 下一个 / 上一个页面 | &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;Tab&lt;/kbd&gt; / &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;Shift&lt;/kbd&gt;+&lt;kbd&gt;Tab&lt;/kbd&gt; |
-| 搜索进程 | &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;F&lt;/kbd&gt; |
-| 临时暂停刷新 | 按住 &lt;kbd&gt;Ctrl&lt;/kbd&gt;，松开后恢复（进程页、性能页） |
-| 打开详细信息 | &lt;kbd&gt;Enter&lt;/kbd&gt; |
-| 结束进程 | &lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;E&lt;/kbd&gt; 或 &lt;kbd&gt;Delete&lt;/kbd&gt;（&lt;kbd&gt;Shift&lt;/kbd&gt;+&lt;kbd&gt;Delete&lt;/kbd&gt; 跳过确认） |
-| 显示或隐藏窗口（全局） | &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;Esc&lt;/kbd&gt; |
-
-完整按键列表可在“设置 → 快捷键 → 查看快捷键”中查看，更多操作说明请参阅[使用指南](docs/guide/README.md)。
-
-## 📚 文档
-
-除仓库内文档外，亦可浏览[在线文档](https://argustask.com/docs/)（含稳定版与开发版）。
-
-| 文档 | 内容概览 |
-| --- | --- |
-| [入门](docs/start/quick-start.md) | 快速入门、Argus 简介、安装与更新、与系统任务管理器的对比 |
-| [使用指南](docs/guide/README.md) | 界面与操作、后台常驻与快捷键、设置说明、硬件数据的来源与限制 |
-| [开发指南](docs/development/README.md) | 开发环境与命令、构建与缓存机制、性能基线与测量方法 |
-| [架构](docs/architecture/README.md) | 系统分层与数据流、技术栈选型、各模块职责 |
-| [设计](docs/design/README.md) | 设计原则、曲线动画实现、窗口外观与材质 |
-| [已知问题](docs/known-issues.md) | 当前版本的已知限制 |
-| [更新日志](changelog/zh-CN.md) | 历次版本的详细变更 |
-
-## 💬 交流与反馈
-
-[![GitHub 讨论区](https://img.shields.io/badge/GitHub-%E8%AE%A8%E8%AE%BA%E5%8C%BA-181717?logo=github&amp;logoColor=white)](https://github.com/Ray-lea/Argus/discussions) [![QQ 群 453803497](https://img.shields.io/badge/QQ%20%E7%BE%A4-453803497-12B7F5?logo=qq&amp;logoColor=white)](https://qm.qq.com/q/97YqJAQRNK) [![Telegram 频道 @argustask](https://img.shields.io/badge/Telegram-%40argustask-26A5E4?logo=telegram&amp;logoColor=white)](https://t.me/argustask)
-
-使用问题可在 [GitHub 讨论区](https://github.com/Ray-lea/Argus/discussions/categories/q-a)提问。也欢迎加入 QQ 群反馈问题、提出建议或交流使用心得，或加入 Telegram 频道获取版本更新与项目动态。也可通过应用内“关于 → 加入 QQ 群”或“关于 → 加入频道”打开。
-
-## 🔧 从源码构建
-
-构建前需准备以下环境：
-
-- Rust `stable-x86_64-pc-windows-msvc` 或 `stable-aarch64-pc-windows-msvc` 工具链（1.100.0 及以上）
-- Node.js 26.15.0 及以上的 26.x 版本（亦支持 24.24.0 及以上的 24.x LTS）与 pnpm 12.29.0
-- Visual Studio Build Tools（勾选“使用 C++ 的桌面开发”工作负载）
-
-在仓库根目录下使用 PowerShell 运行：
-
-```powershell
-.\start.bat           # 开发模式：Rust 与资源文件修改后自动编译并重启，编译失败时保留当前实例
-.\start.bat build     # 发布构建：生成 target\release\argus.exe
-```
-
-代码检查、打包安装程序与清理缓存等更多命令，请参阅[开发指南](docs/development/README.md)。
-
-## 🤝 参与贡献
-
-欢迎提交问题与拉取请求，参与前请先阅读[贡献指南](.github/CONTRIBUTING.md)。安全漏洞请按[安全策略](.github/SECURITY.md)私下报告。
-
-## 🧭 路线图
-
-已发布的变化见[更新日志](changelog/zh-CN.md)，后续计划见[路线图](docs/roadmap.md)。当前工作包括以下两项。
-
-- [ ] **硬件传感器扩展**：基于官方 PawnIO 驱动持续扩大消费级硬件的传感器覆盖范围（当前支持见[硬件支持范围](docs/guide/hardware-data.md)）
-- [ ] **快捷键扩展**：区分左右修饰键，支持仅由修饰键或两个普通键组成的组合
-
-&lt;a id=&quot;code-signing-policy&quot;&gt;&lt;/a&gt;
-
-## 🔐 代码签名策略（Code signing policy）
-
-免费代码签名服务由 [SignPath.io](https://about.signpath.io/) 提供，代码签名证书由 [SignPath Foundation](https://signpath.org/) 提供。
-
-Free code signing provided by [SignPath.io](https://about.signpath.io/), certificate by [SignPath Foundation](https://signpath.org/).
-
-当前已接入测试签名，正式发布仍使用未签署 Windows Authenticode 的文件。正式签名启用后，签名范围为本仓库源码经 GitHub Actions 构建的 Argus 主程序、任务管理器辅助程序、卸载程序与安装程序；随附的第三方程序保留其原有签名。
-
-- **代码提交与审查（Committers and reviewers）**：[@Ray-lea](https://github.com/Ray-lea)，负责维护代码及审查外部贡献。
-- **签名审批（Approvers）**：[@Ray-lea](https://github.com/Ray-lea)，负责人工批准每个正式签名请求。
-- **隐私策略（Privacy policy）**：[简体中文](PRIVACY.md#简体中文) · [English](PRIVACY.md#english)。说明默认开启的更新检查、代理回退、按需下载 PawnIO、主动反馈及第三方服务的数据处理。
-
-应用内更新使用独立的 Minisign 发布密钥校验安装包与版本号；Windows Authenticode 用于验证可执行文件的签名者。
-
-## 🙏 致谢
-
-Argus 构建于以下开源项目之上，谨致谢忱：
-
-| 项目 | 用途 |
-| --- | --- |
-| [GPUI Kit](https://gpui-kit.com/) | 原生桌面组件、窗口、表格与曲线 |
-| [windows-rs](https://github.com/microsoft/windows-rs) | Windows 原生接口的 Rust 绑定 |
-| [Biome](https://biomejs.dev/)、[NSIS](https://nsis.sourceforge.io/) | 开发检查与 Windows 打包 |
-| [serde](https://serde.rs/)、[reqwest](https://github.com/seanmonstar/reqwest) 等 Rust crate | 序列化、网络请求等基础功能 |
-| [PawnIO](https://pawnio.eu/)、[PawnIO.Modules](https://github.com/namazso/PawnIO.Modules) | 可选内核传感器所用的签名驱动与采集模块 |
-| [ZenStates-Core](https://github.com/irusanov/ZenStates-Core)、[LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor)、[GNR-SMU](https://github.com/Kyworn/gnr-smu) | AMD SMU 表等 CPU 寄存器布局参考 |
-| [Intel IGCL](https://github.com/intel/drivers.gpu.control-library)、[AMD ADL](https://github.com/GPUOpen-LibrariesAndSDKs/display-library) | 显卡遥测接口 |
-
-全部第三方组件及其许可证声明见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
-
-感谢 [LINUX DO](https://linux.do/) 社区的支持。
-
-&lt;!-- supporters:start · node scripts/supporters.mjs --&gt;
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/bronyaicu&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/images/supporters/bronyaicu-zh-CN-dark.svg&quot;&gt;&lt;img src=&quot;docs/images/supporters/bronyaicu-zh-CN-light.svg&quot; width=&quot;720&quot; alt=&quot;项目支持 &amp;amp; 特别致谢：bronyaicu&quot;&gt;&lt;/picture&gt;&lt;/a&gt;
-&lt;/p&gt;
-&lt;!-- supporters:end --&gt;
-
-## ⭐ Star 趋势与认可
-
-如果 Argus 对日常使用有所帮助，欢迎在 GitHub 上点亮 Star。这是对项目最直接的支持，也能让更多人发现它。
-
-&lt;a href=&quot;https://www.star-history.com/#Ray-lea/Argus&amp;Date&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/svg?repos=Ray-lea/Argus&amp;type=Date&amp;theme=dark&quot;&gt;
-    &lt;img src=&quot;https://api.star-history.com/svg?repos=Ray-lea/Argus&amp;type=Date&quot; alt=&quot;Argus 的 Star 数量变化&quot;&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-
-入选 [GPUI Kit 官方精选应用](https://gpui-kit.com/zh-CN/apps/)，并收录于阮一峰[《科技爱好者周刊》第 422 期](https://www.ruanyifeng.com/blog/2026/12/weekly-issue-422.html)。
-
-&lt;a href=&quot;https://next.ossinsight.io/widgets/official/compose-recent-active-contributors?repo_id=1415551131&amp;limit=30&quot; target=&quot;_blank&quot; style=&quot;display: block&quot; align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://next.ossinsight.io/widgets/official/compose-recent-active-contributors/thumbnail.png?repo_id=1415551131&amp;limit=30&amp;image_size=auto&amp;color_scheme=dark&quot; width=&quot;655&quot; height=&quot;auto&quot;&gt;
-    &lt;img alt=&quot;Active Contributors of Ray-lea/Argus - Last 28 days&quot; src=&quot;https://next.ossinsight.io/widgets/official/compose-recent-active-contributors/thumbnail.png?repo_id=1415551131&amp;limit=30&amp;image_size=auto&amp;color_scheme=light&quot; width=&quot;655&quot; height=&quot;auto&quot;&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-
-&lt;!-- Made with [OSS Insight](https://ossinsight.io/) --&gt;
-
-## 📄 许可证
-
-Argus 是自由软件，依据 [GNU Affero General Public License](LICENSE) 第 3 版或任何更高版本（`AGPL-3.0-or-later`）发布。
-
-&lt;div align=&quot;center&quot;&gt;
-&lt;br&gt;
-&lt;sub&gt;Argus · Windows 任务管理器 · © 2026 Argus contributors&lt;/sub&gt;
-&lt;/div&gt;
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[GeorgeXie2333/usque-app]]></title>
-            <link>https://github.com/GeorgeXie2333/usque-app</link>
-            <guid>https://github.com/GeorgeXie2333/usque-app</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:36 GMT</pubDate>
-            <description><![CDATA[Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/GeorgeXie2333/usque-app">GeorgeXie2333/usque-app</a></h1>
-            <p>Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP proxy over MASQUE, with chain proxy and routing rules.</p>
-            <p>Language: Rust</p>
-            <p>Stars: 1,551</p>
-            <p>Forks: 245</p>
-            <p>Stars today: 138 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/branding/usque-readme-banner-dark.png&quot;&gt;
-    &lt;img src=&quot;assets/branding/usque-readme-banner.png&quot; alt=&quot;Usque — Unofficial client compatible with Cloudflare® WARP® services&quot; width=&quot;100%&quot;&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  English
-  ·
-  &lt;a href=&quot;README.zh-CN.md&quot;&gt;简体中文&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.zh-Hant.md&quot;&gt;繁體中文&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.ja.md&quot;&gt;日本語&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.ko.md&quot;&gt;한국어&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.ru.md&quot;&gt;Русский&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.fa.md&quot;&gt;فارسی&lt;/a&gt;
-  ·
-  &lt;a href=&quot;README.tr.md&quot;&gt;Türkçe&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  An unofficial client compatible with Cloudflare® WARP® services for Windows, macOS, Linux and Android / Android TV,&lt;br&gt;
-  with a native Flutter interface and a Rust MASQUE engine.
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/GeorgeXie2333/usque-app/releases/latest&quot;&gt;&lt;img alt=&quot;Download the latest release&quot; src=&quot;https://img.shields.io/github/v/release/GeorgeXie2333/usque-app?style=for-the-badge&amp;label=Download&amp;color=C2500C&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/GeorgeXie2333/usque-app/releases&quot;&gt;&lt;img alt=&quot;Total downloads&quot; src=&quot;https://img.shields.io/github/downloads/GeorgeXie2333/usque-app/total?color=C2500C&quot;&gt;&lt;/a&gt;
-  &lt;img alt=&quot;Platforms: Windows, macOS, Linux, Android&quot; src=&quot;https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20Android-555555&quot;&gt;
-  &lt;a href=&quot;LICENSE.md&quot;&gt;&lt;img alt=&quot;MIT License&quot; src=&quot;https://img.shields.io/badge/license-MIT-C2500C.svg&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://trendshift.io/repositories/203867?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-203867&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/203867&quot; alt=&quot;GeorgeXie2333%2Fusque-app | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;sub&gt;An independent project. Not affiliated with, sponsored by, or endorsed by Cloudflare, Inc.&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;
-      &lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt;&lt;/p&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-windows-home-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-windows-home.png&quot; alt=&quot;Usque Home on Windows&quot; width=&quot;720&quot;&gt;
-      &lt;/picture&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot;&gt;
-      &lt;p&gt;&lt;strong&gt;Android&lt;/strong&gt;&lt;/p&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-android-connect-dark.gif&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-android-connect.gif&quot; alt=&quot;Usque connecting on Android&quot; width=&quot;280&quot;&gt;
-      &lt;/picture&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;p align=&quot;center&quot;&gt;&lt;sub&gt;English interface previews rendered from the current source with sample data.&lt;/sub&gt;&lt;/p&gt;
-
-## Overview
-
-- **Performance** — a Rust MASQUE engine over HTTP/3 with automatic HTTP/2 fallback, batched UDP I/O and segmentation offload (Linux/Android GSO, Windows send offload), larger UDP send and receive buffers on Windows and Android, and selectable congestion control including BBRv2 and experimental BBRv3.
-- **VPN and local proxies** — system VPN (TUN), SOCKS5 and HTTP proxy share one WARP connection and can run together.
-- **Chain proxy** — leave WARP through OpenVPN, WireGuard, Proton VPN, VPN Gate, HTTP or SOCKS5.
-- **Routing and ad blocking** — DIRECT / REJECT / PROXY rules for domains and CIDRs, Ads rules and country-based direct routing.
-- **Encrypted DNS** — DoH or DoT for the WARP exit and for direct-rule queries.
-- **Network diagnostics** — latency, packet loss and 60-second trends, with deep checks only after confirmation.
-- **Scenes** — save common network setups in **Profiles** and switch between them.
-- **Endpoint subscriptions** — import HTTPS plain-text MASQUE endpoint lists matched by WARP account tier (**Free**, **WARP+**, **Zero Trust**), test real handshake latency, switch endpoints quickly in **Profiles** and **Home**, and bind subscriptions to scenes. See [Endpoint subscriptions](docs/ENDPOINT_SUBSCRIPTIONS.md).
-- **Privacy** — a server-key check that cannot be skipped, system credential stores, redacted local diagnostics and no analytics.
-- **Platform integration** — desktop tray and shortcuts (Windows, Linux, macOS), Android Quick Settings tile and TV navigation; 21 languages with light and dark themes.
-
-## Screens
-
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-scenes-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-scenes.png&quot; alt=&quot;Scenes in Profiles&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Scenes&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;Switch saved network setups&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-chain-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-chain.png&quot; alt=&quot;Chain proxy with a WireGuard exit&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Chain proxy&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;OpenVPN, WireGuard and proxy exits&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-routing-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-routing.png&quot; alt=&quot;Bypass settings with routing rules&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Bypass settings&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;Direct, block or proxy by rule&lt;/sub&gt;
-    &lt;/td&gt;
-    &lt;td align=&quot;center&quot; valign=&quot;top&quot; width=&quot;25%&quot;&gt;
-      &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/screenshots/usque-gallery-quality-dark.png&quot;&gt;
-        &lt;img src=&quot;assets/screenshots/usque-gallery-quality.png&quot; alt=&quot;Network quality page&quot; width=&quot;200&quot;&gt;
-      &lt;/picture&gt;
-      &lt;br&gt;&lt;strong&gt;Network quality&lt;/strong&gt;
-      &lt;br&gt;&lt;sub&gt;Latency, loss and throughput&lt;/sub&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
-
-## How it works
-
-Apps reach Usque through the VPN or proxies you turn on. Usque carries their traffic to WARP over MASQUE, where it leaves directly or through an optional chain exit. Explicit direct rules send matching traffic through your current network instead.
-
-```mermaid
-flowchart LR
-  apps[&quot;Apps and system traffic&quot;]
-  usque([&quot;Usque&quot;])
-  warp[&quot;WARP&quot;]
-  chain[&quot;Optional chain exit&lt;br/&gt;OpenVPN · WireGuard&lt;br/&gt;Proton VPN · VPN Gate&lt;br/&gt;HTTP · SOCKS5&quot;]
-  local[&quot;Current network&quot;]
-  net((&quot;Internet&quot;))
-
-  apps --&gt;|&quot;VPN/TUN&lt;br/&gt;SOCKS5 · HTTP&quot;| usque
-  usque --&gt;|&quot;MASQUE&lt;br/&gt;HTTP/3 · HTTP/2&quot;| warp
-  warp --&gt; net
-  warp -.-&gt; chain -.-&gt; net
-  usque -.-&gt;|&quot;DIRECT rules&quot;| local -.-&gt; net
-
-  classDef brand fill:#C2500C,stroke:#C2500C,color:#ffffff
-  class usque brand
-```
-
-## Download
-
-Version **v0.4.0** enables system-wide VPN (TUN) on macOS, adds WARP endpoint subscriptions and `config.json` import/export, expands Android per-app VPN and searchable routing lists (up to 4,096 rules per kind), adds VPN Gate UDP nodes and tunnel-test sorting, and improves uplink throughput. For an installed version, follow its release notes and the documentation at its tag.
-
-| Platform | Minimum system | Package |
-| --- | --- | --- |
-| Windows | Windows 10 2004, build 19041 | x64-v2 or ARM64 installer EXE |
-| macOS | macOS 13 or later | DMGs for Apple Silicon (arm64) and Intel (x86_64) |
-| Linux (since v0.3.3) | Ubuntu 22.04+, Debian 12+, supported Fedora; systemd | amd64 or arm64 AppImage, deb or rpm |
-| Android / Android TV | Android 8.0, API 26 | arm64-v8a, x86_64 or armeabi-v7a APK, or the universal APK |
-
-Windows x64 requires a CPU supporting **x86-64-v2**; ARM64 Windows uses the native ARM64 package. When the Android ABI is unknown, use the larger universal APK, which contains all three ABIs. Each release also includes two Windows MSI files reserved for in-app updates; install Windows manually with the EXE.
-
-&gt; [!IMPORTANT]
-&gt; **Download official packages only from [GitHub Releases](https://github.com/GeorgeXie2333/usque-app/releases).** Pull Request artifacts, local builds, and untagged binaries are not official.
-&gt;
-&gt; **Verify before installing.** Compare the package SHA-256 with `SHA256SUMS` and GitHub&#039;s asset digest, then verify the signer fingerprint published in the release notes. On Linux, also verify the Ed25519 manifest. Stop if any value differs.
-&gt;
-&gt; **Never bypass a warning.** Pre-1.0 Windows, macOS and Android packages use fixed, project-controlled self-signed certificates: Windows may show an unknown-publisher warning, macOS DMGs are not notarized by Apple, and Android packages are installed outside Google Play. Do not disable antivirus, Gatekeeper or the firewall, or import certificates from unofficial packages, to bypass a warning.
-
-- **Upgrades migrate configuration one way.** v0.3.2 and v0.3.3 use configuration schema 26 (migrated from schema 24 in v0.3.1), v0.3.4 migrates to schema 27, v0.3.5 migrates to schema 28, and v0.3.6-beta.1 / v0.4.0 migrate through schema 29 to schema 30 (which v0.3.5 and older clients cannot read). Reinstalling an older package does not reverse a migration, so review [configuration compatibility](docs/INSTALLATION.md#configuration-compatibility-when-upgrading) and back up your settings before upgrading.
-- **Linux:** the first AppImage VPN setup installs a background service with administrator authorization, and credentials require an unlocked Secret Service keyring. The [Linux desktop guide](docs/LINUX_DESKTOP.md) covers GNOME/KDE, X11/Wayland, recovery and the tested coverage.
-- **Updates** require confirmation before downloading and use the platform installer; there is no unattended installation.
-- [Installation and removal](docs/INSTALLATION.md) covers upgrades, uninstall, recovery and Android developer verification; [Code signing](docs/CODE_SIGNING.md) lists the official identities.
-
-## Quick start
-
-1. Install a [verified official package](docs/INSTALLATION.md#verify-before-installing) and open Usque.
-2. Complete the first-run permissions and terms steps, then register a Consumer WARP® account, optionally with a WARP License Key, or import a `config.json` made by usque or another Usque app. If setup was interrupted, check the saved result before registering or importing again.
-3. Open **Proxy**. Turn on **TUN** (or **VPN** on Android; on macOS, install the background service in setup or Settings first) under **Device traffic** as needed; turn on **SOCKS5 proxy** or **HTTP proxy** at the top of its section, then connect from **Home**.
-
-Android setup requests only optional notifications. VPN authorization is requested when connecting with VPN output and may disconnect another VPN; proxy-only connections do not request it. These switches take effect immediately; listener address and port edits require **Apply changes**.
-
-| Connection option | When to use it |
-| --- | --- |
-| VPN/TUN | Route system traffic through the tunnel on Windows, macOS (with background service), Linux and Android, with your bypass and Android per-app rules. |
-| SOCKS5 | Give compatible applications a local TCP/UDP proxy; remote DNS is the default. |
-| HTTP proxy | Give compatible applications a local HTTP proxy, including HTTPS through CONNECT. |
-| System proxy (Windows/Linux; macOS with background service) | Point Windows, GNOME/KDE/Cinnamon/DDE or macOS (when the background service is installed) proxy settings at Usque&#039;s HTTP proxy; HTTP output must be enabled. |
-
-VPN/TUN (on Windows, Linux, Android, and macOS once its background service is installed), SOCKS5 and HTTP are enabled by default; system proxy is off. Enabled outputs share one WARP connection and can run together. Turning off every output keeps the WARP connection open, but no app traffic uses it. Each account stores its own credentials; only one account connects at a time. Network settings are shared by all accounts.
-
-## Features
-
-### Performance and transport
-
-- **Throughput:** the engine batches UDP sends and receives (`sendmmsg`/`recvmmsg`) on Android and Linux, uses UDP segmentation offload (`UDP_SEGMENT` on Linux/Android and `UDP_SEND_MSG_SIZE` on Windows), batches ready TUN/proxy uploads, requests larger [UDP send and receive buffers](docs/UDP_RECEIVE_BUFFER.md) on Windows and Android, and offers [selectable HTTP/3 congestion control](docs/congestion-control.md): Cubic by default, BBRv2, experimental BBRv3 and Reno.
-- **Automatic transport:** HTTP/3 with HTTP/2 fallback. IPv4 and IPv6 connection attempts help find a reachable endpoint, and supported H3 network changes can migrate the connection. See [path behavior](docs/h3-path-infrastructure.md).
-- **[Experimental L4 mode](docs/L4_PROXY.md)** (opt-in) proxies TCP over HTTP/3. Without an OpenVPN TCP chain, it does not forward ordinary UDP, so applications that need UDP may not work. Auto does not select L4.
-
-### Scenes and accounts
-
-- **[Local connection scenes](docs/SCENARIOS.md)** in **Profiles** save account binding, chain proxy, endpoints, endpoint IP preference and transport. Review changes before use and restore the latest switch; the TUN/VPN and proxy switches, routing and DNS stay global. Saving a scene does not change the running connection, and saved and applied states remain distinct. Accounts are under **Manage accounts → Accounts**.
-- **config.json import and export:** move Consumer WARP® and experimental Zero Trust accounts to and from the same `config.json` that the upstream [usque](https://github.com/Diniboy1123/usque) command line reads and writes. Import adds an account or repairs a missing or invalid one without replacing working login information: Consumer imports save non-default file endpoints as an unselected scene bound to that account instead of overwriting shared endpoints, while Zero Trust imports apply the account&#039;s registered endpoints. Export asks for confirmation first and writes credentials as plain text. See [config.json import and export](docs/CONFIG_IMPORT_EXPORT.md).
-
-### Chain proxy
-
-- Open **Proxy → Chain proxy** to leave WARP through **OpenVPN**, **WireGuard**, [**WARP via WireGuard**](docs/WARP_WIREGUARD.md), [**Proton VPN**](docs/PROTON_VPN.md), **VPN Gate**, **HTTP** or **SOCKS5**. Import a VPN configuration or add a proxy server, then select and apply one. Off by default; see the [chain proxy guide](docs/CHAIN_PROXY.md).
-- VPN, SOCKS5 and HTTP share the exit; explicit direct rules still apply.
-- Native Proton VPN supports WireGuard UDP exits (account sign-in, TOTP 2FA, and guest setup with human verification on Windows, Linux and Android; macOS supports account sign-in without guest setup or the embedded verification browser). See the [Proton VPN guide](docs/PROTON_VPN.md).
-
-### Routing, blocking and DNS
-
-- Full-tunnel VPN, tunneled DNS, Kill Switch, LAN access and [DIRECT/REJECT/PROXY routing rules with Ads](docs/ROUTING.md). Custom domains and CIDRs support more-specific exceptions; conflicts are checked before saving.
-- Custom routing-rule edits apply to new flows during a stable connection without reconnecting. Existing TCP/CONNECT streams and active UDP targets retain their paths; check the apply result for pending or failed changes.
-- Ads rules are prepared automatically when enabled and applied, checked every seven days while the app runs, and take effect on new requests without reconnecting. **Rule details** provides status, source and manual updates.
-- Optional country-based direct routing downloads the selected countries&#039; GeoIP data and the global GeoSite catalog separately. Usque uses domain rules when the name is visible, otherwise IP rules; unknown destinations stay in the tunnel.
-- Custom [WARP exit DNS](docs/WARP_DNS.md): open **Settings → Advanced network settings → WARP DNS**, choose Plain DNS, DoH or DoT, and select **Apply changes**. Changing DNS reconnects an established session; the final chain exit keeps its own DNS policy.
-
-### Diagnostics
-
-- Local [network diagnostics](docs/network-doctor.md) and a **Network Quality** page showing latency, packet-loss readings and availability, queues and 60-second trends. Standard checks read local state; Deep checks send test requests only after confirmation.
-
-### Desktop and Android
-
-- **Desktop (Windows, Linux, macOS):** Windows provides a tray with a status badge and TUN/system-proxy switches, background notifications (for reconnects lasting over 5 seconds, connection errors, and recovery after an announced interruption), single-instance activation, start on boot, close-to-tray, remembered window geometry, and shortcuts (**Ctrl+1–4** for pages, **Ctrl+S** to apply changes, **F5** to refresh VPN Gate or diagnostics; see [tray and keyboard controls](docs/INSTALLATION.md#tray-and-keyboard-controls)). Linux supports GNOME/KDE/Cinnamon/DDE integration and a systemd background service; macOS preserves window geometry and uses the native menu bar.
-- **Android:** Quick Settings tile, launcher shortcuts, boot recovery and TV navigation.
-- **Android per-app proxy** applies to the whole app, across accounts. Choose **All apps use the VPN**, **Proxy only selected apps** (newly installed apps must be selected) or **Bypass selected apps** (the selected apps connect directly without Usque&#039;s DNS, Ads or routing rules; all other apps, including new ones, use the VPN). Each mode keeps its own app list. With Android **Block connections without VPN**, apps outside the VPN are blocked instead of bypassing the tunnel.
-- **Everywhere:** twenty-one languages, with light and dark themes.
-
-## Privacy and security
-
-- **Verified server.** Usque requires the WARP server&#039;s public key to match the registered key. There is no option to skip this check.
-- **Protected credentials.** Credentials stay in Windows Credential Manager, macOS Keychain, the Linux Secret Service keyring or Android Keystore. Windows, Linux and macOS (when the optional background Agent is installed) use a separate Agent for privileged network operations; Android runs the VPN in a dedicated process.
-- **Local proxies.** Proxies listen on loopback by default. SOCKS5 and HTTP support optional username/password authentication; without configured credentials they require no authentication. Proxy-only mode does not provide a system-wide VPN Kill Switch.
-- **No analytics.** Diagnostics are generated locally and redacted. There is no usage analytics or automatic upload, and quality history stays in memory. Logs default to INFO and are limited to 7 days or 20 MiB. Do not post credentials or raw diagnostic bundles in public Issues; report vulnerabilities through [SECURITY.md](SECURITY.md).
-
-### Limits
-
-- Android&#039;s in-app Kill Switch cannot protect traffic after the VPN process dies. VPN Gate terminal failures also end the connection. To keep apps blocked after the VPN ends, enable both system **Always-on VPN** and **Block connections without VPN**. See [Android setup](docs/INSTALLATION.md#android-and-android-tv).
-- Usque does not combine several paths for extra bandwidth. Some quality readings, including HTTP/2 packet loss and PMTU, are unavailable. Local diagnostics cannot detect traffic leaks.
-
-### DNS privacy
-
-- **Direct rules use your current network&#039;s DNS by default.** Country-based and custom-domain direct rules use **Current network DNS**: matching domain queries go to the DNS servers on your current network, outside the VPN. You can instead choose **DoH** with a full HTTPS URL or **DoT** with a server name and port. New drafts prefill Cloudflare; saved custom settings are preserved. That resolver receives the queries; connection failures do not switch them to plaintext DNS. See [configuration steps and examples](docs/encrypted-direct-dns.md).
-- **Other remote VPN queries** use the WARP tunnel or the selected final chain exit. HTTP/SOCKS5 chain DNS defaults to verified Cloudflare® DoH through that proxy; custom or non-default inherited DNS retains TCP DNS. With these exits, application-selected UDP/53 querie
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[cube-js/cube]]></title>
-            <link>https://github.com/cube-js/cube</link>
-            <guid>https://github.com/cube-js/cube</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:35 GMT</pubDate>
-            <description><![CDATA[📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/cube-js/cube">cube-js/cube</a></h1>
-            <p>📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics</p>
-            <p>Language: Rust</p>
-            <p>Stars: 21,403</p>
-            <p>Forks: 2,225</p>
-            <p>Stars today: 17 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://cube.dev?ref=github-readme&quot;&gt;&lt;img src=&quot;https://raw.githubusercontent.com/cube-js/cube/master/.github/assets/cube-core-logo.png&quot; alt=&quot;Cube Core — Open-Source Semantic Layer&quot; width=&quot;300px&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
-&lt;br/&gt;
-
-[Website](https://cube.dev?ref=github-readme) • [Docs](https://docs.cube.dev?ref=github-readme) • [Examples](https://docs.cube.dev/recipes?ref=github-readme) • [Blog](https://cube.dev/blog?ref=github-readme) • [Slack](https://slack.cube.dev?ref=github-readme) • [X](https://twitter.com/the_cube_dev)
-
-[![npm version](https://badge.fury.io/js/%40cubejs-backend%2Fserver.svg)](https://badge.fury.io/js/%40cubejs-backend%2Fserver)
-[![GitHub Actions](https://github.com/cube-js/cube/workflows/Build/badge.svg)](https://github.com/cube-js/cube/actions?query=workflow%3ABuild+branch%3Amaster)
-[![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fcube-js%2Fcube.js.svg?type=shield)](https://app.fossa.io/projects/git%2Bgithub.com%2Fcube-js%2Fcube.js?ref=badge_shield)
-
-__Cube Core is the open-source semantic layer.__ Define metrics, dimensions, joins, and access rules once in code, then expose them through SQL, REST, and GraphQL APIs to anything downstream — BI tools, custom applications, or AI agents. Cube Core is headless: it doesn&#039;t ship a UI, so you can build the analytics experience that fits your product.
-
-Cube Core works with all SQL data sources, including cloud data warehouses like Snowflake, Databricks, and BigQuery; query engines like Presto and Amazon Athena; and application databases like Postgres. It has a built-in relational caching engine to provide sub-second latency and high concurrency for API requests.
-
-&lt;img
-  src=&quot;https://raw.githubusercontent.com/cube-js/cube/master/.github/assets/cube-core-schema.png&quot;
-  alt=&quot;Cube Core — semantic layer connecting data sources to embedded analytics, BI tools, and AI agents&quot;
-  style=&quot;border: none&quot;
-  width=&quot;100%&quot;
-/&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;i&gt;Learn more about connecting Cube to &lt;a href=&quot;https://docs.cube.dev/cube-core/getting-started/create-a-project?ref=github-readme&quot; target=&quot;_blank&quot;&gt;data sources&lt;/a&gt; and &lt;a href=&quot;https://docs.cube.dev/admin/connect-to-data/visualization-tools?ref=github-readme&quot; target=&quot;_blank&quot;&gt;analytics &amp; visualization tools&lt;/a&gt;.&lt;/i&gt;
-&lt;/p&gt;
-
-## Why Cube Core?
-
-Every BI tool relies on a semantic layer as its core engine — the component that defines metrics, dimensions, and business logic and hides the complexity of the underlying data sources. Most semantic layers are proprietary, tightly coupled to a single BI platform, and can&#039;t be reused across other tools.
-
-Cube Core is an open, standalone semantic layer that any analytics application or AI agent can consume through standard APIs. Define your metrics once and use them everywhere — internal BI, embedded analytics, AI agents — without re-implementing the model in each place.
-
-## Getting Started
-
-You can run Cube Core locally or self-host it with [Docker](https://www.docker.com/).
-
-Once Docker is installed, in a new folder for your project, run:
-
-```bash
-docker run -p 4000:4000 \
-  -p 15432:15432 \
-  -v ${PWD}:/cube/conf \
-  -e CUBEJS_DEV_MODE=true \
-  cubejs/cube
-```
-
-Then open http://localhost:4000 in your browser to continue setup.
-
-&gt; **Development mode is an authentication bypass.** In the official images — whose
-&gt; entrypoint is the `cubejs` CLI — `CUBEJS_DEV_MODE=true` also forces
-&gt; `NODE_ENV=development`, which switches off JWT verification on the REST (JSON) and
-&gt; GraphQL APIs, so they accept requests with no token at all. Playground and its
-&gt; supporting endpoints are served with no authentication either, so anyone who can
-&gt; reach the instance is handed a ready-to-use API token (and can mint others carrying
-&gt; any security context, signed with your API secret), can read your data model, and can
-&gt; overwrite it and your `.env`. With no `CUBEJS_SQL_PASSWORD` set, the SQL API accepts
-&gt; any credentials as well, allowing arbitrary SQL against connected data sources.
-&gt;
-&gt; This is intentional — development mode is designed to run on a developer&#039;s local
-&gt; machine for ease of use and debugging. Never expose it to the internet or use it in
-&gt; production. Using development mode in the Cube cloud platform is highly discouraged,
-&gt; as it bypasses the platform&#039;s security model. Cube is also in development mode
-&gt; whenever `NODE_ENV` is not `production`, but `cubejs-server` and the official images
-&gt; already set it to `production`. See
-&gt; [`CUBEJS_DEV_MODE`](https://docs.cube.dev/reference/configuration/environment-variables#cubejs_dev_mode).
-
-For a step-by-step guide, [see the docs](https://docs.cube.dev/cube-core/getting-started/create-a-project?ref=github-readme).
-
-## Cube Core vs. Cube
-
-[Cube](https://cube.dev?ref=github-readme) is our commercial product — an agentic analytics platform built on Cube Core. Same semantic layer underneath, plus the rest of what makes it a full BI platform: Analytics Chat, workbooks and dashboards, embedded analytics surfaces, managed deployment, RBAC, multi-tenancy, and integrations with Tableau, Power BI, Excel, and Google Sheets.
-
-The data model is fully compatible both ways: a model you build in Cube Core runs unchanged in Cube, and vice versa. Cube Core stays open-source and is what we run inside Cube ourselves.
-
-- **Use Cube Core** when you want to own the stack — a custom BI experience, deeply integrated embedded analytics, or AI agents that need a governed semantic foundation.
-- **Use Cube** when you want a managed, full-featured BI platform out of the box — internal analytics or customer-facing embedded analytics without building the surrounding platform yourself.
-
-For more on how we think about the split, see [The Future of Cube Core and Cube](https://cube.dev/blog/cube-core-and-cube).
-
-For a tour of what&#039;s in Cube today, watch the workshop:
-
-&lt;a href=&quot;https://www.youtube.com/watch?v=7ZQGGepDjUQ&quot; target=&quot;_blank&quot;&gt;
-  &lt;img src=&quot;https://img.youtube.com/vi/7ZQGGepDjUQ/maxresdefault.jpg&quot; alt=&quot;Cube agentic analytics workshop on YouTube&quot; width=&quot;600&quot;&gt;
-&lt;/a&gt;
-
-Or [try Cube for free](https://cubecloud.dev/auth/signup?ref=github-readme).
-
-## Resources
-
-- [Documentation](https://docs.cube.dev?ref=github-readme)
-- [Getting Started](https://docs.cube.dev/cube-core/getting-started?ref=github-readme)
-- [Examples &amp; Tutorials](https://docs.cube.dev/recipes?ref=github-readme)
-- [Architecture](https://docs.cube.dev/docs/introduction)
+See https://www.rust-lang.org/community for a list of chat platforms and forums.
 
 ## Contributing
 
-There are many ways you can contribute to Cube Core! Here are a few possibilities:
+See [CONTRIBUTING.md](CONTRIBUTING.md).
 
-* Star this repo and follow us on [X](https://twitter.com/the_cube_dev).
-* Add Cube to your stack on [Stackshare](https://stackshare.io/cube-js).
-* Upvote issues with 👍 reaction so we know what the demand is for particular issues to prioritize them within the roadmap.
-* Create issues every time you feel something is missing or goes wrong.
-* Ask questions on [Stack Overflow with cube.js tag](https://stackoverflow.com/questions/tagged/cube.js) if others might have these questions as well.
-* Provide pull requests for all open issues and especially for those with [help wanted](https://github.com/cube-js/cube/issues?q=is%3Aissue+is%3Aopen+label%3A&quot;help+wanted&quot;) and [good first issue](https://github.com/cube-js/cube/issues?q=is%3Aissue+is%3Aopen+label%3A&quot;good+first+issue&quot;) labels.
-
-All sorts of contributions are **welcome and extremely helpful** 🙌 Please refer to [the contribution guide](https://github.com/cube-js/cube/blob/master/CONTRIBUTING.md) for more information.
+For a detailed explanation of the compiler&#039;s architecture and how to begin contributing, see the [rustc-dev-guide](https://rustc-dev-guide.rust-lang.org/).
 
 ## License
 
-Cube Client is [MIT licensed](./packages/cubejs-client-core/LICENSE).
+Rust is primarily distributed under the terms of both the MIT license and the
+Apache License (Version 2.0), with portions covered by various BSD-like
+licenses.
 
-Cube Backend is [Apache 2.0 licensed](./packages/cubejs-server/LICENSE).
+See [LICENSE-APACHE](LICENSE-APACHE), [LICENSE-MIT](LICENSE-MIT), and
+[COPYRIGHT](COPYRIGHT) for details.
 
+## Trademark
 
-[![FOSSA Status](https://app.fossa.io/api/projects/git%2Bgithub.com%2Fcube-js%2Fcube.js.svg?type=large)](https://app.fossa.io/projects/git%2Bgithub.com%2Fcube-js%2Fcube.js?ref=badge_large)
+[The Rust Foundation][rust-foundation] owns and protects the Rust and Cargo
+trademarks and logos (the &quot;Rust Trademarks&quot;).
+
+If you want to use these names or brands, please read the
+[Rust language trademark policy][trademark-policy].
+
+Third-party logos may be subject to third-party copyrights and trademarks. See
+[Licenses][policies-licenses] for details.
+
+[rust-foundation]: https://rustfoundation.org/
+[trademark-policy]: https://rustfoundation.org/policy/rust-trademark-policy/
+[policies-licenses]: https://www.rust-lang.org/policies/licenses
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[zed-industries/gpui]]></title>
-            <link>https://github.com/zed-industries/gpui</link>
-            <guid>https://github.com/zed-industries/gpui</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:34 GMT</pubDate>
-            <description><![CDATA[A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀]]></description>
+            <title><![CDATA[NextAgentX/qoder-trae-workbuddy-switch]]></title>
+            <link>https://github.com/NextAgentX/qoder-trae-workbuddy-switch</link>
+            <guid>https://github.com/NextAgentX/qoder-trae-workbuddy-switch</guid>
+            <pubDate>Wed, 16 Dec 2026 00:04:15 GMT</pubDate>
+            <description><![CDATA[WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/zed-industries/gpui">zed-industries/gpui</a></h1>
-            <p>A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀</p>
+            <h1><a href="https://github.com/NextAgentX/qoder-trae-workbuddy-switch">NextAgentX/qoder-trae-workbuddy-switch</a></h1>
+            <p>WorkBuddy / Trae / Qoder国内和国际版账号切换桌面 App（Tauri），支持积分到期监控/签到/转Api。 WorkBuddy / Trae / Qoder domestic and international version account switching desktop app (Tauri), supports points expiration monitoring / check-in / transfer to API.</p>
             <p>Language: Rust</p>
-            <p>Stars: 6,722</p>
-            <p>Forks: 394</p>
-            <p>Stars today: 321 stars today</p>
-            <h2>README</h2><pre># GPUI
+            <p>Stars: 627</p>
+            <p>Forks: 129</p>
+            <p>Stars today: 31 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;public/icon-transparent.png&quot; alt=&quot;Buddy Switch 图标&quot; width=&quot;120&quot; /&gt;
+&lt;/p&gt;
 
-[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)
-[![Crates.io](https://img.shields.io/crates/v/gpui.svg)](https://crates.io/crates/gpui)
-[![Downloads](https://img.shields.io/crates/d/gpui.svg)](https://crates.io/crates/gpui)
-[![Docs](https://docs.rs/gpui/badge.svg)](https://docs.rs/gpui)
-[![Discord](https://img.shields.io/badge/discord-%23gpui-7389D8.svg?logo=discord&amp;logoColor=ffffff)](https://discord.com/invite/zedindustries)
+&lt;h1 align=&quot;center&quot;&gt;Buddy Switch&lt;/h1&gt;
 
-## What is GPUI?
+&lt;p align=&quot;center&quot;&gt;
+  &lt;b&gt;WorkBuddy · CodeBuddy · TraeWork · Qoder 多账号工作台&lt;/b&gt;&lt;br /&gt;
+  把「现在登的是哪个号」变成一次点击
+&lt;/p&gt;
 
-GPUI is a GPU-accelerated UI framework for Rust from the creators of [Zed](https://zed.dev) and [Delta](https://delta.dev). It runs natively on macOS, Windows, Linux, and in the browser via WebAssembly (with experimental iOS support), and is free and open source under Apache-2.0.
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img alt=&quot;平台&quot; src=&quot;https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-macOS%20%7C%20Windows%20%7C%20Linux-2ea043&quot; /&gt;
+  &lt;a href=&quot;https://github.com/NextAgentX/qoder-trae-workbuddy-switch/releases/latest&quot;&gt;&lt;img alt=&quot;最新版本&quot; src=&quot;https://img.shields.io/github/v/release/NextAgentX/qoder-trae-workbuddy-switch?label=%E6%9C%80%E6%96%B0%E7%89%88%E6%9C%AC&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;./LICENSE&quot;&gt;&lt;img alt=&quot;许可&quot; src=&quot;https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-PolyForm%20Noncommercial-4c8bf5&quot; /&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/NextAgentX/qoder-trae-workbuddy-switch/stargazers&quot;&gt;&lt;img alt=&quot;Stars&quot; src=&quot;https://img.shields.io/github/stars/NextAgentX/qoder-trae-workbuddy-switch?style=social&quot; /&gt;&lt;/a&gt;
+&lt;/p&gt;
 
-## Pre-1.0 Status
+&lt;p align=&quot;center&quot;&gt;
+  &lt;strong&gt;简体中文&lt;/strong&gt; ·
+  &lt;a href=&quot;README.en.md&quot;&gt;English&lt;/a&gt;
+&lt;/p&gt;
 
-GPUI is pre-1.0 and evolves actively alongside Zed and Delta, so releases can include breaking API changes.
+一个**本地运行**的多账号工作台：把 **WorkBuddy / CodeBuddy / TraeWork / Qoder** 四条产品线、**6 个作用域**的账号收在一处——扫码登录、一键切号、签到与积分、用量统计、会话副本同步，并把模型额度以 OpenAI / Anthropic 兼容接口开放给本机其它 AI 工具。所有数据只放在你自己的机器上。
 
-**Rust version:** GPUI makes no guarantees about a minimum supported Rust version (MSRV) and tracks the latest stable release (`rustup update stable`).
+|  |  |
+| --- | --- |
+| 🪪 **6 个作用域一屏管完** | 三条产品线 × 国内 / 国际，各有独立账号库；切号带实时进度，写失败自动回滚 |
+| ✅ **该做的事自己冒出来** | 概览把「要重新登录 / 今日未签到 / 积分将过期 / 客户端没开」列成待办，点一下处理完 |
+| 📊 **用量与限流看得见** | Token、积分、账号 × 模型限流、会话副本谁落后谁分叉，全在一屏 |
+| 🔌 **额度还能喂给别的工具** | 一键暴露成 OpenAI / Anthropic 兼容接口，直接配进 Cursor、Claude Code、OpenWebUI |
 
-## Design Goals
+&gt; **定位与使用边界**
+&gt;
+&gt; 本项目是作者**个人自用与学习**的产物——为解决自己多账号切换的麻烦而写。**欢迎参考、fork 与改进，但不承诺维护**：不提供商业支持、SLA 或特定客户端版本的兼容性承诺。
+&gt;
+&gt; 许可为 **PolyForm Noncommercial 1.0.0**：**仅允许个人非商业使用，禁止任何形式的商业使用**（含企业内部商业项目、SaaS / 托管服务、售卖与捆绑分发）。商业使用须事先取得作者书面授权。
 
-* **Fast:** Draws directly on each platform&#039;s graphics API (`Metal`, `DirectX 11`, `wgpu`, WebAssembly) at 120fps.
-* **Familiar layout &amp; styling:** Flexbox layout alongside spacing, colors, borders, and hover states written as Rust method calls that read like Tailwind classes.
-* **Declarative views, explicit state:** Views build element trees from state like React, without a Virtual DOM or hooks: update a plain Rust struct, call `cx.notify()`, and GPUI draws the next frame.
-* **Proven in production:** Powers [Zed](https://zed.dev) and [Delta](https://delta.dev) every millisecond across desktop and the web.
+&gt; ⚠️ **非官方 · 非商业**：与 WorkBuddy、CodeBuddy、TraeWork、Qoder 及其权利人不存在隶属、授权、赞助或背书关系；**不得商用**。它会读写本机客户端的认证数据、按你的配置自动发起请求，并可通过本地端口转发额度。使用前请读完 **[免责声明](docs/policies/DISCLAIMER.md)**。
 
-## Docs
+## 界面预览
 
-* **[Get Started Guide](https://gpui.rs/get-started):** Set up your platform toolchain and open your first interactive window.
-* **[Documentation](https://gpui.rs/docs/):** Guides on entities, contexts, views and elements, actions, async, accessibility, and testing.
-* **[GPUI Rust API Docs (`docs.rs`)](https://docs.rs/gpui):** Searchable reference for every GPUI type, trait, and styling method.
-* **[Official Examples](https://github.com/zed-industries/gpui/tree/main/crates/gpui/examples):** Runnable examples covering layout, text input, virtualized lists, custom shaders, menus, and AccessKit (`cargo run -p gpui --example hello_world`).
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;概览（浅色）&lt;/th&gt;&lt;th&gt;概览（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/overview-light.png&quot; alt=&quot;概览页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/overview-dark.png&quot; alt=&quot;概览页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
-## Optional Dependency Patches
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;WorkBuddy 账号（浅色）&lt;/th&gt;&lt;th&gt;WorkBuddy 账号（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/workbuddy-accounts-light.png&quot; alt=&quot;WorkBuddy 账号页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/workbuddy-accounts-dark.png&quot; alt=&quot;WorkBuddy 账号页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
-Some of GPUI&#039;s transitive dependencies have bugs that are fixed in forks but not in any release GPUI can use yet. GPUI doesn&#039;t apply these fixes itself, because Cargo ignores `[patch]` sections from dependencies. If you need a fix, add the matching entry to your application&#039;s root `Cargo.toml`:
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;用量 · 趋势（浅色）&lt;/th&gt;&lt;th&gt;用量 · 趋势（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/usage-trend-light.png&quot; alt=&quot;用量趋势（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/usage-trend-dark.png&quot; alt=&quot;用量趋势（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
-```toml
-[patch.crates-io]
-# Linux: limits idle callbacks to about 10 ms per event-loop dispatch, so a flood
-# of them can&#039;t starve input and display events. Not in any calloop release.
-calloop = { git = &quot;https://github.com/zed-industries/calloop&quot;, rev = &quot;3759371fee14c40066d64777e2a36b6ffcc22590&quot; }
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;网关（浅色）&lt;/th&gt;&lt;th&gt;网关（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/api-service-light.png&quot; alt=&quot;网关页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/api-service-dark.png&quot; alt=&quot;网关页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
-# Linux and other EGL users: returns an error instead of panicking when an EGL call
-# fails but eglGetError reports EGL_SUCCESS, which some drivers do. Not upstream.
-khronos-egl = { git = &quot;https://github.com/zed-industries/khronos-egl&quot;, rev = &quot;42214b36347b108fd9630ca6254b96dde59e04fe&quot; }
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Qoder 网关（浅色）&lt;/th&gt;&lt;th&gt;Qoder 网关（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/qoder-gateway-light.png&quot; alt=&quot;Qoder 网关（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/qoder-gateway-dark.png&quot; alt=&quot;Qoder 网关（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
 
-# Windows with the `screen-capture` feature, GPUI 0.3.0 and earlier only: fixes
-# monitor names in the screen capture source list. Upstream fixed this in
-# windows-capture 2.x (NiiightmareXD/windows-capture#148), but scap still depends
-# on 1.x. Later GPUI versions don&#039;t include screen capture.
-windows-capture = { git = &quot;https://github.com/zed-industries/windows-capture.git&quot;, rev = &quot;f0d6c1b6691db75461b732f6d5ff56eed002eeb9&quot; }
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;更多截图（会话同步 / 设置 / TraeWork 账号 / Qoder 账号）&lt;/b&gt;&lt;/summary&gt;
 
-# Web with the `multithreaded` feature, GPUI 0.3.0 and earlier only: silences
-# wasm-bindgen&#039;s &quot;using deprecated parameters for the initialization function&quot;
-# warning that each worker thread logs at startup. Threads work the same without
-# it. Later GPUI versions depend on the fork directly.
-wasm_thread = { git = &quot;https://github.com/zed-industries/wasm_thread&quot;, rev = &quot;0cf96c7708dfb97ccf3da50347e25edcf75d6937&quot; }
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;会话副本（浅色）&lt;/th&gt;&lt;th&gt;会话副本（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/sessions-light.png&quot; alt=&quot;会话页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/sessions-dark.png&quot; alt=&quot;会话页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;设置（浅色）&lt;/th&gt;&lt;th&gt;设置（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/settings-light.png&quot; alt=&quot;设置页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/settings-dark.png&quot; alt=&quot;设置页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;TraeWork 账号（浅色）&lt;/th&gt;&lt;th&gt;TraeWork 账号（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/trae-accounts-light.png&quot; alt=&quot;TraeWork 账号页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/trae-accounts-dark.png&quot; alt=&quot;TraeWork 账号页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;&lt;th&gt;Qoder 账号（浅色）&lt;/th&gt;&lt;th&gt;Qoder 账号（深色）&lt;/th&gt;&lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/qoder-accounts-light.png&quot; alt=&quot;Qoder 账号页（浅色）&quot; /&gt;&lt;/td&gt;
+      &lt;td&gt;&lt;img src=&quot;docs/images/qoder-accounts-dark.png&quot; alt=&quot;Qoder 账号页（深色）&quot; /&gt;&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+
+&lt;/details&gt;
+
+&gt; 图由 `scripts/gen-readme-shots.mjs` 从演示构建（`VITE_DEMO_MODE=1`）自动生成，账号、积分与请求记录均为虚构数据；界面改版后重跑一次即可同步。
+
+## 全景
+
+```mermaid
+flowchart TB
+    subgraph SRC[&quot;3 条产品线 · 6 个作用域&quot;]
+        direction LR
+        WB[&quot;WorkBuddy&lt;br/&gt;国内版 / 国际版&quot;]
+        TR[&quot;TraeWork&lt;br/&gt;国内版 / 国际版&quot;]
+        QD[&quot;Qoder&lt;br/&gt;国内版 / 国际版&quot;]
+    end
+    subgraph CORE[&quot;本机核心 · ~/.buddy-switch/&quot;]
+        direction LR
+        AC[&quot;账号库&lt;br/&gt;凭据 · 回收站&quot;]
+        AU[&quot;自动化&lt;br/&gt;签到 · 保活 · 轮换&quot;]
+        US[&quot;用量&lt;br/&gt;Token / 积分&quot;]
+        SE[&quot;会话副本&lt;br/&gt;内容指纹 · 加法同步&quot;]
+        GW[&quot;额度网关&lt;br/&gt;OpenAI / Anthropic 兼容&quot;]
+    end
+    WB --&gt; AC
+    TR --&gt; AC
+    QD --&gt; AC
+    AC --- AU --- US --- SE
+    US --&gt; GW
+    GW --&gt; OUT[&quot;本机其它 AI 工具&lt;br/&gt;Cursor · Claude Code · OpenWebUI&quot;]
 ```
 
-## Community
+**三条硬纪律**，贯穿全部功能：数据只落本机、凭据只写客户端登录态（不代登录、不改上游协议）、任何写入前先备份。
 
-Before contributing or participating in community spaces, please read the **[Zed Code of Conduct](https://zed.dev/code-of-conduct)**.
+## 四种形态
 
-* **[Discord (`#gpui`)](https://discord.com/invite/zedindustries):** Chat with other builders and the Zed team, ask questions, and share screenshots.
-* **[GitHub Discussions](https://github.com/zed-industries/gpui/discussions):** Suggest ideas, ask architectural questions, and share projects.
-* **[Showcase &amp; Ecosystem (`gpui.rs`)](https://gpui.rs/community):** Explore apps, libraries, and tools built with or for GPUI in [Awesome GPUI](https://zed-industries.github.io/awesome-gpui/) or [add your own project](https://github.com/zed-industries/awesome-gpui/blob/main/CONTRIBUTING.md).
+| 形态 | 获取方式 | 说明 |
+| --- | --- | --- |
+| **桌面 App** | [GitHub Releases](https://github.com/NextAgentX/qoder-trae-workbuddy-switch/releases/latest) 下载安装包 | Tauri 打包，推荐日常使用 |
+| **webui** | [Releases 的 CLI 裸二进制](docs/guides/LINUX-WEBUI-FALLBACK.md)或从源码构建（见下） | 与桌面 App 同一份前端产物，走本地 HTTP 通道 |
+| **Docker** | 拉预构建镜像 `ghcr.io/nextagentx/buddy-switch`（amd64 / arm64） | 容器内是 **headless 服务端**（webui + API 网关），**不是**桌面切换器；见 [Docker 部署](docs/guides/DOCKER.md) |
+| **在线演示** | [GitHub Pages](https://nextagentx.github.io/qoder-trae-workbuddy-switch/) | 只读演示，账号与用量均为虚构数据 |
 
-### Contributing
+&gt; Linux 上若桌面「创建密钥」弹窗无响应，可改用 [本机 WebUI 备用方案](docs/guides/LINUX-WEBUI-FALLBACK.md)。
+&gt;
+&gt; npm 包尚未发布，`npm i -g` 暂时装不到；webui 可直接使用 Releases 提供的 CLI 裸二进制，或按下面步骤从源码构建。
+&gt;
+&gt; Docker 形态只跑**服务端**：切换客户端登录态、启动客户端、托盘、悬浮窗这些依赖**同机图形客户端**的能力在容器里一律不可用（webui 上会显示为不可用/无数据）。
 
-If you&#039;d like to help improve GPUI, read the **[Contributing Guide](https://github.com/zed-industries/gpui/blob/main/CONTRIBUTING.md)**:
+## 快速开始
 
-* For bug fixes, docs, and examples, [open an issue](https://github.com/zed-industries/gpui/issues) and link your pull request to it.
-* For new core features or architectural changes, start a [GitHub Discussion](https://github.com/zed-industries/gpui/discussions) first to align with maintainers.
+**桌面 App**：从 Releases 下载对应平台的安装包。
 
-## Thanks
+| 平台 | 安装包 | 安装 |
+| --- | --- | --- |
+| macOS Apple Silicon（arm64） | `BuddySwitch_&lt;版本&gt;_aarch64.dmg` | 打开 DMG，把 `BuddySwitch.app` 拖进「应用程序」 |
+| macOS Intel（x86_64） | `BuddySwitch_&lt;版本&gt;_x86_64.dmg` | 同上 |
+| Windows x64 | `BuddySwitch_&lt;版本&gt;_x64-setup.exe` | 运行安装程序 |
+| Linux x64 | `BuddySwitch_&lt;版本&gt;_amd64.deb` / `.AppImage` | 装 `.deb`，或给 AppImage 加执行权限后直接运行 |
 
-GPUI is the work of the team at Zed alongside everyone in the community who has contributed code, platform fixes, bug reports, docs, and ecosystem crates.
+&gt; **下错了？** Release 资产列表里还有 `buddy-switch-cli-*` 文件，那是 **webui 形态的命令行程序**（裸二进制），**不是安装包**。它的特征是没有扩展名、30 MB 上下，下载后双击打不开（下载过程会丢掉执行位）—— 要用它得先 `chmod +x`，见 [本机 WebUI 备用方案](docs/guides/LINUX-WEBUI-FALLBACK.md)。桌面 App 一定带 `.dmg` / `-setup.exe` / `.deb` / `.AppImage` 扩展名。
 
-## License
+**webui（源码构建）**：前端产物在**编译期**被服务端嵌入（`rust-embed`），所以顺序不能反。
 
-GPUI is free, open source, and licensed under **[Apache-2.0](https://github.com/zed-industries/gpui/blob/main/LICENSE-APACHE)**.
+```bash
+npm install
+npm run build                                    # 1) 前端 → dist/
+cargo build --release -p buddy-switch-server     # 2) 编译服务端（把 dist/ 嵌进去）
+./target/release/buddy-switch                    # 3) 起服务并打开浏览器（默认 127.0.0.1:57890）
+```
 
-Bundled fonts have their own licenses in [assets/fonts](https://github.com/zed-industries/gpui/tree/main/assets/fonts). The [SVG example artwork](https://github.com/zed-industries/gpui/blob/main/crates/gpui/examples/svg/dragon.svg) is from [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Dragon_clip_art.svg) and is licensed under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The color-channel fixture is adapted from [Lucide Grip](https://lucide.dev/icons/grip); see its [license notice](https://github.com/zed-industries/gpui/blob/main/crates/gpui/examples/image/color.svg.LICENSE).
+```bash
+buddy-switch              # 起服务 + 打开浏览器
+buddy-switch serve        # 只起服务（--port 指定端口）
+buddy-switch status       # 终端查看当前账号
+buddy-switch version      # 版本号
+```
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;macOS 提示「已损坏」／「无法验证开发者」／切换时提示无权限&lt;/b&gt;&lt;/summary&gt;
+
+- **提示「BuddySwitch 已损坏，无法打开」**（Gatekeeper 对**已下载但未签名**的应用会给这句，而不是「无法验证开发者」）：
+  把应用拖进「应用程序」后执行 `xattr -dr com.apple.quarantine /Applications/BuddySwitch.app`，再正常双击打开。
+  这条命令只删「从网络下载」这个标记，不改动应用本身。
+- 无法验证开发者：Finder 里按住 Control 点击应用 → 「打开」，或到「系统设置 → 隐私与安全性」→「仍要打开」。
+- 切换账号需要写入客户端认证文件：在「系统设置 → 隐私与安全性」的 **App 管理**（或 **完全磁盘访问**）中授权 BuddySwitch，然后重启应用。设置页的「权限检测」可随时验证。
+- webui 形态的权限跟随启动服务的终端进程。
+- **macOS 反复弹出「允许访问钥匙串」**：客户端（Qoder / CodeBuddy IDE）的 Safe Storage 主密钥存在系统钥匙串里，首次读取必然要一次授权，点「始终允许」即可；同一进程内只会读一次（已缓存，见 issue #104）。
+  若每次操作都弹，通常是应用被移动过或重新安装导致签名身份变化 —— 在「钥匙串访问」里把该条目删除后，重开一次客户端与 BuddySwitch，重新授权一次即可。
+
+&lt;/details&gt;
+
+## 6 个作用域（平台 × 区域）
+
+顶栏左上角的作用域选择器决定「现在管哪一套账号」。作用域写进 URL（`/s/wb-cn/accounts`），刷新、分享、前进后退都留在原地；`⌘K` / `Ctrl+K` 跨作用域搜索，`⌘1`–`⌘6` 直接切换。
+
+| 作用域 | 平台 | 区域 | 管理的客户端 |
+| --- | --- | --- | --- |
+| `wb-cn` | WorkBuddy | 国内版 | WorkBuddy 桌面端、CodeBuddy CN IDE / CLI、VS Code / JetBrains 的 CodeBuddy 插件 |
+| `wb-global` | WorkBuddy | 国际版 | 同上（国际版客户端） |
+| `trae-cn` | TraeWork | 国内版 | Trae CN |
+| `trae-global` | TraeWork | 国际版 | Trae |
+| `qoder-cn` | Qoder | 国内版 | Qoder CN 桌面版 / CLI |
+| `qoder-global` | Qoder | 国际版 | Qoder 桌面版 / CLI |
+
+六个作用域**彼此独立**：独立账号库、独立客户端、独立配置、独立网关 Key。Trae 的两条老程序线（TraeWork / TraeCode）已被官方合并成同一个客户端，旧标识仅作兼容。
+
+## 侧栏 6 个目的地
+
+三个平台**逐条同构**：**概览 · 账号 · 用量 · 会话 · 网关 · 设置**。入口按**能力门控**（不是平台分支）：缺哪个能力就不画哪个入口，URL 直达时给结构化空态。
+
+| 目的地 | 一句话 |
+| --- | --- |
+| **概览** | 待处理清单（需重新登录 / 今日未签到 / 积分将过期 / 客户端未运行）+ 统计卡 + 近 14 天 Token 柱状图 + 其他作用域速览 |
+| **账号** | 卡片 / 表格双视图、程序位切换、扫码或设备码登录、本机导入、签到、回收站（30 天）、客户端限流台账（WorkBuddy 专有） |
+| **用量** | 一个工作台四个视图：趋势 · 模型 · 会话 · 积分；参数条只有一条（范围 + 数据来源） |
+| **会话** | 同一份会话在各账号的副本：谁落后、谁分叉、同步给谁（**仅 WorkBuddy**） |
+| **网关** | 独立网关（每个作用域一套）与统一网关（跨作用域一个 provider） |
+| **设置** | 九个分区：通用 · 账号与登录 · 签到与积分 · 网关 · 计划任务 · 客户端 · 权限与诊断 · 日志 · 备份与恢复 |
+
+### 能力矩阵
+
+| 能力 | WorkBuddy | TraeWork | Qoder |
+| --- | :---: | :---: | :---: |
+| 账号库 / 登录 / 本机导入 | ✅ 扫码 + 导入 | ✅ 网页登录 + JWT | ✅ 设备码 + PAT |
+| 一键切程序位 | ✅ 5 个（4 可切换 + 1 只读探测） | ✅ 1 个（合并客户端） | ✅ 2 个（桌面版 / CLI） |
+| 签到 / 积分 | ✅ 含自动旅行、自动轮换 | ✅ | ✅ 每日活动领取（campaigns）+ 套餐 / 额度 |
+| 用量统计 | ✅ Token + 积分 | ✅ Token + 积分 | ✅ 仅积分（客户端本地把 token 计数恒记为 0） |
+| 会话副本同步 | ✅ 内容指纹 + 加法同步 | — | — |
+| 模型额度网关 | ✅ `:57891` | ✅ `:57894` | ✅ `:57895` |
+
+## 切换账号是怎么做的
+
+```mermaid
+flowchart LR
+    A[&quot;选中账号&quot;] --&gt; B[&quot;备份当前登录态&quot;] --&gt; C[&quot;关闭客户端&quot;] --&gt; D[&quot;写入目标账号&quot;] --&gt; E[&quot;校验并重启&quot;]
+    D --&gt;|&quot;可选&quot;| F[&quot;附带：会话复制&lt;br/&gt;记忆与连接器合并&quot;]
+```
+
+- **先备份后写入**：认证文件、Trae 登录态快照、会话覆盖前，都会先留一份可回滚的副本。
+- **写后校验**：写入失败自动还原；客户端运行中直接拒写，避免退出时把内存里的旧登录态写回覆盖。
+- **删除是软的**：账号先进回收站保留 30 天，可随时恢复；永久删除才连带清凭据与快照。
+
+## 模型额度网关
+
+把当前账号的额度以**兼容接口**暴露给本机工具：OpenAI 兼容（`/v1/models`、`/v1/chat/completions`、`/v1/responses`）+ Anthropic 兼容（`/v1/messages`），都支持 SSE 流式。默认只监听 `127.0.0.1`。
+
+```mermaid
+flowchart LR
+    C[&quot;本机 AI 工具&quot;] --&gt;|&quot;sk-wb-…&quot;| G1[&quot;:57891&lt;br/&gt;WorkBuddy 网关&quot;]
+    C --&gt;|&quot;sk-trae-…&quot;| G2[&quot;:57894&lt;br/&gt;Trae 网关&quot;]
+    C --&gt;|&quot;sk-qoder-…&quot;| G3[&quot;:57895&lt;br/&gt;Qoder 网关&quot;]
+    C --&gt;|&quot;sk-uni-…&quot;| G4[&quot;:57892&lt;br/&gt;统一网关&quot;]
+    G1 --&gt; P1[&quot;wb-cn / wb-global 账号池&quot;]
+    G2 --&gt; P2[&quot;trae-cn / trae-global 账号池&quot;]
+    G3 --&gt; P3[&quot;qoder-cn / qoder-global 账号池&quot;]
+    G4 --&gt;|&quot;模型名带命名空间前缀&quot;| P1
+    G4 --&gt; P2
+    G4 --&gt; P3
+```
+
+- **四条监听彼此独立**：端口按 **`5789x` 一段**排开——`57890` 界面 · `57891` WorkBuddy · `57892` 统一 · `57893` 会话 hook · `57894` Trae · `57895` Qoder；关掉统一网关不影响任何既有客户端。路由 `/v1/*` 逐字重叠，所以**不能**合成一个 Router。
+- **Key 前缀同族**：`sk-wb-` · `sk-trae-` · **`sk-qoder-`** · `sk-uni-`，看一眼前缀就知道该配哪个端口。
+- **Key 三态**：吊销 · 恢复 · 删除（仅已吊销可删）。明文只在创建时返回一次，库里只存 sha256 + 前 4 / 后 4 位。
+- **Key 配额与白名单**：每把 Key 可设「上限 × 重置周期」（计量单位二选一：token / 请求数；周期：不重置 / 每日 / 每周 / 自然月），并限定只能落到哪些账号（可按分组整组选取）。超额返回 429 `quota_exceeded`；白名单内一个都不可用时返回 401 `no_credential`（与「池空」同码；错误体 `message` 会写明名单覆盖了几个号、为什么都不可用），**不回退全池**。
+- **账号池**：按余额与限流状态挑账号，可排除不可用账号、可做「账号 × 模型」限流探测，恢复后一键复活。
+
+**统一网关**解决「同名模型在不同平台互相覆盖」：模型名写成 `&lt;命名空间&gt;/&lt;模型id&gt;`，命名空间由作用域注册表派生（当前 6 条：`wb-cn` / `wb-global` / `trae-cn` / `trae-global` / `qoder-cn` / `qoder-global`）。旧客户端配置中的冒号格式仍可继续请求。
+
+| 规则 | 行为 |
+| --- | --- |
+| 裸模型名（不带前缀） | **一律 400**，并列出可用前缀（不猜默认值，避免静默走错账号池） |
+| 分隔符 | 新模型 ID 使用 `/`；旧客户端配置中的 `:` 请求仍兼容 |
+| 命名空间解析 | **只做整段精确匹配**（`trae` / `traework` / `traecode` 互为前缀） |
+| 一把 Key 跨平台 | 同一个 `sk-uni-` Key 可同时授权多个平台 |
+| `/v1/responses` | 所有命名空间都可用（Trae 于 2026-10-22 补齐；Qoder 内部翻译成 chat） |
+| 默认状态 | **默认关**，需在网关页「统一网关」分区手动启用 |
+
+&gt; 架构与决策：[UNIFIED-GATEWAY-ARCH.md](docs/specs/UNIFIED-GATEWAY-ARCH.md) · 接入片段：[guides/GATEWAY-CLIENT-INTEGRATION.md](docs/guides/GATEWAY-CLIENT-INTEGRATION.md)
+
+## 自动化
+
+计划任务支持**分钟粒度**时点（如 `09:37`）、多个时点，以及**随机抖动**（±5/15/30 分钟）——让每天的实际触发时刻错开，而不是整点齐发。
+
+| 侧 | 任务 |
+| --- | --- |
+| WorkBuddy（5 类） | 签到 · 猫猫旅行 · 活跃地图 · Token 保活 · 夜猫子 |
+| Trae（2 类） | 签到 · JWT 自动续期 |
+| Qoder（2 类） | 签到 · 令牌保活 |
+
+自动轮换（仅 WorkBuddy）是**独立的后台循环**，不是排程表里的一项——见下。
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;自动轮换策略（WorkBuddy，防积分过期）&lt;/b&gt;&lt;/summary&gt;
+
+后台定时把 **CodeBuddy CLI 后续启动**的默认账号设为「最紧迫」的账号（最早到期且仍有剩余积分）。依次判定：
+
+1. 有效账号（查询成功、未过期、有剩余积分）
+2. 紧迫度检查（最紧迫的剩余超过 `min_urgency_hours`，默认 72h → 不切）
+3. 已是目标 → 不切
+4. 冷却期（`cooldown_minutes`，默认 120）
+5. 活跃保护（最近 `active_guard_minutes`，默认 30 内有对话 → 不切）
+6. 价值过滤（剩余积分低于 `min_remaining_credits` → 不值得切）
+7. 防抖动（差异小于 `min_gap_hours`，默认 24 → 不切）
+
+**生效边界**：只更新后续会话使用的默认账号，不热切换当前会话——需 ACP 重新加载会话或重启 CLI。
+
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;&lt;b&gt;应用级能力（六个作用域共用，不随作用域切换）&lt;/b&gt;&lt;/summary&gt;
+
+| 能力 | 说明 |
+| --- | --- |
+| 应用设置（顶栏 ⚙） | 主题（浅 / 深 / 纯黑 OLED / 跟随系统）、界面语言（简体中文 / English）、开机静默启动、关闭窗口进托盘、自动更新 |
+| 全局备份与恢复 | 一次覆盖全部作用域，按账号 / 配置 / 网关分区勾选，**默认不含凭据** |
+| Skill 管理 | 扫描 `skills/*/SKILL.md`，逐项启停（行级重写、其余字节原样保留），支持跨区域搬迁与 zip 导入 |
+| 客户端设置托管 | 统一读写上游客户端自己的 `settings.json`：6 槽位规格表 + 格式指纹 + 字节级最小补丁 + 备份 / 恢复 / 差异对比 |
+| 会话悬浮窗（仅桌面端） | 独立小窗展示跨来源的任务状态，只读、可点回原会话 |
+| 客户端会话监听（默认关） | 在 WorkBuddy `settings.json` 装 hook，把任务状态实时送进悬浮窗（接收端 `127.0.0.1:57893`） |
+| 运行日志 | 本工具**自己**的日志（`~/.buddy-switch/logs/runtime-YYYY-MM-DD.log`），在「设置 → 日志」里按级别 / 日期 / 关键字筛选、复制、打开目录、清空。保留 7 天，单文件 4 MiB、每天最多 4 个分片；写盘前脱敏凭据。`BUDDY_SWITCH_LOG_LEVEL=debug` 后重启可看逐请求明细 |
+
+&lt;/details&gt;
+
+## 数据与隐私
+
+- 全部数据落在本机 `~/.buddy-switch/`，不上传任何第三方服务；界面偏好只存本地。
+- 账号库按作用域分家（如 `accounts.json` / `accounts.global.json`、`trae/checkin_accounts*.json`）。
+- 导出备份**默认不含 token**；显式勾选并二次确认后才会写明文，页面同步警告该文件可直接用于登录。
+- 网关 Key 只存哈希与前缀；**仓库不提交本地数据**，发布前会扫描 token 模式。
+- 运行日志留在本机，且**写盘前脱敏凭据**（token 参数、`Bearer` 值、JWT）。本机路径照原样保留——那正是让一份反馈可定位的关键。
+
+## 开发
+
+```mermaid
+flowchart TB
+    FE[&quot;src/ · React 19 + Vite&lt;br/&gt;6 目的地 · api.ts 双通道&quot;] --&gt; H[&quot;宿主：Tauri commands ｜ HTTP (axum)&quot;]
+    H --&gt; CORE[&quot;crates/buddy-switch-core&lt;br/&gt;账号 · 认证 · 签到 · 会话 · 作用域&quot;]
+    H --&gt; GW[&quot;crates/buddy-switch-gateway&lt;br/&gt;WB / Trae / Qoder / 统一&quot;]
+    CORE --&gt; DATA[(&quot;~/.buddy-switch/&quot;)]
+    GW --&gt; DATA
+```
+
+```bash
+npm install
+npm run tauri dev     # 桌面端开发
+npm run build         # 前端构建 + 契约 / 作用域 / 平台门禁
+npm run check:api     # 只校验前端 API 契约
+```
+
+```
+crates/
+  buddy-switch-core/     # 账号、认证、OAuth、进程、切换、会话、签到、区域、Trae / Qoder 模块
+  buddy-switch-gateway/  # OpenAI / Anthropic 兼容网关（四套：WB / Trae / Qoder / 统一）
+  buddy-switch-server/   # HTTP server + CLI（axum API + rust-embed 内嵌前端）
+src-tauri/               # 桌面宿主（Tauri command 薄包装 + 托盘 + 网关宿主）
+src/                     # 前端：components / pages / lib / locales
+npm/                     # npm 包（尚未发布）
+```
+
+## 文档
+
+完整索引在 [docs/README.md](docs/README.md) —— 按生命周期分区：指南 / 现行规格 / 只读历史 / 原型。最常翻的几份：
+
+| 文档 | 讲什么 |
+| --- | --- |
+| [guides/DEVELOPMENT.md](docs/guides/DEVELOPMENT.md) | 环境要求、本地开发、门禁清单、发布流程、目录约定 |
+| [guides/DOCKER.md](docs/guides/DOCKER.md) | 容器部署：预构建镜像 / 源码构建、端口与安全、排障 |
+| [guides/GATEWAY-CLIENT-INTEGRATION.md](docs/guides/GATEWAY-CLIENT-INTEGRATION.md) | 把 Codex / Claude Code / 其它客户端接到本机网关 |
+| [specs/](docs/specs/) | 现行架构与决策（改代码前该读的依据） |
+| [policies/](docs/policies/) | 许可与免责声明 |
+
+## 参与贡献
+
+**这个项目的形态就是被贡献推着长出来的**：Qoder 平台、统一网关、随机抖动、多语言 README，都来自 Issue 与 PR。不需要&quot;很懂&quot;才能参与：
+
+| 你可以做的事 | 起点 |
+| --- | --- |
+| 🐞 **报 Bug**（附版本 + 日志截图） | [新建 Issue](https://github.com/NextAgentX/qoder-trae-workbuddy-switch/issues/new) |
+| 🧩 **接新平台**（Galaxy / 其它 IDE） | 平台差异只在 `src/lib/platforms/registry.ts` 与 core 的 `product.rs` 各声明一次，页面组件不用改 |
+| 🌍 **修翻译 / 补语言** | 界面文案在 `src/locales/domains/*.zh.ts` ↔ `*.en.ts` 一一对应；README 中英两版也欢迎校订 |
+| 📸 **更新截图** | `scripts/gen-readme-shots.mjs` 一条命令重拍全部浅/深色图（见文件头注释） |
+| 🧪 **补测试** | 仓里大量护栏测试都是贡献者补的；先读 `docs/guides/DEVELOPMENT.md` 的门禁清单 |
+
+完整指引（能做什么、PR 自检清单、代码约定）见 **[CONTRIBUTING.md](CONTRIBUTING.md)**（[English](CONTRIBUTING.en.md)）。
+
+## 致谢
+
+- [changexbc/workbuddy-switch](https://github.com/changexbc/workbuddy-switch) — 借鉴 WorkBuddy 账号数据格式与多账号切换思路。
+- [Sliverkiss/workbuddy2api](https://github.com/Sliverkiss/workbuddy2api) — 借鉴把模型额度封装成 OpenAI 兼容接口的思路。
+
+以上项目各自遵循其自身许可；本项目为独立实现，与它们不存在隶属、合作或背书关系，相关名称与商标归各自权利人所有。
+
+## 相关项目
+
+- **[NextAgentX/omni-game-studio-codex](https://github.com/NextAgentX/omni-game-studio-codex)** — 面向 Codex 的**游戏开发工作室插件**：20 个技能覆盖策划、引擎工程（Cocos / Unity / Godot / Unreal）、美术与音频生产、QA 与发布，另有一条软著申报流水线；配 G1–G5 里程碑与文档门禁，让 Codex 交出「可运行的构建」而不是只有纸面计划。
+
+以上为生态内独立项目，与本项目不存在隶属、合作或背书关系，其许可与使用条件以该项目自身为准。
+
+## 支持这个项目
+
+Buddy Switch 免费、开源，且仅授权个人非商业使用。如果它每天帮你省下几分钟，可以扫码请作者喝杯饮料：
+
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;docs/images/donate-wechat.png&quot; alt=&quot;微信支付收款码&quot; width=&quot;220&quot; /&gt;&lt;br /&gt;&lt;sub&gt;微信支付&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;img src=&quot;docs/images/donate-alipay.jpg&quot; alt=&quot;支付宝收款码&quot; width=&quot;220&quot; /&gt;&lt;br /&gt;&lt;sub&gt;支付宝&lt;/sub&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+也可以走 **[爱发电](https://ifdian.net/a/NextAgentX)**。
+
+不想花钱也完全没问题：**给项目点个 Star** 同样有用——它是作者继续维护下去最大的动力。
+
+&gt; **打赏与功能无关**：所有功能对所有人一致，打赏**不解锁、不影响、也不改变**任何功能或授权。它属自愿赠与，不构成购买、订阅、付费服务、商业授权或技术支持承诺，亦不构成任何对价关系；不因打赏获得优先响应、定制开发或任何额外权益。软件许可与使用条件仍完全以 [LICENSE](./LICENSE) 为准，见[许可](#许可)一节。
+
+## 免责声明
+
+完整条款见 **[docs/policies/DISCLAIMER.md](docs/policies/DISCLAIMER.md)**（[English](docs/policies/DISCLAIMER.en.md)），共 7 条：非官方第三方工具、服务条款与合规自理、数据写入与备份、自动化行为风险、API 网关暴露风险、按「原样」提供、用途限制（不得商用、不得转售或共享额度）。使用即表示已阅读并同意；如不同意，请立即停止使用并卸载。
+
+## 许可
+
+**[PolyForm Noncommercial License 1.0.0](./LICENSE)**：个人非商业使用允许，**商业使用不被授权**。
+
+- 条款全文：[LICENSE](./LICENSE)
+- 白话说明与常见问题：[docs/policies/LICENSING.md](docs/policies/LICENSING.md)（[English](docs/policies/LICENSING.en.md)）
+- 商业授权请通过本仓库 Issues 联系作者。
+- **捐赠与授权无关**：赞助属自愿赠与，不构成付费购买、商业授权或任何服务承诺。
+- 本项目为**个人项目**，不提供商业支持、SLA 或维护承诺；Issue 与 PR 会尽力回应，但不保证时限。
+
+## Star 趋势
+
+&lt;a href=&quot;https://www.star-history.com/?repos=NextAgentX%2Fqoder-trae-workbuddy-switch&amp;type=date&amp;legend=top-left&quot;&gt;
+
+ &lt;picture&gt;
+   &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/chart?repos=NextAgentX/qoder-trae-workbuddy-switch&amp;type=date&amp;theme=dark&amp;legend=top-left&quot; /&gt;
+   &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;https://api.star-history.com/chart?repos=NextAgentX/qoder-trae-workbuddy-switch&amp;type=date&amp;legend=top-left&quot; /&gt;
+   &lt;img alt=&quot;Star History Chart&quot; src=&quot;https://api.star-history.com/chart?repos=NextAgentX/qoder-trae-workbuddy-switch&amp;type=date&amp;legend=top-left&quot; /&gt;
+ &lt;/picture&gt;
+&lt;/a&gt;
 </pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[nautechsystems/nautilus_trader]]></title>
-            <link>https://github.com/nautechsystems/nautilus_trader</link>
-            <guid>https://github.com/nautechsystems/nautilus_trader</guid>
-            <pubDate>Tue, 15 Dec 2026 00:04:33 GMT</pubDate>
-            <description><![CDATA[Production-grade Rust-native trading engine with deterministic event-driven architecture]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/nautechsystems/nautilus_trader">nautechsystems/nautilus_trader</a></h1>
-            <p>Production-grade Rust-native trading engine with deterministic event-driven architecture</p>
-            <p>Language: Rust</p>
-            <p>Stars: 32,328</p>
-            <p>Forks: 4,477</p>
-            <p>Stars today: 41 stars today</p>
-            <h2>README</h2><pre># &lt;img src=&quot;https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-trader-logo.png&quot; alt=&quot;NautilusTrader&quot; width=&quot;500&quot;&gt;
-
-[![rustc](https://img.shields.io/crates/msrv/nautilus-core?color=ea7233&amp;logo=rust&amp;label=rustc)](https://crates.io/crates/nautilus-core)
-[![crates.io](https://img.shields.io/crates/v/nautilus-core?logo=rust)](https://crates.io/crates/nautilus-core)
-[![codspeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://codspeed.io/nautechsystems/nautilus_trader)
-![pythons](https://img.shields.io/pypi/pyversions/nautilus_trader)
-![pypi-version](https://img.shields.io/pypi/v/nautilus_trader)
-[![Downloads](https://api.pepy.tech/personalized-badge/nautilus-trader?period=total&amp;units=international_system&amp;left_color=grey&amp;right_color=blue&amp;left_text=downloads)](https://pepy.tech/projects/nautilus-trader)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?logo=discord&amp;logoColor=white)](https://discord.gg/NautilusTrader)
-
-| Branch    | Version                                                                                                                                                                                                                     | Status                                                                                                                                                                                            |
-| :-------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `master`  | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fmaster%2Fversion.json)](https://packages.nautechsystems.io/simple/nautilus-trader/index.html)  | [![build](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml)  |
-| `nightly` | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fnightly%2Fversion.json)](https://packages.nautechsystems.io/simple/nautilus-trader/index.html) | [![build](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml/badge.svg?branch=nightly)](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml) |
-| `develop` | [![version](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fnautechsystems%2Fnautilus_trader%2Fdevelop%2Fversion.json)](https://packages.nautechsystems.io/simple/nautilus-trader/index.html) | [![build](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml/badge.svg?branch=develop)](https://github.com/nautechsystems/nautilus_trader/actions/workflows/build.yml) |
-
-| Platform           | Rust    | Python    |
-| :----------------- | :------ | :-------- |
-| `Linux (x86_64)`   | 1.100.1 | 3.13-3.15 |
-| `Linux (ARM64)`    | 1.100.1 | 3.13-3.15 |
-| `macOS (ARM64)`    | 1.100.1 | 3.13-3.15 |
-| `Windows (x86_64)` | 1.100.1 | 3.13-3.15 |
-
-- **Docs**: &lt;https://nautilustrader.io/docs/&gt;
-- **Website**: &lt;https://nautilustrader.io&gt;
-- **Support**: [support@nautilustrader.io](mailto:support@nautilustrader.io)
-
-## Introduction
-
-NautilusTrader is an open-source, production-grade, Rust-native engine for multi-asset,
-multi-venue trading systems.
-
-The system spans research, deterministic simulation, and live execution within a single
-event-driven architecture, with Python serving as the control plane for strategy logic,
-configuration, and orchestration.
-
-This separation provides the performance and safety of a compiled trading engine with
-the flexibility of Python for system composition and strategy development.
-Trading systems can also be written entirely in Rust for mission-critical workloads.
-
-The same strategy and execution-algorithm code can run across backtest and live systems, reducing
-deployment divergence. Live execution still introduces venue, transport, timing, persistence,
-external-activity, and reconciliation behavior that a simulation may not reproduce. See
-[Backtest and live differences](docs/concepts/live.md#backtest-and-live-differences).
-
-NautilusTrader is asset-class-agnostic. Any venue with a REST API or WebSocket feed can be
-integrated through modular adapters. Current integrations span crypto exchanges (CEX and
-DEX), traditional markets (FX, equities, futures, options), and betting exchanges.
-
-![nautilus-trader](https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-trader.png &quot;nautilus-trader&quot;)
-
-## Features
-
-- **Fast**: Rust core with the [mimalloc](https://crates.io/crates/mimalloc) allocator and asynchronous networking using [tokio](https://crates.io/crates/tokio).
-- **Reliable**: Type- and thread-safety backed by Rust, with optional Redis-backed state persistence.
-- **Portable**: Runs on Linux, macOS, and Windows. Deploy using Docker.
-- **Flexible**: Modular adapters integrate any REST API or WebSocket feed.
-- **Advanced**: Time in force `IOC`, `FOK`, `GTC`, `GTD`, `DAY`, `AT_THE_OPEN`, `AT_THE_CLOSE`, advanced order types and conditional triggers. Execution instructions `post-only`, `reduce-only`, and icebergs. Contingency orders including `OCO`, `OUO`, `OTO`.
-- **Customizable**: User-defined components, or assemble entire systems from scratch using the [cache](https://nautilustrader.io/docs/latest/concepts/cache) and [message bus](https://nautilustrader.io/docs/latest/concepts/message_bus).
-- **Backtesting**: Multiple venues, instruments, and strategies simultaneously using historical quote tick, trade tick, bar, order book, and custom data with nanosecond resolution.
-- **Live**: Identical strategy implementations between research and live deployment.
-- **Multi-venue**: Run market-making and cross-venue strategies across multiple venues simultaneously.
-- **AI Training**: Engine fast enough to train AI trading agents (RL/ES).
-
-![nautilus](https://github.com/nautechsystems/nautilus_trader/raw/develop/assets/nautilus-art.png &quot;nautilus&quot;)
-
-&gt; *nautilus - from ancient Greek &#039;sailor&#039; and naus &#039;ship&#039;.*
-&gt;
-&gt; *The nautilus shell consists of modular chambers with a growth factor which approximates a logarithmic spiral.
-&gt; The idea is that this can be translated to the aesthetics of design and architecture.*
-
-## Why NautilusTrader?
-
-Trading strategy research is often conducted in Python using vectorized approaches, while
-production trading systems are implemented separately using event-driven architectures in
-compiled languages.
-
-NautilusTrader removes this separation.
-
-A Rust-native core provides a deterministic event-driven runtime for both research and live
-execution, while Python serves as the control plane. The same architecture, execution
-semantics, and time model operate across both environments, allowing strategies to move
-from research to production without reimplementation.
-
-Python bindings are provided via [PyO3](https://pyo3.rs) for the Rust-native v2 runtime.
-During the v2 transition, v1 receives only critical security backports on the `develop_v1` branch.
-See the [v2 migration guide](https://github.com/nautechsystems/nautilus_trader/blob/develop/MIGRATION_V2.md) for migration steps and compatibility details.
-No Rust toolchain is required to install prebuilt wheels.
-
-This project makes the [Soundness Pledge](https://raphlinus.github.io/rust/2020/01/18/soundness-pledge.html):
-
-&gt; &quot;The intent of this project is to be free of soundness bugs.
-&gt; The developers will do their best to avoid them, and welcome help in analyzing and fixing them.&quot;
-
-&gt; [!NOTE]
-&gt;
-&gt; **MSRV:** NautilusTrader relies heavily on improvements in the Rust language and compiler.
-&gt; As a result, the Minimum Supported Rust Version (MSRV) is generally equal to the latest stable release of Rust.
-
-## Integrations
-
-NautilusTrader is modularly designed to work with *adapters*, enabling connectivity to trading venues
-and data providers by translating their raw APIs into a unified interface and normalized domain model.
-
-The following integrations are available or planned; see [docs/integrations/](https://nautilustrader.io/docs/latest/integrations/) for details:
-
-| Name                                                       | ID                    | Type                    | Status                                               | Docs                                              |
-| :--------------------------------------------------------- | :-------------------- | :---------------------- | :--------------------------------------------------- | :------------------------------------------------ |
-| [Aperiodic](https://aperiodic.io/?ref=nautilus)            | `APERIODIC`           | Data Provider           | ![Beta](https://img.shields.io/badge/beta-yellow)    | [Guide](docs/integrations/aperiodic.md)           |
-| [AX Exchange](https://architect.exchange)                  | `AX`                  | Derivatives Exchange    | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/architect_ax.md)        |
-| [Betfair](https://betfair.com)                             | `BETFAIR`             | Sports Betting Exchange | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/betfair.md)             |
-| [Binance](https://binance.com)                             | `BINANCE`             | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/binance.md)             |
-| [Blockchain](docs/integrations/blockchain.md)              | `BLOCKCHAIN`          | DeFi Data Provider      | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/blockchain.md)          |
-| [Bybit](https://www.bybit.com)                             | `BYBIT`               | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/bybit.md)               |
-| [CoinAPI](https://www.coinapi.io/?ref=nautilus)            | `COINAPI`             | Data Provider           | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/coinapi.md)             |
-| [Coinbase](https://coinbase.com)                           | `COINBASE`            | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/coinbase.md)            |
-| [Databento](https://databento.com)                         | `DATABENTO`           | Data Provider           | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/databento.md)           |
-| [Deribit](https://www.deribit.com)                         | `DERIBIT`             | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/deribit.md)             |
-| [Derive](https://www.derive.xyz)                           | `DERIVE`              | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/derive.md)              |
-| [dYdX](https://dydx.trade)                                 | `DYDX`                | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/dydx.md)                |
-| [FinFeed](https://www.finfeedapi.com/?ref=nautilus)        | `FINFEED`             | Data Provider           | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/finfeed.md)             |
-| [Hyperliquid](https://hyperliquid.xyz)                     | `HYPERLIQUID`         | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/hyperliquid.md)         |
-| [Interactive Brokers](https://www.interactivebrokers.com)  | `INTERACTIVE_BROKERS` | Brokerage (multi-venue) | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/interactive_brokers.md) |
-| [Kalshi](https://kalshi.com)                               | `KALSHI`              | Prediction Market (CEX) | ![status](https://img.shields.io/badge/beta-yellow)  | [Guide](docs/integrations/kalshi.md)              |
-| [Kraken](https://kraken.com)                               | `KRAKEN`              | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/kraken.md)              |
-| [Lighter](https://lighter.xyz)                             | `LIGHTER`             | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/lighter.md)             |
-| [Lighter on Robinhood](https://robinhoodchain.lighter.xyz) | `LIGHTER_ROBINHOOD`   | Crypto Exchange (DEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/lighter.md)             |
-| [OKX](https://okx.com)                                     | `OKX`                 | Crypto Exchange (CEX)   | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/okx.md)                 |
-| [Polymarket](https://polymarket.com)                       | `POLYMARKET`          | Prediction Market (DEX) | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/polymarket.md)          |
-| [Tardis](https://tardis.dev)                               | `TARDIS`              | Crypto Data Provider    | ![status](https://img.shields.io/badge/stable-green) | [Guide](docs/integrations/tardis.md)              |
-
-- **ID**: The default client ID for the integrations adapter clients.
-- **Type**: The type of integration (often the venue type).
-
-For Lighter on Robinhood, `LIGHTER_ROBINHOOD` is the venue and explicit client ID to register. The
-shared Lighter factory keeps `LIGHTER` as its compatibility default.
-
-### Status
-
-- `planned`: Planned for future development.
-- `building`: Under construction and likely not in a usable state.
-- `beta`: Completed to a minimally working state and in a beta testing phase.
-- `stable`: Stabilized feature set and API, the integration has been tested by both developers and users to a reasonable level (some bugs may still remain).
-
-See the [Integrations](https://nautilustrader.io/docs/latest/integrations/) documentation for further details.
-
-## Roadmap
-
-The [Roadmap](https://github.com/nautechsystems/nautilus_trader/blob/develop/ROADMAP.md) outlines NautilusTrader&#039;s strategic direction.
-Current priorities include stabilizing the Rust-native core, improving documentation, and enhancing code ergonomics.
-
-The open-source project focuses on single-node backtesting and live trading for individual and small-team quantitative traders.
-UI dashboards, distributed orchestration, and built-in AI/ML tooling are out of scope to maintain focus on the core engine and ecosystem sustainability.
-Additional external integrations (such as databases, cloud services, and monitoring tools) are also out of scope
-unless explicitly listed in the [open-source scope](https://github.com/nautechsystems/nautilus_trader/blob/develop/ROADMAP.md#open-source-scope).
-
-New integration proposals within the open-source scope should start with an RFC issue to discuss suitability before submitting a PR.
-See [Community-contributed integrations](https://github.com/nautechsystems/nautilus_trader/blob/develop/ROADMAP.md#community-contributed-integrations) for guidelines.
-
-## Security
-
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/nautechsystems/nautilus_trader/badge)](https://scorecard.dev/viewer/?uri=github.com/nautechsystems/nautilus_trader)
-
-Security is a priority for the NautilusTrader project. We apply security controls across dependency selection,
-development, builds, and releases.
-
-- Rust dependencies come only from crates.io; lock files pin dependencies with cryptographic checksums.
-- New dependency and tooling versions observe a publication cooldown before adoption.
-- Third-party Python packages install from wheels only.
-- `cargo-vet` audits Rust dependency provenance.
-- `cargo-deny` enforces a license allow list compatible with `LGPL-3.0-only`.
-- TLS and most runtime cryptography use AWS-LC through Rust&#039;s [aws-lc-rs](https://github.com/aws/aws-lc-rs).
-- Ed25519 signing uses [ed25519-dalek](https://github.com/dalek-cryptography/curve25519-dalek).
-- Gitleaks screens for secrets and Zizmor audits GitHub Actions at pre-commit.
-- CODEOWNERS require review of critical infrastructure, dependency manifests, and lock files.
-- Protected branches require signed commits and passing CI.
-- CodeQL runs on release PRs to `master` and pushes to `nightly`.
-- Audit-relevant PRs and daily audits run `cargo-audit`, `cargo-deny`, and `cargo-vet`.
-- OSV Scanner and `pip-audit` also run on audit-relevant PRs and daily.
-- `cargo-fuzz` targets cover selected adapter and signing surfaces.
-- GitHub Actions are pinned to commit SHAs; hardened CI runners restrict network egress to an allow list.
-- Python artifacts carry SLSA build provenance.
-- Container images are Sigstore-signed with attested SPDX SBOMs.
-- PyPI and crates.io use OIDC Trusted Publishing through a protected `release` environment.
-- The `release` environment never runs PR or fork code.
-- Release tags are immutable.
-
-OpenSSF Scorecard provides an automated repository-health signal alongside manual review, CI hardening, and security audits.
-
-### Reporting a vulnerability
-
-Report privately through [GitHub Security Advisories](https://github.com/nautechsystems/nautilus_trader/security/advisories/new)
-or email &lt;security@nautechsystems.io&gt; (PGP key available on request).
-
-- We acknowledge reports within 48 hours and patch critical vulnerabilities within 30 days.
-- We thank and credit reporters in the relevant advisory and release notes unless they prefer anonymity.
-
-See the following for details:
-
-- [Security Policy](SECURITY.md): scope, coordinated disclosure, and step-by-step release verification.
-- [Security Architecture](docs/developer_guide/security.md): release integrity and runtime security boundaries.
-- [Responsible Disclosure](https://nautilustrader.io/security/responsible-disclosure/): full disclosure policy.
-- [Supply Chain Security](https://nautilustrader.io/security/supply-chain/): full supply chain policy.
-- [CI/CD security](.github/OVERVIEW.md#security): GitHub Actions security controls.
-
-## Versioning and releases
-
-&gt; [!WARNING]
-&gt;
-&gt; **NautilusTrader is still under active development**. Some features may be incomplete, and while
-&gt; the API is becoming more stable, breaking changes can occur between releases.
-&gt; We strive to document these changes in the release notes on a **best-effort basis**.
-
-We aim to follow a **bi-weekly release schedule**, though experimental or larger features may cause delays.
-
-### Branches
-
-We aim to maintain a stable, passing build across all branches.
-
-- `master`: Reflects the source code for the latest released version; recommended for production use.
-- `nightly`: Daily snapshots of the `develop` branch for early testing; merged at **14:00 UTC** and as required.
-- `develop`: Active development branch for contributors and feature work.
-
-&gt; [!NOTE]
-&gt;
-&gt; The v2 release-candidate line is the transition toward a **stable API for version 2.x**.
-&gt; Once this milestone is reached, we plan to implement a formal deprecation process for any API changes.
-&gt; This approach allows us to maintain a rapid development pace for now.
-
-## Precision mode
-
-NautilusTrader supports two precision modes for its core value types (`Price`, `Quantity`, `Money`),
-which differ in their internal bit-width and maximum decimal precision.
-
-- **High-precision**: 128-bit integers with up to 16 decimals of precision, and a larger va
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
