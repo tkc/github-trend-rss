@@ -4,24 +4,289 @@
         <title>GitHub Trending Today for python - Python Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for python.</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:02:47 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:03:20 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
         <copyright>All rights reserved 2026, GitHub</copyright>
         <item>
+            <title><![CDATA[google-gemini/gemini-skills]]></title>
+            <link>https://github.com/google-gemini/gemini-skills</link>
+            <guid>https://github.com/google-gemini/gemini-skills</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:20 GMT</pubDate>
+            <description><![CDATA[Skills for the Gemini API, SDK and model/agent interactions]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/google-gemini/gemini-skills">google-gemini/gemini-skills</a></h1>
+            <p>Skills for the Gemini API, SDK and model/agent interactions</p>
+            <p>Language: Python</p>
+            <p>Stars: 5,938</p>
+            <p>Forks: 641</p>
+            <p>Stars today: 265 stars today</p>
+            <h2>README</h2><pre># Gemini API skills
+
+A library of skills for the Gemini API, SDK and model interactions.
+
+## About
+
+LLMs have fixed knowledge, being trained at a specific point in time. Software
+dev is fast paced and changes often, where new libraries are launched every day
+and best practices evolve quickly.
+
+This leaves a knowledge gap that language models can&#039;t solve on their own. For
+example, models don&#039;t know about themselves when they&#039;re trained, and they
+aren&#039;t necessarily aware of subtle changes in best practices (like [thought
+circulation](https://aistudio.google.com/docs/thought-signatures.md)) or SDK
+changes.
+
+[Skills](https://agentskills.io/) are a lightweight technique for adding
+relevant context to your agents. This repo contains skills related to building
+apps powered by the Gemini API.
+
+### Performance
+
+Our evaluations found that adding this skill improved an agent&#039;s ability to
+generate correct API code following best practices to 87% with Gemini 3 Flash
+and 96% with Gemini 3.1 Pro. For more details, see our blog post:
+[Closing the knowledge gap with agent skills](https://developers.googleblog.com/closing-the-knowledge-gap-with-agent-skills/).
+
+## Skills in this repo
+
+&gt; [!IMPORTANT]
+&gt; The `vertex-ai-api-dev` skill has moved to
+&gt; [skills/cloud/gemini-api](https://github.com/google/skills/tree/main/skills/cloud/gemini-api).
+
+| Skill | Description |
+| :--- | :--- |
+| [`gemini-api-dev`](skills/gemini-api-dev) | Skill for building apps with the [Gemini API](https://aistudio.google.com/docs/interactions-overview) (Interactions API and Decisions API). Covers text generation, multi-turn chat, streaming, function calling, structured output, calibrated decisions (`gemini-decision-2`), image generation and editing (`gemini-nano-banana-3` / Nano Banana 3), music generation and editing (`lyria-4`), audio transcription (`gemini-transcribe-1`), speech generation (TTS), Voice Design, Voice Replication, managed agents, Deep Research, deprecated model guardrails, and both Python and TypeScript SDKs. |
+| [`gemini-api-cli`](skills/gemini-api-cli) | Skill for calling the Gemini API from the shell with [`gemini-api`](https://github.com/google-gemini/gemini-api-cli). Covers text and media generation (`image`, `tts`, `music`, `video`), file and YouTube analysis, transcription, Deep Research, Antigravity sandboxes, and `--jq` / `--body` scripting. |
+| [`gemini-embeddings-rag`](skills/gemini-embeddings-rag) | Skill for building RAG with Gemini embeddings and File Search. Covers `gemini-embedding-2`, `gemini-embedding-001`, retrieval design, vector stores, File Search stores, metadata filters, and citations. |
+| [`gemini-live-api-dev`](skills/gemini-live-api-dev) | Skill for building real-time, bidirectional audio/video streaming apps with **Gemini Live 1** (`gemini-live-1`), **Gemini Live Duplex 1** (`gemini-live-duplex-1`), and the **Live Interactions API** (WebRTC and WebSocket on `v1beta`), alongside `BidiGenerateContent` (`gemini-live-1`, `gemini-4-live` for Free tier/history seeding, `gemini-4-live-translate`, and `gemini-transcribe-live-1`). Covers interaction-scoped ephemeral auth tokens, default voice `Fola`, voice activity detection, background reasoning, async tools, reconnection, live translation, and live transcription. |
+| [`gemini-omni-flash-api`](skills/gemini-omni-flash-api) | Specialized generative AI video skill focused on Gemini Omni 1.2 Flash (`gemini-omni-1.2-flash`), video editing, image and video referenced generation, first and last frame transitions, and video extensions (3s–10s per turn, up to 30s total) using the Interactions API. |
+| [`genie-4-live-world`](skills/genie-4-live-world) | Skill for building real-time interactive 3D/video world generation and simulation apps with Genie 4 (`models/genie-4`) over the Live Interactions API (`interactions.connect` via WebRTC and WebSocket), including ephemeral auth tokens, `world_setup`, keyboard `user_action` controls, and mid-session prompt steering. |
+
+## Installation
+
+You can install these skills across your preferred AI coding assistants and package managers:
+
+### Using [Vercel skills CLI](https://skills.sh)
+
+```sh
+# Interactively browse and install skills.
+npx skills add google-gemini/gemini-skills --list
+
+# Install a specific skill (e.g., gemini-api-dev).
+npx skills add google-gemini/gemini-skills --skill gemini-api-dev
+```
+
+### Using [Context7 skills CLI](https://context7.com)
+
+```sh
+# Interactively browse and install skills.
+npx ctx7 skills install /google-gemini/gemini-skills
+
+# Install a specific skill (e.g., gemini-api-dev).
+npx ctx7 skills install /google-gemini/gemini-skills gemini-api-dev
+```
+
+### Antigravity
+
+The Gemini skills come bundled with Antigravity, find them under
+⚙️ → Customizations → Build with Google Plugins.
+
+Or install through the AGY CLI:
+
+```sh
+# Install it directly
+agy plugin install https://github.com/google-gemini/gemini-skills
+```
+
+### Claude Code
+
+```sh
+# Register the marketplace
+/plugin marketplace add google-gemini/gemini-skills
+
+# Install the plugin
+/plugin install gemini-skills@gemini-skills
+```
+
+### Cursor
+
+Install directly from the Cursor plugin directory or via the editor command:
+
+```text
+/add-plugin google-gemini/gemini-skills
+```
+
+### OpenAI Codex
+
+```sh
+# Add the marketplace source
+codex plugin marketplace add https://github.com/google-gemini/gemini-skills
+
+# Install the plugin
+codex plugin add gemini-skills@gemini-skills
+```
+
+## More info
+
+You can find additional information about setting up your coding assistant with
+Gemini API MCP and Skills in [the docs](https://aistudio.google.com/docs/coding-agents.md).
+
+## Disclaimer
+
+This is not an officially supported Google product. This project is not
+eligible for the [Google Open Source Software Vulnerability Rewards
+Program](https://bughunters.google.com/open-source-security).
+</pre>
+          ]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
+            <title><![CDATA[commaai/openpilot]]></title>
+            <link>https://github.com/commaai/openpilot</link>
+            <guid>https://github.com/commaai/openpilot</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:19 GMT</pubDate>
+            <description><![CDATA[openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/commaai/openpilot">commaai/openpilot</a></h1>
+            <p>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>
+            <p>Language: Python</p>
+            <p>Stars: 65,303</p>
+            <p>Forks: 11,575</p>
+            <p>Stars today: 218 stars today</p>
+            <h2>README</h2><pre>&lt;div align=&quot;center&quot; style=&quot;text-align: center;&quot;&gt;
+
+&lt;h1&gt;openpilot&lt;/h1&gt;
+
+&lt;p&gt;
+  &lt;b&gt;openpilot is an operating system for robotics.&lt;/b&gt;
+  &lt;br&gt;
+  Currently, it upgrades the driver assistance system in 325+ supported cars.
+&lt;/p&gt;
+
+&lt;h3&gt;
+  &lt;a href=&quot;https://docs.comma.ai&quot;&gt;Docs&lt;/a&gt;
+  &lt;span&gt; · &lt;/span&gt;
+  &lt;a href=&quot;https://docs.comma.ai/contributing/roadmap/&quot;&gt;Roadmap&lt;/a&gt;
+  &lt;span&gt; · &lt;/span&gt;
+  &lt;a href=&quot;https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md&quot;&gt;Contribute&lt;/a&gt;
+  &lt;span&gt; · &lt;/span&gt;
+  &lt;a href=&quot;https://discord.comma.ai&quot;&gt;Community&lt;/a&gt;
+  &lt;span&gt; · &lt;/span&gt;
+  &lt;a href=&quot;https://comma.ai/shop&quot;&gt;Try it on a comma four&lt;/a&gt;
+&lt;/h3&gt;
+
+Quick start: `bash &lt;(curl -fsSL openpilot.comma.ai)`
+
+[![openpilot tests](https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg)](https://github.com/commaai/openpilot/actions/workflows/tests.yaml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![X Follow](https://img.shields.io/twitter/follow/comma_ai)](https://x.com/comma_ai)
+[![Discord](https://img.shields.io/discord/469524606043160576)](https://discord.comma.ai)
+
+&lt;/div&gt;
+
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&lt;a href=&quot;https://youtu.be/NmBfgOanCyk&quot; title=&quot;Video By Greer Viau&quot;&gt;&lt;img src=&quot;https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;a href=&quot;https://youtu.be/VHKyqZ7t8Gw&quot; title=&quot;Video By Logan LeGrand&quot;&gt;&lt;img src=&quot;https://github.com/commaai/openpilot/assets/8762862/92351544-2833-40d7-9e0b-7ef7ae37ec4c&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;a href=&quot;https://youtu.be/SUIZYzxtMQs&quot; title=&quot;A drive to Taco Bell&quot;&gt;&lt;img src=&quot;https://github.com/commaai/openpilot/assets/8762862/05ceefc5-2628-439c-a9b2-89ce77dc6f63&quot;&gt;&lt;/a&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+## Using openpilot in a car
+
+To use openpilot in a car, you need four things:
+1. **Supported Device:** a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four).
+2. **Software:** The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL `openpilot.comma.ai` to install the release version.
+3. **Supported Car:** Ensure that you have one of [the 325+ supported cars](docs/CARS.md).
+4. **Car Harness:** You will also need a [car harness](https://comma.ai/shop/car-harness) to connect your comma four to your car.
+
+We have detailed instructions for [how to install the harness and device in a car](https://comma.ai/setup). Note that it&#039;s possible to run openpilot on [other hardware](https://blog.comma.ai/self-driving-car-for-free/), although it&#039;s not plug-and-play.
+
+
+### Branches
+
+Running `master` and other branches directly is supported, but it&#039;s recommended to run one of the following prebuilt branches:
+
+| comma four branch      | comma 3X branch        | URL                                    | description                                                                         |
+|------------------------|------------------------|----------------------------------------|-------------------------------------------------------------------------------------|
+| `release-mici`         | `release-tizi`         | openpilot.comma.ai                     | This is openpilot&#039;s release branch.                                                 |
+| `release-mici-staging` | `release-tizi-staging` | openpilot-test.comma.ai                | This is the staging branch for releases. Use it to get new releases slightly early. |
+| `nightly`              | `nightly`              | openpilot-nightly.comma.ai             | This is the bleeding edge development branch. Do not expect this to be stable.      |
+| `nightly-dev`          | `nightly-dev`          | installer.comma.ai/commaai/nightly-dev | Same as nightly, but includes experimental development features for some cars.      |
+
+For [chestnut](https://comma.ai/shop/chestnut), use the following installer URLs:
+
+| branch                       | URL                                                        | description                                                                         |
+|------------------------------|------------------------------------------------------------|-------------------------------------------------------------------------------------|
+| `nightly-chestnut`           | installer.comma.ai/commaai/nightly-chestnut                | This is the bleeding edge development branch. Do not expect this to be stable.      |
+| `nightly-chestnut-dev`       | installer.comma.ai/commaai/nightly-chestnut-dev            | Same as nightly, but includes experimental development features for some cars.      |
+
+## To start developing openpilot
+
+openpilot is developed by [comma](https://comma.ai/) and by users like you. We welcome both pull requests and issues on [GitHub](https://github.com/commaai/openpilot).
+
+* Join the [community Discord](https://discord.comma.ai)
+* Check out [the contributing docs](docs/CONTRIBUTING.md)
+* Check out the [openpilot tools](tools/)
+* Code documentation lives at [docs.comma.ai](https://docs.comma.ai)
+* Information about running openpilot lives on the [community wiki](https://github.com/commaai/openpilot/wiki)
+
+Want to get paid to work on openpilot? [comma is hiring](https://comma.ai/jobs#open-positions) and offers lots of [bounties](https://comma.ai/bounties) for external contributors.
+
+## Safety and Testing
+
+* openpilot observes [ISO26262](https://en.wikipedia.org/wiki/ISO_26262) guidelines, see [SAFETY.md](docs/SAFETY.md) for more details.
+* openpilot has software-in-the-loop [tests](.github/workflows/tests.yaml) that run on every commit.
+* The code enforcing the safety model is written in C, see [opendbc](https://github.com/commaai/opendbc#code-rigor) and [panda](https://github.com/commaai/panda#code-rigor) code rigor for more details.
+* opendbc has software-in-the-loop [safety tests](https://github.com/commaai/opendbc/tree/master/opendbc/safety/tests) for every supported car.
+* Internally, we have a hardware-in-the-loop [test suite](alfred.toml) that builds and tests openpilot on device.
+* panda has additional hardware-in-the-loop [tests](https://github.com/commaai/panda/tree/master/tests/hitl).
+* We run the latest openpilot in a testing closet containing 10 comma devices continuously replaying routes.
+
+&lt;details&gt;
+&lt;summary&gt;MIT Licensed&lt;/summary&gt;
+
+openpilot is released under the MIT license. Some parts of the software are released under other licenses as specified.
+
+Any user of this software shall indemnify and hold harmless Comma.ai, Inc. and its directors, officers, employees, agents, stockholders, affiliates, subcontractors and customers from and against all allegations, claims, actions, suits, demands, damages, liabilities, obligations, losses, settlements, judgments, costs and expenses (including without limitation attorneys’ fees and costs) which arise out of, relate to or result from any use of this software by user.
+
+**THIS IS ALPHA QUALITY SOFTWARE FOR RESEARCH PURPOSES ONLY. THIS IS NOT A PRODUCT.
+YOU ARE RESPONSIBLE FOR COMPLYING WITH LOCAL LAWS AND REGULATIONS.
+NO WARRANTY EXPRESSED OR IMPLIED.**
+&lt;/details&gt;
+
+&lt;details&gt;
+&lt;summary&gt;User Data and comma Account&lt;/summary&gt;
+
+By default, openpilot uploads driving data to our servers. You can also access your data through [comma connect](https://connect.comma.ai/). We use your data to train better models and improve openpilot for everyone.
+
+openpilot is open source software, and users can disable data collection if they wish.
+
+openpilot logs the road-facing cameras, CAN, GPS, IMU, magnetometer, thermal sensors, crashes, and operating system logs.
+The driver-facing camera and microphone are only logged if you explicitly opt-in in settings.
+
+By using openpilot, you agree to [our Privacy Policy](https://comma.ai/privacy). You understand that use of this software or its related services will generate certain types of user data, which may be logged and stored at the sole discretion of comma. By accepting this agreement, you grant an irrevocable, perpetual, worldwide right to comma for the use of this data.
+&lt;/details&gt;
+</pre>
+          ]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
             <title><![CDATA[BitterSecurity/Decepticon]]></title>
             <link>https://github.com/BitterSecurity/Decepticon</link>
             <guid>https://github.com/BitterSecurity/Decepticon</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:47 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:03:18 GMT</pubDate>
             <description><![CDATA[Autonomous Hacking Agent for Red Team]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/BitterSecurity/Decepticon">BitterSecurity/Decepticon</a></h1>
             <p>Autonomous Hacking Agent for Red Team</p>
             <p>Language: Python</p>
-            <p>Stars: 17,896</p>
-            <p>Forks: 3,095</p>
-            <p>Stars today: 2,614 stars today</p>
+            <p>Stars: 19,157</p>
+            <p>Forks: 3,247</p>
+            <p>Stars today: 1,419 stars today</p>
             <h2>README</h2><pre>&lt;a href=&quot;README.md&quot;&gt;
   &lt;picture&gt;
     &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;amp;labelColor=30363d&quot;/&gt;
@@ -41,7 +306,7 @@
 
 &lt;h1 align=&quot;center&quot;&gt;Decepticon — Autonomous Red Team Agent&lt;/h1&gt;
 
-&gt; **Project status:** We’re porting all of Decepticon to Rust. We’re also building a desktop app for Windows, Linux, and macOS.
+&gt; **What you can install:** The [latest final OSS release](https://github.com/BitterSecurity/Decepticon/releases/latest) provides the terminal CLI and its Docker Compose stack. The Rust runtime is an opt-in source preview. The new native desktop app and upcoming self-hosted web workspace are not part of the current OSS installer.
 
 &lt;p align=&quot;center&quot;&gt;&lt;i&gt;&quot;Another AI hacker? Let us guess — it runs nmap and writes a report.&quot;&lt;/i&gt;&lt;/p&gt;
 
@@ -336,6 +601,10 @@ Configure via `decepticon onboard`. → **[Full model reference &amp; fallback e
 
 ## Contributing
 
+First PR? [Request a vouch](https://github.com/BitterSecurity/Decepticon/discussions/new?category=vouch-request)
+in your own words before investing time. [Wait for approval](CONTRIBUTING.md#first-time-contributors)
+before opening a PR, including a draft.
+
 ```bash
 git clone https://github.com/BitterSecurity/Decepticon.git
 cd Decepticon
@@ -385,12 +654,945 @@ integrates, and learns from.
 For CLI interaction design, we also studied
 [Claude Code](https://code.claude.com/docs/en/interactive-mode),
 [Codex CLI](https://github.com/openai/codex) and
-[Gemini CLI](https://github.com/google-gemini/gemini-cli).
-The [CLI reference review](docs/cli-experience.md) records the resulting choices.
+[Gemini CLI](https://github.com/google-ge
 
-Upstream licenses and attribution notices remain applicable; see
-[third-party licenses](THIRD_PARTY_LICENSES.md) and the notices alongside adapted code.
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
+            <title><![CDATA[vllm-project/vllm-ascend]]></title>
+            <link>https://github.com/vllm-project/vllm-ascend</link>
+            <guid>https://github.com/vllm-project/vllm-ascend</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:17 GMT</pubDate>
+            <description><![CDATA[Community maintained hardware plugin for vLLM on Huawei Ascend]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend</a></h1>
+            <p>Community maintained hardware plugin for vLLM on Huawei Ascend</p>
+            <p>Language: Python</p>
+            <p>Stars: 3,449</p>
+            <p>Forks: 3,066</p>
+            <p>Stars today: 136 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-dark.png&quot;&gt;
+    &lt;img alt=&quot;vllm-ascend&quot; src=&quot;https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-light.png&quot; width=55%&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+&lt;h3 align=&quot;center&quot;&gt;
+vLLM Ascend Plugin
+&lt;/h3&gt;
+
+&lt;div align=&quot;center&quot;&gt;
+
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Ask_AI-_.svg?style=flat&amp;color=0052D9&amp;labelColor=000000&amp;logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAyCAYAAAAnWDnqAAAAAXNSR0IArs4c6QAAA05JREFUaEPtmUtyEzEQhtWTQyQLHNak2AB7ZnyXZMEjXMGeK/AIi+QuHrMnbChYY7MIh8g01fJoopFb0uhhEqqcbWTp06/uv1saEDv4O3n3dV60RfP947Mm9/SQc0ICFQgzfc4CYZoTPAswgSJCCUJUnAAoRHOAUOcATwbmVLWdGoH//PB8mnKqScAhsD0kYP3j/Yt5LPQe2KvcXmGvRHcDnpxfL2zOYJ1mFwrryWTz0advv1Ut4CJgf5uhDuDj5eUcAUoahrdY/56ebRWeraTjMt/00Sh3UDtjgHtQNHwcRGOC98BJEAEymycmYcWwOprTgcB6VZ5JK5TAJ+fXGLBm3FDAmn6oPPjR4rKCAoJCal2eAiQp2x0vxTPB3ALO2CRkwmDy5WohzBDwSEFKRwPbknEggCPB/imwrycgxX2NzoMCHhPkDwqYMr9tRcP5qNrMZHkVnOjRMWwLCcr8ohBVb1OMjxLwGCvjTikrsBOiA6fNyCrm8V1rP93iVPpwaE+gO0SsWmPiXB+jikdf6SizrT5qKasx5j8ABbHpFTx+vFXp9EnYQmLx02h1QTTrl6eDqxLnGjporxl3NL3agEvXdT0WmEost648sQOYAeJS9Q7bfUVoMGnjo4AZdUMQku50McDcMWcBPvr0SzbTAFDfvJqwLzgxwATnCgnp4wDl6Aa+Ax283gghmj+vj7feE2KBBRMW3FzOpLOADl0Isb5587h/U4gGvkt5v60Z1VLG8BhYjbzRwyQZemwAd6cCR5/XFWLYZRIMpX39AR0tjaGGiGzLVyhse5C9RKC6ai42ppWPKiBagOvaYk8lO7DajerabOZP46Lby5wKjw1HCRx7p9sVMOWGzb/vA1hwiWc6jm3MvQDTogQkiqIhJV0nBQBTU+3okKCFDy9WwferkHjtxib7t3xIUQtHxnIwtx4mpg26/HfwVNVDb4oI9RHmx5WGelRVlrtiw43zboCLaxv46AZeB3IlTkwouebTr1y2NjSpHz68WNFjHvupy3q8TFn3Hos2IAk4Ju5dCo8B3wP7VPr/FGaKiG+T+v+TQqIrOqMTL1VdWV1DdmcbO8KXBz6esmYWYKPwDL5b5FA1a0hwapHiom0r/cKaoqr+27/XcrS5UwSMbQAAAABJRU5ErkJggg==)](https://deepwiki.com/vllm-project/vllm-ascend)
+[![vLLM Ascend Blog](https://img.shields.io/badge/vLLM_Ascend-Blog-0052D9)](https://vllm-ascend.github.io/blog/)
+
+&lt;/div&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+| &lt;a href=&quot;https://www.hiascend.com/en/&quot;&gt;&lt;b&gt;About Ascend&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://docs.vllm.ai/projects/ascend/en/latest/&quot;&gt;&lt;b&gt;Documentation&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://docs.vllm.ai/projects/ascend/en/latest/user_guide/support_matrix/&quot;&gt;&lt;b&gt;Support Matrix&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://slack.vllm.ai&quot;&gt;&lt;b&gt;#SIG-Ascend&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://discuss.vllm.ai/c/hardware-support/vllm-ascend-support&quot;&gt;&lt;b&gt;Users Forum&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://tinyurl.com/vllm-ascend-meeting&quot;&gt;&lt;b&gt;Weekly Meeting&lt;/b&gt;&lt;/a&gt; |
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+&lt;a &gt;&lt;b&gt;English&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;README.zh.md&quot;&gt;&lt;b&gt;中文&lt;/b&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+---
+*Latest News* 🔥
+
+- [2026/12] We released the new post release [v0.30.0.post2](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.30.0/) to start using vLLM Ascend Plugin on Ascend.
+- [2026/10] We released the new official version [v0.30.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.30.0/) to start using vLLM Ascend Plugin on Ascend.
+- [2026/08] We released the new official version [v0.23.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.23.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.23.0/) to start using vLLM Ascend Plugin on Ascend.
+- [2026/05] We released the new official version [v0.18.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.18.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.18.0/) to start using vLLM Ascend Plugin on Ascend.
+- [2026/02] We released the new official version [v0.13.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.13.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.13.0/) to start using vLLM Ascend Plugin on Ascend.
+
+&lt;details&gt;
+&lt;summary&gt;More&lt;/summary&gt;
+
+- [2025/12] We released the new official version [v0.11.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.11.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.11.0/) to start using vLLM Ascend Plugin on Ascend.
+- [2025/09] We released the new official version [v0.9.1](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.9.1)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.9.1/tutorials/large_scale_ep.html) to start deploying large-scale Expert Parallelism (EP) on Ascend.
+- [2025/08] We hosted the [vLLM Beijing Meetup](https://mp.weixin.qq.com/s/7n8OYNrCC_I9SJaybHA_-Q) with vLLM and Tencent! Please find the [meetup slides](https://drive.google.com/drive/folders/1Pid6NSFLU43DZRi0EaTcPgXsAzDvbBqF).
+- [2025/06] [User stories](https://docs.vllm.ai/projects/ascend/en/latest/community/user_stories/index.html) page is now live! It kicks off with LLaMA-Factory/verl/TRL/GPUStack to demonstrate how vLLM Ascend assists Ascend users in enhancing their experience across fine-tuning, evaluation, reinforcement learning (RL), and deployment scenarios.
+- [2025/06] [Contributors](https://docs.vllm.ai/projects/ascend/en/latest/community/contributors.html) page is now live! All contributions deserve to be recorded, thanks for all contributors.
+- [2025/05] We&#039;ve released the first official version [v0.7.3](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.7.3)! We collaborated with the vLLM community to publish a blog post sharing our practice: [Introducing vLLM Hardware Plugin, Best Practice from Ascend NPU](https://blog.vllm.ai/2025/05/12/hardware-plugin.html).
+- [2025/03] We hosted the [vLLM Beijing Meetup](https://mp.weixin.qq.com/s/VtxO9WXa5fC-mKqlxNUJUQ) with vLLM team! Please find the [meetup slides](https://drive.google.com/drive/folders/1Pid6NSFLU43DZRi0EaTcPgXsAzDvbBqF).
+- [2025/02] vLLM community officially created [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) repo for running vLLM seamlessly on the Ascend NPU.
+- [2024/12] We are working with the vLLM community to support [[RFC]: Hardware pluggable](https://github.com/vllm-project/vllm/issues/11162).
+
+&lt;/details&gt;
+
+---
+
+## Overview
+
+vLLM Ascend (`vllm-ascend`) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Ascend NPU.
+
+It is the recommended approach for supporting the Ascend backend within the vLLM community. It adheres to the principles outlined in the [[RFC]: Hardware pluggable](https://github.com/vllm-project/vllm/issues/11162), providing a hardware-pluggable interface that decouples the integration of the Ascend NPU with vLLM.
+
+By using vLLM Ascend plugin, popular open-source models, including Transformer-like, Mixture-of-Experts (MoE), Embedding, Multi-modal LLMs can run seamlessly on the Ascend NPU.
+
+For detailed information on supported models and features, please refer to the [Support Matrix](https://docs.vllm.ai/projects/ascend/en/latest/user_guide/support_matrix/).
+
+## DeepWiki
+
+[**DeepWiki**](https://deepwiki.com/vllm-project/vllm-ascend) is a dynamic knowledge base collaboratively maintained by the community and AI, designed to provide you with deeper technical insights beyond conventional documentation. If official documentation serves as a &quot;quick start&quot; guide to help you get going, the DeepWiki is your technical companion for &quot;deep understanding&quot;. Here, you can explore: core architecture and design principles, key source code interpretations, technical context, and decision-making logic.
+
+Whether you are a performance tuner looking to deploy vllm-ascend in production or a contributor aiming to build upon it for secondary development, DeepWiki offers invaluable references for you. Welcome to explore now and join us in delving deep into the technical core of vLLM Ascend.
+
+## Blog
+
+The [**vLLM Ascend Blog**](https://vllm-ascend.github.io/blog/) features engineering practices, performance analysis, and community articles on inference with Ascend NPUs.
+
+## Prerequisites
+
+- Hardware: Atlas 800I A2 series, Atlas 800I A3 series, Atlas 300I Duo, 950PR&amp;950DT Products
+- OS: Linux
+- Software:
+    - Python == 3.12
+    - CANN == 9.2.1 (For Ascend HDK version, please refer to the [Release Notes](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/softwareinst/releasenote/9.2.1/release-notes.md))
+    - PyTorch == 2.13.0+cpu, TorchNPU == 2.13.0.post1+dev20261216
+    - vLLM (the same version as vllm-ascend)
+
+## Accessing Ascend NPU
+
+If you need to access Ascend NPU computing resources for development or testing, please visit the [HiDevLab - Online Development](https://hidevlab.huawei.com/online-develop-intro) page on the HiDevLab platform to apply for and use them.
+
+## Getting Started
+
+Please use the following recommended versions to get started quickly:
+
+| Version    | Release type | Doc                                  |
+|------------|--------------|--------------------------------------|
+| v0.30.0.post2 | Latest stable version | See [QuickStart](https://docs.vllm.ai/projects/ascend/en/v0.30.0/quick_start.html) and [Installation](https://docs.vllm.ai/projects/ascend/en/v0.30.0/installation.html) for more details |
+| v0.30.0 | Stable version | See [QuickStart](https://docs.vllm.ai/projects/ascend/en/v0.30.0/quick_start.html) and [Installation](https://docs.vllm.ai/projects/ascend/en/v0.30.0/installation.html) for more details |
+| v0.23.0 | Stable version | See [QuickStart](https://docs.vllm.ai/projects/ascend/en/v0.23.0/quick_start.html) and [Installation](https://docs.vllm.ai/projects/ascend/en/v0.23.0/installation.html) for more details |
+
+## Branch
+
+vllm-ascend has a main branch and a dev branch.
+
+- **main**: main branch, corresponds to the vLLM main branch, and is continuously monitored for quality through Ascend CI.
+- **releases/vX.Y.Z**: development branch, created alongside new releases of vLLM. For example, `releases/v0.13.0` is the dev branch for vLLM `v0.13.0` version.
+
+Below are the maintained branches:
+
+| Branch           | Status       | Note                                 |
+|------------------|--------------|--------------------------------------|
+| main             | Maintained   | CI commitment for vLLM main branch and vLLM v0.35.0 tag |
+| releases/v0.13.0 | Maintained   | Only bug fixes are allowed, and no new release tags anymore. |
+| releases/v0.18.0 | Maintained   | CI commitment for vLLM v0.18.0 version |
+| releases/v0.23.0 | Maintained   | CI commitment for vLLM v0.23.0 version |
+| releases/v0.30.0 | Maintained   | CI commitment for vLLM v0.30.0 version |
+| rfc/&lt;feature-name&gt; | Maintained   | [Feature branches](https://docs.vllm.ai/projects/ascend/en/latest/community/versioning_policy.html#feature-branches) for collaboration |
+
+Please refer to [Versioning policy](https://docs.vllm.ai/projects/ascend/en/latest/community/versioning_policy.html) for more details.
+
+## Contributing
+
+See [CONTRIBUTING](https://docs.vllm.ai/projects/ascend/en/latest/developer_guide/contribution/index.html) for more details, which is a step-by-step guide to help you set up the development environment, build and test.
+
+We welcome and value any contributions and collaborations:
+
+- Please let us know if you encounter a bug by [filing an issue](https://github.com/vllm-project/vllm-ascend/issues).
+- Please use [Users Forum](https://discuss.vllm.ai/c/hardware-support/vllm-ascend-support) for usage questions and help.
+
+## Weekly Meeting
+
+- [vLLM Ascend Weekly Meeting](https://tinyurl.com/vllm-ascend-meeting)
+- Wednesday, 15:00 - 16:00 (UTC+8, [Convert to your timezone](https://dateful.com/convert/gmt8?t=15))
+
+## License
+
+Apache License 2.0, as found in the [LICENSE](./LICENSE) file.
 </pre>
+          ]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
+            <title><![CDATA[anthropics/knowledge-work-plugins]]></title>
+            <link>https://github.com/anthropics/knowledge-work-plugins</link>
+            <guid>https://github.com/anthropics/knowledge-work-plugins</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:16 GMT</pubDate>
+            <description><![CDATA[Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/anthropics/knowledge-work-plugins">anthropics/knowledge-work-plugins</a></h1>
+            <p>Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork</p>
+            <p>Language: Python</p>
+            <p>Stars: 38,384</p>
+            <p>Forks: 4,333</p>
+            <p>Stars today: 78 stars today</p>
+            <h2>README</h2><pre># Knowledge Work Plugins
+
+&gt; [!IMPORTANT]
+&gt; **This repository only hosts Anthropic&#039;s own plugins.** `.claude-plugin/marketplace.json` is not the list of all Claude plugins. Find plugins at [claude.ai/plugins](https://claude.ai/plugins) and submit yours at [claude.ai/directory/manage](https://claude.ai/directory/manage). Pull requests here are not actively maintained.
+
+Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
+
+## Why Plugins
+
+Cowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes.
+
+Each plugin bundles the skills, connectors, slash commands, and sub-agents for a specific job function. Out of the box, they give Claude a strong starting point for helping anyone in that role. The real power comes when you customize them for your company — your tools, your terminology, your processes — so Claude works like it was built for your team.
+
+## Plugin Marketplace
+
+We&#039;re open-sourcing 11 plugins built and inspired by our own work:
+
+| Plugin | How it helps | Connectors |
+|--------|-------------|------------|
+| **[productivity](./productivity)** | Manage tasks, calendars, daily workflows, and personal context so you spend less time repeating yourself. | Slack, Notion, Asana, Linear, Jira, Monday, ClickUp, Microsoft 365 |
+| **[sales](./sales)** | Research prospects, prep for calls, review your pipeline, draft outreach, and build competitive battlecards. | Slack, HubSpot, Close, Clay, ZoomInfo, Notion, Jira, Fireflies, Microsoft 365 |
+| **[customer-support](./customer-support)** | Triage tickets, draft responses, package escalations, research customer context, and turn resolved issues into knowledge base articles. | Slack, Intercom, HubSpot, Guru, Jira, Notion, Microsoft 365 |
+| **[product-management](./product-management)** | Write specs, plan roadmaps, synthesize user research, keep stakeholders updated, and track the competitive landscape. | Slack, Linear, Asana, Monday, ClickUp, Jira, Notion, Figma, Amplitude, Pendo, Intercom, Fireflies |
+| **[marketing](./marketing)** | Draft content, plan campaigns, enforce brand voice, brief on competitors, and report on performance across channels. | Slack, Canva, Figma, HubSpot, Amplitude, Notion, Ahrefs, SimilarWeb, Klaviyo |
+| **[legal](./legal)** | Review contracts, triage NDAs, navigate compliance, assess risk, prep for meetings, and draft templated responses. | Slack, Box, Egnyte, Jira, Microsoft 365 |
+| **[finance](./finance)** | Prep journal entries, reconcile accounts, generate financial statements, analyze variances, manage close, and support audits. | Snowflake, Databricks, BigQuery, Slack, Microsoft 365 |
+| **[data](./data)** | Query, visualize, and interpret datasets — write SQL, run statistical analysis, build dashboards, and validate your work before sharing. | Snowflake, Databricks, BigQuery, Definite, Hex, Amplitude, Jira |
+| **[enterprise-search](./enterprise-search)** | Find anything across email, chat, docs, and wikis — one query across all your company&#039;s tools. | Slack, Notion, Guru, Jira, Asana, Microsoft 365 |
+| **[bio-research](./bio-research)** | Connect to preclinical research tools and databases (literature search, genomics analysis, target prioritization) to accelerate early-stage life sciences R&amp;D. | PubMed, BioRender, bioRxiv, ClinicalTrials.gov, ChEMBL, Synapse, Wiley, Owkin, Open Targets, Benchling |
+| **[cowork-plugin-management](./cowork-plugin-management)** | Create new plugins or customize existing ones for your organization&#039;s specific tools and workflows. | — |
+
+Install these directly from Cowork, browse the full collection here on GitHub, or build your own.
+
+## Getting Started
+
+### Cowork
+
+Install plugins from [claude.com/plugins](https://claude.com/plugins/).
+
+### Claude Code
+
+```bash
+# Add the marketplace first
+claude plugin marketplace add anthropics/knowledge-work-plugins
+
+# Then install a specific plugin
+claude plugin install sales@knowledge-work-plugins
+```
+
+Once installed, plugins activate automatically. Skills fire when relevant, and slash commands are available in your session (e.g., `/sales:call-prep`, `/data:write-query`).
+
+## How Plugins Work
+
+Every plugin follows the same structure:
+
+```
+plugin-name/
+├── .claude-plugin/plugin.json   # Manifest
+├── .mcp.json                    # Tool connections
+├── commands/                    # Slash commands you invoke explicitly
+└── skills/                      # Domain knowledge Claude draws on automatically
+```
+
+- **Skills** encode the domain expertise, best practices, and step-by-step workflows Claude needs to give you useful help. Claude draws on them automatically when relevant.
+- **Commands** are explicit actions you trigger (e.g., `/finance:reconciliation`, `/product-management:write-spec`).
+- **Connectors** wire Claude to the external tools your role depends on — CRMs, project trackers, data warehouses, design tools, and more — via [MCP servers](https://modelcontextprotocol.io/).
+
+Every component is file-based — markdown and JSON, no code, no infrastructure, no build steps.
+
+## Making Them Yours
+
+These plugins are generic starting points. They become much more useful when you customize them for how your company actually works:
+
+- **Swap connectors** — Edit `.mcp.json` to point at your specific tool stack.
+- **Add company context** — Drop your terminology, org structure, and processes into skill files so Claude understands your world.
+- **Adjust workflows** — Modify skill instructions to match how your team actually does things, not how a textbook says to.
+- **Build new plugins** — Use the `cowork-plugin-management` plugin or follow the structure above to create plugins for roles and workflows we haven&#039;t covered yet.
+
+As your team builds and shares plugins, Claude becomes a cross-functional expert. The context you define gets baked into every relevant interaction, so leaders and admins can spend less time enforcing processes and more time improving them.
+
+## Contributing
+
+Pull requests to this repository are not actively maintained. To publish your own plugin, submit it at [claude.ai/directory/manage](https://claude.ai/directory/manage).
+</pre>
+          ]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
+            <title><![CDATA[MemPalace/mempalace]]></title>
+            <link>https://github.com/MemPalace/mempalace</link>
+            <guid>https://github.com/MemPalace/mempalace</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:15 GMT</pubDate>
+            <description><![CDATA[The best-benchmarked open-source AI memory system. And it's free.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/MemPalace/mempalace">MemPalace/mempalace</a></h1>
+            <p>The best-benchmarked open-source AI memory system. And it's free.</p>
+            <p>Language: Python</p>
+            <p>Stars: 60,986</p>
+            <p>Forks: 7,692</p>
+            <p>Stars today: 20 stars today</p>
+            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
+
+&lt;img src=&quot;assets/mempalace_logo.png&quot; alt=&quot;MemPalace&quot; width=&quot;240&quot;&gt;
+
+# MemPalace
+
+Local-first AI memory. Verbatim storage, pluggable backend, 96.6% R@5 raw on LongMemEval — zero API calls.
+
+[![][version-shield]][release-link]
+[![][python-shield]][python-link]
+[![][license-shield]][license-link]
+[![][discord-shield]][discord-link]
+
+&lt;/div&gt;
+
+&gt; [!CAUTION]
+&gt; **Beware of impostor sites.** MemPalace has no other official websites. The **only** official sources are this **[GitHub repository](https://github.com/MemPalace/mempalace)**, the **[PyPI package](https://pypi.org/project/mempalace/)**, and the docs at **[mempalaceofficial.com](https://mempalaceofficial.com)**. Any other domain (including `.tech`, `.net`, or other `.com` variants) is an impostor and may distribute malware. Details and timeline: [docs/HISTORY.md](docs/HISTORY.md).
+
+&gt; [!IMPORTANT]
+&gt; **Claude Code sessions expire in 30 days without auto-save hooks wired.** [Read this →](https://github.com/MemPalace/mempalace/discussions/1388)
+&gt;
+&gt; Need the shortest recovery/setup path? Use the [Claude Code retention setup checklist](https://mempalaceofficial.com/guide/claude-code-retention.html).
+
+---
+
+## What it is
+
+MemPalace stores your conversation history as verbatim text and retrieves
+it with semantic search. It does not summarize, extract, or paraphrase.
+The index is structured — people and projects become *wings*, topics
+become *rooms*, and original content lives in *drawers* — so searches
+can be scoped rather than run against a flat corpus.
+
+The retrieval layer is pluggable. The current default is ChromaDB; the
+interface is defined in [`mempalace/backends/base.py`](mempalace/backends/base.py)
+and alternative backends can be dropped in without touching the rest of
+the system.
+
+Nothing leaves your machine unless you opt in.
+
+Architecture, concepts, and mining flows:
+[mempalaceofficial.com/concepts/the-palace](https://mempalaceofficial.com/concepts/the-palace.html).
+
+---
+
+## Install
+
+### Agent-guided setup
+
+Install the MemPalace skills first, then ask your coding agent to set up
+MemPalace. The setup skill detects your system, installs the Python package,
+configures MCP, and asks whether you want a private local palace, a shared-brain
+hub, or a client connected to an existing hub:
+
+```bash
+npx skills add MemPalace/mempalace
+```
+
+The repository exposes three skills: `mempalace` for guided installation and
+operations, `mempalace-recall` for search-before-answer recall, and
+`mempalace-task` for logstream delegation. Installing a skill does not by
+itself install the MemPalace CLI or MCP server; the setup skill guides the
+agent through those system changes and verifies the live connection.
+
+During guided setup the agent can offer weekly stable-release checks. They are
+disabled by default, contact only PyPI when enabled, and never install updates
+automatically. Cached availability appears in scoped `mempalace_status` fields
+for the serving runtime and, when a local proxy is present, its client runtime,
+allowing the agent to explain the release and request authorization before showing an exact
+upgrade plan. Setup records whether the runtime came from `uv tool`, `pipx`, or
+`pip` so the plan never proposes an upgrade command for the wrong installation.
+
+### Direct CLI setup
+
+MemPalace ships a CLI, so install it in an isolated environment to avoid
+PEP 668 errors on Debian/Ubuntu/Homebrew Pythons and to keep mempalace&#039;s
+deps (`chromadb`, `numpy`, `grpcio`, …) from conflicting with anything
+else in your global site-packages.
+
+We recommend [`uv`](https://docs.astral.sh/uv/) — `uv tool install` puts
+the `mempalace` CLI in an isolated environment on your PATH:
+
+```bash
+uv tool install mempalace
+mempalace init ~/projects/myapp
+```
+
+[`pipx`](https://pipx.pypa.io/) works the same way if you prefer it:
+`pipx install mempalace`.
+
+Prefer plain `pip` only inside an activated virtualenv where you
+explicitly want `import mempalace` available:
+
+```bash
+python -m venv .venv &amp;&amp; source .venv/bin/activate
+pip install mempalace
+```
+
+### Android / Termux
+
+Native Termux installation is not currently supported because compiled
+dependencies such as ChromaDB and ONNX Runtime publish Linux wheels, not
+Android wheels. Android ARM64 users can run the regular Linux packages in an
+isolated Debian PRoot container instead. See the
+[Termux installation guide](website/guide/termux.md) for the tested setup and
+an argv-preserving launcher.
+
+### Docker
+
+A container image is also available for running the MCP server or the CLI
+without a local Python toolchain. Multi-arch (amd64 + arm64), so it runs
+natively on Apple Silicon:
+
+```bash
+docker pull ghcr.io/mempalace/mempalace:latest
+```
+
+Everything persists under `/data` — palace, config, and the cached embedding
+model — so mount a volume there and reuse it across runs:
+
+```bash
+# MCP server over stdio — note the `-i` flag (JSON-RPC needs stdin)
+docker run -i --rm -v mempalace-data:/data ghcr.io/mempalace/mempalace
+
+# Run any CLI command instead. The container only sees what you mount, so
+# mount the directory you want to mine — read-only is enough, mining never
+# writes to the source.
+docker run --rm -v mempalace-data:/data -v /path/to/project:/work:ro \
+  ghcr.io/mempalace/mempalace mine /work
+docker run --rm -v mempalace-data:/data ghcr.io/mempalace/mempalace search &quot;why GraphQL&quot;
+```
+
+The first command that needs embeddings downloads the model into `/data`
+(~80 MB for the default `minilm`, ~300 MB for `embeddinggemma`). It is a
+one-off as long as the volume persists, but it does mean the first call is
+slow and needs network — worth knowing before assuming a hung container.
+
+Wire it into an MCP client (e.g. Claude Code) as a stdio server. Mount
+anything you want the server to be able to mine — it cannot reach your
+transcripts otherwise:
+
+```json
+{
+  &quot;mcpServers&quot;: {
+    &quot;mempalace&quot;: {
+      &quot;command&quot;: &quot;docker&quot;,
+      &quot;args&quot;: [
+        &quot;run&quot;, &quot;-i&quot;, &quot;--rm&quot;,
+        &quot;-v&quot;, &quot;mempalace-data:/data&quot;,
+        &quot;-v&quot;, &quot;/absolute/path/to/.claude/projects:/transcripts:ro&quot;,
+        &quot;ghcr.io/mempalace/mempalace&quot;
+      ]
+    }
+  }
+}
+```
+
+Use a real absolute path there — `~` and `$HOME` are not expanded by every
+MCP client. Paths are container paths from then on: mine `/transcripts`, not
+`~/.claude/projects`.
+
+**Mount permissions on Linux.** The image runs as uid 1000 and bind mounts
+keep their host ownership, so a mounted directory has to be readable by that
+uid — an ordinary `0755` checkout is fine, a `0700` directory is not, and the
+failure surfaces as `PermissionError: [Errno 13]` rather than anything about
+Docker. Docker Desktop maps uids on macOS and Windows, so this only bites on
+Linux. Do **not** work around it with `--user`: `/data` is owned by uid 1000
+inside the image, so another uid cannot write the palace at all.
+
+`docker compose run --rm mcp` works too (see `docker-compose.yml`), and
+`deploy/docker-compose.server.yml` stands up the team server. To build the
+image yourself instead of pulling — required for the GPU variant, which is not
+published:
+
+```bash
+docker build -t mempalace .                                  # CPU
+docker build --build-arg EXTRAS=&quot;extract,spellcheck&quot; -t mempalace .
+docker build -f Dockerfile.gpu -t mempalace:gpu .            # CUDA; run with --gpus all
+```
+
+The GPU image is x86_64-only: `onnxruntime-gpu` publishes no aarch64 Linux
+wheels, so that last build fails on an ARM host (including Apple Silicon) with
+a dependency-resolution error rather than an obvious one.
+
+Note that a build from a clone uses whatever branch you checked out; `develop`
+is the default branch, so pull the published image if you want the released
+version.
+
+## Storage backends
+
+ChromaDB is the default and needs no configuration. MemPalace also ships a
+pluggable backend contract, exercised across deliberately different substrates
+so the contract is never accidentally shaped around one vendor. Every
+non-default backend is opt-in.
+
+| Backend | Mode | Install | Namespaces | Lexical | Configure with |
+| ------- | ---- | ------- | :--------: | :-----: | -------------- |
+| `chroma` _(default)_ | Local (embedded) | bundled | – | ✓ | – |
+| `sqlite_exact` | Local (exact NumPy) | bundled | – | ✓ | – |
+| `rust_exact` | Local (native vectors) | wheel / compiled | – | ✓ | – |
+| `milvus` | Local (Lite) · Server opt-in | `mempalace[milvus]` | ✓ | ✓ | `MEMPALACE_MILVUS_URI` |
+| `qdrant` | Server (REST) | bundled | ✓ | ✓ | `MEMPALACE_QDRANT_URL` |
+| `pgvector` | Server (Postgres) | `mempalace[pgvector]` | ✓ | ✓ | `MEMPALACE_PGVECTOR_DSN` |
+
+Select with `--backend &lt;name&gt;`, `MEMPALACE_BACKEND=&lt;name&gt;`, or
+`&quot;backend&quot;: &quot;&lt;name&gt;&quot;` in `config.json`. `rust_exact` uses the exact same `sqlite_exact.sqlite3` file on disk as `sqlite_exact` with zero data migration. See [native installation and vector CLI usage](crates/README.md) for the separately distributed wheel and executables.
+
+### Native vector search
+
+`rust_exact` and the standalone `mempalace-native` CLI scan the same `sqlite_exact` database with a native Rust engine. The `rust_exact` adapter falls back to the Python backend for complex filters, requests for returned embeddings, and installs without the native extension; the `mempalace-native` executable is Rust-only and has no Python fallback. No benchmark figures are published for this release; `mempalace-native bench --db &lt;sqlite_exact.sqlite3&gt;` measures it on your own data. See [`crates/`](crates/) for the core workspace, PyO3 bindings, and native CLI.
+
+## Quickstart
+
+```bash
+# Mine content into the palace
+mempalace mine ~/projects/myapp                    # project files
+mempalace mine ~/.claude/projects/ --mode convos   # Claude Code sessions (scope with --wing per project)
+
+# Search
+mempalace search &quot;why did we switch to GraphQL&quot;
+
+# Load context for a new session
+mempalace wake-up
+
+# Score how well organized the palace is (read-only, safe while the MCP server runs)
+mempalace audit
+```
+
+For Claude Code, Gemini CLI, [Antigravity](https://mempalaceofficial.com/guide/antigravity.html),
+MCP-compatible tools, and local models, see
+[mempalaceofficial.com/guide/getting-started](https://mempalaceofficial.com/guide/getting-started.html).
+
+---
+
+## Benchmarks
+
+All numbers below are reproducible from this repository with the commands
+in [`benchmarks/BENCHMARKS.md`](benchmarks/BENCHMARKS.md). Full
+per-question result files are committed under `benchmarks/results_*`.
+
+**LongMemEval — retrieval recall (R@5, 500 questions):**
+
+| Mode | R@5 | LLM required |
+|---|---|---|
+| Raw (semantic search, no heuristics, no LLM) | **96.6%** | None |
+| Hybrid v4, held-out 450q (tuned on 50 dev, not seen during training) | **98.4%** | None |
+| Hybrid v4 + LLM rerank (full 500) | ≥99% | Any capable model |
+
+The raw 96.6% requires no API key, no cloud, and no LLM at any stage. The
+hybrid pipeline adds keyword boosting, temporal-proximity boosting, and
+preference-pattern extraction; the held-out 98.4% is the honest
+generalisable figure.
+
+The rerank pipeline promotes the best candidate out of the top-20
+retrieved sessions using an LLM reader. It works with any reasonably
+capable model — we have reproduced it with Claude Haiku, Claude Sonnet,
+and minimax-m2.7 via Ollama Cloud (no Anthropic dependency). The gap
+between raw and reranked is model-agnostic; we do not headline a &quot;100%&quot;
+number because the last 0.6% was reached by inspecting specific wrong
+answers, which `benchmarks/BENCHMARKS.md` flags as teaching to the test.
+
+**Other benchmarks (full results in [`benchmarks/BENCHMARKS.md`](benchmarks/BENCHMARKS.md)):**
+
+| Benchmark | Metric | Score | Notes |
+|---|---|---|---|
+| LoCoMo (session, top-10, no rerank) | R@10 | 60.3% | 1,986 questions |
+| LoCoMo (hybrid v5, top-10, no rerank) | R@10 | 88.9% | Same set |
+| ConvoMem (all categories, 250 items) | Avg recall | 92.9% | 50 per category |
+| MemBench (ACL 2025, 8,500 items) | R@5 | 80.3% | All categories |
+
+We deliberately do not include a side-by-side comparison against Mem0,
+Mastra, Hindsight, Supermemory, or Zep. Those projects publish different
+metrics on different splits, and placing retrieval recall next to
+end-to-end QA accuracy is not an honest comparison. See each project&#039;s
+own research page for their published numbers.
+
+**Reproducing every result:**
+
+```bash
+git clone https://github.com/MemPalace/mempalace.git
+cd mempalace
+uv sync --extra dev   # or: pip install -e &quot;.[dev]&quot;
+# see benchmarks/README.md for dataset download commands
+uv run python benchmarks/longmemeval_bench.py /path/to/longmemeval_s_cleaned.json
+```
+
+---
+
+## Knowledge graph
+
+MemPalace includes a temporal entity-relationship graph with validity
+windows — add, query, invalidate, timeline — backed by local SQLite.
+Usage and tool reference:
+[mempalaceofficial.com/concepts/knowledge-graph](https://mempalaceofficial.com/concepts/knowledge-graph.html).
+
+## MCP server
+
+47 MCP tools cover palace reads/writes, knowledge-graph operations,
+cross-wing navigation, drawer management, agent diaries, and agent
+coordination (logstream events + artifact handoffs). Installation
+and the full tool list:
+[mempalaceofficial.com/reference/mcp-tools](https://mempalaceofficial.com/reference/mcp-tools.html).
+
+## Agents
+
+Each specialist agent gets its own wing and diary in the palace.
+Discoverable at runtime via `mempalace_list_agents` — no bloat in your
+system prompt:
+[mempalaceofficial.com/concepts/agents](https://mempalaceofficial.com/concepts/agents.html).
+
+## Auto-save hooks
+
+Auto-save hooks for **Claude Code, Codex CLI, and Cursor IDE** save
+periodically and before context compression:
+
+- Claude Code + Codex →
+  [mempalaceofficial.com/guide/hooks](https://mempalaceofficial.com/guide/hooks.html)
+- Cursor IDE (adds session-start recall and a transcript snapshot before
+  compaction) →
+  [mempalaceofficial.com/guide/cursor-hooks](https://mempalaceofficial.com/guide/cursor-hooks.html)
+
+If you are installing under time pressure, start with the
+[Claude Code retention setup checklist](https://mempalaceofficial.com/guide/claude-code-retention.html):
+wire the hooks, back up existing JSONL transcripts, and backfill them with
+`mempalace mine ~/.claude/projects/ --mode convos`.
+
+For per-message recall on top of the file-level chunks the hooks produce,
+run `mempalace sweep &lt;transcript-dir&gt;` periodically — it stores one
+verbatim drawer per user/assistant message, idempotent and resume-safe.
+
+---
+
+## Requirements
+
+- Python 3.10+
+- A vector-store backend (ChromaDB by default)
+- ~300 MB disk for the embedding model. Pick it with `mempalace init --embedding-model`: `embeddinggemma` (embeddinggemma-300m, multilingual, 100+ languages, recommended) or `minilm` (all-MiniLM-L6-v2, English-only, ~30 MB). See the docstring at [`mempalace/embedding.py`](mempalace/embedding.py) for details and migration notes.
+- Optional — compute embeddings on a server instead of locally. Set `embedding_model: &quot;openai-compat&quot;` in `~/.mempalace/config.json` together with `embedding_api_url` / `embedding_api_model` (and `embedding_api_key` if the server needs auth) to use any OpenAI-compatible `/v1/embeddings` endpoint — LM Studio, llama.cpp, vLLM, Ollama&#039;s OpenAI shim, or a self-hosted server (e.g. a larger multilingual or GPU-served embedder). Each key is overridable via the matching `MEMPALACE_EMBEDDING_API_*` env var. When the endpoint is on your machine or LAN, no content leaves your network. Switching to it requires `mempalace repair rebuild-index` (different vector space).
+
+For GPU setup, see the [model/device support table](website/guide/configuration.md#embedding-models-and-devices).
+On Apple Silicon, CPU is expected for MiniLM and EmbeddingGemma ONNX: MiniLM
+disables CoreML, while EmbeddingGemma excludes it from automatic selection to
+avoid invalid vectors. Experimental [EmbeddingGemma 2](docs/embeddinggemma2.md)
+supports PyTorch MPS with health checks and CPU fallback. Changing models on an
+existing palace requires re-embedding; changing only the device does not.
+
+No API key is required for the core benchmark path.
+
+## Docs
+
+- Getting started → [mempalaceofficial.com/guide/getting-started](https://mempalaceofficial.com/guide/getting-started.html)
+- CLI reference → [mempalaceofficial.com/reference/cli](https://mempalaceofficial.com/reference/cli.html)
+- Python API → [mempalaceofficial.com/reference/python-api](https://mempalaceofficial.com/reference/python-api.html)
+- Full benchmark methodology → [benchmarks/BENCHMARKS.md](benchmarks/BENCHMARKS.md)
+- Release notes → [CHANGELOG.md](CHANGELOG.md)
+- Corrections and public notices → [docs/HISTORY.md](docs/HISTORY.md)
+
+## Contributing
+
+PRs welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
+&lt;!-- Link Definitions --&gt;
+[version-shield]: https://img.shields.io/badge/version-3.12.0-4dc9f6?style=flat-square&amp;labelColor=0a0e14
+[release-link]: https://github.com/MemPalace/mempalace/releases
+[python-shield]: https://img.shields.io/badge/python-3.10+-7dd8f8?style=flat-square&amp;labelColor=0a0e14&amp;logo=python&amp;logoColor=7dd8f8
+[python-link]: https://www.python.org/
+[license-shield]: https://img.shields.io/badge/license-MIT-b0e8ff?style=flat-square&amp;labelColor=0a0e14
+[license-link]: https://github.com/MemPalace/mempalace/blob/main/LICENSE
+[discord-shield]: https://img.shields.io/badge/discord-join-5865F2?style=flat-square&amp;labelColor=0a0e14&amp;logo=discord&amp;logoColor=5865F2
+[discord-link]: https://discord.com/invite/ycTQQCu6kn
+</pre>
+          ]]></content:encoded>
+            <category>Python</category>
+        </item>
+        <item>
+            <title><![CDATA[Wan-Video/Wan2.1]]></title>
+            <link>https://github.com/Wan-Video/Wan2.1</link>
+            <guid>https://github.com/Wan-Video/Wan2.1</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:14 GMT</pubDate>
+            <description><![CDATA[Wan: Open and Advanced Large-Scale Video Generative Models]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/Wan-Video/Wan2.1">Wan-Video/Wan2.1</a></h1>
+            <p>Wan: Open and Advanced Large-Scale Video Generative Models</p>
+            <p>Language: Python</p>
+            <p>Stars: 17,723</p>
+            <p>Forks: 4,294</p>
+            <p>Stars today: 51 stars today</p>
+            <h2>README</h2><pre># Wan2.1
+
+&lt;p align=&quot;center&quot;&gt;
+    &lt;img src=&quot;assets/logo.png&quot; width=&quot;400&quot;/&gt;
+&lt;p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+    💜 &lt;a href=&quot;https://wan.video&quot;&gt;&lt;b&gt;Wan&lt;/b&gt;&lt;/a&gt; &amp;nbsp&amp;nbsp ｜ &amp;nbsp&amp;nbsp 🖥️ &lt;a href=&quot;https://github.com/Wan-Video/Wan2.1&quot;&gt;GitHub&lt;/a&gt; &amp;nbsp&amp;nbsp  | &amp;nbsp&amp;nbsp🤗 &lt;a href=&quot;https://huggingface.co/Wan-AI/&quot;&gt;Hugging Face&lt;/a&gt;&amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp🤖 &lt;a href=&quot;https://modelscope.cn/organization/Wan-AI&quot;&gt;ModelScope&lt;/a&gt;&amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp 📑 &lt;a href=&quot;https://arxiv.org/abs/2503.20314&quot;&gt;Technical Report&lt;/a&gt; &amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp 📑 &lt;a href=&quot;https://wan.video/welcome?spm=a2ty_o02.30011076.0.0.6c9ee41eCcluqg&quot;&gt;Blog&lt;/a&gt; &amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp💬 &lt;a href=&quot;https://gw.alicdn.com/imgextra/i2/O1CN01tqjWFi1ByuyehkTSB_!!6000000000015-0-tps-611-1279.jpg&quot;&gt;WeChat Group&lt;/a&gt;&amp;nbsp&amp;nbsp | &amp;nbsp&amp;nbsp 📖 &lt;a href=&quot;https://discord.gg/AKNgpMK4Yj&quot;&gt;Discord&lt;/a&gt;&amp;nbsp&amp;nbsp
+&lt;br&gt;
+
+-----
+
+[**Wan: Open and Advanced Large-Scale Video Generative Models**](https://arxiv.org/abs/2503.20314) &lt;be&gt;
+
+In this repository, we present **Wan2.1**, a comprehensive and open suite of video foundation models that pushes the boundaries of video generation. **Wan2.1** offers these key features:
+- 👍 **SOTA Performance**: **Wan2.1** consistently outperforms existing open-source models and state-of-the-art commercial solutions across multiple benchmarks.
+- 👍 **Supports Consumer-grade GPUs**: The T2V-1.3B model requires only 8.19 GB VRAM, making it compatible with almost all consumer-grade GPUs. It can generate a 5-second 480P video on an RTX 4090 in about 4 minutes (without optimization techniques like quantization). Its performance is even comparable to some closed-source models.
+- 👍 **Multiple Tasks**: **Wan2.1** excels in Text-to-Video, Image-to-Video, Video Editing, Text-to-Image, and Video-to-Audio, advancing the field of video generation.
+- 👍 **Visual Text Generation**: **Wan2.1** is the first video model capable of generating both Chinese and English text, featuring robust text generation that enhances its practical applications.
+- 👍 **Powerful Video VAE**: **Wan-VAE** delivers exceptional efficiency and performance, encoding and decoding 1080P videos of any length while preserving temporal information, making it an ideal foundation for video and image generation.
+
+## Video Demos
+
+&lt;div align=&quot;center&quot;&gt;
+  &lt;video src=&quot;https://github.com/user-attachments/assets/4aca6063-60bf-4953-bfb7-e265053f49ef&quot; width=&quot;70%&quot; poster=&quot;&quot;&gt; &lt;/video&gt;
+&lt;/div&gt;
+
+## 🔥 Latest News!!
+
+* May 14, 2025: 👋 We introduce **Wan2.1** [VACE](https://github.com/ali-vilab/VACE), an all-in-one model for video creation and editing, along with its [inference code](#run-vace), [weights](#model-download), and [technical report](https://arxiv.org/abs/2503.07598)!
+* Apr 17, 2025: 👋 We introduce **Wan2.1** [FLF2V](#run-first-last-frame-to-video-generation) with its inference code and weights!
+* Mar 21, 2025: 👋 We are excited to announce the release of the **Wan2.1** [technical report](https://files.alicdn.com/tpsservice/5c9de1c74de03972b7aa657e5a54756b.pdf). We welcome discussions and feedback!
+* Mar 3, 2025: 👋 **Wan2.1**&#039;s T2V and I2V have been integrated into Diffusers ([T2V](https://huggingface.co/docs/diffusers/main/en/api/pipelines/wan#diffusers.WanPipeline) | [I2V](https://huggingface.co/docs/diffusers/main/en/api/pipelines/wan#diffusers.WanImageToVideoPipeline)). Feel free to give it a try!
+* Feb 27, 2025: 👋 **Wan2.1** has been integrated into [ComfyUI](https://comfyanonymous.github.io/ComfyUI_examples/wan/). Enjoy!
+* Feb 25, 2025: 👋 We&#039;ve released the inference code and weights of **Wan2.1**.
+
+## Community Works
+If your work has improved **Wan2.1** and you would like more people to see it, please inform us.
+- [Helios](https://github.com/PKU-YuanGroup/Helios), a breakthrough video generation model base on **Wan2.1** that achieves minute-scale, high-quality video synthesis at 19.5 FPS on a single H100 GPU (about 10 FPS on a single Ascend NPU) —without relying on conventional long video anti-drifting strategies or standard video acceleration techniques. Visit their [webpage](https://pku-yuangroup.github.io/Helios-Page/) for more details.
+- [Video-As-Prompt](https://github.com/bytedance/Video-As-Prompt), the first unified semantic-controlled video generation model based on **Wan2.1-14B-I2V** with a Mixture-of-Transformers architecture and in-context controls (e.g., concept, style, motion, camera). Refer to the [project page](https://bytedance.github.io/Video-As-Prompt/) for more examples.
+- [LightX2V](https://github.com/ModelTC/LightX2V), a lightweight and efficient video generation framework that integrates **Wan2.1** and **Wan2.2**, supports multiple engineering acceleration techniques for fast inference, which can run on RTX 5090 and RTX 4060 (8GB VRAM).
+- [DriVerse](https://github.com/shalfun/DriVerse), an autonomous driving world model based on **Wan2.1-14B-I2V**, generates future driving videos conditioned on any scene frame and given trajectory. Refer to the [project page](https://github.com/shalfun/DriVerse/tree/main) for more examples.
+- [Training-Free-WAN-Editing](https://github.com/KyujinHan/Awesome-Training-Free-WAN2.1-Editing), built on **Wan2.1-T2V-1.3B**, allows training-free video editing with image-based training-free methods, such as [FlowEdit](https://arxiv.org/abs/2412.08629) and [FlowAlign](https://arxiv.org/abs/2505.23145).
+- [Wan-Move](https://github.com/ali-vilab/Wan-Move), accepted to NeurIPS 2025, a framework that brings **Wan2.1-I2V-14B** to SOTA fine-grained, point-level motion control! Refer to [their project page](https://wan-move.github.io/) for more information.
+- [EchoShot](https://github.com/JoHnneyWang/EchoShot), a native multi-shot portrait video generation model based on **Wan2.1-T2V-1.3B**, allows generation of multiple video clips featuring the same character as well as highly flexible content controllability. Refer to [their project page](https://johnneywang.github.io/EchoShot-webpage/) for more information.
+- [AniCrafter](https://github.com/MyNiuuu/AniCrafter), a human-centric animation model based on **Wan2.1-14B-I2V**, controls the Video Diffusion Models with 3DGS Avatars to insert and animate anyone into any scene following given motion sequences. Refer to the [project page](https://myniuuu.github.io/AniCrafter) for more examples.
+- [HyperMotion](https://vivocameraresearch.github.io/hypermotion/), a human image animation framework based on **Wan2.1**, addresses the challenge of generating complex human body motions in pose-guided animation. Refer to [their website](https://vivocameraresearch.github.io/magictryon/) for more examples.
+- [MagicTryOn](https://vivocameraresearch.github.io/magictryon/), a video virtual try-on framework built upon **Wan2.1-14B-I2V**, addresses the limitations of existing models in expressing garment details and maintaining dynamic stability during human motion. Refer to [their website](https://vivocameraresearch.github.io/magictryon/) for more examples.
+- [ATI](https://github.com/bytedance/ATI), built on **Wan2.1-I2V-14B**, is a trajectory-based motion-control framework that unifies object, local, and camera movements in video generation. Refer to [their website](https://anytraj.github.io/) for more examples.
+- [Phantom](https://github.com/Phantom-video/Phantom) has developed a unified video generation framework for single and multi-subject references based on both **Wan2.1-T2V-1.3B** and **Wan2.1-T2V-14B**. Please refer to [their examples](https://github.com/Phantom-video/Phantom).
+- [UniAnimate-DiT](https://github.com/ali-vilab/UniAnimate-DiT), based on **Wan2.1-14B-I2V**, has trained a Human image animation model and has open-sourced the inference and training code. Feel free to enjoy it!
+- [CFG-Zero](https://github.com/WeichenFan/CFG-Zero-star) enhances **Wan2.1** (covering both T2V and I2V models) from the perspective of CFG.
+- [TeaCache](https://github.com/ali-vilab/TeaCache) now supports **Wan2.1** acceleration, capable of increasing speed by approximately 2x. Feel free to give it a try!
+- [DiffSynth-Studio](https://github.com/modelscope/DiffSynth-Studio) provides more support for **Wan2.1**, including video-to-video, FP8 quantization, VRAM optimization, LoRA training, and more. Please refer to [their examples](https://github.com/modelscope/DiffSynth-Studio/tree/main/examples/wanvideo).
+
+
+## 📑 Todo List
+- Wan2.1 Text-to-Video
+    - [x] Multi-GPU Inference code of the 14B and 1.3B models
+    - [x] Checkpoints of the 14B and 1.3B models
+    - [x] Gradio demo
+    - [x] ComfyUI integration
+    - [x] Diffusers integration
+    - [ ] Diffusers + Multi-GPU Inference
+- Wan2.1 Image-to-Video
+    - [x] Multi-GPU Inference code of the 14B model
+    - [x] Checkpoints of the 14B model
+    - [x] Gradio demo
+    - [x] ComfyUI integration
+    - [x] Diffusers integration
+    - [ ] Diffusers + Multi-GPU Inference
+- Wan2.1 First-Last-Frame-to-Video
+    - [x] Multi-GPU Inference code of the 14B model
+    - [x] Checkpoints of the 14B model
+    - [x] Gradio demo
+    - [ ] ComfyUI integration
+    - [ ] Diffusers integration
+    - [ ] Diffusers + Multi-GPU Inference
+- Wan2.1 VACE
+    - [x] Multi-GPU Inference code of the 14B and 1.3B models
+    - [x] Checkpoints of the 14B and 1.3B models
+    - [x] Gradio demo
+    - [x] ComfyUI integration
+    - [ ] Diffusers integration
+    - [ ] Diffusers + Multi-GPU Inference
+
+## Quickstart
+
+#### Installation
+Clone the repo:
+```sh
+git clone https://github.com/Wan-Video/Wan2.1.git
+cd Wan2.1
+```
+
+Install dependencies:
+```sh
+# Ensure torch &gt;= 2.4.0
+pip install -r requirements.txt
+```
+
+
+#### Model Download
+
+| Models       | Download Link                                                                                                                                           |    Notes                      |
+|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
+| T2V-14B      | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-T2V-14B)      🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-T2V-14B)             | Supports both 480P and 720P
+| I2V-14B-720P | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-720P)    🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-I2V-14B-720P)     | Supports 720P
+| I2V-14B-480P | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-I2V-14B-480P)    🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-I2V-14B-480P)     | Supports 480P
+| T2V-1.3B     | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-T2V-1.3B)     🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-T2V-1.3B)            | Supports 480P
+| FLF2V-14B    | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-FLF2V-14B-720P)     🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-FLF2V-14B-720P) | Supports 720P
+| VACE-1.3B    | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B)     🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-VACE-1.3B)          | Supports 480P
+| VACE-14B     | 🤗 [Huggingface](https://huggingface.co/Wan-AI/Wan2.1-VACE-14B)     🤖 [ModelScope](https://www.modelscope.cn/models/Wan-AI/Wan2.1-VACE-14B)        | Supports both 480P and 720P
+
+&gt; 💡Note: 
+&gt; * The 1.3B model is capable of generating videos at 720P resolution. However, due to limited training at this resolution, the results are generally less stable compared to 480P. For optimal performance, we recommend using 480P resolution. 
+&gt; * For the first-last frame to video generation, we train our model primarily on Chinese text-video pairs. Therefore, we recommend using Chinese prompt to achieve better results.
+
+
+Download models using huggingface-cli:
+``` sh
+pip install &quot;huggingface_hub[cli]&quot;
+huggingface-cli download Wan-AI/Wan2.1-T2V-14B --local-dir ./Wan2.1-T2V-14B
+```
+
+Download models using modelscope-cli:
+``` sh
+pip install modelscope
+modelscope download Wan-AI/Wan2.1-T2V-14B --local_dir ./Wan2.1-T2V-14B
+```
+#### Run Text-to-Video Generation
+
+This repository supports two Text-to-Video models (1.3B and 14B) and two resolutions (480P and 720P). The parameters and configurations for these models are as follows:
+
+&lt;table&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th rowspan=&quot;2&quot;&gt;Task&lt;/th&gt;
+            &lt;th colspan=&quot;2&quot;&gt;Resolution&lt;/th&gt;
+            &lt;th rowspan=&quot;2&quot;&gt;Model&lt;/th&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;th&gt;480P&lt;/th&gt;
+            &lt;th&gt;720P&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;t2v-14B&lt;/td&gt;
+            &lt;td style=&quot;color: green;&quot;&gt;✔️&lt;/td&gt;
+            &lt;td style=&quot;color: green;&quot;&gt;✔️&lt;/td&gt;
+            &lt;td&gt;Wan2.1-T2V-14B&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;t2v-1.3B&lt;/td&gt;
+            &lt;td style=&quot;color: green;&quot;&gt;✔️&lt;/td&gt;
+            &lt;td style=&quot;color: red;&quot;&gt;❌&lt;/td&gt;
+            &lt;td&gt;Wan2.1-T2V-1.3B&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+
+
+##### (1) Without Prompt Extension
+
+To facilitate implementation, we will start with a basic version of the inference process that skips the [prompt extension](#2-using-prompt-extention) step.
+
+- Single-GPU inference
+
+``` sh
+python generate.py  --task t2v-14B --size 1280*720 --ckpt_dir ./Wan2.1-T2V-14B --prompt &quot;Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.&quot;
+```
+
+If you encounter OOM (Out-of-Memory) issues, you can use the `--offload_model True` and `--t5_cpu` options to reduce GPU memory usage. For example, on an RTX 4090 GPU:
+
+``` sh
+python generate.py  --task t2v-1.3B --size 832*480 --ckpt_dir ./Wan2.1-T2V-1.3B --offload_model True --t5_cpu --sample_shift 8 --sample_guide_scale 6 --prompt &quot;Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.&quot;
+```
+
+&gt; 💡Note: If you are using the `T2V-1.3B` model, we recommend setting the parameter `--sample_guide_scale 6`. The `--sample_shift parameter` can be adjusted within the range of 8 to 12 based on the performance.
+
+
+- Multi-GPU inference using FSDP + xDiT USP
+
+  We use FSDP and [xDiT](https://github.com/xdit-project/xDiT) USP to accelerate  inference.
+
+  * Ulysess Strategy
+
+    If you want to use [`Ulysses`](https://arxiv.org/abs/2309.14509) strategy, you should set `--ulysses_size $GPU_NUMS`. Note that the `num_heads` should be divisible by `ulysses_size` if you wish to use `Ulysess` strategy. For the 1.3B model, the `num_heads` is `12` which can&#039;t be divided by 8 (as most multi-GPU machines have 8 GPUs). Therefore, it is recommended to use `Ring Strategy` instead.
+
+  * Ring Strategy
+
+    If you want to use [`Ring`](https://arxiv.org/pdf/2310.01889) strategy, you should set `--ring_size $GPU_NUMS`. Note that the `sequence length` should be divisible by `ring_size` when using the `Ring` strategy.
+
+  Of course, you can also combine the use of `Ulysses` and `Ring` strategies.
+
+
+``` sh
+pip install &quot;xfuser&gt;=0.4.1&quot;
+torchrun --nproc_per_node=8 generate.py --task t2v-14B --size 1280*720 --ckpt_dir ./Wan2.1-T2V-14B --dit_fsdp --t5_fsdp --ulysses_size 8 --prompt &quot;Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage.&quot;
+```
+
+
+##### (2) Using Prompt Extension
+
+Extending the prompts can effectively enrich the details in the generated videos, further enhancing the video quality. Therefore, we recommend enabling prompt extension. We provide the following two methods for prompt extension:
+
+- Use the Dashscope API for extension.
+  - Apply for a `dashscope.api_key` in advance ([EN](https://www.alibabacloud.com/help/en/model-studio/getting-started/first-api-call-to-qwen) | [CN](https://help.aliyun.com/zh/model-studio/getting-started/first-api-call-to-qwen)).
+  - Configure the environment variable `DASH_API_KEY` to specify the Dashscope API key. For users of Alibaba Cloud&#039;s international site, you also need to set the environment variable `DASH_API_URL` to &#039;https://dashscope-intl.aliyuncs.com/api/v1&#039;. For more detailed instructions, please refer to the [dashscope document](https://www.alibabacloud.com/help/en/model-studio/developer-reference/use-qwen-by-calling-api?spm=a2c63.p38356.0.i1).
+  - Use the `qwen-plus` model for text-to-video tasks and `qwen-vl-max` for image-to-video tasks.
+  - You can modify the model used for extension with the parameter `--prompt_extend_model`. For example:
+```sh
+DASH_API_KEY=your_key python generate.py  --task t2v-14B --size 1280*720 --ckpt_dir ./Wan2.1-T2V-14B --prompt &quot;Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage&quot; --use_prompt_extend --prompt_extend_method &#039;dashscope&#039; --prompt_extend_target_lang &#039;zh&#039;
+```
+
+- Using a local model for extension.
+
+  - By default, the Qwen model on HuggingFace is used for this extension. Users can choose Qwen models or other models based on the available GPU memory size.
+  - For text-to-video tasks, you can use models like `Qwen/Qwen2.5-14B-Instruct`, `Qwen/Qwen2.5-7B-Instruct` and `Qwen/Qwen2.5-3B-Instruct`.
+  - For image-to-video or first-last-frame-to-video tasks, you can use models like `Qwen/Qwen2.5-VL-7B-Instruct` and `Qwen/Qwen2.5-VL-3B-Instruct`.
+  - Larger models generally provide better extension results but require more GPU memory.
+  - You can modify the model used for extension with the parameter `--prompt_extend_model` , allowing you to specify either a local model path or a Hugging Face model. For example:
+
+``` sh
+python generate.py  --task t2v-14B --size 1280*720 --ckpt_dir ./Wan2.1-T2V-14B --prompt &quot;Two anthropomorphic cats in comfy boxing gear and bright gloves fight intensely on a spotlighted stage&quot; --use_prompt_extend --prompt_extend_method &#039;local_qwen&#039; --prompt_extend_target_lang &#039;zh&#039;
+```
+
+
+##### (3) Running with Diffusers
+
+You can easily inference **Wan2.1**-T2V using Diffusers with the following command:
+``` python
+import torch
+from diffusers.utils import export_to_video
+from diffusers import AutoencoderKLWan, WanPipeline
+from diffusers.schedulers.scheduling_unipc_multistep import UniPCMultistepScheduler
+
+# Available models: Wan-AI/Wan2.1-T2V-14B-Diffusers, Wan-AI/Wan2.1-T2V-1.3B-Diffusers
+model_id = &quot;Wan-AI/Wan2.1-T2V-14B-Diffusers&quot;
+vae = AutoencoderKLWan.from_pretrained(model_id, subfolder=&quot;vae&quot;, torch_dtype=torch.float32)
+flow_shift = 5.0 # 5.0 for 720P, 3.0 for 480P
+scheduler = UniPCMultistepScheduler(prediction_type=&#039;flow_prediction&#039;, use_flow_sigmas=True, num_train_timesteps=1000, flow_shift=flow_shift)
+pipe = WanPipeline.from_pretrained(model_id, vae=vae, torch_dtype=torch.bfloat16)
+pipe.scheduler = scheduler
+pipe.to(&quot;cuda&quot;)
+
+prompt = &quot;A cat and a dog baking a cake together in a kitchen. The cat is carefully measuring flour, while the dog is stirring the batter with a wooden spoon. The kitchen is cozy, with sunlight streaming through the window.&quot;
+negative_prompt = &quot;Bright tones, overexposed, static, blurred details, subtitles, style, works, paintings, images, static, overall gray, worst quality, low quality, JPEG compression residue, ugly, incomplete, extra fingers, poorly drawn hands, poorly drawn faces, deformed, disfigured, misshapen limbs, fused fingers, still picture, messy background, three legs, many people in the background, walking backwards&quot;
+
+output = pipe(
+     prompt=prompt,
+     negative_prompt=negative_prompt,
+     height=720,
+     width=1280,
+     num_frames=81,
+     guidance_scale=5.0,
+    ).frames[0]
+export_to_video(output, &quot;output.mp4&quot;, fps=16)
+```
+&gt; 💡Note: Please note that this example does not integrate Prompt Extension and distributed inference. We will soon update with the integrated prompt extension and multi-GPU version of Diffusers.
+
+
+##### (4) Running local gradio
+
+``` sh
+cd gradio
+# if one uses dashscope’s API for prompt extension
+DASH_API_KEY=your_key python t2v_14B_singleGPU.py --prompt_extend_method &#039;dashscope&#039; --ckpt_dir ./Wan2.1-T2V-14B
+
+# if one uses a local model for prompt extension
+python t2v_14B_singleGPU.py --prompt_extend_method &#039;local_qwen&#039; --ckpt_dir ./Wan2.1-T2V-14B
+```
+
+
+
+#### R
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Python</category>
         </item>
@@ -398,14 +1600,14 @@ Upstream licenses and attribution notices remain applicable; see
             <title><![CDATA[jamwithai/production-agentic-rag-course]]></title>
             <link>https://github.com/jamwithai/production-agentic-rag-course</link>
             <guid>https://github.com/jamwithai/production-agentic-rag-course</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:46 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:03:13 GMT</pubDate>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/jamwithai/production-agentic-rag-course">jamwithai/production-agentic-rag-course</a></h1>
             <p></p>
             <p>Language: Python</p>
-            <p>Stars: 10,883</p>
-            <p>Forks: 2,352</p>
-            <p>Stars today: 173 stars today</p>
+            <p>Stars: 11,145</p>
+            <p>Forks: 2,376</p>
+            <p>Stars today: 374 stars today</p>
             <h2>README</h2><pre># The Mother of AI Project
 ## Phase 1 RAG Systems: arXiv Paper Curator
 
@@ -855,1562 +2057,18 @@ cp .env.example .env
             <category>Python</category>
         </item>
         <item>
-            <title><![CDATA[vllm-project/vllm-ascend]]></title>
-            <link>https://github.com/vllm-project/vllm-ascend</link>
-            <guid>https://github.com/vllm-project/vllm-ascend</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:45 GMT</pubDate>
-            <description><![CDATA[Community maintained hardware plugin for vLLM on Huawei Ascend]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/vllm-project/vllm-ascend">vllm-project/vllm-ascend</a></h1>
-            <p>Community maintained hardware plugin for vLLM on Huawei Ascend</p>
-            <p>Language: Python</p>
-            <p>Stars: 3,357</p>
-            <p>Forks: 3,055</p>
-            <p>Stars today: 6 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-dark.png&quot;&gt;
-    &lt;img alt=&quot;vllm-ascend&quot; src=&quot;https://raw.githubusercontent.com/vllm-project/vllm-ascend/main/docs/source/logos/vllm-ascend-logo-text-light.png&quot; width=55%&gt;
-  &lt;/picture&gt;
-&lt;/p&gt;
-
-&lt;h3 align=&quot;center&quot;&gt;
-vLLM Ascend Plugin
-&lt;/h3&gt;
-
-&lt;div align=&quot;center&quot;&gt;
-
-[![DeepWiki](https://img.shields.io/badge/DeepWiki-Ask_AI-_.svg?style=flat&amp;color=0052D9&amp;labelColor=000000&amp;logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACwAAAAyCAYAAAAnWDnqAAAAAXNSR0IArs4c6QAAA05JREFUaEPtmUtyEzEQhtWTQyQLHNak2AB7ZnyXZMEjXMGeK/AIi+QuHrMnbChYY7MIh8g01fJoopFb0uhhEqqcbWTp06/uv1saEDv4O3n3dV60RfP947Mm9/SQc0ICFQgzfc4CYZoTPAswgSJCCUJUnAAoRHOAUOcATwbmVLWdGoH//PB8mnKqScAhsD0kYP3j/Yt5LPQe2KvcXmGvRHcDnpxfL2zOYJ1mFwrryWTz0advv1Ut4CJgf5uhDuDj5eUcAUoahrdY/56ebRWeraTjMt/00Sh3UDtjgHtQNHwcRGOC98BJEAEymycmYcWwOprTgcB6VZ5JK5TAJ+fXGLBm3FDAmn6oPPjR4rKCAoJCal2eAiQp2x0vxTPB3ALO2CRkwmDy5WohzBDwSEFKRwPbknEggCPB/imwrycgxX2NzoMCHhPkDwqYMr9tRcP5qNrMZHkVnOjRMWwLCcr8ohBVb1OMjxLwGCvjTikrsBOiA6fNyCrm8V1rP93iVPpwaE+gO0SsWmPiXB+jikdf6SizrT5qKasx5j8ABbHpFTx+vFXp9EnYQmLx02h1QTTrl6eDqxLnGjporxl3NL3agEvXdT0WmEost648sQOYAeJS9Q7bfUVoMGnjo4AZdUMQku50McDcMWcBPvr0SzbTAFDfvJqwLzgxwATnCgnp4wDl6Aa+Ax283gghmj+vj7feE2KBBRMW3FzOpLOADl0Isb5587h/U4gGvkt5v60Z1VLG8BhYjbzRwyQZemwAd6cCR5/XFWLYZRIMpX39AR0tjaGGiGzLVyhse5C9RKC6ai42ppWPKiBagOvaYk8lO7DajerabOZP46Lby5wKjw1HCRx7p9sVMOWGzb/vA1hwiWc6jm3MvQDTogQkiqIhJV0nBQBTU+3okKCFDy9WwferkHjtxib7t3xIUQtHxnIwtx4mpg26/HfwVNVDb4oI9RHmx5WGelRVlrtiw43zboCLaxv46AZeB3IlTkwouebTr1y2NjSpHz68WNFjHvupy3q8TFn3Hos2IAk4Ju5dCo8B3wP7VPr/FGaKiG+T+v+TQqIrOqMTL1VdWV1DdmcbO8KXBz6esmYWYKPwDL5b5FA1a0hwapHiom0r/cKaoqr+27/XcrS5UwSMbQAAAABJRU5ErkJggg==)](https://deepwiki.com/vllm-project/vllm-ascend)
-[![vLLM Ascend Blog](https://img.shields.io/badge/vLLM_Ascend-Blog-0052D9)](https://vllm-ascend.github.io/blog/)
-
-&lt;/div&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-| &lt;a href=&quot;https://www.hiascend.com/en/&quot;&gt;&lt;b&gt;About Ascend&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://docs.vllm.ai/projects/ascend/en/latest/&quot;&gt;&lt;b&gt;Documentation&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://docs.vllm.ai/projects/ascend/en/latest/user_guide/support_matrix/&quot;&gt;&lt;b&gt;Support Matrix&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://slack.vllm.ai&quot;&gt;&lt;b&gt;#SIG-Ascend&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://discuss.vllm.ai/c/hardware-support/vllm-ascend-support&quot;&gt;&lt;b&gt;Users Forum&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;https://tinyurl.com/vllm-ascend-meeting&quot;&gt;&lt;b&gt;Weekly Meeting&lt;/b&gt;&lt;/a&gt; |
-&lt;/p&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-&lt;a &gt;&lt;b&gt;English&lt;/b&gt;&lt;/a&gt; | &lt;a href=&quot;README.zh.md&quot;&gt;&lt;b&gt;中文&lt;/b&gt;&lt;/a&gt;
-&lt;/p&gt;
-
----
-*Latest News* 🔥
-
-- [2026/12] We released the new post release [v0.30.0.post2](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.30.0/) to start using vLLM Ascend Plugin on Ascend.
-- [2026/10] We released the new official version [v0.30.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.30.0/) to start using vLLM Ascend Plugin on Ascend.
-- [2026/08] We released the new official version [v0.23.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.23.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.23.0/) to start using vLLM Ascend Plugin on Ascend.
-- [2026/05] We released the new official version [v0.18.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.18.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.18.0/) to start using vLLM Ascend Plugin on Ascend.
-- [2026/02] We released the new official version [v0.13.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.13.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.13.0/) to start using vLLM Ascend Plugin on Ascend.
-
-&lt;details&gt;
-&lt;summary&gt;More&lt;/summary&gt;
-
-- [2025/12] We released the new official version [v0.11.0](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.11.0)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.11.0/) to start using vLLM Ascend Plugin on Ascend.
-- [2025/09] We released the new official version [v0.9.1](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.9.1)! Please follow the [official guide](https://docs.vllm.ai/projects/ascend/en/v0.9.1/tutorials/large_scale_ep.html) to start deploying large-scale Expert Parallelism (EP) on Ascend.
-- [2025/08] We hosted the [vLLM Beijing Meetup](https://mp.weixin.qq.com/s/7n8OYNrCC_I9SJaybHA_-Q) with vLLM and Tencent! Please find the [meetup slides](https://drive.google.com/drive/folders/1Pid6NSFLU43DZRi0EaTcPgXsAzDvbBqF).
-- [2025/06] [User stories](https://docs.vllm.ai/projects/ascend/en/latest/community/user_stories/index.html) page is now live! It kicks off with LLaMA-Factory/verl/TRL/GPUStack to demonstrate how vLLM Ascend assists Ascend users in enhancing their experience across fine-tuning, evaluation, reinforcement learning (RL), and deployment scenarios.
-- [2025/06] [Contributors](https://docs.vllm.ai/projects/ascend/en/latest/community/contributors.html) page is now live! All contributions deserve to be recorded, thanks for all contributors.
-- [2025/05] We&#039;ve released the first official version [v0.7.3](https://github.com/vllm-project/vllm-ascend/releases/tag/v0.7.3)! We collaborated with the vLLM community to publish a blog post sharing our practice: [Introducing vLLM Hardware Plugin, Best Practice from Ascend NPU](https://blog.vllm.ai/2025/05/12/hardware-plugin.html).
-- [2025/03] We hosted the [vLLM Beijing Meetup](https://mp.weixin.qq.com/s/VtxO9WXa5fC-mKqlxNUJUQ) with vLLM team! Please find the [meetup slides](https://drive.google.com/drive/folders/1Pid6NSFLU43DZRi0EaTcPgXsAzDvbBqF).
-- [2025/02] vLLM community officially created [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) repo for running vLLM seamlessly on the Ascend NPU.
-- [2024/12] We are working with the vLLM community to support [[RFC]: Hardware pluggable](https://github.com/vllm-project/vllm/issues/11162).
-
-&lt;/details&gt;
-
----
-
-## Overview
-
-vLLM Ascend (`vllm-ascend`) is a community maintained hardware plugin for running vLLM seamlessly on the Huawei Ascend NPU.
-
-It is the recommended approach for supporting the Ascend backend within the vLLM community. It adheres to the principles outlined in the [[RFC]: Hardware pluggable](https://github.com/vllm-project/vllm/issues/11162), providing a hardware-pluggable interface that decouples the integration of the Ascend NPU with vLLM.
-
-By using vLLM Ascend plugin, popular open-source models, including Transformer-like, Mixture-of-Experts (MoE), Embedding, Multi-modal LLMs can run seamlessly on the Ascend NPU.
-
-For detailed information on supported models and features, please refer to the [Support Matrix](https://docs.vllm.ai/projects/ascend/en/latest/user_guide/support_matrix/).
-
-## DeepWiki
-
-[**DeepWiki**](https://deepwiki.com/vllm-project/vllm-ascend) is a dynamic knowledge base collaboratively maintained by the community and AI, designed to provide you with deeper technical insights beyond conventional documentation. If official documentation serves as a &quot;quick start&quot; guide to help you get going, the DeepWiki is your technical companion for &quot;deep understanding&quot;. Here, you can explore: core architecture and design principles, key source code interpretations, technical context, and decision-making logic.
-
-Whether you are a performance tuner looking to deploy vllm-ascend in production or a contributor aiming to build upon it for secondary development, DeepWiki offers invaluable references for you. Welcome to explore now and join us in delving deep into the technical core of vLLM Ascend.
-
-## Blog
-
-The [**vLLM Ascend Blog**](https://vllm-ascend.github.io/blog/) features engineering practices, performance analysis, and community articles on inference with Ascend NPUs.
-
-## Prerequisites
-
-- Hardware: Atlas 800I A2 series, Atlas 800I A3 series, Atlas 300I Duo, 950PR&amp;950DT Products
-- OS: Linux
-- Software:
-    - Python == 3.12
-    - CANN == 9.2.1 (For Ascend HDK version, please refer to the [Release Notes](https://www.hiascend.com/document/detail/zh/CANNCommunityEdition/latest/softwareinst/releasenote/9.2.1/release-notes.md))
-    - PyTorch == 2.13.0, TorchNPU == 2.13.0.post1
-    - vLLM (the same version as vllm-ascend)
-
-## Accessing Ascend NPU
-
-If you need to access Ascend NPU computing resources for development or testing, please visit the [HiDevLab - Online Development](https://hidevlab.huawei.com/online-develop-intro) page on the HiDevLab platform to apply for and use them.
-
-## Getting Started
-
-Please use the following recommended versions to get started quickly:
-
-| Version    | Release type | Doc                                  |
-|------------|--------------|--------------------------------------|
-| v0.30.0.post2 | Latest stable version | See [QuickStart](https://docs.vllm.ai/projects/ascend/en/v0.30.0/quick_start.html) and [Installation](https://docs.vllm.ai/projects/ascend/en/v0.30.0/installation.html) for more details |
-| v0.30.0 | Stable version | See [QuickStart](https://docs.vllm.ai/projects/ascend/en/v0.30.0/quick_start.html) and [Installation](https://docs.vllm.ai/projects/ascend/en/v0.30.0/installation.html) for more details |
-| v0.23.0 | Stable version | See [QuickStart](https://docs.vllm.ai/projects/ascend/en/v0.23.0/quick_start.html) and [Installation](https://docs.vllm.ai/projects/ascend/en/v0.23.0/installation.html) for more details |
-
-## Branch
-
-vllm-ascend has a main branch and a dev branch.
-
-- **main**: main branch, corresponds to the vLLM main branch, and is continuously monitored for quality through Ascend CI.
-- **releases/vX.Y.Z**: development branch, created alongside new releases of vLLM. For example, `releases/v0.13.0` is the dev branch for vLLM `v0.13.0` version.
-
-Below are the maintained branches:
-
-| Branch           | Status       | Note                                 |
-|------------------|--------------|--------------------------------------|
-| main             | Maintained   | CI commitment for vLLM main branch and vLLM v0.35.0 tag |
-| releases/v0.13.0 | Maintained   | Only bug fixes are allowed, and no new release tags anymore. |
-| releases/v0.18.0 | Maintained   | CI commitment for vLLM v0.18.0 version |
-| releases/v0.23.0 | Maintained   | CI commitment for vLLM v0.23.0 version |
-| releases/v0.30.0 | Maintained   | CI commitment for vLLM v0.30.0 version |
-| rfc/&lt;feature-name&gt; | Maintained   | [Feature branches](https://docs.vllm.ai/projects/ascend/en/latest/community/versioning_policy.html#feature-branches) for collaboration |
-
-Please refer to [Versioning policy](https://docs.vllm.ai/projects/ascend/en/latest/community/versioning_policy.html) for more details.
-
-## Contributing
-
-See [CONTRIBUTING](https://docs.vllm.ai/projects/ascend/en/latest/developer_guide/contribution/index.html) for more details, which is a step-by-step guide to help you set up the development environment, build and test.
-
-We welcome and value any contributions and collaborations:
-
-- Please let us know if you encounter a bug by [filing an issue](https://github.com/vllm-project/vllm-ascend/issues).
-- Please use [Users Forum](https://discuss.vllm.ai/c/hardware-support/vllm-ascend-support) for usage questions and help.
-
-## Weekly Meeting
-
-- [vLLM Ascend Weekly Meeting](https://tinyurl.com/vllm-ascend-meeting)
-- Wednesday, 15:00 - 16:00 (UTC+8, [Convert to your timezone](https://dateful.com/convert/gmt8?t=15))
-
-## License
-
-Apache License 2.0, as found in the [LICENSE](./LICENSE) file.
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[beenuar/AiSOC]]></title>
-            <link>https://github.com/beenuar/AiSOC</link>
-            <guid>https://github.com/beenuar/AiSOC</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:44 GMT</pubDate>
-            <description><![CDATA[Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/beenuar/AiSOC">beenuar/AiSOC</a></h1>
-            <p>Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.</p>
-            <p>Language: Python</p>
-            <p>Stars: 9,040</p>
-            <p>Forks: 1,004</p>
-            <p>Stars today: 54 stars today</p>
-            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
-
-&lt;img src=&quot;apps/web/public/logo-mark.svg&quot; alt=&quot;AiSOC&quot; width=&quot;120&quot; /&gt;
-
-# AiSOC
-
-**An open-source, self-hostable AI Security Operations Center.** It ingests your security telemetry, detects and correlates threats, investigates them with AI agents whose reasoning is fully auditable, and proposes responses a human approves.
-
-[![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-22c55e.svg?style=flat-square)](LICENSE) [![Version](https://img.shields.io/badge/version-24.4.0-f59e0b?style=flat-square)](CHANGELOG.md) [![CI](https://img.shields.io/github/actions/workflow/status/beenuar/AiSOC/ci.yml?branch=main&amp;label=CI&amp;style=flat-square)](https://github.com/beenuar/AiSOC/actions/workflows/ci.yml)
-[![CodeQL](https://img.shields.io/github/actions/workflow/status/beenuar/AiSOC/codeql.yml?branch=main&amp;label=CodeQL&amp;style=flat-square)](https://github.com/beenuar/AiSOC/actions/workflows/codeql.yml) [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/beenuar/AiSOC/badge)](https://securityscorecards.dev/viewer/?uri=github.com/beenuar/AiSOC) [![Technical Guide](https://img.shields.io/badge/Technical%20Guide-28%20page%20PDF-dc2626?style=flat-square)](https://raw.githubusercontent.com/beenuar/AiSOC/main/apps/web/public/papers/aisoc-technical-guide.pdf)
-
-**[Technical Guide (PDF)](https://raw.githubusercontent.com/beenuar/AiSOC/main/apps/web/public/papers/aisoc-technical-guide.pdf)** · [Docs](https://beenuar.github.io/AiSOC/) · [Architecture](docs/architecture/README.md) · [What actually works](docs/audit/REPOSITORY_REALITY.md) · [Discussions](https://github.com/beenuar/AiSOC/discussions)
-
-&lt;/div&gt;
-
----
-
-## What AiSOC does
-
-Telemetry arrives from your security tools. AiSOC normalizes it, runs the 3368 executable rules of its 7409-rule library, groups
-what fires into incidents, investigates each one with an AI agent whose every prompt and tool call is recorded, and proposes an
-action. New threat intelligence re-sweeps the history you already collected, and a human approves before anything reaches a
-vendor.
-
-## Star History
-
-&lt;a href=&quot;https://www.star-history.com:2096/?repos=beenuar%2FAiSOC&amp;type=date&amp;legend=bottom-right&quot;&gt;&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/chart?repos=beenuar/AiSOC&amp;type=date&amp;theme=dark&amp;legend=bottom-right&quot; /&gt;
-  &lt;img alt=&quot;Star History Chart&quot; src=&quot;https://api.star-history.com/chart?repos=beenuar/AiSOC&amp;type=date&amp;legend=bottom-right&quot; /&gt;
-&lt;/picture&gt;&lt;/a&gt;
-
-## What it looks like running
-
-&lt;a href=&quot;apps/web/public/demo/demo.mp4&quot;&gt;&lt;img src=&quot;apps/web/public/demo/hero.gif&quot; alt=&quot;The AiSOC alert workbench on a live stack: the queue the pipeline filled, with the Investigation Rail open on a critical alert&quot; /&gt;&lt;/a&gt;
-
-**[Watch the 90-second product tour](apps/web/public/demo/demo.mp4)** — sign-in to AI verdict against a live full-pipeline deployment of the published images, recorded at real speed with nothing seeded. The tour and five of the six stills below are from a 2026-12-04 run (console v24.1.0); the attack-graph still is the v23.5.0 full-profile capture its caption describes. ([shot list](docs/demo/SCREENCAST_SHOTLIST.md) · [deployment walkthrough](apps/docs/docs/deployment/walkthrough.mdx) · [what is real](apps/web/public/screenshots/README.md))
-
-| | |
-|---|---|
-| &lt;img src=&quot;apps/web/public/screenshots/alerts-queue.png&quot; alt=&quot;Alerts queue&quot; /&gt; | &lt;img src=&quot;apps/web/public/screenshots/ai-triage-verdict.png&quot; alt=&quot;AI triage verdict in the Investigation Rail&quot; /&gt; |
-| **Alerts** — each attributed to the connector that fed it. | **Automated triage** — the bundled local model&#039;s verdict, confidence and rationale, verbatim. |
-| &lt;img src=&quot;apps/web/public/screenshots/threat-intel-kev.png&quot; alt=&quot;Threat intelligence page showing CISA KEV entries&quot; /&gt; | &lt;img src=&quot;apps/web/public/screenshots/soc-operations.png&quot; alt=&quot;SOC operations dashboard with honest empty states&quot; /&gt; |
-| **Threat intelligence** — the real CISA KEV catalog, minutes after boot, with no API key. | **SOC operations** — with nothing connected yet, and it says so rather than showing a placeholder. |
-| &lt;img src=&quot;apps/web/public/screenshots/entity-risk-queue.png&quot; alt=&quot;Entity-risk queue showing the hosts each entity was seen on&quot; /&gt; | &lt;img src=&quot;apps/web/public/screenshots/attack-graph.png&quot; alt=&quot;The entity attack graph over real ingested telemetry with Neo4j running&quot; /&gt; |
-| **Risk-based alerting** — alerts rolled up per entity, each row naming the hosts it was seen on. | **Attack graph** — identities, assets and IPs over real ingested telemetry, with Neo4j live. |
-
-## Quick start
-
-```bash
-git clone https://github.com/beenuar/AiSOC &amp;&amp; cd AiSOC
-make up
-```
-
-**On Windows**, or on a machine with nothing installed yet, one line does the prerequisites too: `iwr -useb https://raw.githubusercontent.com/beenuar/AiSOC/main/install.ps1 | iex` (`curl -fsSL https://raw.githubusercontent.com/beenuar/AiSOC/main/install.sh | bash` on Linux and macOS). **Without Docker at all**, `pip install aisoc-sandbox &amp;&amp; aisoc-sandbox demo` walks one alert through the agent funnel offline in under 30 seconds. **Without your own machine**, open the repo in GitHub Codespaces and run `make up` in its terminal. All four end at the same console; only the first three install anything.
-
-The [Technical Guide](https://raw.githubusercontent.com/beenuar/AiSOC/main/apps/web/public/papers/aisoc-technical-guide.pdf) covers this in depth: server sizing, where the model runs, every failure mode with its cause and fix, the REST API, MCP, and every console surface.
-
-Needs Docker Compose v2 with **8 GB memory and 20 GB free disk in the Docker VM**, plus `python3` (3.9+) and `bash`; `make doctor` checks all of it and [Installation](https://beenuar.github.io/AiSOC/docs/installation#requirements) says what each number was measured against. The first run downloads a ~2 GB model into a volume only `make clean` clears.
-
-`make up` also creates `.env` and generates the **sixteen** secrets in it — the credential vault, the session signing key, five
-service-to-service credentials and four datastore passwords — then creates an administrator and prints its password, generated
-on your machine, shown once and stored nowhere. Lost it? `make bootstrap ARGS=--reset-password` mints another.
-
-**A port already in use does not stop the install.** AiSOC publishes on a free one, names what held the
-old one, and moves the console address with it: 64 seconds to a signed-in console on a bare clone with 5432 and 11434 both
-taken.
-
-Then **prove it works**. `make smoke` posts one real event to the ingest API and follows it through Kafka, detection,
-correlation and Postgres, then reads the alert back out of the public API. Every stage reports PASS or FAIL:
-
-```
-$ make smoke
-[PASS] raw telemetry accepted by ingest
-[PASS] event traversed the spine and became an alert
-PASS: 10/10 stages
-```
-
-Sign in at the address `make up` printed. A tenant with nothing connected lands on a **setup wizard** rather than an all-zero
-dashboard, and its state is read from your own data so it stays right if you connect a source through the API. The spec is
-[`docs/openapi.yaml`](docs/openapi.yaml) — interactive docs are off in this production-class stack. Stuck? `make doctor`, which
-on a host where you have not run `make up` yet says exactly that.
-
-Press **Load sample data** in the wizard. Five scenarios take the same ingest path a real connector uses — not inserted rows — so watching them become alerts means watching the pipeline work. They span low to critical on purpose, because a first run where everything is a crisis teaches you nothing about how triage separates signal from routine. They are attributed to `AiSOC` in the source column, refuse to load into a tenant that already has real alerts, and do **not** mark setup complete. ([what each step proves](https://beenuar.github.io/AiSOC/docs/console/getting-started)) For the larger fixed corpus used by demos and evals, `make demo` loads a **synthetic** dataset — the pipeline shape, never a benchmark, a customer or an incident. Every row is `is_synthetic = true` and labelled in the console.
-
-## Connect real data
-
-Push, with a credential from `make ingest-token` (the tenant comes from it, not a header):
-
-```bash
-curl -X POST http://localhost:8081/v1/ingest/batch \
-  -H &#039;Content-Type: application/json&#039; -H &quot;Authorization: Bearer $AISOC_INGEST_TOKEN&quot; \
-  -d &#039;{&quot;connector_id&quot;:&quot;edr-1&quot;,&quot;connector_type&quot;:&quot;crowdstrike&quot;,&quot;events&quot;:[{&quot;severity&quot;:&quot;high&quot;,
-       &quot;title&quot;:&quot;Encoded PowerShell from Office&quot;,&quot;host&quot;:&quot;WIN-FIN-01&quot;}]}&#039;
-```
-
-Or pull, by configuring one of **98 click-and-connect data connectors** in **Settings → Connectors** — Splunk, Sentinel,
-Elastic, CrowdStrike, Okta, AWS and Kubernetes audit among those with vendor-specific normalization and setup docs
-([coverage](https://beenuar.github.io/AiSOC/docs/connectors/api-coverage)). Without a vendor profile a connector still ingests
-through a generic mapping resolving host, user and source IP.
-
-**A real cloud estate does not hand you its logs over a REST call.** Four collectors read the surfaces one
-actually emits to: a CloudTrail organisation trail on **S3 notified over SQS** (management events, data events and VPC flow
-logs), a **GCP Pub/Sub** subscription on a Cloud Logging sink, an **Azure Event Hubs** capture, and
-a **syslog/CEF** listener. Each keeps a resumable cursor and a bounded per-poll budget, so a backlog applies backpressure.
-
-**Vulnerability intelligence collects itself — no sources to configure.** A CVE names its advisory, patch note and often a
-proof-of-concept repo; those references are the seed and the crawler walks outward, scoring each host by what it yields.
-Extraction is deterministic code, never a model, because an exploit write-up is adversary-authored. Any public host, never
-your own network; off by default ([how](https://beenuar.github.io/AiSOC/docs/integrations/vulnerability-intelligence)).
-
-Bringing existing detections? `packages/aisoc-migrate` translates Splunk SPL, Sentinel KQL and Elastic EQL and **refuses
-rather than approximating** what it cannot carry, because an almost-right rule is harder to find than a missing one: of the
-2,005 Splunk rules bundled here 1,734 translate and 1,711 of those are partial ([what that means](apps/docs/docs/migration/from-splunk.md)).
-
-## How it works
-
-Ingest normalizes to a common shape and stamps an **activity projection** on every event — actor, action, resource, location, outcome, with `actor.kind` read from each vendor&#039;s own documented field rather than inferred — then Kafka carries it.
-Then fusion runs 3368 executable detection rules, of 7409 on disk, plus 90 sliding-window rules (75 count across events; 15 match a staged chain — A then B then C by the same entity, in event-time order) and three more counters fusion declares in its own Python, applies **your tenant&#039;s own tuning** on top — the disables, floors and suppressions the console writes, so a rule you turned off actually stops firing — and decides what becomes an alert.
-Correlation groups related alerts, an agent investigates and writes its reasoning to the Investigation Ledger, and a playbook may start from the result. Separately, new threat intelligence sweeps the lake for sightings you already collected, and a hypothesis becomes a hunt without anyone writing a query — the model fills a closed schema and every value is bound as a parameter, so it cannot express a query at all.
-
-**A playbook triggered by an alert previews before it acts.** Three switches must agree — the
-deployment, the tenant, the playbook — and every default is off; anything less runs in preview with its plan attached to the
-alert. An approval step is a durable pause: the run suspends to Postgres, survives a restart, resumes after the approval, and
-expires with a recorded outcome rather than hanging.
-
-**Executable is earned, not declared.** A rule joins the compiled ruleset only after a vendor-shaped
-event is replayed through the real connector and engine and that rule is *watched to fire* — never inferred from a directory or
-an `enabled:` flag. The proof can fail: `--prove-gate` reverts the Windows connector and requires all 1,687 Windows rules to go
-silent. It means reachable, not that it detects an attack. **Two** rules still cannot fire — down from 119, because a rule that
-could not fire stopped being counted as executable — and both are waiting on a behavioural baseline. The ratchet only moves
-down. ([why 1,362 were refused](docs/detections/sigma-compilation.md))
-
-**Every answer carries its receipts.** The copilot cites each checkable claim to the ledger entry behind it and labels the rest *uncited*, and any investigation exports as a **signed evidence bundle** — byte-identical, prompts as digests, OCSF 1.9.0. ([how](docs/architecture/evidence-bundles.md))
-
-**Beyond detection: the whole operating loop (new in v23.7).** Eight capability programs, each gated by tests with recorded negative controls: **your SIEM&#039;s own detection content managed from here** (versioned inventory, drift hashes, outcome-attributed rule health with honest denominators, governed tuning) · **a long-term archive tier** (open-format Parquet, rehydration, portability, scoped legal holds) · **phishing operations** (vendor alerts and user reports in one campaign model, strict three-outcome recipient scoping, BEC signals as evidence never verdicts) · **DLP and insider risk** (vendor-neutral findings, an expiring watchlist, governed share-revocation across four estates) · **AI-runtime security** (session sequences, runaway sessions, MCP drift, shadow AI) · **bounded hunting campaigns** (closed-schema plans; the model never writes query text) · **resolution over escalation** (owners, next-action clocks, policy-gated `resolved`) · **a co-managed operating model** (shift handoffs, a narrow-only responsibility matrix, escalation routing).
-Completed actions **undo** through a governed mirror of forward dispatch, and investigation PDFs export from **persisted artifacts**, surviving restarts. Index: [docs/roadmap/capability-program.md](docs/roadmap/capability-program.md).
-
-**Where state lives.** Twenty service trees (14 Python, 4 Go, 2 TypeScript) behind the Next.js console. Kafka is the
-spine; Postgres holds the alerts, cases and the tamper-evident audit chain; Redis and Qdrant are in CORE too, and
-`full` adds ClickHouse (the event lake), Neo4j (the entity graph) and OpenSearch (full-text search).
-
-**[docs/architecture/README.md](docs/architecture/README.md)** walks that path one step at a time —
-eleven steps, five diagrams, every box linking to the code — and [mirrors to the docs portal](https://beenuar.github.io/AiSOC/docs/architecture).
-
-## Deployment profiles
-
-| Profile | Command | Services | RAM | What you get |
-|---|---|---|---|---|
-| **core** | `make up` | 16 | ~8 GB | The full alerting pipeline: ingest → detect → correlate → alert → triage → console, plus the LLM gateway, a local model, the CISA KEV threat feed, and the connector and response services the agent&#039;s vendor tools reach |
-| **full** | `make up-full` | 22 | ~12 GB | Core plus event lake, entity graph, full-text search, enrichment |
-| **demo** | `make up &amp;&amp; make demo` | 16 | ~8 GB | Core plus labelled synthetic data |
-
-CORE is the smallest deployment that takes a real event and produces a real alert, and **it needs no credentials to do either.**
-
-**The model ships with the gateway.** Ollama runs a pinned ~2 GB `llama3.2:3b-instruct-q4_K_M`
-sized for CPU-only inference, so `make up` produces real triage verdicts with real token counts in the Investigation Ledger —
-not a stub. It is not a frontier model: over 50 alerts it gave triage usable output 44 times before the reply was constrained to
-JSON and 50 after ([method](scripts/measure_triage_reliability.py)), and the rail labels which path answered. Run it faster with
-`make up-gpu`, `make up-host-llm`, or your own provider from the console ([all
-four](apps/docs/docs/operations/where-the-model-runs.md)). **No hosted provider has ever been exercised here** — there is no
-funded key, so per-model rows read *not measured* rather than zero. ([ADR-0006](docs/decisions/0006-llm-gateway-in-core.md))
-
-**One real external feed ships on by default**: `services/threatintel` polls the public CISA Known Exploited
-Vulnerabilities catalog — the one thing in a fresh install that is neither synthetic nor yours.
-
-## Evaluation, reflex and replay
-
-The published numbers carry their own provenance. ([methodology](https://beenuar.github.io/AiSOC/docs/benchmark) · [real vs synthetic data](apps/docs/docs/concepts/real-vs-synthetic.md))
-
-- **Every verdict scorecard names the model that actually served it** — gateway-attested, with an explicit provenance status; zero real calls or a deterministic fallback can never read as a model&#039;s performance.
-- **Denominators are published, and the uncomfortable direction wins** — full-cohort recall keeps abstentions in the malicious denominator; alert reduction ships three labelled figures; unmeasured reads *not measured*, never `0`.
-- **Replay is time-frozen; re-hunting is labelled** — evidence cutoffs enforced in the retrieval queries, the mutation boundary at the write adapter, and new-intel discoveries never counted as predictions at the original event time.
-- **Model suitability is per task** — each configured model graded on locked evidence against a deterministic floor, with one-command reproduction against any local OpenAI-compatible endpoint.
-
-## AI agents
-
-Agents triage alerts and investigate incidents. What they can and cannot do:
-
-- **They read** the alert, its correlated siblings, entity context, and prior verdicts for the same signature.
-- **They call typed tools** — lake queries, graph traversals, enrichment lookups. The model picks the tool and passes arguments; it never writes SQL.
-- **Everything is logged** to the Investigation Ledger — prompts, tool calls, citations, verdict, token cost — and exports as a signed bundle.
-- **Grounding is checked.** A verdict citing an indicator the evidence never contained is demoted to human review rather than auto-closed.
-- **A prompt is validated before it is sent.** Raw logs, OCSF payloads and secret-shaped values are refused, not redacted after the fact.
-- **No vendor is touched without a human**, unless a tenant has explicitly granted autonomy for that verb. Every response step is graded against its own capability contract at dispatch, so approving a playbook never authorises whatever its steps happen to contain, and an approver must hold the required permission tier and must not be the person who requested the action.
-
-## Project maturity
-
-**Stable is defined, and a gate enforces it.** It was ungated prose until three rows were found describing coverage that did not exist. A row is Stable only with a check that runs on every pull request with no path filter, drives the real production path against real infrastructure, and has a **negative control proven by breaking the thing and watching it go red**. ([the bar](docs/audit/MATURITY_DEFINITION.md))
-
-| Capability | Status | Tested | Production ready |
-|---|---|---|---|
-| Ingest → detect → correlate → alert | Stable | E2E + unit | Yes |
-| Detection engine (3368 executable rules) of 7408 | Stable | Replay proof | Yes |
-| Alert correlation into incidents | Stable | Unit | Yes |
-| REST API + web console | Stable | Unit + integration | Yes |
-| AI triage + Investigation Ledger | Stable | Live Postgres ledger + a PR-gated local-model agent run. No hosted provider has been exercised | Yes, copilot mode |
-| Event lake + hunting (ClickHouse) | Stable | Live ClickHouse on the shipped DDL, with a negative control | Yes, `full` profile |
-| Retro-hunts when new intel arrives | Stable | Live ClickHouse + Kafka with the flag on, with a negative control | Opt-in, `full` profile |
-| 68-hunt YAML library, compiled against tenant events in the lake | Stable | Live ClickHouse: scheduled hunts read tenant data and refuse to fall b
-
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[wshobson/agents]]></title>
-            <link>https://github.com/wshobson/agents</link>
-            <guid>https://github.com/wshobson/agents</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:43 GMT</pubDate>
-            <description><![CDATA[Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/wshobson/agents">wshobson/agents</a></h1>
-            <p>Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.</p>
-            <p>Language: Python</p>
-            <p>Stars: 43,845</p>
-            <p>Forks: 4,641</p>
-            <p>Stars today: 221 stars today</p>
-            <h2>README</h2><pre># Plugins, agents, and skills for AI coding tools
-
-&lt;a id=&quot;agentic-plugin-marketplace&quot;&gt;&lt;/a&gt;
-&lt;a id=&quot;claude-code-plugins-agents-and-skills&quot;&gt;&lt;/a&gt;
-
-**New:** A deterministic judge scored the Verified versions of two workflows. [See the scorecards](docs/verified/README.md) or join the [agents Verified waitlist](https://buy.polar.sh/polar_cl_yAj2XSCMpSY3vYTcoymlT102uGuJIAKgAI6134QYG9n). Verified is a paid product from Major7 Apps, founded by this repository’s maintainer.
-
-Use one collection of plugins, agents, skills, and commands across Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. A harness is the coding tool that loads and runs the components.
-
-Contributors write each component once, in Markdown, in the Claude Code plugin format. Adapters under `tools/adapters/` generate the format each harness reads, map model aliases to that harness&#039;s models, and translate tool permissions where the harness supports them. CI regenerates the artifacts for every harness, validates them, and runs the OpenCode, Antigravity CLI, and Pi artifacts through their installed CLIs. The [capability matrix](docs/harnesses.md) lists what each harness supports, and [ARCHITECTURE.md](ARCHITECTURE.md) describes the design.
-
-The catalog contains 94 plugins, including 92 local plugins and 2 external entries. The local source contains 199 agents, 186 skills, and 103 commands. Plugins cover Python and JavaScript development, code review, testing, infrastructure, security, and other work.
-
-## Multi-harness support
-
-Choose the harness you use and follow its setup route. Available components depend on the installation route and the harness&#039;s capabilities.
-
-| Tool | Installation | Components and limits |
-|---|---|---|
-| [Claude Code](#claude-code) | Plugin marketplace | Source agents, skills, and commands; plugin-specific hooks and MCP configuration |
-| [OpenAI Codex CLI](#codex-cli) | Native marketplace or generated artifacts | Native source skills; generated TOML agents and commands as skills use a separate route |
-| [Cursor](#cursor) | Plugin marketplace | Source agents, skills, and commands, with curated project rules |
-| [OpenCode](#install-from-a-clone) | `make install-opencode` | Generated agents, skills, and commands, with translated tool permissions |
-| [Antigravity CLI](#install-from-a-clone) | `make install-antigravity` | Generated plugins containing agents, skills, and commands |
-| [GitHub Copilot](#install-from-a-clone) | `make install-copilot` | Generated agent profiles and skills; commands also become invocable skills |
-| [Pi](#install-from-a-clone) | `make install-pi` | Generated skills and prompt templates; agents require a subagent extension |
-
-See the [capability matrix](docs/harnesses.md) for model mappings, tool permissions, hooks, and installation differences.
-
-For individual skills, use a [skills-only installer](#skills-only) and select your coding tool.
-
-## How it works
-
-A plugin groups related agents, skills, and commands under `plugins/`. For example, `python-development` contains three agents, sixteen skills, and a scaffolding command. The chosen harness loads the installed components according to its own discovery and invocation rules.
-
-Contributors maintain one Markdown source in the Claude Code plugin format. Native registries point to that source where supported, and adapters generate the formats needed by each harness. Commands may become skills or prompt templates, and agent formats, model choices, and tool permissions vary by harness.
-
-Source agents specify model aliases such as `opus`, `sonnet`, `haiku`, `fable`, or `inherit`. Adapters map those aliases to each harness&#039;s model settings, including fixed defaults for some `inherit` entries. See [model configuration](docs/agents.md#model-configuration) and the [adapter mappings](tools/adapters/capabilities.py).
-
-## Quality evaluation
-
-The repository validates plugin structure, generated artifacts, and documentation. Contributors can run these checks from the repository root:
-
-```bash
-make generate-all
-make validate STRICT=1
-make garden
-```
-
-[`plugin-eval`](plugins/plugin-eval/) also provides static skill checks without model calls. For example:
-
-```bash
-uv run --project plugins/plugin-eval plugin-eval score plugins/python-development/skills/python-testing-patterns --depth quick
-```
-
-The LLM judge and Monte Carlo layers are experimental and are not validated against human labels. Their scores describe model assessments and repeated simulations and do not prove that a task succeeds in a project. They require the optional `llm` dependencies. Model calls use `ANTHROPIC_API_KEY` when it is set and bill that API account. Otherwise they use your Claude Code login. See the [evaluation guide](docs/plugin-eval.md) for setup and limits.
-
-## Verified workflows
-
-Some workflows in this repo are being measured. Each one runs on a fixed set of test cases, several times per harness and model, and the results are published with confidence intervals. Runs repeat after each Claude Code release, and other coding tools join as their runs are wired up.
-
-- Method and current scores: [docs/verified](docs/verified/README.md)
-- Join the [waitlist for agents Verified](https://buy.polar.sh/polar_cl_yAj2XSCMpSY3vYTcoymlT102uGuJIAKgAI6134QYG9n), the tuned and re-tested versions.
-
-The free catalog stays MIT and keeps getting updates. Verified is a separate, paid layer sold by Major7 Apps, which this repository&#039;s maintainer founded. To support the free catalog directly, see [SPONSORING.md](SPONSORING.md).
-
-## Quick start
-
-Choose a plugin for the work you do:
-
-| Plugin | Use it for |
-|---|---|
-| [python-development](plugins/python-development/) | Python, Django, FastAPI, testing, and packaging |
-| [javascript-typescript](plugins/javascript-typescript/) | JavaScript and TypeScript development and project setup |
-| [developer-essentials](plugins/developer-essentials/) | Code review, debugging, Git, and testing patterns |
-| [security-scanning](plugins/security-scanning/) | Security review, dependency checks, and code scanning |
-
-See the [plugin catalog](docs/plugins.md) for all 94 plugins and the [usage guide](docs/usage.md) for commands and examples.
-
-### Claude Code
-
-Run these commands inside Claude Code to register the marketplace and install the Python development plugin:
-
-```text
-/plugin marketplace add wshobson/agents
-/plugin install python-development@claude-code-workflows
-```
-
-Then ask Claude to use the Python agents for your task, or run the plugin&#039;s scaffolding command:
-
-```text
-/python-development:python-scaffold Create a FastAPI service with tests
-```
-
-### Codex CLI
-
-Run these commands in a terminal with a current Codex CLI:
-
-```bash
-codex plugin marketplace add wshobson/agents
-codex plugin add python-development@claude-code-workflows
-```
-
-The native Codex manifests expose source skills. The generated TOML agents and command-derived skills use a separate adapter path. Native installation also reads the original skill bodies, while generated copies split oversized bodies into reference files for the 8 KB budget. See the [Codex setup details](docs/harnesses.md#native-install) before choosing an installation route.
-
-### Cursor
-
-Cursor uses the committed [plugin marketplace registry](.cursor-plugin/marketplace.json). Follow the [Cursor setup instructions](docs/harnesses.md#native-install) to add the marketplace and install a plugin.
-
-&lt;a id=&quot;skills-only-gh-skill-npx-skills&quot;&gt;&lt;/a&gt;
-&lt;a id=&quot;skills-only-gh-skill--npx-skills&quot;&gt;&lt;/a&gt;
-
-### Skills only
-
-Install an individual skill with GitHub CLI&#039;s `gh skill` command or the `npx skills` installer. Select your coding tool when prompted. Both installers read skills from GitHub without cloning the repository and install them without the plugin&#039;s agents, commands, or hooks.
-
-```bash
-gh skill install wshobson/agents python-testing-patterns
-npx skills add wshobson/agents --skill python-testing-patterns
-```
-
-`gh skill` requires GitHub CLI 2.90 or later. The `npx` command requires Node.js and npm. See [skills-only installation](docs/harnesses.md#skills-only-installers) for other agents, install scopes, and version pinning.
-
-&lt;a id=&quot;codex-cli--cursor--opencode--antigravity-cli--copilot--pi&quot;&gt;&lt;/a&gt;
-&lt;a id=&quot;opencode-antigravity-cli-copilot-and-pi&quot;&gt;&lt;/a&gt;
-
-### Install from a clone
-
-For OpenCode, Antigravity CLI, GitHub Copilot, and Pi, clone the repository and use the installer for your harness. Install [uv](https://docs.astral.sh/uv/getting-started/installation/), Python 3.12 or later, and the coding tool you want to use. The following clone command uses GitHub CLI:
-
-```bash
-gh repo clone wshobson/agents ~/agents
-cd ~/agents
-```
-
-Run the command for your tool. Each target generates the artifacts and links all local plugins into that tool&#039;s user configuration:
-
-```bash
-make install-opencode
-make install-antigravity
-make install-copilot
-make install-pi
-```
-
-Pi&#039;s agents require its reference `subagent` extension or a compatible extension. See the [global install guide](docs/harnesses.md#global-install) for configuration paths and uninstall commands.
-
-## What&#039;s inside
-
-| Component | Count | Purpose |
-|---|---:|---|
-| Plugins | 94 | Installable groups of components, including 92 local plugins and 2 external entries |
-| Agents | 199 | Instructions for specialist subagents that handle delegated work |
-| Skills | 186 | Guidance and reference material that an agent loads when relevant |
-| Commands | 103 | Named workflows you invoke, such as project scaffolding or a security scan |
-
-The agent, skill, and command counts cover local source files. External plugins provide their own components and installation requirements.
-
-## Documentation map
-
-| Guide | Covers |
-|---|---|
-| [Plugin catalog](docs/plugins.md) | Plugins by task and domain |
-| [Agents](docs/agents.md) and [skills](docs/agent-skills.md) | Available components and model configuration |
-| [Usage](docs/usage.md) and [tool setup](docs/harnesses.md) | Commands, examples, and installation |
-| [Architecture](ARCHITECTURE.md) and [design details](docs/architecture.md) | Source layout and adapters |
-| [Quality evaluation](docs/plugin-eval.md) and [CLI verification](docs/round-trip-results.md) | Checks and their limits |
-| [Verified scorecards](docs/verified/README.md) | Measured pass rates and how they are produced |
-
-See [CONTRIBUTING.md](CONTRIBUTING.md) to propose a change and [authoring conventions](docs/authoring.md) to write plugin content.
-
-## External memory integration
-
-[Pensyve](https://github.com/major7apps/pensyve) remains an optional external Claude Code marketplace entry. Major7 Apps maintains Pensyve, and this repository&#039;s maintainer founded Major7 Apps. Its open-source runtime can run locally or on your own server. [Pensyve Cloud closed on October 1, 2026](https://pensyve.com/), and its dashboard, API, and hosted MCP endpoints are unavailable. Use the [self-hosting guide](https://github.com/major7apps/pensyve/blob/main/docs/self-host.md) when configuring the runtime.
-
-## License
-
-The repository is [MIT licensed](LICENSE). External plugins have their own licenses.
-
-## Star history
-
-[![Star History Chart](https://star-history.dera.page/svg?repos=wshobson/agents&amp;type=date&amp;legend=top-left)](https://star-history.dera.page/#wshobson/agents&amp;type=date&amp;legend=top-left)
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[wagtail/wagtail]]></title>
-            <link>https://github.com/wagtail/wagtail</link>
-            <guid>https://github.com/wagtail/wagtail</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:42 GMT</pubDate>
-            <description><![CDATA[A Django content management system focused on flexibility and user experience]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/wagtail/wagtail">wagtail/wagtail</a></h1>
-            <p>A Django content management system focused on flexibility and user experience</p>
-            <p>Language: Python</p>
-            <p>Stars: 20,766</p>
-            <p>Forks: 4,769</p>
-            <p>Stars today: 9 stars today</p>
-            <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;
-    &lt;picture&gt;
-        &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;.github/wagtail.svg&quot;&gt;
-        &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;.github/wagtail-inverse.svg&quot;&gt;
-        &lt;img width=&quot;343&quot; src=&quot;.github/wagtail.svg&quot; alt=&quot;Wagtail&quot;&gt;
-    &lt;/picture&gt;
-&lt;/h1&gt;
-&lt;p align=&quot;center&quot;&gt;
-    &lt;br&gt;
-    &lt;a href=&quot;https://github.com/wagtail/wagtail/actions&quot;&gt;
-        &lt;img src=&quot;https://github.com/wagtail/wagtail/workflows/Wagtail%20CI/badge.svg&quot; alt=&quot;Build Status&quot; /&gt;
-    &lt;/a&gt;
-    &lt;a href=&quot;https://opensource.org/licenses/BSD-3-Clause&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/badge/license-BSD-blue.svg&quot; alt=&quot;License&quot; /&gt;
-    &lt;/a&gt;
-    &lt;a href=&quot;https://pypi.python.org/pypi/wagtail/&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/pypi/v/wagtail.svg&quot; alt=&quot;Version&quot; /&gt;
-    &lt;/a&gt;
-    &lt;a href=&quot;https://pypi.python.org/pypi/wagtail/&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/pypi/dm/wagtail?logo=Downloads&quot; alt=&quot;Monthly downloads&quot; /&gt;
-    &lt;/a&gt;
-    &lt;a href=&quot;https://fosstodon.org/@wagtail&quot;&gt;
-        &lt;img src=&quot;https://img.shields.io/mastodon/follow/109308882653647818?domain=https%3A%2F%2Ffosstodon.org&amp;style=social&quot; alt=&quot;Follow @wagtail@fosstodon.org&quot;&gt;
-    &lt;/a&gt;
-&lt;/p&gt;
-
-Wagtail is an open source content management system built on Django, with a strong community and commercial support. It&#039;s focused on user experience, and offers precise control for designers and developers.
-
-![Wagtail screenshot](https://cdn.jsdelivr.net/gh/wagtail/wagtail@main/.github/wagtail-screenshot-with-browser.png)
-
-### 🔥 Features
-
--   A fast, attractive interface for authors
--   Complete control over front-end design and structure
--   Scales to millions of pages and thousands of editors
--   Fast out of the box, cache-friendly when you need it
--   Content API for &#039;headless&#039; sites with decoupled front-end
--   Runs on a Raspberry Pi or a multi-datacenter cloud platform
--   StreamField encourages flexible content without compromising structure
--   Powerful, integrated search, using Elasticsearch or PostgreSQL
--   Excellent support for images and embedded content
--   Multi-site and multi-language ready
--   Embraces and extends Django
-
-Find out more at [wagtail.org](https://wagtail.org/).
-
-### 👉 Getting started
-
-Wagtail works with [Python 3](https://www.python.org/downloads/), on any platform.
-
-To get started with using Wagtail, run the following in a [virtual environment](https://docs.python.org/3/tutorial/venv.html):
-
-![Installing Wagtail](.github/install-animation.gif)
-
-```sh
-pip install wagtail
-wagtail start mysite
-cd mysite
-pip install -r requirements.txt
-python manage.py migrate
-python manage.py createsuperuser
-python manage.py runserver
-```
-
-For detailed installation and setup docs, see [the getting started tutorial](https://docs.wagtail.org/en/stable/getting_started/tutorial.html).
-
-### 👨‍👩‍👧‍👦 Who’s using it?
-
-Wagtail is used by [NASA](https://www.nasa.gov/), [Google](https://www.google.com/), [Oxfam](https://www.oxfam.org/en), the [NHS](https://www.nhs.uk/), [Mozilla](https://www.mozilla.org/en-US/), [MIT](https://www.mit.edu/), the [Red Cross](https://www.icrc.org/en), [Salesforce](https://www.salesforce.com/), [NBC](https://www.nbc.com/), [BMW](https://www.bmw.com/en/index.html), and the US and UK governments. Add your own Wagtail site to [madewithwagtail.org](https://madewithwagtail.org).
-
-### 📖 Documentation
-
-[docs.wagtail.org](https://docs.wagtail.org/) is the full reference for Wagtail, and includes guides for developers, designers and editors, alongside [release notes](https://docs.wagtail.org/en/stable/releases/) and our [roadmap](https://wagtail.org/roadmap/).
-
-For those who are **new to Wagtail**, the [Zen of Wagtail](https://docs.wagtail.org/en/stable/getting_started/the_zen_of_wagtail.html) will help you understand what Wagtail is, and what Wagtail is _not_.
-
-**For developers** who are ready to jump in to their first Wagtail website the [Getting Started Tutorial](https://docs.wagtail.org/en/stable/getting_started/tutorial.html) will guide you through creating and editing your first page.
-
-**Do you have an existing Django project?** The [Wagtail Integration documentation](https://docs.wagtail.org/en/stable/getting_started/integrating_into_django.html) is the best place to start.
-
-### 📌 Compatibility
-
-_(If you are reading this on GitHub, the details here may not be indicative of the current released version - please see [Compatible Django / Python versions](https://docs.wagtail.org/en/stable/releases/upgrading.html#compatible-django-python-versions) in the Wagtail documentation.)_
-
-Wagtail supports:
-
--   Django 5.2.x, 6.0.x and 6.1.x
--   Python 3.11, 3.12, 3.13, 3.14 and 3.15
--   PostgreSQL, MySQL, MariaDB and SQLite (with JSON1) as database backends
-
-[Previous versions of Wagtail](https://docs.wagtail.org/en/stable/releases/upgrading.html#compatible-django-python-versions) additionally supported Python 2.7, 3.8 and earlier Django versions.
-
----
-
-### 📢 Community Support
-
-There is an active community of Wagtail users and developers responding to questions on [Stack Overflow](https://stackoverflow.com/questions/tagged/wagtail). When posting questions, please read Stack Overflow&#039;s advice on [how to ask questions](https://stackoverflow.com/help/how-to-ask) and remember to tag your question &quot;wagtail&quot;.
-
-For topics and discussions that do not fit Stack Overflow&#039;s question and answer format we have a [Slack workspace](https://github.com/wagtail/wagtail/wiki/Slack). Please respect the time and effort of volunteers by not asking the same question in multiple places.
-
-[![Join slack community](.github/join-slack-community.png)](https://github.com/wagtail/wagtail/wiki/Slack)
-
-Our [GitHub discussion boards](https://github.com/wagtail/wagtail/discussions) are open for sharing ideas and plans for the Wagtail project.
-
-We maintain a curated list of third party packages, articles and other resources at [Awesome Wagtail](https://github.com/springload/awesome-wagtail).
-
-### 🧑‍💼 Commercial Support
-
-Wagtail is sponsored by [Torchbox](https://torchbox.com/). If you need help implementing or hosting Wagtail, please contact us: hello@torchbox.com. See also [madewithwagtail.org/developers/](https://madewithwagtail.org/developers/) for expert Wagtail developers around the world.
-
-### 🔐 Security
-
-We take the security of Wagtail, and related packages we maintain, seriously. If you have found a security issue with any of our projects please email us at [security@wagtail.org](mailto:security@wagtail.org) so we can work together to find and patch the issue. We appreciate responsible disclosure with any security related issues, so please contact us first before creating a GitHub issue.
-
-### 🕒 Release schedule
-
-Feature releases of Wagtail are released every three months. Selected releases are designated as Long Term Support (LTS) releases, and will receive maintenance updates for an extended period to address any security and data-loss related issues. For dates of past and upcoming releases and support periods, see [Release Schedule](https://github.com/wagtail/wagtail/wiki/Release-schedule).
-
-#### 🕛 Nightly releases
-
-To try out the latest features before a release, we also create builds from `main` every night. You can find instructions on how to install the latest nightly release at https://releases.wagtail.org/nightly/index.html
-
-### 🙋🏽 Contributing
-
-If you&#039;re a Python or Django developer, fork the repo and get stuck in! We have several developer focused channels on the [Slack workspace](https://github.com/wagtail/wagtail/wiki/Slack).
-
-You might like to start by reviewing the [contributing guidelines](https://docs.wagtail.org/en/latest/contributing/index.html) and checking issues with the [good first issue](https://github.com/wagtail/wagtail/labels/good%20first%20issue) label.
-
-We also welcome translations for Wagtail&#039;s interface. Translation work should be submitted through [Transifex](https://explore.transifex.com/torchbox/wagtail/).
-
-### 🔓 License
-
-[BSD](https://github.com/wagtail/wagtail/blob/main/LICENSE) - Free to use and modify for any purpose, including both open and closed-source code.
-
-### 👏 Thanks
-
-We thank the following organisations for their services used in Wagtail&#039;s development:
-
-[![Browserstack](https://cdn.jsdelivr.net/gh/wagtail/wagtail@main/.github/browserstack-logo.svg)](https://www.browserstack.com/)&lt;br&gt;
-[BrowserStack](https://www.browserstack.com/) provides the project with free access to their live web-based browser testing tool, and automated Selenium cloud testing.
-
-[![Assistiv Labs](https://cdn.jsdelivr.net/gh/wagtail/wagtail@main/.github/assistivlabs-logo.png)](https://assistivlabs.com/)&lt;br&gt;
-[Assistiv Labs](https://assistivlabs.com/) provides the project with unlimited access to their remote testing with assistive technologies.
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[anthropics/knowledge-work-plugins]]></title>
-            <link>https://github.com/anthropics/knowledge-work-plugins</link>
-            <guid>https://github.com/anthropics/knowledge-work-plugins</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:41 GMT</pubDate>
-            <description><![CDATA[Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/anthropics/knowledge-work-plugins">anthropics/knowledge-work-plugins</a></h1>
-            <p>Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork</p>
-            <p>Language: Python</p>
-            <p>Stars: 38,314</p>
-            <p>Forks: 4,321</p>
-            <p>Stars today: 196 stars today</p>
-            <h2>README</h2><pre># Knowledge Work Plugins
-
-&gt; [!IMPORTANT]
-&gt; **This repository only hosts Anthropic&#039;s own plugins.** `.claude-plugin/marketplace.json` is not the list of all Claude plugins. Find plugins at [claude.ai/plugins](https://claude.ai/plugins) and submit yours at [claude.ai/directory/manage](https://claude.ai/directory/manage). Pull requests here are not actively maintained.
-
-Plugins that turn Claude into a specialist for your role, team, and company. Built for [Claude Cowork](https://claude.com/product/cowork), also compatible with [Claude Code](https://claude.com/product/claude-code).
-
-## Why Plugins
-
-Cowork lets you set the goal and Claude delivers finished, professional work. Plugins let you go further: tell Claude how you like work done, which tools and data to pull from, how to handle critical workflows, and what slash commands to expose — so your team gets better and more consistent outcomes.
-
-Each plugin bundles the skills, connectors, slash commands, and sub-agents for a specific job function. Out of the box, they give Claude a strong starting point for helping anyone in that role. The real power comes when you customize them for your company — your tools, your terminology, your processes — so Claude works like it was built for your team.
-
-## Plugin Marketplace
-
-We&#039;re open-sourcing 11 plugins built and inspired by our own work:
-
-| Plugin | How it helps | Connectors |
-|--------|-------------|------------|
-| **[productivity](./productivity)** | Manage tasks, calendars, daily workflows, and personal context so you spend less time repeating yourself. | Slack, Notion, Asana, Linear, Jira, Monday, ClickUp, Microsoft 365 |
-| **[sales](./sales)** | Research prospects, prep for calls, review your pipeline, draft outreach, and build competitive battlecards. | Slack, HubSpot, Close, Clay, ZoomInfo, Notion, Jira, Fireflies, Microsoft 365 |
-| **[customer-support](./customer-support)** | Triage tickets, draft responses, package escalations, research customer context, and turn resolved issues into knowledge base articles. | Slack, Intercom, HubSpot, Guru, Jira, Notion, Microsoft 365 |
-| **[product-management](./product-management)** | Write specs, plan roadmaps, synthesize user research, keep stakeholders updated, and track the competitive landscape. | Slack, Linear, Asana, Monday, ClickUp, Jira, Notion, Figma, Amplitude, Pendo, Intercom, Fireflies |
-| **[marketing](./marketing)** | Draft content, plan campaigns, enforce brand voice, brief on competitors, and report on performance across channels. | Slack, Canva, Figma, HubSpot, Amplitude, Notion, Ahrefs, SimilarWeb, Klaviyo |
-| **[legal](./legal)** | Review contracts, triage NDAs, navigate compliance, assess risk, prep for meetings, and draft templated responses. | Slack, Box, Egnyte, Jira, Microsoft 365 |
-| **[finance](./finance)** | Prep journal entries, reconcile accounts, generate financial statements, analyze variances, manage close, and support audits. | Snowflake, Databricks, BigQuery, Slack, Microsoft 365 |
-| **[data](./data)** | Query, visualize, and interpret datasets — write SQL, run statistical analysis, build dashboards, and validate your work before sharing. | Snowflake, Databricks, BigQuery, Definite, Hex, Amplitude, Jira |
-| **[enterprise-search](./enterprise-search)** | Find anything across email, chat, docs, and wikis — one query across all your company&#039;s tools. | Slack, Notion, Guru, Jira, Asana, Microsoft 365 |
-| **[bio-research](./bio-research)** | Connect to preclinical research tools and databases (literature search, genomics analysis, target prioritization) to accelerate early-stage life sciences R&amp;D. | PubMed, BioRender, bioRxiv, ClinicalTrials.gov, ChEMBL, Synapse, Wiley, Owkin, Open Targets, Benchling |
-| **[cowork-plugin-management](./cowork-plugin-management)** | Create new plugins or customize existing ones for your organization&#039;s specific tools and workflows. | — |
-
-Install these directly from Cowork, browse the full collection here on GitHub, or build your own.
-
-## Getting Started
-
-### Cowork
-
-Install plugins from [claude.com/plugins](https://claude.com/plugins/).
-
-### Claude Code
-
-```bash
-# Add the marketplace first
-claude plugin marketplace add anthropics/knowledge-work-plugins
-
-# Then install a specific plugin
-claude plugin install sales@knowledge-work-plugins
-```
-
-Once installed, plugins activate automatically. Skills fire when relevant, and slash commands are available in your session (e.g., `/sales:call-prep`, `/data:write-query`).
-
-## How Plugins Work
-
-Every plugin follows the same structure:
-
-```
-plugin-name/
-├── .claude-plugin/plugin.json   # Manifest
-├── .mcp.json                    # Tool connections
-├── commands/                    # Slash commands you invoke explicitly
-└── skills/                      # Domain knowledge Claude draws on automatically
-```
-
-- **Skills** encode the domain expertise, best practices, and step-by-step workflows Claude needs to give you useful help. Claude draws on them automatically when relevant.
-- **Commands** are explicit actions you trigger (e.g., `/finance:reconciliation`, `/product-management:write-spec`).
-- **Connectors** wire Claude to the external tools your role depends on — CRMs, project trackers, data warehouses, design tools, and more — via [MCP servers](https://modelcontextprotocol.io/).
-
-Every component is file-based — markdown and JSON, no code, no infrastructure, no build steps.
-
-## Making Them Yours
-
-These plugins are generic starting points. They become much more useful when you customize them for how your company actually works:
-
-- **Swap connectors** — Edit `.mcp.json` to point at your specific tool stack.
-- **Add company context** — Drop your terminology, org structure, and processes into skill files so Claude understands your world.
-- **Adjust workflows** — Modify skill instructions to match how your team actually does things, not how a textbook says to.
-- **Build new plugins** — Use the `cowork-plugin-management` plugin or follow the structure above to create plugins for roles and workflows we haven&#039;t covered yet.
-
-As your team builds and shares plugins, Claude becomes a cross-functional expert. The context you define gets baked into every relevant interaction, so leaders and admins can spend less time enforcing processes and more time improving them.
-
-## Contributing
-
-Pull requests to this repository are not actively maintained. To publish your own plugin, submit it at [claude.ai/directory/manage](https://claude.ai/directory/manage).
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[google-research/timesfm]]></title>
-            <link>https://github.com/google-research/timesfm</link>
-            <guid>https://github.com/google-research/timesfm</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:40 GMT</pubDate>
-            <description><![CDATA[TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/google-research/timesfm">google-research/timesfm</a></h1>
-            <p>TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.</p>
-            <p>Language: Python</p>
-            <p>Stars: 36,451</p>
-            <p>Forks: 3,612</p>
-            <p>Stars today: 50 stars today</p>
-            <h2>README</h2><pre># TimesFM
-
-TimesFM (Time Series Foundation Model) is a pretrained time-series foundation
-model developed by Google Research for time-series forecasting.
-
-*   Paper:
-    [A decoder-only foundation model for time-series forecasting](https://arxiv.org/abs/2310.10688),
-    ICML 2024.
-*   🆕 TimesFM 3.0 Checkpoint:
-    [`google/timesfm-3.0-pytorch`](https://huggingface.co/google/timesfm-3.0-pytorch). Checkpoints up to 2.5:
-    [TimesFM Hugging Face Collection](https://huggingface.co/collections/google/timesfm-release-66e4be5fdb56e960c1e482a6).
-*   Google Reseach blog posts:
-    * [TimesFM-3: A zero-shot foundation model for multivariate forecasting](https://research.google/blog/timesfm-3-a-zero-shot-foundation-model-for-multivariate-forecasting/)
-    * [A decoder-only foundation model for time-series forecasting](https://research.google/blog/a-decoder-only-foundation-model-for-time-series-forecasting/)   
-*   TimesFM in Google 1P Products:
-    *   [BigQuery ML](https://cloud.google.com/bigquery/docs/timesfm-model):
-        Enterprise level SQL queries for scalability and reliability.
-    *   [Google Sheets](https://workspaceupdates.googleblog.com/2026/02/forecast-data-in-connected-sheets-BigQueryML-TimesFM.html):
-        For your daily spreadsheet.
-    *   [Vertex Model Garden](https://console.cloud.google.com/vertex-ai/publishers/google/model-garden/timesfm):
-        Dockerized endpoint for agentic calling.
-
-This open version is not an officially supported Google product.
-
-**Latest Model Version:** TimesFM 3.0 ✨
-
-**Archived Model Versions:**
-
--   2.5: relevant code under `src/timesfm`.
--   1.0 and 2.0: relevant code archived in the subdirectory `v1`. You can `pip
-    install timesfm==1.3.0` to install an older version of this package to load
-    them.
-
---------------------------------------------------------------------------------
-## Update — September 2026
-
-TimesFM 3.0 finishes rollout in Google Cloud [BigQuery ML](https://docs.cloud.google.com/bigquery/docs/timesfm-model), supporting commercial and production uses (see clarified [license notice](https://github.com/google-research/timesfm#license-notice-for-pretrained-weights)).
-
-## Update — August 2026
-
-**TimesFM 3.0 is out!**
-
-TimesFM 3.0 introduces native **multivariate time-series forecasting**, flexible
-**covariate support** (both past-only and past-and-future covariates), superior
-zero-shot generalist capabilities, and top performance across all three major
-time-series foundation model benchmarks.
-
-### Key Highlights:
-
--   **Native Multivariate &amp; Univariate Forecasting with Covariates**: Seamlessly
-    forecast multi-channel multivariate series as well as individual univariate
-    series, with native support for past-only and past-and-future dynamic
-    covariates without per-task tuning.
--   **Top Benchmark Performance**:
-    -   🥇 **fev-bench**: **Rank #1 overall** across 100 diverse real-world
-        forecasting tasks.
-    -   🥇 **TIME Benchmark**: **Rank #1 overall** across 50 domain datasets and
-        98 evaluation tasks.
-    -   🥇 **GIFT-Eval**: **Rank #1 among all foundation models**.
-
-### License notice for pretrained weights
-
-&gt; **Important:** The TimesFM source code in this repository is licensed under `Apache-2.0`, and model weights up to version 2.5 remain `Apache-2.0`. However, TimesFM 3.0 pretrained weights are distributed under the separate [`timesfm-non-commercial-license-v1.0`](https://huggingface.co/google/timesfm-3.0-pytorch/blob/main/LICENSE) license and are restricted to non-commercial, non-production use. Commercial or production use of downloaded / self-hosted weights is **not permitted**.
-
-&gt; **Commercial &amp; Production Use:** Commercial and production use of TimesFM 3.0 is **fully permitted** through authorized Google Cloud services, including [BigQuery ML](https://docs.cloud.google.com/bigquery/docs/timesfm-model), which are governed by the [Google Cloud Terms of Service](https://cloud.google.com/product-terms).
-
---------------------------------------------------------------------------------
-
-## Update - July 2, 2026
-
-Updated PyPI to `timesfm=2.0.2`. See
-[Install](https://github.com/google-research/timesfm#from-pypi).
-
-## Update - Apr. 9, 2026
-
-Added fine-tuning example using HuggingFace Transformers + PEFT (LoRA) — see
-[`timesfm-forecasting/examples/finetuning/`](timesfm-forecasting/examples/finetuning/).
-Also added unit tests (`tests/`) and incorporated several community fixes.
-
-Shoutout to [@kashif](https://github.com/kashif) and
-[@darkpowerxo](https://github.com/darkpowerxo).
-
-## Update - Mar. 19, 2026
-
-Huge shoutout to [@borealBytes](https://github.com/borealBytes) for adding the
-support for
-[AGENTS](https://github.com/google-research/timesfm/blob/master/AGENTS.md)!
-TimesFM
-[SKILL.md](https://github.com/google-research/timesfm/tree/master/timesfm-forecasting)
-is out.
-
-## Update - Oct. 29, 2025
-
-Added back the covariate support through XReg for TimesFM 2.5.
-
-## Update - Sept. 15, 2025
-
-TimesFM 2.5 is out!
-
-Comparing to TimesFM 2.0, this new 2.5 model:
-
--   uses 200M parameters, down from 500M.
--   supports up to 16k context length, up from 2048.
--   supports continuous quantile forecast up to 1k horizon via an optional 30M
-    quantile head.
--   gets rid of the `frequency` indicator.
--   has a couple of new forecasting flags.
-
-Since the Sept. 2025 launch, the following improvements have been completed for
-TimesFM 2.5:
-
-1.  ✅ Flax version of the model for faster inference.
-2.  ✅ Covariate support via XReg (see Oct. 2025 update).
-3.  ✅ Documentation, examples, and agent skill (see `timesfm-forecasting/`).
-4.  ✅ Fine-tuning example with LoRA via HuggingFace Transformers + PEFT (see
-    `timesfm-forecasting/examples/finetuning/`).
-5.  ✅ Unit tests for core layers, configs, and utilities (see `tests/`).
-
-### Install
-
-#### From `PyPI`
-
-```shell
-# Install TimesFM with PyTorch
-pip install timesfm[torch]
-
-# Or, for MLX-native inference on Apple silicon (no PyTorch required)
-pip install timesfm[mlx]
-```
-
-#### Local Install
-
-1.  Clone the repository:
-
-    ```shell
-    git clone https://github.com/google-research/timesfm.git
-    cd timesfm
-    ```
-
-2.  Create a virtual environment and install with PyTorch:
-
-    ```shell
-    # Using uv
-    uv venv
-    source .venv/bin/activate
-
-     # Install the package in editable mode with torch
-    uv pip install -e .[torch]
-    ```
-
---------------------------------------------------------------------------------
-
-### Code Examples: TimesFM 3.0
-
-#### 1. Univariate Forecasting (Variable Lengths)
-
-Pass a batch of 1D NumPy arrays of different context lengths to forecast
-univariate time series:
-
-```python
-import numpy as np
-from timesfm3 import TimesFM3Evaluator, ModelConfig
-
-# Initialize TimesFM 3.0
-config = ModelConfig(
-    checkpoint_path=&quot;google/timesfm-3.0-pytorch&quot;,
-    per_core_batch_size=32,
-    device=&quot;cuda&quot;
-)
-forecaster = TimesFM3Evaluator(config)
-
-# Two univariate series of different lengths (100 and 72 steps)
-ts1 = np.linspace(0, 1, 100).astype(np.float32)
-ts2 = np.sin(np.linspace(0, 24, 72)).astype(np.float32)
-
-# Generate forecast (point predictions + 9 quantiles: 0.1 to 0.9)
-outputs = list(forecaster.predict_batch([ts1, ts2], horizon=12, return_quantiles=True, use_symmetric_averaging=False))
-
-print(&quot;Series 1 forecast shape:&quot;, outputs[0].forecast.shape)   # (12,)
-print(&quot;Series 1 quantiles shape:&quot;, outputs[0].quantiles.shape) # (12, 9)
-
-print(&quot;Series 2 forecast shape:&quot;, outputs[1].forecast.shape)   # (12,)
-print(&quot;Series 2 quantiles shape:&quot;, outputs[1].quantiles.shape) # (12, 9)
-```
-
-#### Apple Silicon: MLX backend
-
-An MLX-native backend runs TimesFM 3.0 on Apple silicon without PyTorch. It mirrors the PyTorch
-`TimesFM3Forecaster` interface (`predict` / `predict_batch`, univariate or multivariate, with
-past-only and past-future covariates) and is numerically matched to it on
-`google/timesfm-3.0-pytorch`. Median forecast / quantile max abs error, context 512: `9.5e-7` /
-`1.8e-6` at horizon 64, `2.3e-6` / `2.7e-6` at horizon 128 (longer horizons stitch multiple output
-patches, so they are worth checking on their own).
-
-```python
-import numpy as np
-from timesfm3.mlx import TimesFM3Forecaster
-
-forecaster = TimesFM3Forecaster.from_pretrained(&quot;google/timesfm-3.0-pytorch&quot;)
-
-# Univariate, long horizon (&gt;= 128 spans several output patches).
-context = np.sin(np.linspace(0, 40, 512)).astype(np.float32)
-out = forecaster.predict(context, horizon=128, return_quantiles=True)
-print(out.forecast.shape)    # (128,)      median forecast
-print(out.quantiles.shape)   # (128, 9)    9 deciles
-
-# Batch many series through one forward pass.
-outs = list(forecaster.predict_batch([context] * 32, horizon=128))
-```
-
-Multivariate targets and covariates work the same way as on the PyTorch backend (matched to
-`1.7e-6` on the checkpoint):
-
-```python
-context_len, horizon = 256, 32
-
-# Two target variates: (num_variates, context_len).
-target = np.stack([
-    np.sin(np.linspace(0, 24, context_len)),
-    np.sin(np.linspace(1, 26, context_len)),
-]).astype(np.float32)
-
-past_only = np.random.randn(1, context_len).astype(np.float32)          # (1, 256)
-past_future = np.sin(                                                    # (1, 256 + 32)
-    np.linspace(0, 30, context_len + horizon)
-)[None, :].astype(np.float32)
-
-out = forecaster.predict(
-    target,
-    horizon=horizon,
-    past_only_covariates=past_only,
-    past_future_covariates=past_future,
-    return_quantiles=True,
-)
-print(out.forecast.shape)    # (2, 32)     one forecast per target variate
-print(out.quantiles.shape)   # (2, 32, 9)
-```
-
-Benchmarks (330M model, Apple M4 Max, context 512, horizon 64, fp32 with `mx.compile`):
-
-| batch | p50 latency | throughput |
-|------:|------------:|-----------:|
-|     1 |     11.1 ms |   90 series/s |
-|     8 |     19.7 ms |  406 series/s |
-|    32 |     48.1 ms |  666 series/s |
-
-Contexts longer than `global_context` (15,360) are truncated to their most recent points before
-decode, matching the PyTorch backend. `use_symmetric_averaging`, `use_znorm`, and `padding_mode`
-(`&quot;none&quot;` / `&quot;edge&quot;`) are all supported and numerically matched to the PyTorch backend, so the MLX
-forecaster is a drop-in for the univariate and covariate forecasting paths.
-
-#### 2. Multivariate Forecasting with Covariates
-
-Pass a 2D array of shape `(num_variates, context_length)` along with optional
-past-only and past-and-future covariates:
-
-```python
-import numpy as np
-from timesfm3 import TimesFM3Evaluator, ModelConfig
-
-# Initialize TimesFM 3.0
-config = ModelConfig(
-    checkpoint_path=&quot;google/timesfm-3.0-pytorch&quot;,
-    per_core_batch_size=16,
-    device=&quot;cuda&quot;
-)
-forecaster = TimesFM3Evaluator(config)
-
-context_len = 128
-horizon = 24
-
-# 3 target variates across past context: (3, 128)
-target = np.random.randn(3, context_len).astype(np.float32)
-
-# 1 past-only covariate channel across past context: (1, 128)
-past_only_cov = np.random.randn(1, context_len).astype(np.float32)
-
-# 2 past-and-future covariate channels across context + horizon: (2, 152)
-past_future_cov = np.random.randn(2, context_len + horizon).astype(np.float32)
-
-# Generate joint forecast across all 3 target variates
-outputs = list(
-    forecaster.predict_batch(
-        contexts=[target],
-        horizon=horizon,
-        past_only_covariates=[past_only_cov],
-        past_future_covariates=[past_future_cov],
-        return_quantiles=True,
-        use_symmetric_averaging=False,
-    )
-)
-
-print(&quot;Multivariate forecast shape:&quot;, outputs[0].forecast.shape)   # (3, 24)
-print(&quot;Multivariate quantiles shape:&quot;, outputs[0].quantiles.shape) # (3, 24, 9)
-```
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[commaai/openpilot]]></title>
-            <link>https://github.com/commaai/openpilot</link>
-            <guid>https://github.com/commaai/openpilot</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:39 GMT</pubDate>
-            <description><![CDATA[openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/commaai/openpilot">commaai/openpilot</a></h1>
-            <p>openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p>
-            <p>Language: Python</p>
-            <p>Stars: 64,835</p>
-            <p>Forks: 11,541</p>
-            <p>Stars today: 359 stars today</p>
-            <h2>README</h2><pre>&lt;div align=&quot;center&quot; style=&quot;text-align: center;&quot;&gt;
-
-&lt;h1&gt;openpilot&lt;/h1&gt;
-
-&lt;p&gt;
-  &lt;b&gt;openpilot is an operating system for robotics.&lt;/b&gt;
-  &lt;br&gt;
-  Currently, it upgrades the driver assistance system in 325+ supported cars.
-&lt;/p&gt;
-
-&lt;h3&gt;
-  &lt;a href=&quot;https://docs.comma.ai&quot;&gt;Docs&lt;/a&gt;
-  &lt;span&gt; · &lt;/span&gt;
-  &lt;a href=&quot;https://docs.comma.ai/contributing/roadmap/&quot;&gt;Roadmap&lt;/a&gt;
-  &lt;span&gt; · &lt;/span&gt;
-  &lt;a href=&quot;https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md&quot;&gt;Contribute&lt;/a&gt;
-  &lt;span&gt; · &lt;/span&gt;
-  &lt;a href=&quot;https://discord.comma.ai&quot;&gt;Community&lt;/a&gt;
-  &lt;span&gt; · &lt;/span&gt;
-  &lt;a href=&quot;https://comma.ai/shop&quot;&gt;Try it on a comma four&lt;/a&gt;
-&lt;/h3&gt;
-
-Quick start: `bash &lt;(curl -fsSL openpilot.comma.ai)`
-
-[![openpilot tests](https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg)](https://github.com/commaai/openpilot/actions/workflows/tests.yaml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![X Follow](https://img.shields.io/twitter/follow/comma_ai)](https://x.com/comma_ai)
-[![Discord](https://img.shields.io/discord/469524606043160576)](https://discord.comma.ai)
-
-&lt;/div&gt;
-
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;a href=&quot;https://youtu.be/NmBfgOanCyk&quot; title=&quot;Video By Greer Viau&quot;&gt;&lt;img src=&quot;https://github.com/commaai/openpilot/assets/8762862/2f7112ae-f748-4f39-b617-fabd689c3772&quot;&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;a href=&quot;https://youtu.be/VHKyqZ7t8Gw&quot; title=&quot;Video By Logan LeGrand&quot;&gt;&lt;img src=&quot;https://github.com/commaai/openpilot/assets/8762862/92351544-2833-40d7-9e0b-7ef7ae37ec4c&quot;&gt;&lt;/a&gt;&lt;/td&gt;
-    &lt;td&gt;&lt;a href=&quot;https://youtu.be/SUIZYzxtMQs&quot; title=&quot;A drive to Taco Bell&quot;&gt;&lt;img src=&quot;https://github.com/commaai/openpilot/assets/8762862/05ceefc5-2628-439c-a9b2-89ce77dc6f63&quot;&gt;&lt;/a&gt;&lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
-
-
-## Using openpilot in a car
-
-To use openpilot in a car, you need four things:
-1. **Supported Device:** a comma four, available at [comma.ai/shop/comma-four](https://comma.ai/shop/comma-four).
-2. **Software:** The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL `openpilot.comma.ai` to install the release version.
-3. **Supported Car:** Ensure that you have one of [the 325+ supported cars](docs/CARS.md).
-4. **Car Harness:** You will also need a [car harness](https://comma.ai/shop/car-harness) to connect your comma four to your car.
-
-We have detailed instructions for [how to install the harness and device in a car](https://comma.ai/setup). Note that it&#039;s possible to run openpilot on [other hardware](https://blog.comma.ai/self-driving-car-for-free/), although it&#039;s not plug-and-play.
-
-
-### Branches
-
-Running `master` and other branches directly is supported, but it&#039;s recommended to run one of the following prebuilt branches:
-
-| comma four branch      | comma 3X branch        | URL                                    | description                                                                         |
-|------------------------|------------------------|----------------------------------------|-------------------------------------------------------------------------------------|
-| `release-mici`         | `release-tizi`         | openpilot.comma.ai                     | This is openpilot&#039;s release branch.                                                 |
-| `release-mici-staging` | `release-tizi-staging` | openpilot-test.comma.ai                | This is the staging branch for releases. Use it to get new releases slightly early. |
-| `nightly`              | `nightly`              | openpilot-nightly.comma.ai             | This is the bleeding edge development branch. Do not expect this to be stable.      |
-| `nightly-dev`          | `nightly-dev`          | installer.comma.ai/commaai/nightly-dev | Same as nightly, but includes experimental development features for some cars.      |
-
-For [chestnut](https://comma.ai/shop/chestnut), use the following installer URLs:
-
-| branch                       | URL                                                        | description                                                                         |
-|------------------------------|------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| `nightly-chestnut`           | installer.comma.ai/commaai/nightly-chestnut                | This is the bleeding edge development branch. Do not expect this to be stable.      |
-| `nightly-chestnut-dev`       | installer.comma.ai/commaai/nightly-chestnut-dev            | Same as nightly, but includes experimental development features for some cars.      |
-
-## To start developing openpilot
-
-openpilot is developed by [comma](https://comma.ai/) and by users like you. We welcome both pull requests and issues on [GitHub](https://github.com/commaai/openpilot).
-
-* Join the [community Discord](https://discord.comma.ai)
-* Check out [the contributing docs](docs/CONTRIBUTING.md)
-* Check out the [openpilot tools](tools/)
-* Code documentation lives at [docs.comma.ai](https://docs.comma.ai)
-* Information about running openpilot lives on the [community wiki](https://github.com/commaai/openpilot/wiki)
-
-Want to get paid to work on openpilot? [comma is hiring](https://comma.ai/jobs#open-positions) and offers lots of [bounties](https://comma.ai/bounties) for external contributors.
-
-## Safety and Testing
-
-* openpilot observes [ISO26262](https://en.wikipedia.org/wiki/ISO_26262) guidelines, see [SAFETY.md](docs/SAFETY.md) for more details.
-* openpilot has software-in-the-loop [tests](.github/workflows/tests.yaml) that run on every commit.
-* The code enforcing the safety model is written in C, see [opendbc](https://github.com/commaai/opendbc#code-rigor) and [panda](https://github.com/commaai/panda#code-rigor) code rigor for more details.
-* opendbc has software-in-the-loop [safety tests](https://github.com/commaai/opendbc/tree/master/opendbc/safety/tests) for every supported car.
-* Internally, we have a hardware-in-the-loop [test suite](alfred.toml) that builds and tests openpilot on device.
-* panda has additional hardware-in-the-loop [tests](https://github.com/commaai/panda/tree/master/tests/hitl).
-* We run the latest openpilot in a testing closet containing 10 comma devices continuously replaying routes.
-
-&lt;details&gt;
-&lt;summary&gt;MIT Licensed&lt;/summary&gt;
-
-openpilot is released under the MIT license. Some parts of the software are released under other licenses as specified.
-
-Any user of this software shall indemnify and hold harmless Comma.ai, Inc. and its directors, officers, employees, agents, stockholders, affiliates, subcontractors and customers from and against all allegations, claims, actions, suits, demands, damages, liabilities, obligations, losses, settlements, judgments, costs and expenses (including without limitation attorneys’ fees and costs) which arise out of, relate to or result from any use of this software by user.
-
-**THIS IS ALPHA QUALITY SOFTWARE FOR RESEARCH PURPOSES ONLY. THIS IS NOT A PRODUCT.
-YOU ARE RESPONSIBLE FOR COMPLYING WITH LOCAL LAWS AND REGULATIONS.
-NO WARRANTY EXPRESSED OR IMPLIED.**
-&lt;/details&gt;
-
-&lt;details&gt;
-&lt;summary&gt;User Data and comma Account&lt;/summary&gt;
-
-By default, openpilot uploads driving data to our servers. You can also access your data through [comma connect](https://connect.comma.ai/). We use your data to train better models and improve openpilot for everyone.
-
-openpilot is open source software, and users can disable data collection if they wish.
-
-openpilot logs the road-facing cameras, CAN, GPS, IMU, magnetometer, thermal sensors, crashes, and operating system logs.
-The driver-facing camera and microphone are only logged if you explicitly opt-in in settings.
-
-By using openpilot, you agree to [our Privacy Policy](https://comma.ai/privacy). You understand that use of this software or its related services will generate certain types of user data, which may be logged and stored at the sole discretion of comma. By accepting this agreement, you grant an irrevocable, perpetual, worldwide right to comma for the use of this data.
-&lt;/details&gt;
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[Zie619/n8n-workflows]]></title>
-            <link>https://github.com/Zie619/n8n-workflows</link>
-            <guid>https://github.com/Zie619/n8n-workflows</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:38 GMT</pubDate>
-            <description><![CDATA[all of the workflows of n8n i could find (also from the site itself)]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/Zie619/n8n-workflows">Zie619/n8n-workflows</a></h1>
-            <p>all of the workflows of n8n i could find (also from the site itself)</p>
-            <p>Language: Python</p>
-            <p>Stars: 57,557</p>
-            <p>Forks: 7,741</p>
-            <p>Stars today: 25 stars today</p>
-            <h2>README</h2><pre># n8n Workflow Collection
-
-&lt;div align=&quot;center&quot;&gt;
-
-![n8n Workflows](https://img.shields.io/badge/n8n-Workflows-orange?style=for-the-badge&amp;logo=n8n)
-![Workflows](https://img.shields.io/badge/Workflows-4343+-blue?style=for-the-badge)
-![Integrations](https://img.shields.io/badge/Integrations-365+-green?style=for-the-badge)
-![License](https://img.shields.io/badge/License-MIT-purple?style=for-the-badge)
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&amp;logo=buy-me-a-coffee&amp;logoColor=black)](https://www.buymeacoffee.com/zie619)
-
-### The Ultimate Collection of n8n Automation Workflows
-
-**[Browse Online](https://zie619.github.io/n8n-workflows)** · **[Documentation](#documentation)** · **[Contributing](#contributing)** · **[License](#license)**
-
-&lt;/div&gt;
-
-## What&#039;s New
-
-### Latest Updates (November 2025)
-- **Enhanced Security**: Full security audit completed, all CVEs resolved
-- **Docker Support**: Multi-platform builds for linux/amd64 and linux/arm64
-- **GitHub Pages**: Live searchable interface at [zie619.github.io/n8n-workflows](https://zie619.github.io/n8n-workflows)
-- **Performance**: 100x faster search with SQLite FTS5 integration
-- **Modern UI**: Completely redesigned interface with dark/light mode
-
----
-
-## Quick Access
-
-### Use Online (No Installation)
-Visit **[zie619.github.io/n8n-workflows](https://zie619.github.io/n8n-workflows)** for instant access to:
-- **Smart Search** — Find workflows instantly
-- **15+ Categories** — Browse by use case
-- **Mobile Ready** — Works on any device
-- **Direct Downloads** — Get workflow JSONs instantly
-
----
-
-## Features
-
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;
-
-### By The Numbers
-- **4,343** Production-Ready Workflows
-- **365** Unique Integrations
-- **29,445** Total Nodes
-- **15** Organized Categories
-- **100%** Import Success Rate
-
-&lt;/td&gt;
-&lt;td width=&quot;50%&quot;&gt;
-
-### Performance
-- **&lt; 100ms** Search Response
-- **&lt; 50MB** Memory Usage
-- **700x** Smaller Than v1
-- **10x** Faster Load Times
-- **40x** Less RAM Usage
-
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
----
-
-## Local Installation
-
-### Prerequisites
-- Python 3.9+
-- pip (Python package manager)
-- 100MB free disk space
-
-### Quick Start
-```bash
-# Clone the repository
-git clone https://github.com/Zie619/n8n-workflows.git
-cd n8n-workflows
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Start the server
-python run.py
-
-# Open in browser
-# http://localhost:8000
-```
-
-### Docker Installation
-```bash
-# Using Docker Hub
-docker run -p 8000:8000 zie619/n8n-workflows:latest
-
-# Or build locally
-docker build -t n8n-workflows .
-docker run -p 8000:8000 n8n-workflows
-```
-
----
-
-## Documentation
-
-### API Endpoints
-
-| Endpoint | Method | Description |
-|----------|--------|-------------|
-| `/` | GET | Web interface |
-| `/api/search` | GET | Search workflows |
-| `/api/stats` | GET | Repository statistics |
-| `/api/workflow/{id}` | GET | Get workflow JSON |
-| `/api/categories` | GET | List all categories |
-| `/api/export` | GET | Export workflows |
-
-### Search Features
-- **Full-text search** across names, descriptions, and nodes
-- **Category filtering** (Marketing, Sales, DevOps, etc.)
-- **Complexity filtering** (Low, Medium, High)
-- **Trigger type filtering** (Webhook, Schedule, Manual, etc.)
-- **Service filtering** (365+ integrations)
-
----
-
-## Architecture
-
-```mermaid
-graph LR
-    A[User] --&gt; B[Web Interface]
-    B --&gt; C[FastAPI Server]
-    C --&gt; D[SQLite FTS5]
-    D --&gt; E[Workflow Database]
-    C --&gt; F[Static Files]
-    F --&gt; G[Workflow JSONs]
-```
-
-### Tech Stack
-- **Backend**: Python, FastAPI, SQLite with FTS5
-- **Frontend**: Vanilla JS, Tailwind CSS
-- **Database**: SQLite with Full-Text Search
-- **Deployment**: Docker, GitHub Actions, GitHub Pages
-- **Security**: Trivy scanning, CORS protection, Input validation
-
----
-
-## Repository Structure
-
-```
-n8n-workflows/
-├── workflows/           # 4,343 workflow JSON files
-│   └── [category]/     # Organized by integration
-├── docs/               # GitHub Pages site
-├── src/                # Python source code
-├── scripts/            # Utility scripts
-├── api_server.py       # FastAPI application
-├── run.py              # Server launcher
-├── workflow_db.py      # Database manager
-└── requirements.txt    # Python dependencies
-```
-
----
-
-## Contributing
-
-We love contributions! Here&#039;s how you can help:
-
-### Ways to Contribute
-- **Report bugs** via [Issues](https://github.com/Zie619/n8n-workflows/issues)
-- **Suggest features** in [Discussions](https://github.com/Zie619/n8n-workflows/discussions)
-- **Improve documentation**
-- **Submit workflow fixes**
-- **Star the repository**
-
-### Development Setup
-```bash
-# Fork and clone
-git clone https://github.com/YOUR_USERNAME/n8n-workflows.git
-
-# Create branch
-git checkout -b feature/amazing-feature
-
-# Make changes and test
-python run.py --debug
-
-# Commit and push
-git add .
-git commit -m &quot;feat: add amazing feature&quot;
-git push origin feature/amazing-feature
-
-# Open PR
-```
-
----
-
-## Security
-
-### Security Features
-- Path traversal protection
-- Input validation &amp; sanitization
-- CORS protection
-- Rate limiting
-- Docker security hardening
-- Non-root container user
-- Regular security scanning
-
-### Reporting Security Issues
-Please report security vulnerabilities to the maintainers via [Security Advisory](https://github.com/Zie619/n8n-workflows/security/advisories/new).
-
----
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-## Support
-
-If you find this project helpful, please consider:
-
-&lt;div align=&quot;center&quot;&gt;
-
-[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-FFDD00?style=for-the-badge&amp;logo=buy-me-a-coffee&amp;logoColor=black)](https://www.buymeacoffee.com/zie619)
-[![Star on GitHub](https://img.shields.io/badge/Star%20on%20GitHub-181717?style=for-the-badge&amp;logo=github)](https://github.com/Zie619/n8n-workflows)
-
-&lt;/div&gt;
-
----
-
-&lt;div align=&quot;center&quot;&gt;
-
-![GitHub stars](https://img.shields.io/github/stars/Zie619/n8n-workflows?style=social)
-![GitHub forks](https://img.shields.io/github/forks/Zie619/n8n-workflows?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/Zie619/n8n-workflows?style=social)
-![GitHub issues](https://img.shields.io/github/issues/Zie619/n8n-workflows)
-![GitHub last commit](https://img.shields.io/github/last-commit/Zie619/n8n-workflows)
-
-&lt;/div&gt;
-
----
-
-&lt;div align=&quot;center&quot;&gt;
-
-**Star us on GitHub — it motivates us a lot!**
-
-Made with care by [Zie619](https://github.com/Zie619) and [contributors](https://github.com/Zie619/n8n-workflows/graphs/contributors)
-
-&lt;br /&gt;
-
-&lt;a href=&quot;https://github.com/Trusera/ai-bom&quot;&gt;
-  &lt;img src=&quot;https://raw.githubusercontent.com/Trusera/ai-bom/main/assets/logo.png&quot; alt=&quot;AI-BOM&quot; width=&quot;50&quot; /&gt;
-&lt;/a&gt;
-
-**[AI-BOM](https://github.com/Trusera/ai-bom)** — Discover every AI agent, model, and API hiding in your infrastructure.
-&lt;br /&gt;
-Open source by **[Trusera](https://trusera.dev)** — Securing the Agentic Service Mesh.
-
-&lt;/div&gt;
-</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
             <title><![CDATA[apache/superset]]></title>
             <link>https://github.com/apache/superset</link>
             <guid>https://github.com/apache/superset</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:37 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:03:12 GMT</pubDate>
             <description><![CDATA[Apache Superset is a Data Visualization and Data Exploration Platform]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/apache/superset">apache/superset</a></h1>
             <p>Apache Superset is a Data Visualization and Data Exploration Platform</p>
             <p>Language: Python</p>
-            <p>Stars: 75,977</p>
-            <p>Forks: 18,713</p>
-            <p>Stars today: 35 stars today</p>
+            <p>Stars: 76,007</p>
+            <p>Forks: 18,715</p>
+            <p>Stars today: 33 stars today</p>
             <h2>README</h2><pre>&lt;!--
 Licensed to the Apache Software Foundation (ASF) under one
 or more contributor license agreements.  See the NOTICE file
@@ -2612,60 +2270,6 @@ Try out Superset&#039;s [quickstart](https://superset.apache.org/docs/quickstart
 - Join Superset&#039;s Town Hall and [Operational Model](https://preset.io/blog/the-superset-operational-model-wants-you/) recurring meetings. Meeting info is available on the [Superset Community Calendar](https://superset.
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
-          ]]></content:encoded>
-            <category>Python</category>
-        </item>
-        <item>
-            <title><![CDATA[odoo/odoo]]></title>
-            <link>https://github.com/odoo/odoo</link>
-            <guid>https://github.com/odoo/odoo</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:36 GMT</pubDate>
-            <description><![CDATA[Odoo. Open Source Apps To Grow Your Business.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/odoo/odoo">odoo/odoo</a></h1>
-            <p>Odoo. Open Source Apps To Grow Your Business.</p>
-            <p>Language: Python</p>
-            <p>Stars: 56,532</p>
-            <p>Forks: 34,584</p>
-            <p>Stars today: 23 stars today</p>
-            <h2>README</h2><pre># Odoo
-
-[![Build Status](https://runbot.odoo.com/runbot/badge/flat/1/master.svg)](https://runbot.odoo.com/runbot)
-[![Tech Doc](https://img.shields.io/badge/master-docs-875A7B.svg?style=flat&amp;colorA=8F8F8F)](https://www.odoo.com/documentation/master)
-[![Help](https://img.shields.io/badge/master-help-875A7B.svg?style=flat&amp;colorA=8F8F8F)](https://www.odoo.com/forum/help-1)
-[![Nightly Builds](https://img.shields.io/badge/master-nightly-875A7B.svg?style=flat&amp;colorA=8F8F8F)](https://nightly.odoo.com/)
-
-Odoo is a suite of web based open source business apps.
-
-The main Odoo Apps include an [Open Source CRM](https://www.odoo.com/page/crm),
-[Website Builder](https://www.odoo.com/app/website),
-[eCommerce](https://www.odoo.com/app/ecommerce),
-[Warehouse Management](https://www.odoo.com/app/inventory),
-[Project Management](https://www.odoo.com/app/project),
-[Billing &amp;amp; Accounting](https://www.odoo.com/app/accounting),
-[Point of Sale](https://www.odoo.com/app/point-of-sale-shop),
-[Human Resources](https://www.odoo.com/app/employees),
-[Marketing](https://www.odoo.com/app/social-marketing),
-[Manufacturing](https://www.odoo.com/app/manufacturing),
-[...](https://www.odoo.com/)
-
-Odoo Apps can be used as stand-alone applications, but they also integrate seamlessly so you get
-a full-featured [Open Source ERP](https://www.odoo.com) when you install several Apps.
-
-## Getting started with Odoo
-
-For a standard installation please follow the [Setup instructions](https://www.odoo.com/documentation/master/administration/install/install.html)
-from the documentation.
-
-To learn the software, we recommend the [Odoo eLearning](https://www.odoo.com/slides),
-or [Scale-up, the business game](https://www.odoo.com/page/scale-up-business-game).
-Developers can start with [the developer tutorials](https://www.odoo.com/documentation/master/developer/howtos.html).
-
-## Security
-
-If you believe you have found a security issue, check our [Responsible Disclosure page](https://www.odoo.com/security-report)
-for details and get in touch with us via email.
-</pre>
           ]]></content:encoded>
             <category>Python</category>
         </item>

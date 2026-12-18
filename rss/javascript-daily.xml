@@ -4,7 +4,7 @@
         <title>GitHub Trending Today for javascript - JavaScript Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for javascript.</description>
-        <lastBuildDate>Thu, 17 Dec 2026 00:02:55 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 00:03:35 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
@@ -13,15 +13,15 @@
             <title><![CDATA[openai/plugins]]></title>
             <link>https://github.com/openai/plugins</link>
             <guid>https://github.com/openai/plugins</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:55 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:03:35 GMT</pubDate>
             <description><![CDATA[OpenAI Plugins]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/openai/plugins">openai/plugins</a></h1>
             <p>OpenAI Plugins</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 10,068</p>
-            <p>Forks: 1,249</p>
-            <p>Stars today: 620 stars today</p>
+            <p>Stars: 11,219</p>
+            <p>Forks: 1,338</p>
+            <p>Stars today: 1,248 stars today</p>
             <h2>README</h2><pre># Plugins
 
 This repository contains a curated collection of Codex plugin examples.
@@ -49,400 +49,334 @@ Highlighted richer examples in this repo include:
             <category>JavaScript</category>
         </item>
         <item>
-            <title><![CDATA[mksglu/context-mode]]></title>
-            <link>https://github.com/mksglu/context-mode</link>
-            <guid>https://github.com/mksglu/context-mode</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:54 GMT</pubDate>
-            <description><![CDATA[Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.]]></description>
+            <title><![CDATA[openai/community-plugins]]></title>
+            <link>https://github.com/openai/community-plugins</link>
+            <guid>https://github.com/openai/community-plugins</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:34 GMT</pubDate>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/mksglu/context-mode">mksglu/context-mode</a></h1>
-            <p>Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p>
+            <h1><a href="https://github.com/openai/community-plugins">openai/community-plugins</a></h1>
+            <p></p>
             <p>Language: JavaScript</p>
-            <p>Stars: 41,758</p>
-            <p>Forks: 2,757</p>
-            <p>Stars today: 794 stars today</p>
-            <h2>README</h2><pre># Context Mode
-
-**A free, local plugin for 11 coding agents. It keeps tool output out of your agent&#039;s context window and keeps all usage data on your machine. The plugin is free forever.**
-
-[![npm downloads](https://img.shields.io/npm/dt/context-mode?label=npm%20downloads)](https://www.npmjs.com/package/context-mode) [![GitHub stars](https://img.shields.io/github/stars/mksglu/context-mode?style=flat&amp;color=yellow)](https://github.com/mksglu/context-mode) [![Discord](https://img.shields.io/discord/1478479412700909750?label=Discord&amp;logo=discord&amp;color=5865f2)](https://discord.gg/DCN9jUgN5v) [![License: ELv2](https://img.shields.io/badge/License-ELv2-blue.svg)](LICENSE)
-
-**41K GitHub stars · 1.2M npm downloads** (read 2026-12-16, [stats.json](stats.json)) · on the Hacker News front page and GitHub Trending: [charts and sources](#adoption-stars-and-npm-downloads)
-
-&gt; The Context Mode plugin is free and local, with its source open on GitHub. **Context Mode Gateway** is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works](https://contextmode.ai/docs/how-saving-works?utm_source=github&amp;utm_medium=readme&amp;utm_content=quote)
-
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/hero-dark.png&quot;&gt;
-  &lt;img src=&quot;docs/assets/readme/hero-light.png&quot; alt=&quot;Context Mode plugin: free and local, zero telemetry, the plugin keeps your data on your machine. Bench of 2026-11-01: 99.4% of output bytes saved (median of 36 rows with 10 KB or more of raw output). A full debugging session (row g-session-total): 281,261 B raw to 3,266 B in context, about 70K to 817 tokens (an estimate at 4 B per token). Resume after compaction (row e-long-session): a 442,893 B transcript to a 2,019 B block, about 111K to 505 tokens (an estimate). Runs in 10 coding agents with 9 MCP tools.&quot;&gt;
-&lt;/picture&gt;
-
-**Contents:** [Why](#why) · [Adoption](#adoption-stars-and-npm-downloads) · [Install](#install) · [Try it](#try-it) · [Use cases](#use-cases) · [Benchmarks](#benchmarks) · [How it works](#how-it-works) · [Tools](#tools) · [Security and privacy](#security-and-privacy) · [Context Mode Gateway](#context-mode-gateway) · [License](#license) · [Community](#community)
-
-## Why
-
-A coding agent reads files, runs commands and fetches pages, and every result goes into its context window.
-The Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.
-
-- **The plugin is free forever.** Use it at home and at work, free of charge, under a source-available license.
-- **Runs on your machine.** The hooks, the sandbox and search run as local processes next to your agent.
-- **The plugin keeps your data on your machine.** Every index lives in `~/.context-mode`: one `context.db` per project.
-- **Zero telemetry.** The plugin keeps all usage data on your machine. [Security and privacy](#security-and-privacy) lists each network call it makes.
-- **Works offline after install.** Sandbox runs, file indexing and search use local SQLite and your own runtimes.
-- **Code Mode.** The agent writes a short script instead of reading the data, and only what the script prints reaches the context: see [How it works, step 5](#code-mode).
-- **Small replies.** On the 36 bench rows with 10 KB or more of raw output, the plugin&#039;s median reply is 99.4% smaller than the raw output.
-
-## Adoption: stars and npm downloads
-
-&lt;table&gt;&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#stars&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/star-history-dark.png&quot;&gt;&lt;img src=&quot;docs/assets/readme/star-history-light.png&quot; alt=&quot;Line chart of cumulative GitHub stars for mksglu/context-mode since 2026-02-23. A daily job redraws it.&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;a href=&quot;https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#daily&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/npm-downloads-dark.png&quot;&gt;&lt;img src=&quot;docs/assets/readme/npm-downloads-light.png&quot; alt=&quot;Area chart of npm downloads per day for context-mode, the last 90 days. A daily job redraws it.&quot;&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
-&lt;/tr&gt;&lt;/table&gt;
-
-Open the [interactive chart](https://contextmode.ai/open-source/stats?utm_source=github&amp;utm_medium=readme&amp;utm_content=adoption#daily) and point at a bar to read its value. Tabs there show days, weeks, months and years. Stars come from the GitHub GraphQL API (`starredAt`); npm downloads come from `api.npmjs.org/downloads/range`. The total up to 2026-10-29 is 683K npm downloads (`stats.json` keeps a daily copy). A daily job redraws both charts.
-
-- **Hacker News.** &quot;MCP server that reduces Claude Code context consumption by 98%&quot; reached the front page with 570+ points and 107 comments on 2026-02-28 ([thread](https://news.ycombinator.com/item?id=47193064)).
-- **GitHub Trending.** A bot that watches GitHub Trending logged the repo there on 14 days from 2026-04-24 to 2026-10-17 ([uibm/trending-watcher](https://github.com/uibm/trending-watcher/issues?q=%22mksglu%2Fcontext-mode%22)).
-
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/assets/readme/stargazers-dark.png&quot;&gt;
-  &lt;img src=&quot;docs/assets/readme/stargazers-light.png&quot; alt=&quot;Companies that stargazers of mksglu/context-mode name in their GitHub profile, Microsoft, Tencent, Alibaba, ByteDance, Google and more.&quot;&gt;
-&lt;/picture&gt;
-
-Starred by engineers at these companies: each name is the company field of 2 or more stargazer profiles, read with the GitHub GraphQL API on 2026-11-01 ([data](docs/assets/readme/data/stargazer-companies.json)).
-
-## Install
-
-Pick your agent: [Claude Code](#install-claude-code) · [Codex](#install-codex) · [Gemini CLI](#install-gemini) · [Qwen Code](#install-qwen) · [Pi](#install-pi) · [OMP](#install-omp) · [OpenCode](#install-opencode) · [Copilot CLI](#install-copilot-cli) · [Kiro](#install-kiro) · [VS Code](#install-vscode) · [ZCode](#install-zcode)
-
-Open its block and copy its own install command. Each block also holds the update, check and remove steps, and the [Install guide](https://contextmode.ai/docs/engine/install?utm_source=github&amp;utm_medium=readme&amp;utm_content=install) walks through them.
-
-The plugin needs Node 24.15.0 or later, from the engines field in [package.json](package.json). On Windows, add Git for Windows: the shell tools run in Git Bash, and doctor checks for it. contextmode installs as the npm package and command `context-mode`. Claude Code, Codex, Gemini CLI and Qwen Code install from GitHub, and each of their commands names the release branch.
-
-&lt;details id=&quot;install-claude-code&quot;&gt;&lt;summary&gt;&lt;b&gt;Claude Code&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-claude plugin marketplace add mksglu/context-mode
-claude plugin install context-mode@context-mode
-```
-
-```sh
-# update
-claude plugin update context-mode@context-mode
-# check
-claude plugin list
-# remove
-claude plugin marketplace remove context-mode
-```
-
-Hooks ✓ (package) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-codex&quot;&gt;&lt;summary&gt;&lt;b&gt;Codex&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-codex plugin marketplace add mksglu/context-mode
-codex plugin add context-mode@context-mode
-# trust the plugin hooks (Codex asks again after each plugin update)
-npm i -g context-mode
-context-mode setup --agents codex
-```
-
-```sh
-# update
-codex plugin marketplace upgrade context-mode
-# check
-codex mcp list
-# remove
-codex plugin remove context-mode@context-mode
-```
-
-Hooks ✓ (hook file) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-gemini&quot;&gt;&lt;summary&gt;&lt;b&gt;Gemini CLI&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-gemini extensions install https://github.com/mksglu/context-mode
-```
-
-```sh
-# update
-gemini extensions update context-mode
-# check
-GEMINI_CLI_TRUST_WORKSPACE=true gemini mcp list
-# remove
-gemini extensions uninstall context-mode
-```
-
-Hooks ✓ (package) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-qwen&quot;&gt;&lt;summary&gt;&lt;b&gt;Qwen Code&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-qwen extensions install https://github.com/mksglu/context-mode:context-mode
-```
-
-```sh
-# update
-qwen extensions update context-mode
-# check
-qwen extensions list
-# remove
-qwen extensions uninstall context-mode
-```
-
-Hooks ✓ (package) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-pi&quot;&gt;&lt;summary&gt;&lt;b&gt;Pi&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-pi install npm:context-mode
-```
-
-```sh
-# update
-pi update --extensions
-# check
-pi list
-# remove
-pi remove npm:context-mode
-```
-
-Hooks ✓ (the plugin&#039;s own event handlers) · MCP ✓ (ctx tools built into the plugin) · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-omp&quot;&gt;&lt;summary&gt;&lt;b&gt;OMP&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-omp plugin install context-mode
-```
-
-```sh
-# update
-omp plugin upgrade context-mode
-# check
-omp plugin list
-# remove
-omp plugin uninstall context-mode
-```
-
-Hooks ✓ (the plugin&#039;s own event handlers) · MCP ✓ (ctx tools built into the plugin) · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-opencode&quot;&gt;&lt;summary&gt;&lt;b&gt;OpenCode&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-opencode plugin add context-mode
-opencode plugin context-mode --global    # OpenCode 1.19
-```
-
-```sh
-# update
-opencode plugin update                           # OpenCode 2
-opencode plugin context-mode --global --force    # OpenCode 1.19
-# check
-opencode mcp list --pure          # OpenCode 1.19
-opencode mcp list --standalone    # OpenCode 2
-# remove
-opencode plugin remove context-mode              # OpenCode 2
-context-mode setup --remove --agents opencode    # OpenCode 1.19, then drop it from &quot;plugin&quot;
-```
-
-Hooks ✓ (the plugin&#039;s own event handlers) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-copilot-cli&quot;&gt;&lt;summary&gt;&lt;b&gt;Copilot CLI&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-npm i -g context-mode
-context-mode setup --agents copilot-cli
-```
-
-```sh
-# update
-context-mode upgrade
-# check
-context-mode doctor --agents copilot-cli
-copilot mcp list
-# remove
-context-mode setup --remove --agents copilot-cli
-```
-
-Hooks ✓ (hook file) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-kiro&quot;&gt;&lt;summary&gt;&lt;b&gt;Kiro&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-npm i -g context-mode
-context-mode setup --agents kiro
-```
-
-```sh
-# update
-context-mode upgrade
-# check
-context-mode doctor --agents kiro
-# remove
-context-mode setup --remove --agents kiro
-```
-
-Hooks ✓ (hook file) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-vscode&quot;&gt;&lt;summary&gt;&lt;b&gt;VS Code (Copilot)&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-npm i -g context-mode
-context-mode setup --agents vscode
-```
-
-```sh
-# update
-context-mode upgrade
-# check
-context-mode doctor --agents vscode
-# remove
-context-mode setup --remove --agents vscode
-```
-
-Hooks ✓ (hook file) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-&lt;details id=&quot;install-zcode&quot;&gt;&lt;summary&gt;&lt;b&gt;ZCode&lt;/b&gt;&lt;/summary&gt;
-
-```sh
-zcode plugins marketplace add mksglu/context-mode
-zcode plugins install context-mode@context-mode
-```
-
-```sh
-# update
-zcode plugins update context-mode@context-mode
-# check
-zcode plugins list
-# remove
-zcode plugins uninstall context-mode@context-mode
-```
-
-Hooks ✓ (hook file) · MCP ✓ · Skills ✓
-
-&lt;/details&gt;
-
-The npm route works for every agent:
-
-```sh
-npm i -g context-mode
-context-mode setup
-```
-
-Setup is also the repair. It shows a plan, saves your earlier config, then applies the plan; when a step ends early, it restores the saved config. To uninstall:
-
-```sh
-context-mode setup --remove
-npm rm -g context-mode
-```
-
-Restart the agent, then run `/ctx-doctor` in it. Each check prints PASS or a fix command, and the [Doctor guide](https://contextmode.ai/docs/engine/doctor?utm_source=github&amp;utm_medium=readme&amp;utm_content=install-doctor) explains each check.
-
-&lt;details&gt;&lt;summary&gt;&lt;b&gt;How we tested the install&lt;/b&gt;&lt;/summary&gt;
-
-Every agent gets hooks, the MCP server and the plugin skills; the last line of each block above says how.
-Hooks reach each agent in one of three ways: in the plugin package (Claude Code, Gemini CLI, Qwen Code), in a hook file (Codex, Copilot CLI, Kiro, VS Code, ZCode), or in a plugin inside the agent (OpenCode, Pi, OMP). The [Agents guide](https://contextmode.ai/docs/engine/agents?utm_source=github&amp;utm_medium=readme&amp;utm_content=install-agents) shows what each agent runs.
-We ran the real binary of each agent with the plugin hook: Claude Code, Codex, Gemini CLI, Qwen Code, Pi, OpenCode, Copilot CLI and ZCode. Each run used a clean temp home and a local test model, on 2.0.0-next.15. OMP 18.20.0 ran the same way with ADR-0026, and CI installs the real OMP on Linux, macOS and Windows.
-For VS Code and Kiro, the check covers the hook setup: VS Code runs the hook command with the documented payload, and kiro-cli 2.35.2 loads all 6 hook entries.
-CI runs setup, doctor, a hook and an MCP handshake for all 11 agents from the packed package on Linux, macOS and Windows. Record: [HOOKS-FIRE.md](docs/architecture/release/HOOKS-FIRE.md).
-Each agent uses its own install command, and [ADR-0023](docs/architecture/adr/ADR-0023-native-install.md) says why.
-
-&lt;/details&gt;
-
-Your first task with the plugin, step by step: [First session](https://contextmode.ai/docs/engine/first-session?utm_source=github&amp;utm_medium=readme&amp;utm_content=install-next). Or paste a prompt from [Try it](#try-it) right now.
-
-## Try it
-
-Paste one of these prompts into your agent after the install. Each one ran once, live, in Claude Code 2.1.312, and its answer matched the source data ([evidence and rerun steps](bench/evidence/try-it-2026-11-02/README.md)). The headline numbers in [Benchmarks](#benchmarks) use the median of 5 runs. Other agents do the same job with the same tools: `ctx_execute`, `ctx_index` and `ctx_search`.
-After a prompt, run the stats skill and read the report yourself ([See the saving](#see-the-saving)).
-```text
-On https://react.dev/reference/react/useEffect, show me the example that connects to a chat server and cleans up, and list the rules for the dependency array.
-```
-The hook sends WebFetch to the sandbox, and the agent searches the page for the example and the rules. 601,984 B raw, 20,860 B reached the context, 96.5% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5).
-```text
-Fetch https://jsonplaceholder.typicode.com/photos. Which photo has the longest title (give its id and title), and how many photos have a title that contains the word &quot;est&quot;?
-```
-The agent runs code over 5,000 JSON records in the sandbox and gets back two answers. 1,039,898 B raw, 393 B reached the context, 99.96% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5). The answer is two short facts, so this is the best case of the four.
-```text
-Here is a Linux syslog sample: https://raw.githubusercontent.com/logpai/loghub/master/Linux/Linux_2k.log. How many authentication failures does it contain, and which 3 remote hosts caused the most?
-```
-The agent counts failures in a 1,999-line syslog in the sandbox. 216,485 B raw, 566 B reached the context, 99.7% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5).
-```text
-What are the top 10 stories on the Hacker News front page right now? Give title, points and domain for each.
-```
-The hook sends WebFetch to the sandbox, and the agent reads ten stories from the page. 35,087 B raw, 1,501 B reached the context, 95.7% saved (2026-11-02, 2.0.0-next.26, claude-haiku-5-5). The front page changes, so the raw size changes with each run.
-
-### See the saving
-
-Run the stats skill right after a prompt. Each agent uses its own command; the skill calls `ctx_stats` and shows its report unchanged.
-
-| Agent | Command |
-|---|---|
-| Claude Code | `/ctx-stats` |
-| Codex | `$ctx-stats` |
-| Copilot CLI | `/ctx-stats` |
-| Gemini CLI | `Call ctx_stats and show me the report.` |
-| Kiro | `Call ctx_stats and show me the report.` |
-| OMP | `/skill:ctx-stats` |
-| OpenCode | `Call ctx_stats and show me the report.` |
-| Pi | `/skill:ctx-stats` |
-| Qwen Code | `Call ctx_stats and show me the report.` |
-| VS Code (Copilot) | `/ctx-stats` |
-| ZCode | `Call ctx_stats and show me the report.` |
-
-The first lines of a real report, after the JSON prompt above ran as one `ctx_execute` call:
+            <p>Stars: 67</p>
+            <p>Forks: 37</p>
+            <p>Stars today: 8 stars today</p>
+            <h2>README</h2><pre># Community Plugins
+
+A public, Git-backed marketplace of Codex plugins that developers, prospects,
+and enterprise teams can inspect before they install. Each plugin is packaged
+with its manifest, setup guide, tests, and license or third-party notices.
+
+The CDE team stewards this collection of public plugins for enterprise use
+cases. CDE maintainers review contributions and provide support through
+repository issues on a best-effort basis; this
+repository does not provide an enterprise support commitment or service-level
+agreement.
+
+Inclusion in OpenAI&#039;s official Plugins Directory requires a separate review. See
+[OpenAI&#039;s plugin packaging docs](https://developers.openai.com/plugins/build/plugins)
+for the distinction between public directory publishing and repo marketplaces.
+
+## Add it to Codex
+
+In Codex, choose **Add plugin marketplace** and use a repository slug or clone
+URL, not a raw `marketplace.json` URL:
 
 ```text
-context-mode stats
-────────────────────────────────────────────────────────────────────────────────
-
-This session · 1 call · &lt;1m active
-  1015.5 KB became 3.7 KB: 1011.8 KB kept out (99.6%)
-  Without context-mode |████████████████████████████████████████|  1015.5 KB
-  With context-mode    |█░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░|     3.7 KB
-  about 259K tokens kept out, 1.3 times a 200K window
+Source: openai/community-plugins
+Git ref: main
+Sparse paths:
+.agents/plugins
+plugins
 ```
-Captured 2026-11-03 with 2.0.0-next.35: `release-out/server.mjs` over MCP in a temp HOME.
 
-Next, the same numbers for 20 real tools, in [Use cases](#use-cases).
+Those two sparse paths load the complete plugin catalog without pulling the
+top-level test suites or demo media. Package-owned source, contract fixtures,
+licenses and build receipts remain included. To fetch every repository file,
+leave **Sparse paths** blank. To fetch only Grafana Observability, use these two
+paths instead:
 
-## Use cases
+```text
+.agents/plugins
+plugins/grafana-observability
+```
 
-Real tool output from public projects, run through Context Mode. Bench of 2026-11-01 on 2.0.0-next.23 (commit 16a4bcc5), median of 5 runs.
+To fetch only ReviewOps Auditor + Benchmark, use:
 
-| What you do | Tool | Raw | Reaches the context | Saved |
-|---|---|---:|---:|---:|
-| [Read a browser page](bench/a-sandbox/README.md#a-devtools-mcp-snapshot) | Chrome DevTools MCP `take_snapshot`, [Code Mode](#code-mode) | 136,514 B | 463 B | 99.7% |
-| [List 40 issues](bench/a-sandbox/README.md#a-gh-issue-list-vite) | GitHub CLI `gh issue list --json`, [Code Mode](#code-mode) | 182,943 B | 850 B | 99.5% |
-| [List 25 pull requests with checks](bench/a-sandbox/README.md#a-gh-pr-list-vite) | GitHub CLI `gh pr list --json`, [Code Mode](#code-mode) | 195,471 B | 776 B | 99.6% |
-| [Look up library docs](bench/a-sandbox/README.md#a-context7-query-docs-vite) | Context7 `query-docs`, [Code Mode](#code-mode) | 6,917 B | 473 B | 93.2% |
-| [Run 1,106 tests](bench/a-sandbox/README.md#a-vitest-run-vite) | Vitest `vitest run --reporter=verbose`, [Code Mode](#code-mode) | 62,909 B | 429 B | 99.3% |
-| [Lint a source folder](bench/a-sandbox/README.md#a-biome-lint-vite) | Biome `biome lint --reporter=json`, [Code Mode](#code-mode) | 288,523 B | 577 B | 99.8% |
-| [Install a workspace](bench/a-sandbox/README.md#a-pnpm-install-vite) | pnpm `pnpm install --frozen-lockfile`, [Code Mode](#code-mode) | 14,988 B | 199 B | 98.7% |
-| [Install packages](bench/a-sandbox/README.md#a-npm-install-log) | npm `npm install --loglevel http`, [Code Mode](#code-mode) | 37,761 B | 435 B | 98.8% |
-| [Read container logs](bench/a-sandbox/README.md#a-docker-logs-mongo) | Docker `docker logs`, [Code Mode](#code-mode) | 60,374 B | 587 B | 99.0% |
-| [Plan 72 resources](bench/a-sandbox/README.md#a-terraform-plan) | Terraform `terraform plan`, [Code Mode](#code-mode) | 34,081 B | 166 B | 99.5% |
-| [Read 300 commits with file stats](bench/a-sandbox/README.md#a-git-log-stat-vite) | git `git log --stat`, [Code Mode](#code-mode) | 164,385 B | 268 B | 99.8% |
-| [Read an 89 KB source file](bench/f-hook-redirect/README.md#f-read-vite-config) | Read, sent to `ctx_execute` by the hook | 91,362 B | 375 B | 99.6% |
-| [Fetch a 265 KB docs page](bench/f-hook-redirect/README.md#f-webfetch-vite-docs) | WebFetch, sent to `ctx_index` and `ctx_search` | 271,731 B | 439 B | 99.8% |
-| [Fetch a 214 KB API reply](bench/f-hook-redirect/README.md#f-bash-curl-post) | curl in Bash, replaced after it runs | 219,175 B | 291 B | 99.9% |
-| [Print a 187 KB git log in Bash](bench/f-hook-redirect/README.md#f-bash-dump-post) | Bash, output replaced after it runs | 191,120 B | 204 B | 99.9% |
-| [Print the same git log through a host tool](bench/d-externalize/README.md#d-real-git-log) | Host tool output over the cap, indexed whole | 191,120 B | 2,842 B | 98.5% |
-| [Print a 214 KB GitHub API reply through a host tool](bench/d-externalize/README.md#d-real-github-json) | Host tool output over the cap, indexed whole | 219,175 B | 4,060 B | 98.1% |
-| [Read a 45 KB log file](bench/f-hook-redirect/README.md#f-read-large-file) | Read, sent to `ctx_execute` by the hook | 46,216 B | 371 B | 99.2% |
-| [Read a 60 KB source file](bench/f-hook-redirect/README.md#f-read-big-source) | Read, sent to `ctx_execute` by the hook | 61,576 B | 374 B | 99.4% |
-| [Debug for a full session: 8 outputs, 3 searches](bench/g-overhead/README.md#g-session-total) | All hooks and tools | 281,261 B | 3,266 B | 98.8%
+```text
+.agents/plugins
+plugins/reviewops-auditor-benchmark
+```
 
-... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+To fetch only React Native to SwiftUI, use:
+
+```text
+.agents/plugins
+plugins/react-native-to-swiftui
+```
+
+To fetch only Autodesk Fusion interoperability, use:
+
+```text
+.agents/plugins
+plugins/autodesk-fusion
+```
+
+To fetch only Siemens NX, use:
+
+```text
+.agents/plugins
+plugins/siemens-nx
+```
+
+To fetch only Physical Engineering, use:
+
+```text
+.agents/plugins
+plugins/physical-engineering
+```
+
+Adding a marketplace makes its catalog available to browse. It does **not**
+install, enable, or authenticate every plugin. After adding it, install only
+the plugin you want.
+
+The same flow from the CLI:
+
+```sh
+# Load the full catalog efficiently.
+codex plugin marketplace add openai/community-plugins \
+  --ref main \
+  --sparse .agents/plugins \
+  --sparse plugins
+
+# Install one plugin from that catalog.
+codex plugin add grafana-observability@community-plugins
+
+# Or install the offline ReviewOps package.
+codex plugin add reviewops-auditor-benchmark@community-plugins
+
+# Or install the bounded native-migration workflow.
+codex plugin add react-native-to-swiftui@community-plugins
+
+# Or install the Fusion interoperability preview (starts in synthetic fixture mode).
+codex plugin add autodesk-fusion@community-plugins
+
+# Or explore the offline NX connector study and local STEP checks.
+codex plugin add siemens-nx@community-plugins
+
+# Or connect mechanical, board, analysis and sourcing work in a local project.
+codex plugin add physical-engineering@community-plugins
+```
+
+If you want a full checkout instead of a sparse one:
+
+```sh
+codex plugin marketplace add openai/community-plugins --ref main
+```
+
+The `@community-plugins` selector comes from the top-level `name` in
+[the marketplace manifest](.agents/plugins/marketplace.json), not from the
+GitHub URL. Start a new Codex task after installation so its skills and tools
+are picked up.
+
+## Available plugins
+
+| Plugin                                                                         | Purpose                                                                                                                    | Learn more                                                                                                                |
+| ------------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| [Grafana Observability](plugins/grafana-observability/README.md)               | Inspect administrator-approved, read-only Grafana evidence for infrastructure, APM, logs, IoT/edge, and business KPIs.     | [Guide](plugins/grafana-observability/README.md) · [23-second demo](docs/media/grafana-production-monitoring-demo-8x.mp4) |
+| [ReviewOps Auditor + Benchmark](plugins/reviewops-auditor-benchmark/README.md) | Normalize sanitized review-run exports, audit evaluation validity, benchmark lanes, and emit shadow-only guidance offline. | [Guide](plugins/reviewops-auditor-benchmark/README.md)                                                                    |
+| [Local Review Workbench](plugins/local-review-workbench/README.md) | Explain a change, guide human review, and validate findings from bounded local review passes. Skills-only preview. | [Guide](plugins/local-review-workbench/README.md) |
+| [React Native to SwiftUI](plugins/react-native-to-swiftui/README.md)           | Plan a bounded React Native/Expo feature migration, then port one explicitly approved slice with deterministic SwiftUI parity checks. | [Guide](plugins/react-native-to-swiftui/README.md) |
+| [Autodesk Fusion](plugins/autodesk-fusion/README.md) | Connect typed CAD/CAM operations, scoped Autodesk data, reviewed cloud recipes and engineering evidence; live qualification required. | [Guide](plugins/autodesk-fusion/README.md) |
+| [Siemens NX](plugins/siemens-nx/README.md) | Review an NX part change, compare material and verify fit. Native operations require licensed Windows qualification. | [The 2 mm shift](plugins/siemens-nx/examples/port-shift/README.md) |
+| [Physical Engineering](plugins/physical-engineering/README.md) | Design parts and assemblies, check fit and motion, and trace which results a revision affects. | [Lantern 65 Studio](docs/media/physical-engineering/lantern-65-studio/README.md) · [Watch the flight](docs/media/physical-engineering/lantern-65-studio/README.md#four-rings-and-a-roll) · [Examples](docs/media/physical-engineering/README.md) |
+| [PCBA Engineering](plugins/pcba-engineering/README.md) | Reconcile assembly data, apply bounded revisions, and independently verify an offline PCBA handoff. | [Guide](plugins/pcba-engineering/README.md) · [2:27 demo](docs/media/pcba-engineering/README.md) |
+
+Grafana Observability requires Codex and Node.js 22.19 or newer. Its manifest
+declares both `Read` and `Write`. `Write` is limited to
+plugin-owned local audit and evidence files; it does not write to Grafana,
+datasources, dashboards, services, or deployments.
+
+Its default startup uses a credential-free fixture, so you can verify the
+install without touching a Grafana instance:
+
+```text
+Use $setup-grafana-observability to check the fixture profile and available packs.
+```
+
+ReviewOps Auditor + Benchmark requires Codex and Node.js 22.19 or newer. Its
+manifest declares only `Read`; it has no app, MCP server, authentication,
+network call, model replay, workflow execution, or writeback path. Its first
+run is also synthetic and credential-free:
+
+```text
+Use $normalize-review-runs on the bundled synthetic fixture only. Explain the normalization summary, provenance checks, safety boundaries, and next safe step.
+```
+
+React Native to SwiftUI requires Codex and Node.js 22.19 or newer. Its
+manifest declares both `Read` and `Write`: planning is read-only, while
+writes are limited to an explicitly approved target directory for one feature
+slice. It has no app or MCP dependency, does not copy source or assets into
+the plugin, and does not promise App Store approval. Its first run is a
+read-only parity-planning prompt:
+
+```text
+Use $plan-react-native-port to inspect only the declared React Native feature and propose a SwiftUI parity contract. Do not edit files yet.
+```
+
+Autodesk Fusion requires Codex and Node.js 22.19 or newer. It declares `Read`
+and `Write` for scoped desktop changes, local evidence and configured Autodesk
+cloud operations. Authentication is `ON_USE`: the initial synthetic fixture
+requires no Autodesk account or running Fusion process. Real desktop, cloud and
+manufacturing use requires the appropriate license, profile, authority and
+independent qualification; installation grants none of these.
+
+```text
+Use $setup-autodesk-fusion to check the synthetic fixture and explain the available connection modes. Do not connect to Autodesk or change a real model.
+```
+
+[Siemens NX](plugins/siemens-nx/README.md) includes a [six-case panel review](plugins/siemens-nx/examples/port-shift/README.md), a standalone STEP checker and a [licensed NXOpen exercise](plugins/siemens-nx/references/nxopen.md#run-the-licensed-test). In a fresh Codex session, try this with Node.js 22.19 or newer.
+
+```text
+Use $use-nx to review the 2 mm connector shift. Which panels can we keep, and can we recut existing stock? Keep Board B fixed.
+```
+
+Physical Engineering connects mechanical design, electronics and simulation. In **[Lantern 65 Studio](docs/media/physical-engineering/lantern-65-studio/README.md)**, follow one flight controller from the first fit check to a four-ring course in NVIDIA Isaac Sim on Brev.
+
+| [1. CAD](docs/media/physical-engineering/lantern-65-studio/fit/README.md) | [2. PCB Design](plugins/physical-engineering/references/lantern-65-studio/README.md#2-trace-a-signal-to-a-physical-location) | [3. Simulation](docs/media/physical-engineering/lantern-65-studio/README.md#four-rings-and-a-roll) |
+| --- | --- | --- |
+| [&lt;img src=&quot;plugins/physical-engineering/assets/lantern-exploded.jpg&quot; width=&quot;280&quot; alt=&quot;Exploded view of the frame and electronics&quot;&gt;](docs/media/physical-engineering/lantern-65-studio/fit/README.md) | [&lt;img src=&quot;plugins/physical-engineering/assets/lantern-board.jpg&quot; width=&quot;280&quot; alt=&quot;Populated Rev A board&quot;&gt;](plugins/physical-engineering/references/lantern-65-studio/README.md#2-trace-a-signal-to-a-physical-location) | [&lt;img src=&quot;plugins/physical-engineering/assets/lantern-takeoff.jpg&quot; width=&quot;280&quot; alt=&quot;Lantern 65 lifting off in Isaac Sim&quot;&gt;](docs/media/physical-engineering/lantern-65-studio/README.md#four-rings-and-a-roll) |
+
+All four screws line up, but the square board hits the frame in eight places. [Compare three outlines](docs/media/physical-engineering/lantern-65-studio/fit/README.md), trace M4 to the front-left motor and [watch the flight](docs/media/physical-engineering/lantern-65-studio/README.md#four-rings-and-a-roll).
+
+At that motor, widening the guard caught a power lead. [See how Codex revised the assembly](plugins/physical-engineering/references/lantern-65-studio/revision/README.md) or [run the challenge](plugins/physical-engineering/README.md#revise-the-guard).
+
+## Copy-paste Codex prompts
+
+Try Local Review Workbench with its bundled synthetic example:
+
+```sh
+codex plugin marketplace add openai/community-plugins --ref main \
+  --sparse .agents/plugins --sparse plugins/local-review-workbench
+codex plugin add local-review-workbench@community-plugins
+```
+
+For an unmerged contribution, replace `main` with its candidate branch.
+Start a new task and select **Review Local Changes** from the skill picker
+or use its full name in the prompt.
+
+```text
+Use $local-review-workbench:review-local-changes on the bundled API example. Trace the caller and skip the answer key.
+```
+
+This preview contains instructions and fixtures, with no additional server,
+authentication or runtime dependency. It uses the current Codex session&#039;s
+available tools and configured model provider. ReviewOps evaluates review-run
+exports; Local Review Workbench reviews code changes. See the plugin guide for
+its data boundaries and manual evaluation steps.
+
+Browse before installing:
+
+```text
+Add the Git-backed marketplace from openai/community-plugins at ref main. Use sparse paths .agents/plugins and plugins. List the available plugins and recommend the best fit for this repository, but do not install or authenticate anything yet.
+```
+
+Install one plugin:
+
+```text
+If community-plugins is not already configured, add it from openai/community-plugins at ref main using sparse paths .agents/plugins and plugins/grafana-observability. Install grafana-observability@community-plugins, explain its permissions and authentication policy, and give me the credential-free smoke-test prompt for a new Codex task.
+```
+
+Install ReviewOps without private data:
+
+```text
+If community-plugins is not already configured, add it from openai/community-plugins at ref main using sparse paths .agents/plugins and plugins/reviewops-auditor-benchmark. Install reviewops-auditor-benchmark@community-plugins, explain its read-only offline boundary, and give me the synthetic-fixture smoke-test prompt for a new Codex task.
+```
+
+Install React Native to SwiftUI with a read-only first run:
+
+```text
+If community-plugins is not already configured, add it from openai/community-plugins at ref main using sparse paths .agents/plugins and plugins/react-native-to-swiftui. Install react-native-to-swiftui@community-plugins, explain its Read and Write boundaries and ON_USE authentication policy, and give me the read-only parity-planning prompt for a new Codex task.
+```
+
+Install Physical Engineering:
+
+```text
+Add openai/community-plugins at ref main with sparse paths .agents/plugins and plugins/physical-engineering if needed. Install physical-engineering@community-plugins. Show me how to check two STEP files in a fresh chat and which dependencies I still need.
+```
+
+Review before adoption:
+
+```text
+Review openai/community-plugins before I install it. Inspect .agents/plugins/marketplace.json, each plugin manifest, declared capabilities, authentication policy, external endpoints, licenses, and setup instructions. Flag anything that needs security or admin review.
+```
+
+## Update or remove
+
+```sh
+# Refresh the Git-backed marketplace snapshot.
+codex plugin marketplace upgrade community-plugins
+
+# Reinstall a plugin after a new version is published.
+codex plugin add grafana-observability@community-plugins
+codex plugin add reviewops-auditor-benchmark@community-plugins
+codex plugin add react-native-to-swiftui@community-plugins
+codex plugin add autodesk-fusion@community-plugins
+codex plugin add siemens-nx@community-plugins
+codex plugin add physical-engineering@community-plugins
+
+# Remove the configured marketplace source.
+codex plugin marketplace remove community-plugins
+```
+
+For an enterprise fork or private mirror, use its HTTPS or SSH clone URL and
+make sure Git credentials already work non-interactively. Keep the same
+`.agents/plugins/marketplace.json` and `plugins/&lt;name&gt;/` layout.
+
+## Repository layout
+
+Plugin master suites follow `npm run test:&lt;plugin-name&gt;` and are discovered by
+`npm run test:marketplace`. Fusion&#039;s companion tests live under
+[`tests/autodesk-fusion`](tests/autodesk-fusion/README.md), grouped into unit,
+integration and security checks. The cold package suite needs no development
+dependencies; the full master also rebuilds and runs the deeper Node/Python
+contracts:
+
+```sh
+npm run test:autodesk-fusion:package
+npm --prefix plugins/autodesk-fusion ci --ignore-scripts
+npm run test:autodesk-fusion
+```
+
+Python 3.12 or newer is required for Fusion&#039;s development contract suite, not
+for normal Codex startup. The test guide distinguishes synthetic, licensed,
+installed-client and native-credential checks; a skipped gate is not a pass.
+
+```text
+.agents/plugins/marketplace.json      # Catalog and install policy
+plugins/&lt;plugin-name&gt;/                 # One installable plugin
+  .codex-plugin/plugin.json            # Required plugin manifest
+  README.md                            # Cold-start setup and safety guidance
+tests/&lt;plugin-name&gt;/                   # Plugin-specific verification
+scripts/                               # Marketplace and package checks
+```
+
+## Trust and contributions
+
+Treat every plugin as code you are choosing to run. Review its manifest,
+capabilities, authentication policy, setup guide, and license before installing
+it. This repository never needs credentials committed to it.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to add or update a plugin,
+[SECURITY.md](SECURITY.md) to report a vulnerability, and
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for participation expectations. The
+repository is Apache-2.0 licensed; individual plugins may carry their own
+license and third-party notices.
+
+External contributions use pull requests from forks. CDE code owners review
+the latest changes, and contributions must satisfy the CLA, test, and security
+requirements before merging. Maintainers follow the
+[repository access and merge policy](docs/maintainer-guide.md).
+</pre>
           ]]></content:encoded>
             <category>JavaScript</category>
         </item>
@@ -450,15 +384,15 @@ Real tool output from public projects, run through Context Mode. Bench of 2026-1
             <title><![CDATA[addyosmani/agent-skills]]></title>
             <link>https://github.com/addyosmani/agent-skills</link>
             <guid>https://github.com/addyosmani/agent-skills</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:53 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:03:33 GMT</pubDate>
             <description><![CDATA[Production-grade engineering skills for AI coding agents.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/addyosmani/agent-skills">addyosmani/agent-skills</a></h1>
             <p>Production-grade engineering skills for AI coding agents.</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 125,313</p>
-            <p>Forks: 13,066</p>
-            <p>Stars today: 364 stars today</p>
+            <p>Stars: 125,489</p>
+            <p>Forks: 13,082</p>
+            <p>Stars today: 214 stars today</p>
             <h2>README</h2><pre># Agent Skills
 
 **Production-grade engineering skills for AI coding agents.**
@@ -807,18 +741,1023 @@ Every skill follows a consistent anatomy:
             <category>JavaScript</category>
         </item>
         <item>
+            <title><![CDATA[poteto/hiring-without-whiteboards]]></title>
+            <link>https://github.com/poteto/hiring-without-whiteboards</link>
+            <guid>https://github.com/poteto/hiring-without-whiteboards</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:32 GMT</pubDate>
+            <description><![CDATA[⭐️ Companies that don't have a broken hiring process]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/poteto/hiring-without-whiteboards">poteto/hiring-without-whiteboards</a></h1>
+            <p>⭐️ Companies that don't have a broken hiring process</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 54,368</p>
+            <p>Forks: 4,035</p>
+            <p>Stars today: 70 stars today</p>
+            <h2>README</h2><pre># Hiring Without Whiteboards
+
+A list of companies (or teams) that don&#039;t do &quot;whiteboard&quot; interviews. &quot;Whiteboards&quot; are used as a metaphor, and are a _symbol_ for the kinds of CS trivia questions that are associated with bad interview practices. Whiteboards are not bad – CS trivia questions are. Using sites like HackerRank/LeetCode _probably_ fall into a similar category.
+
+The companies and teams listed here use interview techniques and questions that resemble day-to-day work. For example, pairing on a real world problem or a paid/unpaid take home exercise. Read (and contribute to) [our recommendations](RECOMMENDATIONS.md) for ways to conduct better interviews.
+
+### tl;dr
+
+- Discussing a real world problem (with or without whiteboard) is 👍
+- Solving CS trivia, technical puzzles, riddles, brainteasers (with or without whiteboard) is 👎
+
+Please open a [PR](https://github.com/poteto/hiring-without-whiteboards/pull/new/master) to be added.
+
+### Duds
+
+If you&#039;ve been through an interview with one of these companies recently, and your experience suggests otherwise from their description, please open a [PR](https://github.com/poteto/hiring-without-whiteboards/pull/new/master) to remove them from this list.
+
+### Discussion and other reads
+
+&lt;!--lint disable--&gt;
+
+- Discussion
+  - [HackerNews (2017)](https://news.ycombinator.com/item?id=13874026)
+  - [HackerNews (2020)](https://web.archive.org/web/20260123042620/https://news.ycombinator.com/item?id=23981795)
+- [Finding a better alternative to the whiteboard interview](https://theoutline.com/post/1256/finding-a-better-alternative-to-the-whiteboard-interview)
+- [How to hire engineering talent without the BS](https://jes.al//2023/03/how-to-hire-engineering-talent-without-the-bs/)
+- [How I Hire Programmers](http://www.aaronsw.com/weblog/hiring.en) by Aaron Swartz
+
+&lt;!--lint enable--&gt;
+
+---
+
+## 0 - 9
+
+- [1000.software](https://www.1000.software/careers) | Krakow, Poland / Remote | Series of 2 interviews first on soft skills, second on technical skills (how to build things, how to solve specific, real world problem, best practice) and meeting with a team leader. Sometimes a take home, simple project.
+
+## A - C
+
+- [Aalyria](https://ats.rippling.com/aalyria-careers/jobs) | Remote | Timeboxed design exercise and related coding exercise, followed by a technical/behavioral discussion with the team, and behavioral interview with leadership
+- [Able](https://able.co/careers) | Lima, PE / Remote | Coding interview, Technical interview (Backlog Refinement + System Design), Leadership interview (Behavioural)
+- [Abstract](https://www.abstract.com) | San Francisco, CA
+- [Accenture](https://www.accenture.com/us-en/careers) | San Francisco, CA / Los Angeles, CA / New York, NY / Kuala Lumpur, Malaysia | Technical phone discussion with architecture manager, followed by behavioral interview focusing on soft skills
+- [Accredible](https://www.accredible.com/careers) | Cambridge, UK / San Francisco, CA / Remote | Take home project, then a pair-programming and discussion onsite / Skype round.
+- [Acko](https://www.acko.com/careers) | Mumbai, India | Phone interview, followed by a small take home problem. Finally a F2F or skype pair programming session
+- [Acumen](https://www.acumenci.com/careers/) | London, UK | Small take home test, and sit in on some sprint rituals on-site
+- [Adaface](https://www.adaface.com) | Remote/ Singapore, Singapore / Bangalore, India | Conversational on-the-job technical assessment, followed by video calls with technical lead and founders
+- [AdCellerant](https://adcellerant.com/career-job-listing/) | Denver, CO | Technical phone screen, 5-day take home code challenge, then on-site interview comprised of cultural and technical discussions
+- [Adeva](https://adevait.com) | New York, USA | 4 steps interviewing process that includes online coding assignment + lead engineer call.
+- [AdEx Network](https://www.adex.network) | Sofia, Bulgaria / Remote | Email screening process, followed by a take-home assignment
+- [Admiral](https://getadmiral.com) | Gainesville, FL / Remote | Intro phone call with hiring manager, take-home assignment, (mostly) non-technical on-site with team/leadership
+- [Adnymics](https://adnymics.com) | Munich, DE | Take home project, then work with the team for a day
+- [Adthena](https://adthena.com) | London, UK | Takehome project and discussion on-site
+- [Adyen](https://www.adyen.com) | Amsterdam, NL | Take-home assignment, design discussion based on take home, culture fit etc. Provides visa sponsorship to the Netherlands.
+- [Affinipay](https://www.affinipay.com) | Austin, TX | Short takehome project + video interview about coding with engineering manager
+- [Agency Enterprise Studio](https://ae.studio) | Remote / Los Angeles, CA / Florianópolis, Brazil | Live coding of a task you&#039;d do daily
+- [Ageno](https://ageno.pl) | Bielsko-Biala, Poland | Simple Magento Take-home project and discussion on the real world problems.
+- [AgileMD](https://www.agilemd.com) | San Francisco, CA | Takehome project
+- [AImotive](https://aimotive.com/career/) | Budapest, Hungary | Small take-home project, then in-person interview about technical background
+- [Airbase](https://www.airbase.com/careers) | San Francisco, CA; Bangalore, India; Remote | Intro Call with HR or EMs, small take-home project, two tech rounds with Airbase Engineers (based on real world engineering problems), followed by a final values round with the Founder or Director of Engineering.
+- [Airtable](https://airtable.com/careers) | San Francisco, CA; Austin, TX; Mountain View, CA; New York, NY; Remote | Take home project that resembles a problem Airtable solves for. Five hour on-site which includes a discussion of the project, UI design, discussing architectural tradeoffs, and code debugging.
+- [Albert](https://jobs.lever.co/meetalbert/) | Los Angeles, CA | Discussion with senior engineer, and then practical pair programming related to my experience + the position
+- [Algolia](https://www.algolia.com/careers) | Paris, France / San Francisco, CA | Takehome project &amp; Onsite discussions and presentation
+- [all about apps GmbH](https://www.allaboutapps.at) | Vienna, Austria | 2-phase technical discussion &amp; examination with department heads and management.
+- [Allegro](https://allegro.pl) | Warsaw, Poland; Poznan, Poland; Torun, Poland; Wroclaw, Poland; Krakow, Poland | Take home, simple project. Series of 2 technical interviews (how to build things, how to solve specific, real world problem) and meeting with a team leader.
+- [Alluxi](https://www.alluxi.mx) | Monterrey, Mexico | Initial skype interview, technical interview with Senior engineer and work sample review.
+- [Almabase](https://www.almabase.com/careers#believe) | Bengaluru, India | Take-home assignment, design discussion based on take home, low level and high level design rounds based on real life problems, culture fit etc. during onsite.
+- [AlphaSights](https://www.alphasights.com/careers/open-roles/) | London, UK / New York, NY / Remote | Initial interview, pair programming then final round with general technical questions
+- [AMAGI](https://amagi.io) | Makati, Philippines | 1) Review of your resume, portfolio, and/or GitHub profile; 2) 1 hour discussion (in-person or Skype) about your goals, experience, personal culture, and how to apply technical solutions to real problems;
+- [Anderson Merchandisers](https://amerch.com) | Remote / Dallas, TX | Technical discussion about the technologies they are currently using. Going over background and resume.
+- [Angaza](https://www.angaza.com/careers/) | San Francisco, CA | Take-home assignment with guaranteed feedback, on-site interviews involving actual day-to-day work
+- [Anyfin](https://career.anyfin.com) | Stockholm, Sweden | Takehome project &amp; Onsite discussions and presentation.
+- [Aparkado](https://aparkado.de) | Cologne, Germany / Remote | Intro with Co-Founder, team fit with the team plus a small real-world problem to solve, followed by final round with CEO / Co-Founder.
+- [Apollo Agriculture](https://apolloagriculture.com) | Nairobi, Kenya / Remote | Takehome project or Worksample (or whiteboard)
+- [Applied](https://www.beapplied.com) | London, UK | Situational judgement tests focusing on real-world soft skills (online then in structured interview)
+- [Articulate](https://www.articulate.com/about/careers/) | Remote | Take-home project &amp; pair program on a problem similar to daily work
+- [Artsy](https://www.artsy.net/jobs#engineering) | New York, NY / London, UK / Berlin, Germany / Los Angeles, CA / Hong Kong, Hong Kong / Remote | Our process: 1) Informal chat 2) Application 3) Phone screen 4) In-person interview with 1 lead, 2 individual contributors and 1 non-engineer (30-45 mins each), focusing on your work habits and expertise as demonstrated in your previous work 5) ~4 in-depth professional reference calls (30-45 mins each).
+- [ASI Data Science](https://www.asidatascience.com/careers) | London, UK | Project to work at home, general technical questions, pair programming with engineers
+- [ASOS](https://www.asoscareers.com) | London, UK | Take home or in-person code refactoring exercise, in-person walk-though of solution including software craftsmanship principles and design decisions, in-person freestyle architecture walk-through
+- [Ataccama](https://jobs.ataccama.com) | Prague, Czech Republic | Face to face interview (skype or onsite), coding task for 30 min, meeting with team members
+- [Atlan](https://atlan.com) | New Delhi, India | A mini project (to be done within 8 days), followed by a discussion with the team you&#039;re applying to. Then as the final step, a call with one of the founders.
+- [Auto1](https://www.auto1-group.com/jobs) | Berlin, DE | Series of Skype interviews which covers general technical questions, followed by a take-home assignment
+- [Automattic](https://automattic.com/work-with-us/) | Remote | short take-home code test, then a part-time, paid project.
+- [AutoScout24](https://github.com/AutoScout24/hiring) | Munich, Germany | Skype interview followed by home assignment from our day-to-day business and then on-site interview including lunch with a team
+- [Avant](https://avant.com/jobs) | Chicago, IL | Pair programming interviews.
+- [Avarteq GmbH](https://www.avarteq.com/career) | Berlin, Germany / Saarbrücken, Germany | Technical interview with our developers on-site or remote followed by a work sample in a pair programming session or a previous take-home project with a follow-up discussion and detailed feedback.
+- [Axelerant](https://www.axelerant.com/careers) | Remote | Take-home project, interviews with hr and engineering team.
+- [Axiacore](https://axiacore.com) | Bogota, Colombia | We talk about on how is your process when solving problems.
+- [Axios](https://www.axios.com/careers) | Arlington, VA / New York, NY / San Francisco, CA / Remote | Take-home project, with discussion.
+- [B12](https://boards.greenhouse.io/b12#.WMlLfRIrJTa) | New York, NY | Take-home exercises and pair-programming with the team.
+- [Babylon Health iOS Team](https://github.com/Babylonpartners/iOS-Interview-Demo) | London, UK | Take-home project, on-site presentation and discussion, design and product interview.
+- [Backbase](https://workatbackbase.com) | Amsterdam, Netherlands; Cardiff, Wales; London, UK; Atlanta, GA | Takehome project, interviews
+- [Badoo](https://team.bumble.com/jobs) | London, UK | Take-home project, then a discussion onsite round.
+- [BAE Systems Digital Intelligence](https://cybercareers.baesystems.com) | London, UK / Manchester, UK / Guildford, UK / Gloucester, UK | Initial interview with experience based technical questions, second interview pair programming on problem similar to daily work
+- [Bakken &amp; Bæck](https://bakkenbaeck.com/jobs) | Oslo, Norway; Amsterdam, Netherlands; Bonn, Germany | Skype interview followed by take-home assignment and a visit to one of our offices
+- [Barracuda View Team](https://www.barracuda.com/company/careers) | Chelmsford, MA / Remote | Phone screen, remote pair programming session, technical discussion interview, culture fit interview
+- [Basecamp](https://basecamp.com/about/jobs) | Chicago, IL / Remote
+- [BCW Group](https://www.bcw.group) | Remote | Behavioral interview with the technical lead and hiring manager, followed by a take-home project, and finally a brief discussion about how the exercise went.
+- [Beam Benefits](https://www.beambenefits.com/careers) | Columbus, OH / Remote | Phone Screen, Take Home Project, In-Person or remote Pairing and Cross-Functional Interview
+- [Belka](https://www.belkadigital.com) | Trento, Italy; Munich, Germany | We give you a small task that you can do alone and then we evaluate your work with you
+- [Bemind](https://www.bemind.me) | Biella, Italy / Latina, Italy / Remote | Series of interviews, discussion about technical background and past experiences, take-home project &amp; pair programming
+- [Bendyworks](https://bendyworks.com/careers) | Madison, WI | Interviews and pair programming on personal projects
+- [Benefex](https://hellobenefex.com/about-us/careers) | Southampton, UK / Remote | A short, 3-stages interview process. The first stage is with HR. The second stage is a take-home assignment. The third stage is discussing the take-home assignment solution with two engineers.
+- [Benshi.ai](https://www.benshi.ai) | Barcelona, Spain | Initial 15-30 mins interview with HR, followed by 15-30 mins chat with hiring manager to clear out basic concepts, then followed by take-home task for 5 days
+- [Betterment](https://www.betterment.com/careers) | New York, NY | Long process of a series of interviews: 15mins Recruiter Chat, 1hr Hiring Manager, 1hr Technical Interview Code, 1hr Technical Interview System Design, 15mins Recruiter Chat, 1hr Direct Manager Connect, 30mins Team Connect (2 people), 30mins Executive Interview, 30mins Product Connect, 15mins Recruiter Chat Wrap Up.
+- [BetterPT](https://www.betterhealthcare.co/careers) | New York, NY | Initial phone interview, project using our tech stack, on-site code review/pair programming and &quot;meet the team&quot;.
+- [bevelop](https://bevelop.de) | Aschaffenburg, BY / Remote | Initial introductory call, on-sight or remote trial day with project
+- [BigaBid](https://www.bigabid.com/careers) | Tel Aviv, Israel | Design a real time solution to a problem relevant to the business, followed by a take home project implementing a lean version of the solution
+- [BigBinary](https://www.bigbinary.com/jobs) | Remote | Phone discussion with a developer and the CEO
+- [BioConnect](https://bioconnect.com) | Toronto, Canada | Take-home assignment &amp; discussion
+- [Bitchief Technology Services](https://www.bitchief.com) | India, Gurgaon | Screening Round: General comms and aptitude, Technical Round: Questions related to required technology, Home Assignments
+- [bitExpert AG](https://www.bitexpert.de) | Mannheim, Germany | Interview with experience based technical questions
+- [Bitpanda](https://www.bitpanda.com/en/career) | Cracow, Poland / Remote | HR talk, take-home task, tech interview, culture fit interview
+- [Bits of Love](https://www.bitsoflove.be/careers) | Bruges, Belgium | In-person interview to evaluate experience and motivation, potentially followed by take-home project.
+- [Bitso](https://bitso.com/jobs) | Mexico City, Mexico / Remote | Intro phone or hangouts/skype call with People team, take home project followed by walkthrough of your code and some tech questions focused on your experience, founders video call with one of the founders
+- [Blackdot Solutions](https://blackdotsolutions.com) | Cambridge, UK | Take-home project followed by on-site face-to-face walkthru of your code focusing on decisions/reasoning/technology used.
+- [BlackTech](https://blacktech.com.np) | Pokhara, NP | Take-home project followed by on-site face to face or remote video conference interview.
+- [Bleacher Report](https://bleacherreport.com) | San Francisco, CA, USA | Take-home project; on-site discussion about the project and meeting with different teams
+- [Blendle](https://www.homerun.co) | Utrecht, The Netherlands | Take-home project &amp; pair program on a problem similar to daily work
+- [blogfoster](https://github.com/blogfoster/join-the-engineering-team) | Berlin, Germany | Take-home project, discussion on-site
+- [Bloom Works](https://bloomworks.digital/jobs) | Remote | Discussion, pair-programming exercise
+- [Blue Bottle Coffee](https://www.bluebottlecoffee.com) | Oakland, CA | Technical Phone Screen, Take Home Challenge, Technical in-persons.
+- [Bluesoft](http://www.bluesoft.com.br) | São Paulo, Brazil | Takehome project and an interview to evaluate the candidate&#039;s previous experience.
+- [Bocoup](https://bocoup.com/careers) | Boston, MA / Remote | Pair programming with personal laptop on typical problem seen at work
+- [Bonusly](https://bonus.ly/careers) | Boulder, CO | Values &amp; Tech focused interview - Process: 30 minute with HR, 45 minute Google Meet interview with 2 team members, ~2-4 hour take-home project, on-site interview involving 2 values-alignment interviews and 1 technical interview going over your take home project
+- [BookingSync](https://www.bookingsync.com/en/jobs) | Remote | Small takehome project, interviews over skype with team members.
+- [BoomTown](https://boomtownroi.com) | Charleston, SC / Atlanta, GA / Remote | Conversational in-person interviews with potential team members and managers that revolve around past experience and how that could be applied to future work
+- [Botika](https://botika.ai) | San Marino, RSM | View code, projects, libraries or any other open source story that you have been a part of, take-home project followed by on-site face-to-face walkthru of your code focusing on decisions/reasoning/technology used.
+- [Bouvet](https://www.bouvet.no) | Bergen, Norway | Pair programming with senior engineers
+- [brainn.co](https://brainn.co) | São Paulo, BR | Zoom/On-site interview, take-home project and interview with a team leader.
+- [BrainStation-23](https://brainstation-23.com) | Dhaka, BD | A practical project followed by series of in-person interview sessions
+- [Bramble](https://www.brmbl.io) | Remote | Slack interview, take home test, pairing, culture-fit interview.
+- [Breather](https://www.breather.com) | Montreal, Canada | Series of interviews including a conversation about the candidate’s experience and a technical discussion involving real world problems
+- [BrightHR](https://www.brighthr.com/careers) | Manchester, UK | Telephone conversation, coding exercise at home, on-site pairing with a cultural interview, meet the team.
+- [brightwheel](https://mybrightwheel.com) | San Francisco, CA | Take home exercise, and systems design.
+- [Broad Institute&#039;s Data Sciences Platform](https://www.broadinstitute.org/dsp) | Cambridge, MA | Phone screen, small take home project, both a technical and non-technical discussion panel, and a panel following up on the take home project walking through the solution and making a modification to the original code
+- [Broadlume](https://apply.workable.com/broadlume/) | New York, NY / Remote | Intro phone call with HR, second conversation with Broadlume engineer, and final pairing interview with Broadlume engineer over a screenshare
+- [Brooklyn Data Co](https://www.brooklyndata.co) | Remote | Zoom interview, take-home project followed by technical interview with ICs with opportunities to discuss the project, interview with team leaders.
+- [BrowserStack](https://www.browserstack.com/careers) | Mumbai, India; Dublin, Ireland | Initial phone screen with semi-technical questions, two 2-hour assignments based on real problems solved in company (allowed to lookup internet), final interview with EMs/Director.
+- [BRYTER](https://www.bryter.com/careers) | Remote | Initial 30min video call for getting to know each other, one 90min technical interview where you talk about one relevant previous project and we then dive deeper together (no pairing session or any other kind of exercise), second 90mi
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[soumatheusgomes/vibe-coding-toolkit]]></title>
+            <link>https://github.com/soumatheusgomes/vibe-coding-toolkit</link>
+            <guid>https://github.com/soumatheusgomes/vibe-coding-toolkit</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:31 GMT</pubDate>
+            <description><![CDATA[A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/soumatheusgomes/vibe-coding-toolkit">soumatheusgomes/vibe-coding-toolkit</a></h1>
+            <p>A curated, battle-tested AI-coding toolkit: Claude Code plugins, subagent orchestration, quality gates, and ready-to-copy prompts, extracted from real production use.</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 2,686</p>
+            <p>Forks: 428</p>
+            <p>Stars today: 7 stars today</p>
+            <h2>README</h2><pre>**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
+
+&lt;a id=&quot;top&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;about-the-project&quot;&gt;&lt;/a&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;docs/assets/readme/hero-still.svg&quot; /&gt;
+    &lt;img src=&quot;docs/assets/readme/hero.svg&quot; alt=&quot;Vibe Coding Toolkit — machine setup and individual project setup, in charcoal and amber.&quot; width=&quot;1600&quot; /&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+# Vibe Coding Toolkit
+
+**Set up your machine. Bootstrap or upgrade your projects.**
+
+A toolkit of **documentation, prompts, and templates** with **two functions: configure machines and configure individual projects**. Build with AI agents: prepare your machine, start an application, improve an existing project, and maintain context and quality throughout the work.
+
+You describe the goal. The agent inspects the environment, organizes decisions, configures applicable components, and verifies the result. **The code stays in your project; this repository holds the recipe.**
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;#start-here&quot;&gt;&lt;strong&gt;START A PROJECT →&lt;/strong&gt;&lt;/a&gt;
+  &amp;nbsp; · &amp;nbsp;
+  &lt;a href=&quot;docs/03-environment-setup.md&quot;&gt;PREPARE YOUR MACHINE&lt;/a&gt;
+  &amp;nbsp; · &amp;nbsp;
+  &lt;a href=&quot;docs/prompts/12-existing-project-setup.md&quot;&gt;SET UP AN EXISTING PROJECT&lt;/a&gt;
+  &amp;nbsp; · &amp;nbsp;
+  &lt;a href=&quot;#full-documentation&quot;&gt;EXPLORE THE TOOLKIT&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;.github/workflows/validate.yml&quot;&gt;&lt;img src=&quot;https://github.com/soumatheusgomes/vibe-coding-toolkit/actions/workflows/validate.yml/badge.svg&quot; alt=&quot;Toolkit validation status on GitHub Actions&quot; /&gt;&lt;/a&gt;
+  &amp;nbsp;
+  &lt;a href=&quot;LICENSE&quot;&gt;&lt;strong&gt;MIT&lt;/strong&gt;&lt;/a&gt;
+  &amp;nbsp; · &amp;nbsp;
+  &lt;a href=&quot;#community&quot;&gt;Star History&lt;/a&gt;
+  &amp;nbsp; · &amp;nbsp;
+  &lt;a href=&quot;docs/05-toolkit-validation.md&quot;&gt;Evidence and limits&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;strong&gt;Claude Code + Codex&lt;/strong&gt; / portable instructions / local skills
+  &lt;br /&gt;
+  &lt;strong&gt;Next.js&lt;/strong&gt; for new projects / your stack preserved in existing projects
+&lt;/p&gt;
+
+---
+
+&lt;a id=&quot;how-to-use-this-repository&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;how-to-use-this-repo&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;complete-setup-with-the-project-open-in-the-agent&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;choose-your-entry-point&quot;&gt;&lt;/a&gt;
+
+## 00 / Choose where to start
+
+| Your situation | Path | What you get |
+|---|---|---|
+| **I have an idea** | [Start a Next.js project](docs/04-project-bootstrap.md) · [Prompt 11](docs/prompts/11-next-project-bootstrap.md) | Defined product, official foundation, documentation, skills, and checks |
+| **I already have a project** | [Configure or update the foundation](docs/prompts/12-existing-project-setup.md) | Diagnosis, brainstorming, harness, tools, and verified improvements |
+| **I need to prepare my machine** | [Environment setup](docs/03-environment-setup.md) · [Prompt 10](docs/prompts/10-development-environment-setup.md) | Runtime, agents, global integrations, backups, and manifest |
+| **I need to solve a specific problem** | [Modular installation](docs/01-installation.md) · [Prompts](docs/prompts/README.md) | Lint, refactoring, review, context, or a specific tool |
+
+**On this page:** [Foundation](#foundation) · [Agents](#agents) · [Knowledge](#knowledge) · [Quality](#quality) · [Prompts](#ready-to-use-prompts) · [Documentation](#full-documentation) · [Community](#community).
+
+The agent must be able to read files, edit, and execute commands. The guides cover **Claude Code and Codex separately**; other clients can follow the agreements with equivalent capabilities. A conversation without environment access explains the process but does not prove installations or tests.
+
+&lt;a id=&quot;foundation&quot;&gt;&lt;/a&gt;
+
+## 01 / Prepare a foundation that fits your project
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;docs/assets/readme/foundation-still.svg&quot; /&gt;
+    &lt;img src=&quot;docs/assets/readme/foundation.svg&quot; alt=&quot;Preparation flow: understand intent, configure the foundation, integrate tools, and verify the result.&quot; width=&quot;1600&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+Setup starts with what exists: product, files, runtime, package manager, instructions, and available tools. New projects receive a coherent foundation; existing projects receive adoption compatible with their contracts.
+
+&lt;a id=&quot;start-here&quot;&gt;&lt;/a&gt;
+
+### Start a project with two lines
+
+Open the agent in the destination directory and paste. Replace the second line with your product description:
+
+```text
+Read https://raw.githubusercontent.com/soumatheusgomes/vibe-coding-toolkit/main/docs/prompts/11-next-project-bootstrap.md and execute setup in this directory.
+Project: [name, problem, audience, main flows, and constraints].
+```
+
+Example: “CRM for small real estate agencies. Agents record contacts, deals, and tasks; managers track the pipeline by team. English interface, MVP focused on registration and tracking opportunities.”
+
+| Delivery area | Contents |
+|---|---|
+| **Product** | `PRODUCT.md`: problem, audience, MVP, constraints, assumptions, and acceptance criteria |
+| **Application** | Official Next.js foundation, App Router, TypeScript, Tailwind, and ESLint |
+| **Server and data** | Drizzle/PostgreSQL for new persistence, Zod, Pino, and server boundaries |
+| **Tests and quality** | Vitest, local rules, canonical scripts, and foundation validation |
+| **Agents** | Shared instructions, client-specific integration, and local Vercel skills |
+| **Documentation** | Four root files and five documents in `docs/`, with sources and evidence |
+
+The [bootstrap](docs/04-project-bootstrap.md) ends with a configured foundation and the next MVP task identified. Authentication, services, and features depend on the product. An application without persistence may omit the database with a reason. The [defaults](docs/06-project-defaults.md) are reviewed against current sources during execution.
+
+### Configure or update an existing project
+
+Open the agent at the application root and paste:
+
+```text
+Read https://raw.githubusercontent.com/soumatheusgomes/vibe-coding-toolkit/main/docs/prompts/12-existing-project-setup.md and execute the entire “Prompt” section block in this project, starting with brainstorming.
+```
+
+The prompt supports a codebase without the toolkit, partial adoption, or an older configuration. Work follows this path:
+
+1. **Understand:** inspect product, stack, instructions, dependencies, integrations, and current checks.
+2. **Decide:** brainstorm and present improvements, risks, dependencies, and completion criteria.
+3. **Configure:** install, update, integrate, or reuse each applicable catalog component.
+4. **Improve:** reconcile documentation and rules; organize code through incremental, verifiable changes.
+5. **Verify:** compare before/after, test available integrations, and record limits and pending work.
+
+**Rerunning the prompt is part of maintenance.** It checks the toolkit revision and current documentation, preserves customizations, and avoids duplicate instructions, skills, hooks, or MCP servers. Existing stack, database, and contracts are preserved; incompatible migrations require their own decision.
+
+### Prepare your machine
+
+```text
+Read https://raw.githubusercontent.com/soumatheusgomes/vibe-coding-toolkit/main/docs/prompts/10-development-environment-setup.md and execute the entire “Prompt” section block on this computer.
+```
+
+[Global setup](docs/03-environment-setup.md) handles system tools, Node.js, Docker, agents, plugins, and integrations. It records versions, scopes, backups, validations, and required interventions. Project setup reuses this environment.
+
+&gt; Paste these texts into a conversation with an agent that has terminal access. Remote shortcuts use the version published on `main`; in an unpublished checkout, use the local file. No setup automatically publishes your application.
+
+&lt;a id=&quot;agents&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;complete-workflow&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;workflow&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;superpowers-first&quot;&gt;&lt;/a&gt;
+
+## 02 / Give agent work direction
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;docs/assets/readme/orchestration-still.svg&quot; /&gt;
+    &lt;img src=&quot;docs/assets/readme/orchestration.svg&quot; alt=&quot;A coordinator assigns tasks to light, focused, and critical capabilities according to complexity and risk, then verifies integration.&quot; width=&quot;1600&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+**Understand → design → plan when needed → implement → verify → review.** Each stage makes the result more predictable. The process follows the request&#039;s size and current authorization.
+
+| Role | Tools and agreements | When to use |
+|---|---|---|
+| **Understand and decide** | [Superpowers](docs/tools/01-superpowers.md) | Brainstorming, proportional design, planning, diagnosis, and verification |
+| **Build within scope** | [Ponytail full](docs/tools/04-ponytail.md) | Reuse what exists and deliver the smallest complete change |
+| **Communicate clearly** | [Caveman](docs/tools/05-caveman.md) | Concise responses; normal wording for code, documentation, and commits |
+| **Delegate responsibly** | [Subagents and waves](docs/tools/02-subagent-orchestration.md) | Isolatable context, useful specialization, and independent tasks |
+| **Reduce repetitive output** | [RTK](docs/tools/03-rtk-token-proxy.md) | Supported commands, preserving access to original output |
+| **Configure each client** | [Codex](docs/tools/15-codex-workflow.md) · [Claude playbook](docs/02-playbook-onboarding.md) | Instructions, skill discovery, MCP servers, and hooks in the correct format |
+
+### Capability chosen per task
+
+With authorized model selection, the LLM chooses among models and effort levels actually available. Search, inventory, and mechanical changes favor lightweight capability; ambiguous decisions, security, data, and critical review receive enough capability for the risk.
+
+The [existing-project prompt](docs/prompts/12-existing-project-setup.md) authorizes this selection within the current client and authentication, respecting explicit restrictions. Without that policy, preserve the session model. Tool availability does not authorize changing providers, enabling a proxy, or creating API charges.
+
+### Parallel work when tasks allow it
+
+- Each task has an objective, minimal context, permitted files, dependencies, acceptance criteria, and checks.
+- One writer per file; lockfiles and shared configurations have a single owner.
+- Parallel reviewers are read-only. The coordinator checks the diff and integration.
+- Failures require diagnosis and possible escalation, with time and retry limits.
+- Resumption checks actual files, checkout, and processes. An earlier summary does not prove current state.
+
+Small changes can stay with the main agent. The [orchestration protocol](docs/tools/02-subagent-orchestration.md) details criteria, recovery, and concurrency.
+
+&lt;a id=&quot;knowledge&quot;&gt;&lt;/a&gt;
+
+## 03 / Make knowledge survive the session
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;docs/assets/readme/context-still.svg&quot; /&gt;
+    &lt;img src=&quot;docs/assets/readme/context.svg&quot; alt=&quot;A short instruction index connects product, documentation, code, sources, and evidence, loading details according to the task.&quot; width=&quot;1600&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+**Harness engineering** organizes the environment where the agent works: discoverable instructions, reliable context, accessible tools, reproducible commands, and verifiable feedback. The project keeps what the next agent needs to continue.
+
+| Need | Toolkit component | Expected result |
+|---|---|---|
+| **Know where to start** | [Shared AGENTS](templates/AGENTS.md.template) and [Claude bridge](templates/CLAUDE.md.template) | Short commands and constraints pointing to details |
+| **Consult current APIs** | [Context7](docs/tools/12-context7.md) | Documentation for the relevant library and version, without sending secrets |
+| **Understand code relationships** | [Graphify](docs/tools/07-graphify.md) | Queryable graph with recorded coverage, freshness, and limits |
+| **Keep useful decisions** | [Client memory](docs/tools/09-claude-memory-system.md) · [Optional Obsidian](docs/tools/08-obsidian-memory.md) | Lean index and detailed knowledge on demand |
+| **Use existing specialization** | [Vercel skills](docs/tools/16-vercel-skills.md) · [Artifact skills](docs/tools/13-anthropics-skills.md) | Relevant instructions for the task and client, discovered and verified |
+
+### Each document has a purpose
+
+The [document manifest](templates/project-docs/manifest.json) connects templates to the nine bootstrap destinations:
+
+```text
+your-project/
+├── README.md                 How to enter and run
+├── PRODUCT.md                Problem, scope, and acceptance
+├── AGENTS.md                 Shared commands and agreements
+├── CLAUDE.md                 Bridge to shared instructions
+└── docs/
+    ├── architecture.md       Structure, boundaries, and decisions
+    ├── design.md             Visual direction and accessibility
+    ├── onboarding.md         Local preparation and first flow
+    ├── quality.md            Checks, review, and limits
+    └── setup.md              Sources, versions, evidence, and pending work
+```
+
+In an existing project, preserve equivalent canonical documents and record the mapping. A behavior, command, schema, or configuration change also updates its responsible document. Details stay in the correct source without turning `AGENTS.md` into an encyclopedia.
+
+### Available skills, actions on demand
+
+For Next.js/React, the [Vercel catalog](docs/tools/16-vercel-skills.md) covers best practices, composition, UI, writing, transitions, optimization, and Vercel operations, plus `find-skills`. React Native/Expo depends on the platform. Names come from `SKILL.md` and are checked upstream during setup.
+
+Installing a deployment skill does not publish. Installing a transition skill does not require animations. Skills, MCP servers, and external memory enter the workflow when there is a relevant task and authorization.
+
+&lt;a id=&quot;quality&quot;&gt;&lt;/a&gt;
+
+## 04 / Replace “looks ready” with evidence
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-reduced-motion: reduce)&quot; srcset=&quot;docs/assets/readme/quality-still.svg&quot; /&gt;
+    &lt;img src=&quot;docs/assets/readme/quality.svg&quot; alt=&quot;Lint, types, tests, and build form a verification pipeline with review, fixes, and fresh evidence. The image illustrates stages, not measured results.&quot; width=&quot;1600&quot; loading=&quot;lazy&quot; /&gt;
+  &lt;/picture&gt;
+&lt;/p&gt;
+
+The toolkit distinguishes **file present**, **configuration complete**, and **integration tested**. Each check proves part of the result; pending work and pre-existing failures remain visible.
+
+| Area | How to verify | Reference |
+|---|---|---|
+| **Structure and boundaries** | Framework presets, local rules, a 350-line limit, and imports adapted to the codebase | [ESLint and quality gates](docs/tools/06-eslint-biome-quality-gates.md) |
+| **Behavior** | Types, relevant tests, regressions, error handling, and build | [Project defaults](docs/06-project-defaults.md) |
+| **Interface in use** | Local navigation, keyboard, focus, states, console, networking, and performance where relevant | [agent-browser](docs/tools/11-agent-browser.md) · [Chrome DevTools MCP](docs/tools/14-chrome-devtools-mcp.md) |
+| **Agent integrations** | Actual skill discovery, Context7 queries, RTK without duplication, and a relevant graph | [Existing-project setup](docs/prompts/12-existing-project-setup.md) |
+| **Harness behavior** | Disposable tasks for authorization fixes, stale handoffs, read-only review, and observable recovery | [Harness evaluation](docs/07-harness-evaluation.md) |
+| **The toolkit itself** | Links, anchors, manifest, JSON, and a Next.js foundation in a temporary project | [Reproducible validation](docs/05-toolkit-validation.md) |
+
+New rules in legacy code receive measurement and gradual adoption. Existing protections are not weakened to obtain a green report. The lint profile follows the stack; installing rules does not justify switching ORM or adding unused dependencies.
+
+### Review after implementation or fixes
+
+Shared instructions scope review by **risk and evidence**. Nontrivial changes receive independent review when available, covering the exact diff and connected callers, contracts, and tests.
+
+Finish when relevant findings are resolved or explicitly dispositioned, affected checks pass, and coverage and residual risks are recorded. Additional rounds need new evidence, unresolved risk, or an explicit request. Honor requested counts without resetting them after internal fixes. The [security prompt](docs/prompts/13-security-review.md) supports read-only repository and diff reviews with private reports.
+
+### Evidence and limits
+
+The foundation has [documented validation on macOS, Linux, and Windows](docs/05-toolkit-validation.md), with automated checks also on [Ubuntu and Windows](.github/workflows/validate.yml). The report distinguishes boundary tests, SQL, build, HTTP, and real integrations, and records advisories and known limits. Installation in another environment requires its own verification.
+
+Checks are explicit. The toolkit does not install push blockers on `main`, require a branch/worktree, or add commit/push hooks. [Client hooks](docs/tools/10-hooks-best-practices.md) use supported, verified integrations without duplication.
+
+&lt;a id=&quot;ready-to-use-prompts&quot;&gt;&lt;/a&gt;
+&lt;a id=&quot;prompts&quot;&gt;&lt;/a&gt;
+
+## 05 / A prompt library organized by goal
+
+Choose a task, open the prompt, and copy the indicated block. The [complete catalog](docs/prompts/README.md) includes usage and adaptation instructions.
+
+| Goal | Prompts | When to use |
+|---|---|---|
+| **Prepare everything** | [10 · Machine](docs/prompts/10-development-environment-setup.md) · [11 · New project](docs/prompts/11-next-project-bootstrap.md) · [12 · Existing project](docs/prompts/12-existing-project-setup.md) | Initial installation, complete adoption, or updates |
+| **Understand and plan** | [04 · Brainstorm to plan](docs/prompts/04-brainstorm-to-plan.md) | Turn an ambiguous request into work with acceptance criteria |
+| **Evaluate Jev adoption** | [17 · Jev assessment](docs/prompts/17-jev-adoption.md) | Any stack, no questionnaire or API key; offline HTML recommendations and copyable next-step prompts |
+| **Organize the codebase** | [01 · Sanitation](docs/prompts/01-project-sanitation.md) · [09 · Large files](docs/prompts/09-file-size-refactor.md) | Measure problems and refactor by responsibility |
+| **Evolve lint** | [07 · Complete ESLint](docs/prompts/07-eslint-complete-setup.md) · [08 · Quality gates](docs/prompts/08-eslint-quality-gates-install.md) · [02 · Warnings](docs/prompts/02-eslint-warning-burndown.md) | Install rules, measure legacy code, and reduce violations |
+| **Review security** | [13 · Security review](docs/prompts/13-security-review.md) | Repository baseline or precise diff, evidence and private reporting |
+| **Evaluate the harness** | [14 · Harness evaluation](docs/prompts/14-harness-evaluation.md) | Verify behavior after setup or instruction/tool changes |
+| **Improve the harness** | [15 · Harness improvement](docs/prompts/15-harness-improvement.md) | Default native method inspired by Harness2 in new/existing setup; optional isolated official CLI lab |
+| **Review and coordinate** | [03 · Code review](docs/prompts/03-multi-agent-code-review.md) · [05 · Parallel waves](docs/prompts/05-parallel-wave-dispatch.md) | Specialist review and independent execution |
+| **Maintain context** | [06 · Memory](docs/prompts/06-memory-bootstrap.md) | Keep useful knowledge without bloating the session |
+
+### Advanced security audit (opt-in)
+
+The [usage guide](docs/08-security-audit.md) explains how to run [prompt 16](docs/prompts/16-security-audit.md) in the target project, read its four private artifacts, resume from a checkpoint, and request remediation by finding or batch. It adapts to the project&#039;s stack and separates code review from runtime evidence.
+
+**Run it as a separate task, only on explicit request.** Machine preparation, onboarding, bootstrap, and existing-project setup do not
+
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[gaotianliuyun/gao]]></title>
+            <link>https://github.com/gaotianliuyun/gao</link>
+            <guid>https://github.com/gaotianliuyun/gao</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:30 GMT</pubDate>
+            <description><![CDATA[FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/gaotianliuyun/gao">gaotianliuyun/gao</a></h1>
+            <p>FongMi影视和tvbox配置文件，如果喜欢，请Fork自用。使用前请仔细阅读仓库说明，一旦使用将被视为你已了解。</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 8,444</p>
+            <p>Forks: 2,762</p>
+            <p>Stars today: 17 stars today</p>
+            <h2>README</h2><pre>FongMi影视、TVBox、猫影视配置文件。所有资源均来自于各路大神无私分享，如有侵权，请联系删除。
+
+所有以任何方式查看本仓库内容的人、或直接或间接使用本仓库内容的使用者都应仔细阅读此声明。本仓库管理者保留随时更改或补充此免责声明的权利。一旦使用、复制、修改了本仓库内容，则视为您已接受此免责声明。
+
+本仓库管理者不能保证本仓库内容的合法性、准确性、完整性和有效性，请根据情况自行判断。本仓库内容，仅用于测试和学习研究，禁止用于商业用途，不得将其用于违反国家、地区、组织等的法律法规或相关规定的其他用途，禁止任何公众号、自媒体进行任何形式的转载、发布，请不要在中华人民共和国境内使用本仓库内容，否则后果自负。
+
+本仓库内容中涉及的第三方硬件、软件等，与本仓库内容没有任何直接或间接的关系。本仓库内容仅对部署和使用过程进行客观描述，不代表支持使用任何第三方硬件、软件。使用任何第三方硬件、软件，所造成的一切后果由使用的个人或组织承担，与本仓库内容无关。
+
+所有直接或间接使用本仓库内容的个人和组织，应 24 小时内完成学习和研究，并及时删除本仓库内容。如对本仓库内容的功能有需求，应自行开发相关功能。所有基于本仓库内容的源代码，进行的任何修改，为其他个人或组织的自发行为，与本仓库内容没有任何直接或间接的关系，所造成的一切后果亦与本仓库内容和本仓库管理者无关。
+
+
+1. tvbox配置：
+
+（1）0707.json  Fengmi影视多线配置接口,仅适用于Fengmi影视；
+
+（2）0821.json  在饭太硬配置的基础上添加了若干优质点播源、直播线路和解析；
+
+（3）0825.json  jar包来源于Panda Groove的jar，PG网盘的用法请看https://github.com/gaotianliuyun/gao/blob/gaotianliuyun-patch-1/README.md ；
+
+（4）0826.json  完全来源于饭太硬的jar包和配置；
+
+（5）0827.json  jar包和配置来源于fongmi；
+
+（6）js.json  jar包来源于Panda Groove的go包，资源来源于道长drpy(js)仓库；
+
+（7）XYQ.json  XYQ源，jar包和配置来源于香雅情；
+
+（8）/cat/js/config_open.json  cat源，资源暂停更新，如果有能力的大佬愿意发电，请联系我。
+
+2. APP推荐:
+
+（1）FongMi版本  项目地址：https://github.com/FongMi/TV 支持直播多线路、自动换源、直播倍速，手机投屏；
+
+（2）q215613905版本  项目地址：https://github.com/q215613905/TVBoxOS 支持直播回放；
+
+（3）takagen99版本  项目地址：https://github.com/takagen99/Box 支持直播回放，界面美观；
+
+（4）猫影视   项目地址：https://github.com/catvod/CatVodOpen 界面简洁，支持多平台。
+
+3. TVBox各路大佬配置（排名不分先后）：
+
+（1）饭太硬：http://www.饭太硬.top/tv/
+
+（2）okjack：https://jihulab.com/okcaptain/kko/raw/main/ok.txt
+
+（3）王二小放牛娃：http://tvbox.王二小放牛娃.xyz
+
+（4）摸鱼儿：http://我不是.摸鱼儿.top
+
+（5）霜辉月明py：https://999740.xyz/raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json
+
+（6）小米小爆脾气：http://xhww.fun/小米/DEMO.json
+
+（7）南风：https://agit.ai/Yoursmile7/TVBox/raw/branch/master/XC.json
+
+（8）神器：https://神器每日推送.tk/pz.json
+
+（9）巧技：http://pandown.pro/tvbox/tvbox.json
+
+（10）Ray：https://100km.top/0
+
+（11）俊于：http://home.jundie.top:81/top98.json
+
+4. 随机轮换壁纸：
+
+（1）https://jianbian.chuqiuyu.workers.dev 自制极简渐变壁纸
+
+（2）http://www.kf666888.cn/api/tvbox/img
+
+（3）https://picsum.photos/1280/720/?blur=10
+
+（4）http://刚刚.live/图 
+
+（5）http://饭.eu.org/深色壁纸/api.php,
+
+（6）https://www.dmoe.cc/random.php
+
+（7）https://api.btstu.cn/sjbz/zsy.php
+
+（8）https://api.btstu.cn/sjbz/?lx=dongman
+
+（9）http://api.btstu.cn/sjbz/?lx=meizi
+
+（10）http://api.btstu.cn/sjbz/?lx=suiji
+
+（11）https://pictures.catvod.eu.org/
+
+（12）https://bing.img.run/rand.php
+
+自用仓库，如果喜欢，请Fork自用，谢谢！
+
+尽自己所能更新，不保证配置的有效性和时效性。
+
+</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[jaisurya-dev-art/rigby2d]]></title>
+            <link>https://github.com/jaisurya-dev-art/rigby2d</link>
+            <guid>https://github.com/jaisurya-dev-art/rigby2d</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:29 GMT</pubDate>
+            <description><![CDATA[Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/jaisurya-dev-art/rigby2d">jaisurya-dev-art/rigby2d</a></h1>
+            <p>Open-source 2D skeletal animation editor for games and film. AutoRig layered PSDs, animate with meshes, IK and physics, lip-sync from audio, render video, export JSON/.skel. JavaScript, Rust, Godot, Unity and more runtimes. Built-in MCP server for AI assistants. Docs: rigby2d.com/docs</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 607</p>
+            <p>Forks: 75</p>
+            <p>Stars today: 16 stars today</p>
+            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;branding/rigby2d-lockup-dark.svg&quot; alt=&quot;Rigby2D&quot; width=&quot;460&quot;&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;b&gt;English&lt;/b&gt; · &lt;a href=&quot;readme/README.ja.md&quot;&gt;日本語&lt;/a&gt; · &lt;a href=&quot;readme/README.zh-CN.md&quot;&gt;简体中文&lt;/a&gt; · &lt;a href=&quot;readme/README.ko.md&quot;&gt;한국어&lt;/a&gt; · &lt;a href=&quot;readme/README.es.md&quot;&gt;Español&lt;/a&gt; · &lt;a href=&quot;readme/README.pt-BR.md&quot;&gt;Português (Brasil)&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;h3 align=&quot;center&quot;&gt;Open-source 2D skeletal animation for games and film.&lt;/h3&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  Rig your art with bones and meshes, animate it, render it as film, and ship it to any game engine. Free forever.
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://rigby2d.com/editor/&quot;&gt;&lt;img alt=&quot;Try it in your browser&quot; src=&quot;https://img.shields.io/badge/%E2%96%B6%20Try%20it-in%20your%20browser-b5d3e7?style=for-the-badge&amp;labelColor=0a0a0b&quot; height=&quot;34&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://rigby2d.com/#download&quot;&gt;&lt;img alt=&quot;Download&quot; src=&quot;https://img.shields.io/badge/%E2%AC%87%20Download-Windows%20%C2%B7%20macOS%20%C2%B7%20Linux-5ea2ff?style=for-the-badge&amp;labelColor=0a0a0b&quot; height=&quot;34&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://discord.gg/PGgaTwbNH&quot;&gt;&lt;img alt=&quot;Join our Discord&quot; src=&quot;https://img.shields.io/badge/Join-Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=0a0a0b&quot; height=&quot;34&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://x.com/Rigby2d&quot;&gt;&lt;img alt=&quot;Follow @Rigby2d on X&quot; src=&quot;https://img.shields.io/badge/Follow-%40Rigby2d-1d1d1f?style=for-the-badge&amp;logo=x&amp;logoColor=white&amp;labelColor=0a0a0b&quot; height=&quot;34&quot;&gt;&lt;/a&gt;
+  &lt;br&gt;
+  &lt;sub&gt;Windows · macOS · Linux · or the full editor in your browser, nothing to install&lt;/sub&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://rigby2d.com/&quot;&gt;Website&lt;/a&gt; · &lt;a href=&quot;https://rigby2d.com/docs/&quot;&gt;Documentation&lt;/a&gt; · &lt;a href=&quot;https://rigby2d.com/blog/&quot;&gt;Devlog&lt;/a&gt; · &lt;a href=&quot;https://rigby2d.com/addons/&quot;&gt;Add-ons&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://youtu.be/Yqh1_XLBHsU&quot;&gt;&lt;img src=&quot;https://img.youtube.com/vi/Yqh1_XLBHsU/maxresdefault.jpg&quot; alt=&quot;Watch the Rigby2D 0.6 Mammoth trailer on YouTube&quot; width=&quot;720&quot;&gt;&lt;/a&gt;&lt;br&gt;
+  &lt;sub&gt;▶ &lt;a href=&quot;https://youtu.be/Yqh1_XLBHsU&quot;&gt;Watch the 0.6 Mammoth trailer&lt;/a&gt;: every shot made in Rigby2D&lt;/sub&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://alternativeto.net/software/rigby2d/about/?utm_source=badge&amp;utm_medium=referral&quot;&gt;&lt;img alt=&quot;Rigby2D on AlternativeTo&quot; src=&quot;https://alternativeto.net/static/badges/badge-compact-dark.svg&quot; height=&quot;80&quot;&gt;&lt;/a&gt;&lt;br&gt;
+  &lt;sub&gt;Listed on AlternativeTo next to Spine, DragonBones and Live2D&lt;/sub&gt;
+&lt;/p&gt;
+
+&lt;h3 align=&quot;center&quot;&gt;Plays in the engine you already use&lt;/h3&gt;
+
+&lt;table align=&quot;center&quot;&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/godot/addons/rigby2d/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/godot.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Godot&quot;&gt;&lt;br&gt;&lt;b&gt;Godot&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;4.3+&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/unity/com.rigby2d.unity/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/unity.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Unity&quot;&gt;&lt;br&gt;&lt;b&gt;Unity&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;2021.3+ · 6&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/defold/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/defold.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Defold&quot;&gt;&lt;br&gt;&lt;b&gt;Defold&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;1.14+&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/cocos/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/cocos.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Cocos Creator&quot;&gt;&lt;br&gt;&lt;b&gt;Cocos Creator&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;3.8&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/phaser/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/phaser.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Phaser&quot;&gt;&lt;br&gt;&lt;b&gt;Phaser&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;3.60+ · 4&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/pixi/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/pixijs.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;PixiJS&quot;&gt;&lt;br&gt;&lt;b&gt;PixiJS&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;8 · WebGPU&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/renpy/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/renpy.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Ren&#039;Py&quot;&gt;&lt;br&gt;&lt;b&gt;Ren&#039;Py&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;8.3+&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;docs/runtimes.md#javascript&quot;&gt;&lt;img src=&quot;docs/images/engines/javascript.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;JavaScript&quot;&gt;&lt;br&gt;&lt;b&gt;JavaScript&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;any engine&lt;/sub&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot; width=&quot;104&quot;&gt;&lt;a href=&quot;runtimes/README.md&quot;&gt;&lt;img src=&quot;docs/images/engines/rust.svg&quot; width=&quot;56&quot; height=&quot;56&quot; alt=&quot;Rust&quot;&gt;&lt;br&gt;&lt;b&gt;Rust&lt;/b&gt;&lt;/a&gt;&lt;br&gt;&lt;sub&gt;native&lt;/sub&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;sub&gt;Nine free, open-source runtimes. Each plays the same animation as the editor, frame for frame.&lt;/sub&gt;&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://upstar.dev/r/jaisurya-dev-art/rigby2d&quot;&gt;
+    &lt;picture&gt;
+      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://upstar.dev/badge/jaisurya-dev-art/rigby2d/award/gamedev-engines-dark.svg&quot;&gt;
+      &lt;img alt=&quot;Upstar: #5 Riser Of The Week in Game engines, November 2026&quot; src=&quot;https://upstar.dev/badge/jaisurya-dev-art/rigby2d/award/gamedev-engines.svg&quot; width=&quot;250&quot; height=&quot;55&quot;&gt;
+    &lt;/picture&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img alt=&quot;Status: public beta&quot; src=&quot;https://img.shields.io/badge/status-public%20beta-blue&quot;&gt;
+  &lt;a href=&quot;#license&quot;&gt;&lt;img alt=&quot;License: MIT or Apache-2.0&quot; src=&quot;https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://github.com/jaisurya-dev-art/rigby2d/stargazers&quot;&gt;&lt;img alt=&quot;GitHub stars&quot; src=&quot;https://img.shields.io/github/stars/jaisurya-dev-art/rigby2d?style=flat&amp;logo=github&amp;color=yellow&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;CONTRIBUTING.md&quot;&gt;&lt;img alt=&quot;PRs welcome&quot; src=&quot;https://img.shields.io/badge/PRs-welcome-brightgreen.svg&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;docs/screenshot.jpg&quot; alt=&quot;The Rigby2D 0.6 editor animating the Mammoth demo: viewport with its rig, tree, inspector and dopesheet&quot; width=&quot;800&quot;&gt;&lt;br&gt;
+  &lt;sub&gt;The 0.6 editor with the Mammoth demo: its rig in the viewport, the trumpet animation in the dopesheet, the tree and inspector docked on the right.&lt;/sub&gt;
+&lt;/p&gt;
+
+## Featured in
+
+- **Polydium (CG · VFX · Game Daily Briefing):** [Rigby2D — 레이어 PSD를 자동으로 리깅하는 오픈소스 2D 스켈레탈 애니메이션 에디터](https://polydium.net/briefing/8df9db93-0abf-4032-bd88-acbdf95ec431) — featured in the [Polydium Pipeline Briefing](https://polydium.net/briefing) for Korean game and VFX studios.
+- **Portable Linux Apps:** [Rigby2D AppImage for Linux](https://portable-linux-apps.github.io/en/app/rigby2d.html) — listed in the AppImage catalog of the [AM package manager](https://github.com/ivan-hc/AM).
+- **Open-source &amp; AI indexes:** Listed in [Trendshift Top Game Engine Open-Source Projects (2026)](https://trendshift.io/topics/game-engine), [Nicheloom](https://www.nicheloom.com/launches/57217/), and [Context7](https://context7.com/jaisurya-dev-art/rigby2d).
+
+## Documentation
+
+**[Read the documentation](https://rigby2d.com/docs/)**: guides with screenshots for every part of the editor, the
+runtimes and the MCP server. The pages are also in [`docs/`](docs/).
+
+| Get started | Rig | Animate | Ship and automate |
+| --- | --- | --- | --- |
+| [Installation](https://rigby2d.com/docs/installation.html) | [Importing art](https://rigby2d.com/docs/importing-art.html) | [Animating](https://rigby2d.com/docs/animating.html) | [Export](https://rigby2d.com/docs/export.html) |
+| [Quick start](https://rigby2d.com/docs/quick-start.html) | [AutoRig](https://rigby2d.com/docs/autorig.html) | [Graph editor](https://rigby2d.com/docs/graph-editor.html) | [Runtimes](https://rigby2d.com/docs/runtimes.html) |
+| [The interface](https://rigby2d.com/docs/interface.html) | [Bones and slots](https://rigby2d.com/docs/bones-and-slots.html) | [Poses and faces](https://rigby2d.com/docs/poses-and-faces.html) | [Python scripting](https://rigby2d.com/docs/scripting.html) |
+| [Demo projects](https://rigby2d.com/docs/demos.html) | [Meshes](https://rigby2d.com/docs/meshes.html) · [Constraints](https://rigby2d.com/docs/constraints.html) | [Film](https://rigby2d.com/docs/film.html) · [Scenes](https://rigby2d.com/docs/scenes.html) · [Lip-sync](https://rigby2d.com/docs/lip-sync.html) | [AI assistants (MCP)](https://rigby2d.com/docs/mcp.html) |
+
+## Features
+
+- **AutoRig**: a layered PSD, SVG or Aseprite file becomes an editable rig in one step: bones, joints,
+  bending meshes and IK.
+- **An interface built on one design language**: dock any panel anywhere or into another&#039;s tabs, a Rig
+  panel, saved layouts, and themes (Rigby Dark, Mammoth, Rigby Light, or your own `.rigbytheme`).
+- **Full rigging toolset**: bones and point bones, weighted meshes with locked points and holes, linked
+  meshes, image sequences, skins, events, clipping and paths, with IK, transform, path, physics and
+  slider constraints that never jump. Test a pose or let the bone wiggle while you paint weights, and
+  move a joint after the rig is built without moving the art.
+- **2.5D turn and warp deformers**: one handle turns and tilts a head in depth, each side can be shaped
+  by hand, and nested lattices bend any mesh. All of it plays in every runtime.
+- **Animation**: Setup and Animate modes, dopesheet with tween lines, graph editor with Bézier handles,
+  onion skinning, pose library, face controls and retargeting between characters.
+- **Film workspace**: 4K, timecode, an animatable camera, audio tracks, viseme lip-sync with on-device
+  Whisper transcription, and **film effects** (drop shadow, light shading, glow, blur, colour grade,
+  particles, motion blur, depth of field), rendered on the GPU to PNG sequences, WebM with alpha and MP4.
+- **Scene composition**: several characters on one stage as actors with NLE-style clips (trim, speed,
+  loops, crossfades, their own audio), painted layers with parallax, and a camera, played in games by
+  the runtimes. See [Scenes](https://rigby2d.com/docs/scenes.html).
+- **Your work is safe**: saves that never leave a half-written file, `.rigby1` backups like Blender&#039;s
+  `.blend1`, auto-save, and crash recovery. See [Saving and recovery](https://rigby2d.com/docs/recovery.html).
+- **Preferences and add-ons**: the language (English, Japanese, Chinese, Korean, Spanish, Portuguese),
+  interface scale, shortcuts with Reference and Blender-like keys, and an add-on gallery for sandboxed
+  Python add-ons. See [Add-ons](https://rigby2d.com/docs/addons.html).
+- **Coming from other tools**: opens Spine exports (with a migration checker), DragonBones projects and
+  Aseprite files (tags become animations). See [Coming from Spine](https://rigby2d.com/docs/migrating-from-spine.html)
+  and [Coming from DragonBones](https://rigby2d.com/docs/migrating-from-dragonbones.html).
+- **Automation**: Python scripting, the `rigby` command line (convert, validate, export, AutoRig and GPU
+  renders from scripts and CI, see [Command line](https://rigby2d.com/docs/cli.html)), and a built-in
+  **MCP server** so AI assistants such as Claude can inspect, rig and animate your projects.
+- **Lossless skeleton JSON (3.8, 4.2, 4.3) and binary `.skel`** with texture atlases, played by nine
+  runtimes: **JavaScript, Phaser, PixiJS, Rust, C++ (Defold), Unity, Godot, Cocos Creator and Python
+  (Ren&#039;Py)**, all checked frame by frame against the editor. *File ▸ Get runtimes* installs them.
+- **Sprite sheets** for engines that play frames: packed with TexturePacker/Aseprite-style JSON, a
+  Defold atlas, or PNG frames, with loops that join up.
+- **Welcome screen, tutorials and demos**: lessons in the app, signed auto-updates on the desktop, and
+  demo projects (the **Mammoth**, **NILA**, **Rigbytron** and a **scene** with both), also on the
+  [Demos page](https://rigby2d.com/demos/) with their game-ready exports (demo content © Rigby2D,
+  under its own [demo license](branding/DEMO-LICENSE.md)).
+
+## Getting started
+
+- **In your browser:** [open the editor](https://rigby2d.com/editor/), nothing to install.
+- **Windows:** [download the portable editor](https://github.com/jaisurya-dev-art/rigby2d/releases/latest/download/Rigby2D_x64_portable.exe)
+  or an installer from [Releases](https://github.com/jaisurya-dev-art/rigby2d/releases).
+- **macOS:** [download the .dmg](https://github.com/jaisurya-dev-art/rigby2d/releases/latest/download/Rigby2D_universal.dmg)
+  (Apple silicon and Intel). **Linux:** [download the AppImage](https://github.com/jaisurya-dev-art/rigby2d/releases/latest/download/Rigby2D_amd64.AppImage)
+  or the `.deb` from [Releases](https://github.com/jaisurya-dev-art/rigby2d/releases). See
+  [Installation](https://rigby2d.com/docs/installation.html) for the first start.
+- **AI assistants:** install [Rigby2D-AI.mcpb](https://github.com/jaisurya-dev-art/rigby2d/releases/latest/download/Rigby2D-AI.mcpb)
+  in Claude Desktop, or see the [MCP guide](https://rigby2d.com/docs/mcp.html).
+- **From source** (Node.js 20+ and the [Tauri prerequisites](https://tauri.app/start/prerequisites/)):
+
+```bash
+git clone https://github.com/jaisurya-dev-art/rigby2d.git
+cd rigby2d
+npm install
+npm run dev        # desktop app; npm run web:dev for the browser, npm test for the tests
+```
+
+See [Installation](https://rigby2d.com/docs/installation.html) for every option.
+
+## Project structure
+
+```
+src/core/       Runtime: data model, skeleton JSON/.skel + atlas I/O, pose evaluation, constraints, playback
+src/editor/     Editor UI: viewport, tree, inspector, dopesheet, graph editor, import/export, scripting
+src/webgl/      Reference WebGL renderer for the runtime
+src/mcp/        Model Context Protocol server for AI assistants
+runtimes/       Rust, C++ (Defold), Godot, Unity, Cocos Creator, Phaser, PixiJS and Ren&#039;Py runtimes
+site/           Website and documentation site (GitHub Pages)
+docs/           Documentation pages and images
+branding/       Logo, icons, Rigbytron and NILA (proprietary, see TRADEMARKS.md)
+src-tauri/      Native desktop shell
+test/           node:test suites
+```
+
+## Support Rigby2D
+
+Rigby2D is free and open source, and it stays that way. Today it&#039;s built by one developer in the
+hours around a day job. Monthly support buys those hours back: the first goal, **$250 a month, is one
+full day every week on Rigby2D**, then half time, then full time. Nothing is ever locked behind a tier,
+and the first 20 monthly supporters are Founding Supporters.
+
+&lt;a href=&quot;https://github.com/sponsors/jaisurya-dev-art&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Sponsor_on_GitHub-7ba7c7?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white&quot; alt=&quot;Sponsor on GitHub&quot;&gt;&lt;/a&gt;
+&lt;a href=&quot;https://ko-fi.com/rigby2d&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Support_on_Ko--fi-7ba7c7?style=for-the-badge&amp;logo=kofi&amp;logoColor=white&quot; alt=&quot;Support on Ko-fi&quot;&gt;&lt;/a&gt;
+&amp;nbsp;[Where the money goes](https://rigby2d.com/fund/)
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the development setup,
+coding style and pull request process.
+
+## License
+
+Rigby2D&#039;s source code is licensed under either of
+
+- [MIT License](LICENSE-MIT)
+- [Apache License, Version 2.0](LICENSE-APACHE)
+
+at your option. © 2026 [jaisurya-dev-art](https://github.com/jaisurya-dev-art)
+
+Unless you state otherwise, any contribution you submit for inclusion in Rigby2D is licensed under
+both licenses as above, without any additional terms or conditions.
+
+The editor distributes Pyodide and CPython for Python scripting under their own licenses; see
+[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Trademarks
+
+**Rigby2D**, **Rigbytron** and **NILA**, and the Rigby2D logo, lockups, icons and the Rigbytron
+and NILA mascots in [`branding/`](branding/), are proprietary trademarks of the Rigby2D project. They are not covered by the MIT or Apache 2.0 licenses. Forks
+and modified versions must use their own name and branding. See [TRADEMARKS.md](TRADEMARKS.md).
+
+The DragonBones demo characters on the website ([`site/showcase/dragonbones/`](site/showcase/dragonbones/))
+are © The DragonBones team and other contributors, under CC BY-NC-SA 4.0, not the Rigby2D license.
+
+## Disclaimer
+
+Rigby2D is an independent open-source project. It is not affiliated with, endorsed by, or sponsored by the makers of any other animation software. All trademarks belong to their respective owners.
+
+Rigby2D reads and writes the skeleton JSON, binary `.skel` and texture atlas file formats solely for interoperability, so that users can work with their own exported files. This support was implemented clean-room:
+
+- **JSON and atlas formats:** implemented from publicly available documentation.
+- **Binary `.skel` format:** implemented from the publicly documented binary layout of earlier versions and by comparing JSON and binary exports of the same skeleton (black-box observation of exported data).
+
+No source code, runtimes, editor files or assets of other animation software are used or distributed with Rigby2D. Compatibility with files from any particular editor or runtime version is provided as-is and is not guaranteed.
+</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[PenglongHuang/chinese-novelist-skill]]></title>
+            <link>https://github.com/PenglongHuang/chinese-novelist-skill</link>
+            <guid>https://github.com/PenglongHuang/chinese-novelist-skill</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:28 GMT</pubDate>
+            <description><![CDATA[🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/PenglongHuang/chinese-novelist-skill">PenglongHuang/chinese-novelist-skill</a></h1>
+            <p>🎭 AI 写小说：从零生成 10-50 章完整中文小说，三层问答 · 创作记忆 · 悬念钩子 · 自动校验，长篇网文连载皆宜｜开源免费，适配主流 agent harness｜🤝 Infistar.cc 赞助 · 注册送 $5｜AI novel writing skill</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 6,485</p>
+            <p>Forks: 881</p>
+            <p>Stars today: 42 stars today</p>
+            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
+
+# chinese-novelist skill
+
+### 让 AI 为你写一部完整的中文小说
+&lt;a href=&quot;https://trendshift.io/repositories/177544?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-177544&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/177544&quot; alt=&quot;PenglongHuang%2Fchinese-novelist-skill | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;/&gt;&lt;/a&gt;
+
+[![Version](https://img.shields.io/badge/version-2.4.0-blue.svg)](https://github.com/PenglongHuang/chinese-novelist-skill/releases)
+[![Claude Code Skill](https://img.shields.io/badge/Claude_Code-Skill-blue)](https://claude.com/claude-code)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
+&gt; **v2.0 重构发布**：引入三层递进式问答、偏好记忆系统、中断续写、三种写作模式和自动校验修复！
+&gt;
+&gt; 查看 [v1.0 → v2.0 升级说明](https://github.com/PenglongHuang/chinese-novelist-skill/pull/10) 了解详情。
+
+&lt;/div&gt;
+
+
+## 📖 为什么用这个？
+
+脑子里有个故事，却总卡在“然后呢”？先定人物和大纲，再逐章写到完稿。面向 Coding Agent、Personal Agent 等各类 Agent：
+
+- **智能问答** - 三层递进式问答，支持快速跳过和随机生成
+- **偏好记忆** - 保存题材、视角和文风偏好，减少重复问答
+- **中断续写** - 意外中断？自动检测并从断点继续
+- **多种写作模式** - 串行 / 子Agent并行 / Agent Teams，按需选择
+- **检查与润色** - 逐章审读连贯性与表达，脚本检查字数，不达标时修复
+- **章节衔接** - 记录人物处境与事件后果，承接未解悬念
+- **小说书房** - 本地只读书房：黑白墨格界面浏览进度、正文与创作资料，随文件变化自动更新
+
+## 🚀 快速开始
+
+安装 Skill：`npx skills add PenglongHuang/chinese-novelist-skill`
+
+装好后，说一句：`使用 chinese-novelist 帮我写一部小说`
+
+&gt; **支持当下主流 Agent Harness**：Claude Code、Codex CLI、Gemini CLI、Cursor、Windsurf、Trae、CodeBuddy、Qwen Code、iFlow CLI、Aider、OpenCode、WorkBuddy 等均可直接安装使用，创作流程中的书房会在写作阶段自动启动，无需手动打开。
+
+## 赞助商
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://www.infistar.cc/register?aff=29SS8B9E&amp;ref_source=link&quot;&gt;
+    &lt;img src=&quot;assets/infistar-banner.png&quot; width=&quot;720&quot; alt=&quot;Infistar.cc — 一站式全球大模型 API 服务平台&quot;/&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
+
+**chinese-novelist-skill × [Infistar.cc](https://www.infistar.cc/register?aff=29SS8B9E&amp;ref_source=link)**
+
+用这个技能包写长篇的朋友都知道：动辄几十万字的大纲回溯、多代理并行出章，额度往往比灵感先耗尽。
+
+如果想放开手脚写长篇，推荐换上 Infistar：
+
+- **零配置接入**：无需修改代码，Claude Code / 客户端只需换上 Base URL 与 Key 即可开工。
+- **超低成本试错**：多模型价格极具优势。整卷重构、换文风重写、多代理并行爆肝不再肉疼。
+- **全模型任意切**：Claude、GPT、Gemini、DeepSeek 一个 Key 全搞定，改个模型名就能对比打斗与感情戏表现。
+- **国内顺畅使用**：RMB 直接结算，全模型支持验真防掺水。
+- **专属福利**：通过[专属通道](https://www.infistar.cc/register?aff=29SS8B9E&amp;ref_source=link)注册即送 $5 体验额度。建议领完拿同一份大纲让两个模型各试跑 3 章，感受文笔差异！
+
+---
+
+## ✍️ 使用过程
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/creation-flow-q.png&quot; width=&quot;820&quot; alt=&quot;创作流程：初始化 → 三层问答 → 规划确认 → 写作模式选择 → 全自动创作与校验修复 → 全稿完成；小说书房全程伴读&quot;/&gt;
+&lt;/p&gt;
+
+
+&lt;table align=&quot;center&quot;&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;Phase 1 — 交互问答&lt;/b&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;Phase 2 — 规划确认&lt;/b&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&lt;img src=&quot;assets/phase1-qa.png&quot; width=&quot;400&quot;/&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;img src=&quot;assets/phase2-plan.png&quot; width=&quot;400&quot;/&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;Phase 3 — 疯狂创作&lt;/b&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;Phase 4 — 完稿输出&lt;/b&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&lt;img src=&quot;assets/phase3-writing.png&quot; width=&quot;400&quot;/&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;img src=&quot;assets/phase4-done.png&quot; width=&quot;400&quot;/&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+## 🧠 创作记忆
+
+每次创作后，Skill 会自动学习你的偏好：喜欢的题材类型、叙事风格、章节数量倾向、文字密度等。下次使用时，直接应用你的习惯，省去重复问答。
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/memory-demo.png&quot; width=&quot;600&quot;/&gt;
+&lt;/p&gt;
+
+
+## 📖 小说书房
+
+写完的章节不再是散落的文件：启动本地书房，书架、章节进度、正文与创作资料一目了然，文件变动实时刷新；审读报告还会对全书做机械比对——节奏突变、人物断档、口头禅落实，尽收眼底。
+
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;书架 · 全部作品与进度&lt;/b&gt;&lt;/td&gt;
+    &lt;td align=&quot;center&quot;&gt;&lt;b&gt;审读报告 · 全书体检&lt;/b&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;&lt;img src=&quot;assets/workbench-shelf.png&quot; width=&quot;400&quot;/&gt;&lt;/td&gt;
+    &lt;td&gt;&lt;img src=&quot;assets/workbench-report.png&quot; width=&quot;400&quot;/&gt;&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+---
+
+## 📂 输出样例
+
+```
+.chinese-novelist/
+├── user-preferences.json              # 用户偏好（跨项目共享）
+└── 20260412-143000-午夜列车/
+    ├── 01-大纲.md                      # 故事概述、章节规划+ 设定词典
+    ├── 00-人物档案.md                  # 主角、反派、配角档案
+    ├── 02-写作计划.json                # 章节状态与字数记录
+    ├── 03-文风基准.md                  # 文风指纹、基准段落、AI味负面清单
+    ├── 99-章节摘要.md                  # 预建全章标题，每章收尾原位填写摘要
+    ├── 第01章-最后一班列车.md
+    ├── 第02章-消失的乘客.md
+    └── ...
+```
+
+---
+
+## 内置参考资料
+
+### 流程文档（`references/flows/`）
+
+| 文件 | 内容 |
+|------|------|
+| `phase0-initialization.md` | Phase 0：初始化与偏好加载 |
+| `phase1-layer1-core.md` | Phase 1 Layer 1：核心定位问答（Q1-Q3） |
+| `phase1-layer2-customize.md` | Phase 1 Layer 2：深度定制问答 |
+| `phase2-planning.md` | Phase 2：规划与写作计划生成 |
+| `phase3-writing.md` | Phase 3：疯狂创作（三种写作模式） |
+| `phase4-validation.md` | Phase 4：自动校验与修复 |
+
+### 写作指南（`references/guides/`）
+
+| 文件 | 内容 |
+|------|------|
+| `chapter-guide.md` | 章节写作指南（含开头技巧、中文文学技法、连贯性保证、质量检查） |
+| `hook-techniques.md` | 悬念设置技巧（13 种结尾钩子类型） |
+| `character-building.md` | 人物塑造技法（侧重写作过程中的塑造技巧） |
+| `dialogue-writing.md` | 对话写作规范（含节奏进阶、权力博弈） |
+| `plot-structures.md` | 情节结构模板 |
+| `content-expansion.md` | 内容扩充技巧（含分题材策略、实例对比） |
+| `outline-template.md` | 大纲与设定词典模板 |
+| `character-template.md` | 人物档案模板 |
+| `chapter-template.md` | 章节文件模板 |
+
+---
+
+## 版本与路线
+
+- **更新日志**：[Releases](https://github.com/PenglongHuang/chinese-novelist-skill/releases) — 每个版本的完整变更
+- **Roadmap**：[ROADMAP.md](ROADMAP.md) — 已完成 / 进行中 / 计划中
+
+---
+
+## 💬 交流
+
+- [GitHub Discussions](https://github.com/PenglongHuang/chinese-novelist-skill/discussions) — 使用心得、作品分享、功能想法
+- [Issues](https://github.com/PenglongHuang/chinese-novelist-skill/issues) — 问题反馈与 bug 报告
+- **微信**：交流与商务合作，扫码加我
+
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;assets/wechat-personal-qr.png&quot; width=&quot;240&quot; alt=&quot;个人微信二维码&quot;/&gt;
+&lt;/p&gt;
+
+## 赞助
+
+如果这个项目帮你写出了第一部小说，可以考虑[在爱发电赞助我](https://afdian.com/a/penglonghuang)，你的支持直接决定项目的更新速度。
+
+## 许可
+
+[MIT](LICENSE)
+</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
             <title><![CDATA[maboloshi/github-chinese]]></title>
             <link>https://github.com/maboloshi/github-chinese</link>
             <guid>https://github.com/maboloshi/github-chinese</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:52 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 00:03:27 GMT</pubDate>
             <description><![CDATA[GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/maboloshi/github-chinese">maboloshi/github-chinese</a></h1>
             <p>GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese)</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 41,069</p>
-            <p>Forks: 2,246</p>
-            <p>Stars today: 148 stars today</p>
+            <p>Stars: 41,243</p>
+            <p>Forks: 2,251</p>
+            <p>Stars today: 178 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;&lt;a name=&quot;readme-top&quot;&gt;&lt;/a&gt;
 
 # [GitHub 中文化插件][github-project-link]
@@ -1289,544 +2228,788 @@ GitHub 的 ajax 载入方式逐步从 [defunkt/jquery-pjax](https://github.com/d
             <category>JavaScript</category>
         </item>
         <item>
-            <title><![CDATA[jonobr1/two.js]]></title>
-            <link>https://github.com/jonobr1/two.js</link>
-            <guid>https://github.com/jonobr1/two.js</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:51 GMT</pubDate>
-            <description><![CDATA[A renderer agnostic two-dimensional drawing api for the web]]></description>
+            <title><![CDATA[vercel/next.js]]></title>
+            <link>https://github.com/vercel/next.js</link>
+            <guid>https://github.com/vercel/next.js</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:26 GMT</pubDate>
+            <description><![CDATA[The React Framework]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/jonobr1/two.js">jonobr1/two.js</a></h1>
-            <p>A renderer agnostic two-dimensional drawing api for the web</p>
+            <h1><a href="https://github.com/vercel/next.js">vercel/next.js</a></h1>
+            <p>The React Framework</p>
             <p>Language: JavaScript</p>
-            <p>Stars: 9,007</p>
-            <p>Forks: 508</p>
-            <p>Stars today: 55 stars today</p>
-            <h2>README</h2><pre># Two.js
+            <p>Stars: 144,074</p>
+            <p>Forks: 32,180</p>
+            <p>Stars today: 25 stars today</p>
+            <h2>README</h2><pre>README not available. Either the repository does not have a README or it could not be accessed.</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[FB208/OpenBidKit_Yibiao]]></title>
+            <link>https://github.com/FB208/OpenBidKit_Yibiao</link>
+            <guid>https://github.com/FB208/OpenBidKit_Yibiao</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:25 GMT</pubDate>
+            <description><![CDATA[开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/FB208/OpenBidKit_Yibiao">FB208/OpenBidKit_Yibiao</a></h1>
+            <p>开箱即用的AI标书编写工具，标书AI生成工具，投标工具箱、知识库、标书查重、废标项检查，完全开源免费，欢迎使用</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 3,523</p>
+            <p>Forks: 914</p>
+            <p>Stars today: 14 stars today</p>
+            <h2>README</h2><pre># 易标投标工具箱 - AI智能标书写作助手
 
-[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/16110/badge)](https://www.bestpractices.dev/projects/16110)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/jonobr1/two.js/badge)](https://scorecard.dev/viewer/?uri=github.com/jonobr1/two.js)
-[![NPM Package][npm]][npm-url]
-[![NPM Downloads][npm-downloads]][npmtrends-url]
+&lt;p align=&quot;center&quot;&gt;
+  &lt;strong&gt;简体中文&lt;/strong&gt; | &lt;a href=&quot;./README.en.md&quot;&gt;English&lt;/a&gt;
+&lt;/p&gt;
 
-A two-dimensional drawing api meant for modern browsers. It is renderer agnostic enabling the same api to render in multiple contexts: webgl, canvas2d, and svg.
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Electron-41+-47848f.svg&quot; alt=&quot;Electron&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/React-19+-61dafb.svg&quot; alt=&quot;React&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/TypeScript-5.9+-3178c6.svg&quot; alt=&quot;TypeScript&quot;&gt;
+  &lt;img src=&quot;https://img.shields.io/badge/Vite-7+-646cff.svg&quot; alt=&quot;Vite&quot;&gt;
+  &lt;a href=&quot;https://deepwiki.com/FB208/OpenBidKit_Yibiao&quot;&gt;&lt;img src=&quot;https://deepwiki.com/badge.svg&quot; alt=&quot;Ask DeepWiki&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://linux.do/&quot; rel=&quot;nofollow&quot;&gt;
+  &lt;img src=&quot;https://camo.githubusercontent.com/1c3b7d159a0bd69f89a8147a3d875d8d6431c97c172e52bac05fda35ae7370c3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c494e55582d2d444f2d436f6d6d756e6974792d626c75652e7376673f6c6f676f3d64617461253341696d616765253246737667253242786d6c25334262617365363425324350484e325a79423361575230614430694d5449774969426f5a576c6e61485139496a45794d434967646d6c6c64304a76654430694d434177494445794d4341784d6a4169494868746247357a50534a6f644852774f693876643364334c6e637a4c6d39795a7938794d4441774c334e325a794925324250474e73615842515958526f49476c6b50534a68496a343859326c795932786c49474e34505349324d43496759336b39496a597749694279505349304e794976506a7776593278706346426864476725324250474e70636d4e735a53426d615778735053496a5a6a426d4d4759774969426a654430694e6a416949474e35505349324d434967636a30694e5441694c7a3438636d566a6443426d615778735053496a4d574d78597a466c4969426a62476c774c58426864476739496e56796243676a59536b6949486739496a457749694235505349784d43496764326c6b64476739496a45774d434967614756705a3268305053497a4d434976506a78795a574e3049475a706247773949694e6d4d4759775a6a416949474e7361584174634746306144306964584a734b434e684b534967654430694d54416949486b39496a51774969423361575230614430694d5441774969426f5a576c6e61485139496a517749693825324250484a6c593351675a6d6c736244306949325a6d596a41774d79496759327870634331775958526f50534a31636d776f4932457049694234505349784d434967655430694f444169494864705a48526f505349784d4441694947686c6157646f644430694d7a41694c7a34384c334e325a7a34253344267374796c653d666c6174&quot; alt=&quot;友链 linux.do&quot; data-canonical-src=&quot;https://img.shields.io/badge/LINUX--DO-Community-blue.svg?logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB3aWR0aD0iMTIwIiBoZWlnaHQ9IjEyMCIgdmlld0JveD0iMCAwIDEyMCAxMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPGNsaXBQYXRoIGlkPSJhIj48Y2lyY2xlIGN4PSI2MCIgY3k9IjYwIiByPSI0NyIvPjwvY2xpcFBhdGg%2BPGNpcmNsZSBmaWxsPSIjZjBmMGYwIiBjeD0iNjAiIGN5PSI2MCIgcj0iNTAiLz48cmVjdCBmaWxsPSIjMWMxYzFlIiBjbGlwLXBhdGg9InVybCgjYSkiIHg9IjEwIiB5PSIxMCIgd2lkdGg9IjEwMCIgaGVpZ2h0PSIzMCIvPjxyZWN0IGZpbGw9IiNmMGYwZjAiIGNsaXAtcGF0aD0idXJsKCNhKSIgeD0iMTAiIHk9IjQwIiB3aWR0aD0iMTAwIiBoZWlnaHQ9IjQwIi8%2BPHJlY3QgZmlsbD0iI2ZmYjAwMyIgY2xpcC1wYXRoPSJ1cmwoI2EpIiB4PSIxMCIgeT0iODAiIHdpZHRoPSIxMDAiIGhlaWdodD0iMzAiLz48L3N2Zz4%3D&amp;amp;style=flat&quot; style=&quot;max-width: 100%;&quot;&gt;
+  &lt;/a&gt;
+  &lt;a href=&quot;https://afdian.com/a/markup&quot; rel=&quot;nofollow&quot;&gt;
+    &lt;img src=&quot;https://img.shields.io/badge/%E7%88%B1%E5%8F%91%E7%94%B5-%E6%94%AF%E6%8C%81%E9%A1%B9%E7%9B%AE-F96854.svg&quot; alt=&quot;爱发电支持项目&quot;&gt;
+  &lt;/a&gt;
+&lt;/p&gt;
 
-[Home](http://two.js.org/) • [Releases](https://github.com/jonobr1/two.js/releases) • [Examples](http://two.js.org/examples/) • [Documentation](https://two.js.org/docs/two/) • [Changelog](https://github.com/jonobr1/two.js/tree/dev/wiki/changelog) • [Help](https://github.com/jonobr1/two.js/issues/new/choose)
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://trendshift.io/repositories/45446?utm_source=repository-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-repository-45446&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/repositories/45446&quot; alt=&quot;FB208%2FOpenBidKit_Yibiao | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://trendshift.io/repositories/45446?utm_source=trendshift-badge&amp;amp;utm_medium=badge&amp;amp;utm_campaign=badge-trendshift-45446&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;&lt;img src=&quot;https://trendshift.io/api/badge/trendshift/repositories/45446/daily?language=JavaScript&amp;amp;v=20260720&quot; alt=&quot;FB208%2FOpenBidKit_Yibiao | Trendshift&quot; width=&quot;250&quot; height=&quot;55&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://atomgit.com/FB208/OpenBidKit_Yibiao&quot;&gt;&lt;img alt=&quot;AtomGit G-Star&quot; src=&quot;https://atomgit.com/FB208/OpenBidKit_Yibiao/star/new_badge.svg&quot;&gt;&lt;/a&gt;
+&lt;/p&gt;
 
-## Usage
-Download the latest [minified library](https://raw.github.com/jonobr1/two.js/dev/build/two.min.js) and include it in your html.
 
-```html
-&lt;script src=&quot;js/two.min.js&quot;&gt;&lt;/script&gt;
+&lt;p align=&quot;left&quot;&gt;
+  &lt;strong&gt;🚀 开箱即用-开源免费AI标书编写工具&lt;/strong&gt;
+  &lt;br&gt;
+  易标投标工具箱是一款面向招投标场景的智能标书制作工具，完全开源，包括AI生成技术方案、图文生成、商务标、企业知识库管理、标书查重、废标项检查、标讯等，更多功能还在开发中。
+  &lt;br&gt;
+  支持OpenAI like模式的所有AI api，也支持ollama、lm studio等接入本地模型。
+  &lt;br&gt;
+  &lt;br&gt;
+  &lt;strong&gt;❓ 解决什么问题&lt;/strong&gt;
+  &lt;br&gt;
+  现在AI写标书的付费工具非常多，但是价格都超级高，一份标书几十块，除非企业给报销，小企业的牛马根本用不起。免费的工具质量又非常差，OpenBidkit力争做投标领域的OpenClaw，提供开箱即用的优质标书编写工具。  
+
+  使用gpt-5.6-terra测试，生成11万字的标书，消耗2,187,250 token，仅需1.03元。（未统计配图）
+&lt;/p&gt;
+
+
+## 🌐 官方网站
+
+**在线体验**: [https://yibiao.pro](https://yibiao.pro)  【获取更多产品信息、在线体验和技术支持。】
+
+## 🙏 赞助商
+
+| 赞助商 | 说明 |
+| --- | --- |
+| [![PackyCode](./screenshots/PackyCode.png)](https://s.markup.com.cn/packycode) | PackyCode 是一家稳定、高效的 API 中转服务商，一句话接入主流大模型。统一域名、统一密钥、智能容灾切换，97% 可用性。人民币1:1充值，无汇率无手续费坑，新用户首充立享折扣 + $1免费体验额度，多分组折扣低至 2 折起，提供专属Codex/Claude Code高速通道。  [点此链接注册](https://s.markup.com.cn/packycode)，立即开始使用！ |
+| [![CrazyToken](./screenshots/CrazyToken_zh.png)](https://s.markup.com.cn/ctapi) | [CrazyToken](https://s.markup.com.cn/ctapi) 提供 Claude、GPT、Gemini、Kimi、GLM、DeepSeek、Qwen、Grok 等主流模型 API，接入 OpenBidKit，轻松完成标书编写、扩写与润色。&lt;br/&gt;💰**低至 0.05×**：最高省 99%，Token 级账单透明可查。&lt;br/&gt;✨**官方原生通道**：不掺水、不混模、不压缩长上下文，保持模型原生输出体验。&lt;br/&gt;⚡**稳定高速，高并发不限流**：让技术方案编写、章节扩写与多任务处理更顺畅。&lt;br/&gt;🎁**新用户注册赠送 $20(需要加群私聊群主)**：通过[专属链接](https://s.markup.com.cn/ctapi)注册即领体验额度，充值额外加赠；**提供 1 对 1 真人远程配置**服务，协助完成模型 API 接入。 |
+| &lt;div align=&quot;center&quot;&gt;&lt;br&gt;&lt;a href=&quot;https://www.qiniu.com/&quot;&gt;&lt;img src=&quot;https://dn-mars-assets.qbox.me/qiniulogo/img-horizontal-blue-cn.png&quot; alt=&quot;七牛云&quot; width=&quot;220&quot;&gt;&lt;/a&gt;&lt;br&gt;&lt;br&gt;&lt;/div&gt; | 七牛云是易标投标工具箱的服务赞助商，通过「[AI 开源项目扶持计划](https://www.qiniu.com/ai-open-source-support#project-examples)」为项目提供云资源支持。[访问七牛云官网](https://www.qiniu.com/) |
+| [![ProdClub](./screenshots/prodclub.webp)](https://s.markup.com.cn/prodclub) | ProdClub 专注 ChatGPT 会员原号直充，源头接单，日成交千单，充值稳定靠谱。支持 Plus、Pro 5X 20X多档套餐，扫码付款后自动开通，直接充入你自己的账号。同时支持 plus 升级 pro 退差价服务，提供 7×24 小时在线客服，售前售后随时可联系，并支持开具发票，购买有凭证、服务有着落。另提供 ChatGPT/Codex 接码服务。[欢迎访问https://prodclub.xyz/r/SP7CGN](https://s.markup.com.cn/prodclub)，使用优惠码 SP7CGN 享优惠，具体价格以下单页为准。 |
+| [![SJBG](./screenshots/sjbg.webp)](https://s.markup.com.cn/sjbg) | 四川利翔会计师事务所有限责任公司成立于1995年1月25日。专注各种审计报告，企业合并、分立、清算；决算审计；民办非；企业年报；验资；绩效评价；任中、离任审计；会计顾问；司法会计鉴证；提供会计、税务、管理咨询；会计培训；科技项目验收；企业投资项目可行性研究方案等。业务全国可接！联系电话：18782234757，微信同号。邮箱：18782234757@163.com。网址：[https://bidpower.cc.cd](https://s.markup.com.cn/sjbg) |
+| ![DianBiaoCha](./screenshots/dianbiaocha.webp) | 电标查是一款专注国网招投标信息查询的微信小程序，永久免费使用。公告与中标信息持续更新，支持按地区、时间及关键词检索，查看企业中标项目、包数、金额与排名。关注地区或企业后，可在订阅中查看新增动态；企业也可一键分享中标业绩，方便客户与合作伙伴了解。微信扫码即可使用，欢迎体验。 |
+
+
+## 💌 友情链接
+
+【[易标 Web 版 (由第三方提供)](https://github.com/jdcome/OpenBidKit-Yibiao-Web)】
+
+&lt;img src=&quot;./screenshots/banner2.webp&quot; alt=&quot;易标使用演示视频&quot; width=&quot;100%&quot;&gt;
+
+&lt;h2 align=&quot;center&quot;&gt;✨ 核心功能与优势&lt;/h2&gt;
+&lt;p align=&quot;center&quot;&gt;
+  &lt;strong&gt;AI写标书 · 标书AI · AI标书生成 · 技术标编写 · 投标文件生成&lt;/strong&gt;&lt;br&gt;
+  &lt;sub&gt;不止生成标书初稿，更强调开源可控、本地工作区、素材复用、图文表达和流程可恢复。&lt;/sub&gt;
+&lt;/p&gt;
+
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;🧩 开源可控&lt;/strong&gt;&lt;br&gt;
+      开源 AI标书 项目，可自行部署、二次开发和适配团队流程。
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;💻 本地桌面工作区&lt;/strong&gt;&lt;br&gt;
+      配置、缓存和生成结果保存在本机，适合 Windows 标书文件处理。
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;📄 多方式文档解析&lt;/strong&gt;&lt;br&gt;
+      支持本地解析与 MinerU 解析配置，兼顾常规文档和复杂文件。
+    &lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;📚 知识库复用&lt;/strong&gt;&lt;br&gt;
+      沉淀企业资料、历史案例和方案素材，让标书AI更贴合业务。
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;🧩 图文与图表&lt;/strong&gt;&lt;br&gt;
+      支持 Mermaid 预览、正文配图和图表转 Word，增强方案表达。
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;🔄 后台任务恢复&lt;/strong&gt;&lt;br&gt;
+      解析、生成等耗时任务持续落盘，切换页面后仍可恢复进度。
+    &lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;🛡️ 风险检查入口&lt;/strong&gt;&lt;br&gt;
+      预留标书查重、废标项检查工作区，聚焦重复表达和响应完整性。
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;⚙️ 自定义AI配置&lt;/strong&gt;&lt;br&gt;
+      支持文本模型、生图模型、文件解析方式配置，并由 Pi Agent 处理智能体任务。
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;strong&gt;✏️ 可编辑工作流&lt;/strong&gt;&lt;br&gt;
+      目录、正文和扩写结果可持续调整，方便 AI写标书 后人工定稿。
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+## 已完成功能
+
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+    &lt;ul&gt;
+      &lt;li&gt;招标文件解析(18个解析项) &lt;/li&gt;
+      &lt;li&gt;已有方案扩写&lt;/li&gt;
+      &lt;li&gt;多标段支持&lt;/li&gt;
+      &lt;li&gt;多阶段投标支持&lt;/li&gt;
+      &lt;li&gt;导出格式设置(有预设模版)  &lt;/li&gt;
+      &lt;li&gt;AI生成图片&lt;/li&gt;
+      &lt;li&gt;mermaid图片渲染&lt;/li&gt;
+      &lt;li&gt;html绘图&lt;/li&gt;
+      &lt;li&gt;字数无上限&lt;/li&gt;
+      &lt;li&gt;全局事实设定&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+    &lt;ul&gt;
+      &lt;li&gt;全文一致性检查&lt;/li&gt;
+      &lt;li&gt;本地知识库&lt;/li&gt;
+      &lt;li&gt;多份标书查重&lt;/li&gt;
+      &lt;li&gt;废标项检查&lt;/li&gt;
+      &lt;li&gt;错别字检查&lt;/li&gt;
+      &lt;li&gt;逻辑谬误分析&lt;/li&gt;
+      &lt;li&gt;语义化修改生成结果&lt;/li&gt;
+      &lt;li&gt;插件系统&lt;/li&gt;
+      &lt;li&gt;开放API&lt;/li&gt;
+      &lt;li&gt;投标资源下载&lt;/li&gt;
+    &lt;/ul&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+## 📦 下载与使用
+
+### ⬇️ 下载方式
+
+从 [GitHub Releases](https://github.com/yibiaoai/yibiao-simple/releases) 下载最新版本，运行安装包或可执行文件即可启动。
+
+### 🎬 使用方式
+
+&lt;a href=&quot;https://www.bilibili.com/video/BV1sC5i6SE74&quot;&gt;
+  &lt;img src=&quot;./screenshots/home_2.png&quot; alt=&quot;易标使用演示视频&quot; width=&quot;100%&quot;&gt;
+&lt;/a&gt;
+
+[点击前往 Bilibili 观看使用演示视频](https://www.bilibili.com/video/BV1sC5i6SE74)
+
+### 中国大陆加速
+
+主要用户来自中国大陆，如果向用户推荐本项目，除了发送外[Github开源仓库链接](https://github.com/FB208/OpenBidKit_Yibiao)外。还应该给用户中国大陆可直连的[官网地址](https://yibiao.pro/)和[加速下载地址](https://atomgit.com/FB208/OpenBidKit_Yibiao/releases)
+
+## 🧑‍💻 本地开发调试
+
+桌面客户端代码位于 `client/`，建议使用 Node.js 22；调试 Open XML 功能或本地打包还需要安装 .NET 10 SDK。
+
+首次运行 `npm run dev` 或本地打包时，会自动下载源码并编译招标 PDF 转 Word 工具 `mutool`，需要 Git 和网络连接。后续按架构复用本地产物。Windows x64 需安装 Visual Studio 2022 的「使用 C++ 的桌面开发」工作负载（含 v143 工具集和 Windows SDK），macOS 需安装 Xcode Command Line Tools。
+
+### 安装与启动
+
+```powershell
+cd client
+npm ci
+npm run dev
 ```
 
-It can also be installed via [npm](https://www.npmjs.com/package/two.js), Node Package Manager:
+Pi Agent SDK 及所需命令工具已随项目提供，无需单独安装。
 
-```js
-npm install --save two.js
-```
-Alternatively see [how to build the library yourself](https://github.com/jonobr1/two.js#custom-build).
+### 构建与打包
 
-
-Here is boilerplate html in order to draw a spinning rectangle in two.js:
-
-```html
-&lt;!doctype html&gt;
-&lt;html&gt;
-  &lt;head&gt;
-    &lt;meta charset=&quot;utf-8&quot;&gt;
-    &lt;script src=&quot;js/two.min.js&quot;&gt;&lt;/script&gt;
-  &lt;/head&gt;
-  &lt;body&gt;
-    &lt;script&gt;
-      var two = new Two({
-        fullscreen: true,
-        autostart: true
-      }).appendTo(document.body);
-      var rect = two.makeRectangle(two.width / 2, two.height / 2, 50 ,50);
-      two.bind(&#039;update&#039;, function() {
-        rect.rotation += 0.001;
-      });
-    &lt;/script&gt;
-  &lt;/body&gt;
-&lt;/html&gt;
+```powershell
+cd client
+npm run build       # TypeScript 检查与 Vite 构建
+npm run dist:win    # Windows x64 安装包和 ZIP
+npm run dist:mac    # macOS Intel / Apple Silicon DMG 和 ZIP
 ```
 
-## Loading SVG
+打包产物位于 `client/release/`。
 
-`two.load()` imports a sanitized SVG drawing format. Stylesheets and active content are removed; external images require an explicit option. `two.interpret()` accepts trusted DOM nodes without sanitizing them. See the [SVG import contract and migration guide](./wiki/svg-import/README.md).
+## 🛠️ 技术架构
 
-## Custom Build
-Two.js uses [nodejs](http://nodejs.org/) in order to build source files. You&#039;ll first want to install that. Once installed open up a terminal and head to the repository folder:
+- **桌面端**：Electron Main / Preload 提供本地能力，Renderer 通过 `window.yibiao` 调用
+- **界面层**：Vite + React + TypeScript，使用全局 CSS 和 Radix UI
+- **数据与任务**：配置保存在本地文件，业务状态存入 SQLite；耗时任务在 Main 后台运行并支持恢复
+- **AI 与 Agent**：AI Service 统一管理模型请求，Pi Agent 使用独立 Runtime / Session 执行智能体任务
+- **文档与在线服务**：支持本地或 MinerU 解析、Open XML 和本地图片渲染；Cloudflare Worker 提供公告、资源、插件、模型信息、许可证及统计服务
 
-```
-cd ~/path-to-repo/two.js
-npm install
-```
-
-This will give you a number of libraries that the development of Two.js relies on. If for instance you only use the `SVGRenderer` then you can really cut down on the file size by excluding the other renderers. To do this, modify `/utils/build.js` to only add the files you&#039;d like. Then run:
+### 🏗️ 项目结构
 
 ```
-node ./utils/build
+易标投标工具箱/
+├── client/                    # Electron 桌面客户端
+│   ├── electron/              # Main、Preload、IPC 与本地服务
+│   ├── src/                   # Renderer 应用源码
+│   │   ├── app/               # 路由、菜单与全局 Provider
+│   │   ├── components/        # 应用壳层组件
+│   │   ├── features/          # 各业务功能模块
+│   │   ├── shared/            # 通用类型、UI 与工具函数
+│   │   └── styles/            # 全局样式与设计变量
+│   ├── scripts/               # 构建、资源准备与校验脚本
+│   ├── vendor/agent-tools/    # 各平台 Pi Agent 命令工具
+│   ├── assets/                # 客户端图标与静态资源
+│   └── package.json           # 客户端依赖和打包配置
+├── openxmlhelper/             # .NET 10 Word / Open XML 助手
+│   └── src/OpenXmlHelper/     # 助手程序源码
+├── analytics/                 # Cloudflare 在线服务
+│   ├── worker/                # API、聚合任务与存储逻辑
+│   └── dashboard/             # 管理后台
+├── sql/
+│   └── workspace_schema.sql   # 工作区 SQLite 目标结构
+├── .github/workflows/         # CI 与客户端发布流程
+├── screenshots/               # README 图片资源
+└── README.md                  # 中文项目说明
 ```
 
-And the resulting `/build/two.js` and `/build/two.min.js` will be updated to your specification.
+## 🙏致歉
+
+易标AI没有指使或暗示任何人到友商客户群刷存在感，均为用户个人行为，对受影响的友商深表歉意。  
+已经严令禁止。  
+AI 标书还处于初级阶段，一片蓝海，友商团结起来，才能把 AI 标书这个行业蛋糕做大。  
+易标努力向行业龙头学习，再次向受影响的友商致歉。  
+&lt;table&gt;
+&lt;tr&gt;
+&lt;td&gt;
+
+![](https://oss.agnet.top/keep/2026/09/29/20260929191738985.png)
+&lt;/td&gt;
+&lt;td&gt;
+
+![](https://oss.agnet.top/keep/2026/09/29/20260929174208277.png)
+&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+
+
+## 🍉 鸣谢
+- 感谢所有用户的支持与信任
+- 特别鸣谢 &lt;a href=&quot;https://linux.do/&quot; rel=&quot;nofollow&quot;&gt;linuxdo&lt;/a&gt; 佬友们的支持与鼓励
+- 感谢以下开源项目：[antvis/Infographic](https://github.com/antvis/Infographic)、[wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)、[cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
+- 招标文件 PDF 转 Word 使用 [ArtifexSoftware/mupdf](https://github.com/ArtifexSoftware/mupdf) 提供的 `mutool` 工具。
+
+
+### 🦞非开发人员贡献
+为本开源项目提供需求分析、技术支持、测试文件、有效反馈、免费推广等，不会自动加入contributors，但仍然值得被记录~
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/06/23/20260623104254982.png)
+&lt;p align=&quot;center&quot;&gt;云峰&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/06/23/20260623104442168.png)
+&lt;p align=&quot;center&quot;&gt;Engineer X&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/06/23/20260623104455361.png)
+&lt;p align=&quot;center&quot;&gt;专业标书&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/06/23/20260623104521954.png)
+&lt;p align=&quot;center&quot;&gt;Mr.Erick&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/06/23/20260623104533722.png)
+&lt;p align=&quot;center&quot;&gt;小麦浪的夏天&lt;/p&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/06/23/20260623105024436.png)
+&lt;p align=&quot;center&quot;&gt;韩枫（石化安装培训）&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+    
+![](https://oss.agnet.top/keep/2026/07/07/20260707150136733.png)
+&lt;p align=&quot;center&quot;&gt;﹏陌路°天涯&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+    
+![](https://oss.agnet.top/keep/2026/07/08/20260708171203734.png)
+&lt;p align=&quot;center&quot;&gt;刘梦&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+    
+![](https://oss.agnet.top/keep/2026/07/23/20260723095939267.png)
+&lt;p align=&quot;center&quot;&gt;cc&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/08/24/20260824134144411.png)
+&lt;p align=&quot;center&quot;&gt;Giants&lt;/p&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/08/24/20260824134333132.png)
+&lt;p align=&quot;center&quot;&gt;Anna（AI研习社）&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/09/17/20260917160922350.png)
+&lt;p align=&quot;center&quot;&gt;李小鱼&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+
+![](https://oss.agnet.top/keep/2026/09/17/20260917160857555.png)
+&lt;p align=&quot;center&quot;&gt;绅士&lt;/p&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+    &lt;/td&gt;
+    &lt;td width=&quot;20%&quot; valign=&quot;top&quot;&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+### 🤝 贡献指南
+
+欢迎各种形式的贡献！
+
+1. **🐛 问题反馈**: 在 [Issues](https://github.com/yibiaoai/yibiao-simple/issues) 中报告bug
+2. **💡 功能建议**: 提出新功能需求和改进建议  
+3. **🔧 代码贡献**: Fork项目，提交Pull Request
+4. **📖 文档完善**: 帮助改进文档和使用说明
+
+## 💖 支持项目
+
+如果这个项目对你有帮助，欢迎通过 [爱发电](https://afdian.com/a/markup) 支持项目维护和持续开源。
+
+## 📄 许可证
+
+本项目基于 [GNU Affero General Public License v3.0](LICENSE) 开源协议发布。
+
+你可以自由使用、修改、分发和商用本项目，但修改版、分发版和通过网络提供服务的版本必须遵守 AGPL-3.0 的开源义务，并保留本项目的 [NOTICE](NOTICE) 归属声明、原始仓库链接和作者信息。
+
+## 🙋‍♂️ 联系我们
+
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
+
+- **官方网站**: [https://yibiao.pro](https://yibiao.pro)
+- **问题反馈**: [GitHub Issues](https://github.com/yibiaoai/yibiao-simple/issues)
+- **邮箱联系**: support@yibiao.pro
+- **Telegram**: [https://t.me/OpenBidKit](https://t.me/OpenBidKit)
+- **X**: [https://x.com/markup668](https://x.com/markup668)
+
+    &lt;/td&gt;
+    &lt;td width=&quot;33%&quot; valign=&quot;top&quot;&gt;
+      &lt;p&gt;
+        &lt;img src=&quot;./screenshots/企业微信.png&quot; alt=&quot;企业微信二维码&quot; width=&quot;180&quot;&gt;
+      &lt;/p&gt;
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+
+
+
+## Star History
+
+&lt;a href=&quot;https://www.star-history.com/?repos=FB208%2FOpenBidKit_Yibiao&amp;type=timeline&amp;legend=top-left&quot;&gt;
+ &lt;picture&gt;
+   &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/star-history/star-history-dark.svg&quot; /&gt;
+   &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;assets/star-history/star-history-light.svg&quot; /&gt;
+   &lt;img alt=&quot;Star History Chart&quot; src=&quot;assets/star-history/star-history-light.svg&quot; /&gt;
+ &lt;/picture&gt;
+&lt;/a&gt;
 
 ---
 
-### Using ES6 Imports
+&lt;p align=&quot;center&quot;&gt;
+  ⭐ 如果这个项目对您有帮助，请给我们一个Star支持！
+&lt;/p&gt;
 
-As of version `v0.7.5+` Two.js is compatible with EcmaScript 6 imports. This is typically employed in contemporary frameworks like [React](https://reactjs.org/) and [Angular](https://angularjs.org/) as well as bundling libraries like [webpack](https://webpack.js.org/), [esbuild](https://esbuild.github.io/), and [gulp](https://gulpjs.com/). This adaptation of the boilerplate can be found on [CodeSandbox](https://codesandbox.io/s/beautiful-wilbur-ygxbc?file=/src/App.js:0-664):
 
-```jsx
-import React, { useEffect, useRef } from &quot;react&quot;;
-import Two from &quot;two.js&quot;;
+&lt;p align=&quot;center&quot;&gt;
+  ⭐ 本项目已在 LINUX DO 社区进行开源自荐与交流，欢迎佬友监督、反馈和贡献。
+&lt;/p&gt;
 
-export default function App() {
-  var domElement = useRef();
+`AI写标书` `标书AI` `AI标书生成` `免费标书工具`
+</pre>
+          ]]></content:encoded>
+            <category>JavaScript</category>
+        </item>
+        <item>
+            <title><![CDATA[HiveForensics-AI/knolo-core]]></title>
+            <link>https://github.com/HiveForensics-AI/knolo-core</link>
+            <guid>https://github.com/HiveForensics-AI/knolo-core</guid>
+            <pubDate>Fri, 18 Dec 2026 00:03:24 GMT</pubDate>
+            <description><![CDATA[The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/HiveForensics-AI/knolo-core">HiveForensics-AI/knolo-core</a></h1>
+            <p>The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p>
+            <p>Language: JavaScript</p>
+            <p>Stars: 225</p>
+            <p>Forks: 198</p>
+            <p>Stars today: 7 stars today</p>
+            <h2>README</h2><pre># Knolo
 
-  useEffect(setup, []);
+[![Sponsor](https://img.shields.io/badge/Sponsor-HiveForensics--AI-ea4aaa?logo=githubsponsors&amp;logoColor=white)](https://github.com/sponsors/HiveForensics-AI)
 
-  function setup() {
-    var two = new Two({
-      fullscreen: true,
-      autostart: true
-    }).appendTo(domElement.current);
+Knolo is the open framework AI agents use to share knowledge with one
+another: pack it into a portable Knowledge Image, pin it by digest, mount
+it locally, and prove what was used.
 
-    var rect = two.makeRectangle(two.width / 2, two.height / 2, 50, 50);
-    two.bind(&quot;update&quot;, update);
+One agent packs knowledge into a file. Another agent mounts that file on
+its own machine. The pin is the digest. A query returns a receipt id and
+the state root. The receipt file stays on the machine that ran the query.
+It is an integrity check. It does not mean a claim is proven. The next
+agent checks the mounted image against its pin. Knolo does not call a
+model, and it does not run the agent. The short guide is
+[two agents sharing knowledge](docs/guides/agents-sharing-knowledge.md).
 
-    return unmount;
+&gt; **Knowledge should be an asset you can inspect, verify, migrate, and run—not opaque context trapped inside an application.**
 
-    function unmount() {
-      two.unbind(&quot;update&quot;);
-      two.pause();
-      domElement.current.removeChild(two.renderer.domElement);
-    }
+**V6 · KAR · V5 Knowledge Images · V4 compatible · Local-first · Deterministic · Verifiable**
 
-    function update() {
-      rect.rotation += 0.001;
-    }
-  }
+## Current release
 
-  return &lt;div ref={domElement} /&gt;;
-}
+This tree is Knolo 6.2.0. V6 adds [KAR](docs/kar/README.md): deterministic retrieval of a minimum evidence set from a V5 Knowledge Image and a Committed Evidence Graph. 6.1.0 adds [verifiable composition](docs/composition/README.md). 6.2.0 adds [Knolo Cortex](docs/cortex/README.md): bounded evidence retrieval with a verifiable trace. The host owns any model. Verification does not mean an answer is true. Lexical retrieval, V5 images, and V4 packs stay in place.
+
+```ts
+import {
+  createKarSession,
+  evaluateKar,
+  verifyKar,
+  explainKarResult,
+  createKarDossier,
+  createKarCoverage,
+} from &#039;@knolo/core/kar&#039;;
 ```
 
-In addition to importing, the published packages of Two.js include the specific modules. So, if necessary you can import specific modules from the source code and bundle / minify for yourself like so:
+The root `@knolo/core` entry does not load KAR. `@knolo/core/experimental/kar` remains a compatibility entry for this cycle. `SATISFIED` means the declared evidence requirements were met. It does not mean a claim is proven. `UNSATISFIED_EVIDENCE_REQUIREMENTS` means those requirements were not met. It does not mean the claim is false.
 
-```javascript
-import { Vector } from &#039;two.js/src/vector.js&#039;;
+Published `@knolo/core` is `6.2.6`. This tree&#039;s core package file is `6.2.6`. `6.2.1` adds optional `textQuery` plans: a kept term matches as a whole word. An EQL `SEARCH` plan without `textQuery` still requires every term as a substring, in object id order. `@knolo/langchain`, `@knolo/llamaindex`, `@knolo/semantic-ollama`, and `create-knolo-app` stay `6.2.1` and depend on `@knolo/core` `^6.0.0`. This tree&#039;s `@knolo/cli` package file is `6.2.12` and depends on `@knolo/core` `^6.2.3` and `@knolo/exchange` `^0.1.1`. npm `latest` for the CLI is `6.2.12`. `6.2.10` includes `knolo persona`, `knolo ask`, and `knolo compose`. `6.2.11` adds `knolo receipt export`, `knolo receipt verify`, `knolo receipt cite`, and `knolo outdated`. `@knolo/cli@6.2.8` has no `ask.mjs` and no `--category`. It includes `knolo kite`, `knolo research verify`, and `knolo exchange relay`. `@knolo/cli@6.2.7` includes `knolo kite` and does not include research verify or the relay. `@knolo/cli@6.2.5` does not include `knolo kite`. npm `latest` for `@knolo/exchange` is `0.1.2`. `@knolo/exchange@0.1.0` has no relay. `@knolo/tools` is `0.2.4` and depends on `@knolo/core` `^6.2.3`. `@knolo/tools@0.2.1` has no KITE evaluate or verify tools. This tree&#039;s `@knolo/mcp` is `0.2.5` and depends on `@knolo/core` `^6.2.1` and `@knolo/tools` `^0.2.2`. npm `latest` for MCP is `0.2.5`. `@knolo/mcp@0.2.3` has no KITE tools. `@knolo/ai-sdk` is `0.1.2` and depends on `@knolo/core` `^6.2.3` and `@knolo/tools` `^0.2.2`. `@knolo/ai-sdk@0.1.0` does not include the KITE host tools. npm `latest` for `@knolo/box` is `0.1.3` and includes `export`. `@knolo/box@0.1.1` includes `ensure-fresh` and has no `export` command. `@knolo/code` is `0.1.2`. `@knolo/reflex` stays `0.2.1`. `@knolo/evidence-gate` stays `0.1.1`. Rust and the ICP canister stay `5.5.1`. Rust evaluates public KAR V5 and replays a KITE certificate. It does not implement Cortex or composition. This tree&#039;s Python package is `5.6.0`. It evaluates and verifies public KAR V5 and replays a KITE certificate. It does not implement a pack builder, Cortex, or composition. The ICP canister does not implement KAR, Cortex, or composition. The bundled contracts, policy, and operations Domain Packs are `review-required`. The local tag `v6.0.0` stays on the 6.0.0 commit. The local tag `v6.1.0` stays on the 6.1.0 commit. Do not republish these versions.
 
-// In TypeScript environments leave out the &quot;.js&quot;
-// when importing modules directly. e.g:
-import { Vector } from &#039;two.js/src/vector&#039;;
+The `description` fields in this tree name the sharing job above. npm still shows the previous descriptions until a later publish.
+
+Start with the [KAR guide](docs/kar/README.md), the [composition guide](docs/composition/README.md), the [Cortex guide](docs/cortex/README.md), the [6.2.0 release notes](docs/releases/v6.2.0.md), [`examples/kar-v6`](examples/kar-v6/README.md), [`examples/kar-coverage`](examples/kar-coverage/README.md), [`examples/composition-v1`](examples/composition-v1/README.md), and [`examples/cortex-v1`](examples/cortex-v1/README.md).
+
+## The opportunity
+
+The next generation of AI products will compete on the quality and trustworthiness of their knowledge layer. Models may change quickly; durable value accumulates in the evidence, policies, retrieval behavior, runtime state, and operational history surrounding them.
+
+Knolo provides a neutral substrate for that layer:
+
+- **Portable knowledge** — package a knowledge base as a self-contained Knowledge Image rather than a proprietary database export.
+- **Verifiable state** — every V5 image has deterministic encodings, domain-separated SHA-256 roots, bounded sections, and a commit history.
+- **Traceable answers** — preserve source, chunk, claim, citation, and evidence identity through retrieval and agent execution.
+- **Reproducible behavior** — use deterministic query plans, receipts, migration records, and runtime diagnostics to make results inspectable.
+- **Composable infrastructure** — keep storage, verification, retrieval, policy, and agent execution separate so products can adopt only what they need.
+
+This is the strategic thesis behind Knolo: a trusted knowledge runtime can become shared infrastructure beneath many AI applications, agents, and enterprise workflows.
+
+## Why Knolo
+
+| Conventional AI knowledge layer                             | Knolo                                                   |
+| ----------------------------------------------------------- | ------------------------------------------------------- |
+| Context assembled opaquely at request time                  | A mounted, inspectable Knowledge Image                  |
+| Retrieval changes with hidden indexes and environment state | Deterministic plans, roots, and receipts                |
+| Evidence is often discarded after generation                | Stable identities and provenance remain queryable       |
+| Data is coupled to one application or vendor                | Portable artifacts with compatibility paths             |
+| Audit is added after the product ships                      | Verification and bounded validation are core contracts  |
+| Runtime state is difficult to reproduce                     | Immutable segments, commits, snapshots, and diagnostics |
+
+Knolo does not try to be another model provider or another chat application. It is the knowledge and runtime foundation those products can build on.
+
+## What exists today
+
+The repository contains the V6 KAR surface on the V5 Knowledge Image foundation, alongside the unchanged V4 reference path.
+
+### Knowledge Images
+
+V5 defines a minimum verifiable container with:
+
+- dual superblocks with generation-based recovery and an active commit pointer;
+- immutable object and event segments;
+- a commit record containing parent, object, event, view, schema, policy, runtime, and sequence roots;
+- per-section bounds and digests;
+- fail-closed validation for required sections, offsets, overlaps, duplicate sections, integer overflow, and digest mismatches;
+- forward-compatible handling of unknown optional sections.
+
+The result is a bounded byte artifact that can be mounted, inspected, verified, copied, and compared across runtimes. V5 `stateRoot` identifies the image. KAR&#039;s `knowledgeRoot` is a different digest.
+
+### KAR
+
+KAR asks for the minimum applicable evidence set required to evaluate a proposition under a declared plan. Support, opposition, qualification, temporal applicability, and authority stay typed by that plan. The evaluation is replayable. It is not a ranked-passage search and it does not replace `query()`.
+
+A Committed Evidence Graph is compiled from editable CEG Source. `compileCegSource()` is the writer of those bytes. Authoring imports come from `@knolo/core/kar/authoring`. A coverage report says which supplied evidence requirements are met, which are gaps, and which plans did not decide. The worked demos are [`examples/kar-v6`](examples/kar-v6/README.md) and [`examples/kar-coverage`](examples/kar-coverage/README.md). Public vectors are [`conformance/kar/v1`](conformance/kar/v1/README.md) and [`conformance/kar/coverage-v1`](conformance/kar/coverage-v1/README.md).
+
+Contracts, policy, and operations Domain Packs can propose CEG Source. Their maturity is `review-required` in [`domains/v6-catalog.json`](domains/v6-catalog.json). Human review is still required before those proposals are treated as validated semantics. KAR evaluates an already committed graph either way.
+
+Paper: [KAR-1: Frontier-Constrained Minimum Evidence Retrieval over Committed Knowledge Images](https://www.researchgate.net/publication/415581037_KAR-1_Frontier-Constrained_Minimum_Evidence_Retrieval_over_Committed_Knowledge_Images_Deterministic_Support_Opposition_Qualification_Temporal_and_Authority_Frontiers_with_Replayable_Evidence_Certifica) (preprint).
+
+### Deterministic contracts
+
+Rust and TypeScript share golden vectors for the core byte and root contracts:
+
+- deterministic CBOR encoding;
+- domain-separated `knolo:&lt;domain&gt;:v1` SHA-256 digests;
+- object, event, commit, and state roots;
+- superblock selection and torn-write recovery;
+- section directory and digest validation;
+- migration receipts.
+
+### V4 migration
+
+Existing V1–V4 artifacts remain readable. A V4 artifact can be verified first and then migrated deterministically into a V5 genesis image. The migration imports sources, chunks, claims, agents, and metadata; maps legacy block identifiers to stable evidence identities; and emits a receipt containing the source digest, destination root, and identity mappings.
+
+### Read-only runtime foundation
+
+The current V5 kernel supports the primitives needed to build trustworthy knowledge products:
+
+- content-addressed objects and immutable events;
+- snapshot readers with a single-writer concurrency profile;
+- bounded EQL query planning and deterministic result receipts;
+- query indexes and history;
+- policy evaluation, authority sessions, signed envelopes, and key rotation;
+- sync summaries, fast-forward exchange, merge planning, and replay;
+- durable agent runs with host-controlled execution boundaries;
+- runtime health and diagnostics;
+- a read-only Studio management snapshot contract, KIP-0026;
+- native Rust verification and migration foundations.
+
+Transactions, authority mutation workflows, network orchestration, model inference, and the Studio UI/service remain deliberate follow-on layers.
+
+## A simple architecture
+
+```text
+Sources, claims, agents, metadata
+                │
+                ▼
+       Build or migrate deterministically
+                │
+                ▼
+       ┌──────────────────────────┐
+       │     V5 Knowledge Image    │
+       │ objects · events · commit │
+       │ roots · policy · runtime  │
+       └──────────────────────────┘
+          │          │          │
+          ▼          ▼          ▼
+       Verify      Query     CEG Source
+          │          │          │
+          │          │          ▼
+          │          │   Committed Evidence Graph
+          │          │          │
+          │          │          ▼
+          │          │         KAR
+          │          │          │
+          └──────────┼──────────┘
+                     ▼
+          Agents, products, dossiers, and Studio
 ```
 
-_While useful, the main import of the `Two` namespace imports all modules. So, there isn&#039;t yet proper tree shaking implemented for the library, though it&#039;s on the roadmap._
+The boundary is intentional. Knolo owns the artifact, identity, evidence, roots, validation, deterministic planning, and bounded runtime state. Host applications own networking, credentials, model inference, external side effects, and deployment choices.
 
-### Running in Headless Environments
+## Product surface
 
-As of version `v0.7.x` Two.js can also run in a headless environment, namely running on the server with the help of a library called [Node Canvas](https://github.com/Automattic/node-canvas). We don&#039;t add Node Canvas to dependencies of Two.js because it&#039;s _not necessary_ to run it in the browser. However, it has all the hooks set up to run in a cloud environment. To get started follow the installation instructions on Automattic&#039;s [readme](https://github.com/Automattic/node-canvas#installation). After you&#039;ve done that run:
+| Layer                   | Role                                                                          | Current path                   |
+| ----------------------- | ----------------------------------------------------------------------------- | ------------------------------ |
+| Knowledge artifact      | Portable sources, chunks, claims, agents, metadata, objects, and events       | `@knolo/core`                  |
+| Verification            | Container validation, roots, digests, receipts, and recovery                  | TypeScript and Rust            |
+| Retrieval               | Lexical V4 retrieval plus bounded V5 query planning and indexes               | `@knolo/core`                  |
+| KAR                     | Minimum evidence set under a declared plan                                    | `@knolo/core/kar`              |
+| CEG authoring           | Compile CEG Source into a Committed Evidence Graph                            | `@knolo/core/kar/authoring`    |
+| Domain Packs            | Review-required rules, vocabulary, and plan templates                         | `domains/`                     |
+| Agent boundary          | Durable runs, evidence-aware context, policy, and authority primitives        | `@knolo/core`                  |
+| Evidence Gate           | Claim-level support, conflict, abstention, and offline certificate checks     | `@knolo/evidence-gate`         |
+| Operations              | Health, diagnostics, Studio snapshot, sync, merge, and replay                 | `@knolo/core` and `@knolo/cli` |
+| Application integration | LangChain, LlamaIndex, Python, ICP, and starter workspace paths               | `examples/`, `packages/`       |
+| Behavior packs          | Deterministic scoped procedures, constraints, context selection, and receipts | `@knolo/reflex`                |
 
+## Quickstart
+
+### Create a compatible application
+
+```bash
+npx create-knolo-app my-knowledge-app
+cd my-knowledge-app
+npm install
+npm run dev
 ```
-npm install canvas
-npm install two.js
+
+The starter workspace gives an application a V4-compatible retrieval path while leaving room to adopt V5 artifacts incrementally.
+
+### Inspect and verify a V5 image
+
+```bash
+npm run knolo -- v5 info ./dist/knowledge.v5
+npm run knolo -- v5 health ./dist/knowledge.v5
+npm run knolo -- v5 studio ./dist/knowledge.v5
 ```
 
-Now in a JavaScript file set up your Two.js scenegraph and save out frames whenever you need to:
+### Discover and install a Hub pack
 
-```javascript
-var { createCanvas, Image } = require(&#039;canvas&#039;);
-var Two = require(&#039;two.js&#039;)
+The CLI can discover published packs at the production Hub and install one
+only after verifying its manifest, Blob bytes, digest, size, and local V4/V5
+Knowledge Image structure:
 
-var fs = require(&#039;fs&#039;);
-var path = require(&#039;path&#039;);
+```bash
+npm install -g @knolo/cli
+knolo search &quot;refund policy&quot;
+knolo info acme/refund-policy
+knolo add acme/refund-policy@1.2.0
+knolo ask &quot;what is the refund window?&quot; --model llama3.2
+```
 
-var width = 800;
-var height = 600;
+`knolo search` reads the pack list with this rule. `knolo skill list` and
+`knolo skill search` use the same rule for skills. Skill search filters the
+combined catalog on this machine and does not send the query.
 
-var canvas = createCanvas(width, height);
-Two.Utils.polyfill(canvas, Image);
+Reads GET /api/v1/packs one page at a time. Each request sends limit=100
+and the same filters. When the response includes nextCursor, the next
+request sends that value as cursor. The command stops when nextCursor is
+absent, null, or empty. A registry that omits nextCursor returns that
+single response. At most 100 pages are read. A longer catalog exits with
+an error and does not print a partial list. A 400 invalid_cursor does the
+same. Retry the command. A cursor is only valid with the same filters and
+sort as the request that produced it.
 
-var time = Date.now();
+Reads GET /api/v1/skills one page at a time. Each request sends limit=100
+and the same filters. When the response includes nextCursor, the next
+request sends that value as cursor. The command stops when nextCursor is
+absent, null, or empty. A registry that omits nextCursor returns that
+single response. At most 100 pages are read. A longer catalog exits with
+an error and does not print a partial list. A 400 invalid_cursor does the
+same. Retry the command. A cursor is only valid with the same filters and
+sort as the request that produced it.
 
-var two = new Two({
-  width: width,
-  height: height,
-  domElement: canvas
+`knolo ask` grounds that model in Hub excerpts. The model is the engine you
+already run: Ollama by default at `http://127.0.0.1:11434/v1`, or any
+OpenAI-compatible endpoint in `KNOLO_MODEL_BASE_URL` (a cloud gateway such as
+`https://api.x.ai/v1` included). The model key stays in `KNOLO_MODEL_API_KEY`
+and is not sent to Hub. `--evidence` prints the cited excerpts and skips the
+model.
+
+Installs are content-addressed and recorded in `knolo.lock.json`. Use
+`KNOLO_HUB_URL` or `--registry` when testing a local or partner Hub.
+
+Hub write APIs accept dashboard `kno_…` tokens with the required
+`Authorization: Bearer kno_…` header. `knolo login` stores the raw secret
+locally; GitHub sign-in is needed only to mint a token at
+https://hub.knolo.dev/dashboard/tokens. `knolo publish` uses that token to ask
+Hub for a public Blob PUT grant, uploads bytes to the grant URL (never with
+the `kno_…` token), then completes with the public pack URL. Do not set
+`PACKS_READ_WRITE_TOKEN` in the CLI — that is Hub’s store secret.
+
+```bash
+knolo login --token kno_…
+knolo publish ./dist/knowledge.knolo --slug refund-policy \
+  --version 1.2.0 --license Apache-2.0
+knolo yank acme/refund-policy@1.2.0
+```
+
+The CLI uses pathname `sha256/&lt;64-lowercase-hex&gt;.knolo`. It rejects private
+Blob hosts because Hub verification must fetch the artifact. It never sends
+the `kno_…` token to Blob, in query strings, cookies, or pack bytes. A 401
+normally means the `Bearer` word is missing or the token was revoked—not that
+Hub requires a GitHub browser session. To smoke-test the stored credential,
+use:
+
+```bash
+curl -sS -H &quot;Authorization: Bearer kno_…&quot; \
+  -H &quot;Accept: application/json&quot; \
+  https://hub.knolo.dev/api/v1/account
+```
+
+`POST /api/v1/tokens` is not a CLI login endpoint; it is dashboard/session
+token minting only.
+
+### Serve a pinned image over MCP
+
+[`@knolo/mcp`](packages/mcp/README.md) is a read-only stdio MCP server for a
+pinned V5 Knowledge Image. Pin the image and write `knolo-mcp.json` as shown
+in [llms-install.md](packages/mcp/llms-install.md), then register the server
+with Claude Code:
+
+```bash
+claude mcp add knolo -- npx -y @knolo/mcp@0.2.5 --config /absolute/knolo-mcp.json
+```
+
+`claude mcp list` shows the server. Claude Desktop, Cursor, VS Code, and other
+clients are in the [MCP package guide](packages/mcp/README.md#clients).
+
+### Use the V5 kernel directly
+
+```ts
+import {
+  migrateV4ToV5,
+  mountKnowledgeImageV5,
+  verifyKnowledgeImageV5,
+} from &#039;@knolo/core&#039;;
+
+const { image, receipt } = await migrateV4ToV5(v4Bytes);
+const verification = verifyKnowledgeImageV5(image);
+const mounted = mountKnowledgeImageV5(image);
+
+console.log({
+  verified: verification.valid,
+  stateRoot: mounted.commit.stateRoot,
+  migratedFrom: receipt.sourceDigest,
 });
-
-var rect = two.makeRectangle(width / 2, height / 2, 50, 50);
-rect.fill = &#039;rgb(255, 100, 100)&#039;;
-rect.noStroke();
-
-two.render();
-
-var settings = { compressionLevel: 3, filters: canvas.PNG_FILTER_NONE };
-fs.writeFileSync(path.resolve(__dirname, &#039;./images/rectangle.png&#039;), canvas.toBuffer(&#039;image/png&#039;, settings));
-console.log(&#039;Finished rendering. Time took: &#039;, Date.now() - time);
-
-process.exit();
-
 ```
 
-## Build Documentation
-The [Two.js](http://two.js.org/) website is bundled with this repository. Relying on [Vuepress](https://vuepress.vuejs.org/) the repository generates a website based on numerous `README.md` files housed in the `wiki` directory. Use the following the node commands as follows:
+The V5 APIs are additive. Existing V4 retrieval APIs and behavior remain the compatibility default for ordinary search.
+
+### Evaluate a committed graph with KAR
+
+From a checkout:
 
 ```bash
-npm run docs:generate   // Generate README.md files for documentation from source code comments
-npm run docs:dev        // Creates a local server to generate all documentation
-npm run docs:build      // Builds out static site and associated files to wiki/.vuepress/dist
+npm run build --workspace @knolo/core
+node examples/kar-v6/run.mjs
 ```
 
-The documentation toolchain uses Node 24 LTS. Run `nvm use` before working on the docs site, or install the version listed in [.nvmrc](./.nvmrc) if you do not use [Node Version Manager](https://github.com/nvm-sh/nvm).
+`knolo kar demo` runs the same script. `knolo kar conformance` checks the public vectors. The [KAR quickstart](docs/kar/quickstart.md) covers the session, the dossier, and verification.
 
-## Change Log
-Two.js has been in operation since 2012. For a full list of changes from its first alpha version built with [Three.js](http://threejs.org/) to the most up-to-date tweaks. Check out the wiki [here](./wiki/changelog).
+### Add deterministic behavior with Reflex
 
----
+[`@knolo/reflex`](packages/reflex/README.md) is a separate public package for
+building and running verifiable behavior packs above `@knolo/core`. Reflex
+packs contain scoped atoms, procedures, constraints, and renderable bundles.
+At runtime, Reflex selects bounded context for a request and returns a r
 
-#### And a big thank you to our sponsors who include:
-[Epilogue Press](https://github.com/epiloguepress)
-
-[npm]: https://img.shields.io/npm/v/two.js
-[npm-url]: https://www.npmjs.com/package/two.js
-[npm-downloads]: https://img.shields.io/npm/dt/two.js
-[npmtrends-url]: https://www.npmtrends.com/two.js
-</pre>
-          ]]></content:encoded>
-            <category>JavaScript</category>
-        </item>
-        <item>
-            <title><![CDATA[mattdesl/gifenc]]></title>
-            <link>https://github.com/mattdesl/gifenc</link>
-            <guid>https://github.com/mattdesl/gifenc</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:50 GMT</pubDate>
-            <description><![CDATA[fast GIF encoding]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/mattdesl/gifenc">mattdesl/gifenc</a></h1>
-            <p>fast GIF encoding</p>
-            <p>Language: JavaScript</p>
-            <p>Stars: 582</p>
-            <p>Forks: 53</p>
-            <p>Stars today: 48 stars today</p>
-            <h2>README</h2><pre># gifenc
-
-[![experimental](http://badges.github.io/stability-badges/dist/experimental.svg)](http://github.com/badges/stability-badges)
-
-A fast and lightweight pure-JavaScript GIF encoder. Features:
-
-- Supports many standard GIF features: image, animation, transparency
-- Works in browser and Node.js (ESM + CJS)
-- Highly optimized for V8 (150 1024x1024px frames takes about 2.1 seconds with workers in Chrome)
-- Small library footprint (9KB before GZIP)
-- Can be used across multiple web workers for multi-core devices
-- Allows full control over encoding indexed bitmaps &amp; per frame color palette
-- Fast built-in color quantizer based on a port of PnnQuant.js, which is based on &quot;Pairwise Nearest Neighbor Clustering&quot; [1](https://pdfs.semanticscholar.org/68b4/236e77d6026943ffa009d8b3553ace09a922.pdf) [2](https://github.com/mcychan/PnnQuant.js) [3](https://github.com/mcychan/nQuant.j2se)
-- Fast built-in palette mapping (reducing colors to their nearest paletted index)
-
-This library is a little lower level than something like [GIF.js](https://jnordberg.github.io/gif.js/), but gives much better speed (i.e. often more than twice as fast) with similar visual results for many types of images. Because there is currently no dithering support, and because of the current choice of color quantizer, this encoder is probably best suited for simple flat-style vector graphics, rather than photographs or video that might need special handling across frames (e.g. temporal dithering) or better perceptual color quantizers.
-
-Some features that could be explored in a future version:
-
-- Alternative color quantizers
-- Alternative palette mapping (such as perceptually based)
-- Dithering support
-- WASM-based speed optimizations
-- Optimizations for FireFox
-- Support Interlacing
-
-## Example
-
-You can see a simple browser example [here](https://codepen.io/mattdesl/full/vYypMXv).
-
-You can see a more advanced example of this encoder in action inside [looom-tools.netlify.app](https://looom-tools.netlify.app/).
-
-Also see [./test/encode_node.js](./test/encode_node.js) for a pure Node.js example.
-
-Basic code example:
-
-```js
-import { GIFEncoder, quantize, applyPalette } from &#039;https://unpkg.com/gifenc&#039;;
-
-// Get your RGBA image into Uint8Array data, such as from canvas
-const { data, width, height } = /* ... getImageData() ... */;
-
-// Quantize your colors to a 256-color RGB palette palette
-const palette = quantize(data, 256);
-
-// Get an indexed bitmap by reducing each pixel to the nearest color palette
-const index = applyPalette(data, palette);
-
-// Create an encoding stream
-const gif = GIFEncoder();
-
-// Write a single frame
-gif.writeFrame(index, width, height, { palette });
-
-// Write end-of-stream character
-gif.finish();
-
-// Get the Uint8Array output of your binary GIF file
-const output = gif.bytes();
-```
-
-## API
-
-&gt; :bulb: If you are new to GIF encoding, you might want to read [How GIF Encoding Works](#how-gif-encoding-works) to better understand the steps involved.
-
-### `palette = quantize(rgba, maxColors, options = {})`
-
-Given the image contained by `rgba`, a flat `Uint8Array` or `Uint8ClampedArray` of per-pixel RGBA data, this method will quantize the total number of colors down to a reduced palette no greater than `maxColors`.
-
-Options:
-
-- `format` (string, default `&quot;rgb565&quot;`) — this is the color format, either `&quot;rgb565&quot;` (default), `&quot;rgb444&quot;`, or `&quot;rgba4444&quot;`
-  - 565 means 5 bits red, 6 bits green, 5 bits blue (better quality, slower)
-  - `rgb444` is 4 bits per channel (lower quality, faster)
-  - `rgba4444` is the same as above but with alpha support
-  - if you choose `rgba4444`, the resulting color table will include alpha channel
-- `oneBitAlpha` (boolean|number, default false) — if alpha format is selected, this will go through all quantized RGBA colors and set their alpha to either `0x00` if the alpha is less than or equal to `127`, otherwise it will be set to `0xFF`. You can specify a number here instead of a boolean to use a specific 1-bit alpha threshold
-- `clearAlpha` (boolean, default true) — if alpha format is selected and the quantized color is below `clearAlphaThreshold`, it will be replaced with `clearAlphaColor` (i.e. RGB colors with 0 opacity will be replaced with pure black)
-- `clearAlphaThreshold` (number, default 0) — if alpha and `clearAlpha` is enabled, and a quantized pixel has an alpha below or equal to this value, its RGB values will be set to `clearAlphaColor`
-- `clearAlphaColor` (number, default `0x00`) — if alpha and `clearAlpha` is enabled and a quantized pixel is being cleared, this is the color its RGB cahnnels will be cleared to (typically you will choose `0x00` or `0xff`)
-
-The return value `palette` is an array of arrays, and no greater than `maxColors` in length. Each array in the `palette` is either RGB or RGBA (depending on pixel format) such as `[ r, g, b ]` or `[ r, g, b, a ]` in bytes.
-
-### `index = applyPalette(rgba, palette, format = &quot;rgb565&quot;)`
-
-This will determine the color index for each pixel in the `rgba` image. The pixel input is the same as the above function: to a flat `Uint8Array` or `Uint8ClampedArray` of per-pixel RGBA data.
-
-The method will step through each pixel and determine it&#039;s closest pixel in the color table (in euclidean RGB(A) space), and replace the pixel with an index value in the range 0..255. The return value `index` is a `Uint8Array` with a length equal to `rgba.length / 4` (i.e. 1 byte per pixel).
-
-The method uses `palette`, which is an array of arrays such as received from the `quantize` method, and may be in RGB or RGBA depending on your desired `format`.
-
-```js
-const palette = [
-  [0, 255, 10],
-  [50, 20, 100],
-  // ...
-];
-```
-
-The `format` is the same as in `quantize`, and you can choose between opaque (RGB) and semi-transparent (RGBA) formats. You&#039;ll likely want to choose the same format you used to quantize your image.
-
-### `gif = GIFEncoder(opts = {})`
-
-Creates a new GIF stream with the given options (for basic usage, you can ignore these).
-
-- `auto` (boolean, default true) — in &quot;auto&quot; mode, the header and first-frame metadata (global palette) will be written upon writing the first frame. If set to false, you will be responsible for first writing a GIF header, then writing frames with `{ first }` boolean specified.
-- `initialCapacity` (number, default 4096) — the number of bytes to initially set the internal buffer to, it will grow as bytes are written to the stream
-
-Once created:
-
-#### `gif.writeFrame(index, width, height, opts = {})`
-
-Writes a single frame into the GIF stream, with `index` (indexed Uint8Array bitmap image), a size, and optional per-frame options:
-
-- `palette` (color table array) — the color table for this frame, which is required for the first frame (i.e. global color table) but optional for subsequent frames. If not specified, the frame will use the first (global) color table in the stream.
-- `first` (boolean, default false) — in non-auto mode, set this to true when encoding the first frame in an image or sequence, and it will encode the Logical Screen Descriptor and a Global Color Table. This option is ignored in `auto` mode.
-- `transparent` (boolean, default false) — enable 1-bit transparency for this frame
-- `transparentIndex` (number, default 0) — if `transparency` is enabled, the color at the specified palette index will be treated as fully transparent for this frame
-- `delay` (number, default 0) — the frame delay in milliseconds
-- `repeat` (number, default 0) — repeat count, set to `-1` for &#039;once&#039;, `0` for &#039;forever&#039;, and any other positive integer for the number of repetitions
-- `dispose` (number, default -1) — advanced GIF dispose flag override, -1 is &#039;use default&#039;
-
-#### `gif.finish()`
-
-Writes the GIF end-of-stream character, required after writing all frames for the image to encode correctly.
-
-#### `gif.bytes()`
-
-Gets a slice of the Uint8Array bytes that is underlying this GIF stream. (Note: this incurs a copy)
-
-#### `gif.bytesView()`
-
-Gets a direct typed array buffer view into the Uint8Array bytes underlying this GIF stream. (Note: no copy involved, but best to use this carefully).
-
-#### `gif.writeHeader()`
-
-Writes a GIF header into the stream, only necessary if you have specified `{ auto: false }` in the GIFEncoder options.
-
-#### `gif.reset()`
-
-Resets this GIF stream by simply setting its internal stream cursor (index) to zero, so that subsequent writes will replace the previous data in the underlying buffer.
-
-#### `gif.buffer`
-
-A property on the GIF stream that returns the currently backed `ArrayBuffer`, note this reference may change as the buffer grows in size.
-
-#### `gif.stream`
-
-A property on the GIF stream that returns an internal API that holds an expandable buffer and allows writing single or multiple bytes.
-
-```js
-// write a single byte to stream
-gif.stream.writeByte(0xff);
-// write a chunk of bytes to the stream
-gif.stream.writeBytes(myTypedArray, offset, byteLength);
-```
-
-### `index = nearestColorIndex(palette, pixel)`
-
-For the given `pixel` as `[r,g,b]` or `[r,g,b,a]` (depending on your pixel format), determines the index (0...N) of the nearest color in your `palette` array of colors in the same RGB(A) format.
-
-### `[index, distance] = nearestColorIndexWithDistance(palette, pixel)`
-
-Same as above, but returns a tuple of `index` and `distance` (euclidean distance squared).
-
-## Web Workers
-
-For the best speed, you should use workers to split this work across multiple threads. Compare these encoding speeds with 150 frames of 1024x1024px GIF in Chrome:
-
-- Main thread only: ~5 seconds
-- Split across 4 workers: ~2 seconds
-
-This library will run fine in a worker with ES support, but there is currently no built-in worker API, and it&#039;s up to the developer to implement their own worker architecture and handle bundling.
-
-The simplest architecture, and the one used in my [Looom exporter](https://github.com/mattdesl/looom-tools/blob/dd04eb2985a8defec3dc9874600ca033bda5d96f/site/components/record.js#L250), is to:
-
-- Send the RGBA pixel data of each frame to one worker amongst a pool of multiple workers
-- In the worker, do quantization, apply palette, and then use `GIFEncoder({ auto: false })` to write a &#039;chunk&#039; of GIF without a header or end-of-stream
-- Send the encoded bytes view back to the main thread, which will store the chunk into a linear array
-- Once all streams have been encoded and their workers responded with encoded chunks, you can write all frames sequentially into a single GIF stream
-
-There is an example of this in [./test/encode_web_workers.html](./test/encode_web_workers.html) which uses [./test/worker.js](./test/worker.js). Future versions of this library might include a pre-bundled worker API built-in for easier use.
-
-## How GIF Encoding Works
-
-There are generally 3 steps involved, but some applications might be able to skip these or choose a different algorithm for one of the steps, so this library gives you control over each step.
-
-For each frame in your animation (or, just a single frame for still images):
-
-1. You&#039;ll first need to convert RGB(A) pixels from your source graphic/photograph into a reduced color table (palette) of 256 or less RGB colors. The act of reducing thousands of colors into 256 unique colors that still produce good quality results is known as _quantization_.
-2. Then, you&#039;ll need to turn your RGB(A) pixels into an _indexed bitmap_, basically going through each pixel and finding the nearest _index_ into the color table for that pixel, based on our reduced palette. In `gifenc`, we call this _applying a palette_. The result of this is a bitmap image where each pixel is an index integer in the range 0..255 that points to a color in your palette.
-3. Now, we can _encode_ this single frame by writing the indexed bitmap and local palette. This will compress the pixel data with GIF/LZW encoding, and add it to the GIF stream.
-
-There&#039;s some situations where you might need to change the way you approach these steps. For example, if you decide to use a single global 256-color palette for a whole animation, you might only need to _quantize_ once, and then _applyPalette_ to each frame by reducing to the same global palette. In some other cases, you might choose to add _prequantization_ or _postquantization_ to speed up and improve the quantization results, or perhaps skip steps #2 and #3 if you already have indexed images. Or, you might choose to use dithering, or perhaps another quantizer entirely.
-
-## Running from Source
-
-Git clone this repo, then:
-
-```sh
-npm install
-```
-
-To run the node test:
-
-```sh
-node test/encode_node.js
-```
-
-And check `test/output/` folder for the result. Or to benchmark with node:
-
-```sh
-# re-build from source
-npm run dist:cjs
-
-# run benchmark
-node test/bench_node.js
-```
-
-Benchmarking/profiling is probably easier with Chrome, and this imports the source directly rather than built version:
-
-```sh
-npm run serve
-```
-
-Now navigate to [http://localhost:5000/test/bench_web.html](http://localhost:5000/test/bench_web.html).
-
-Similarly, while serving you can
-
-## More to Come
-
-This library is still a WIP, feel free to open an issue to discuss some things.
-
-## Credits
-
-The code here has been forked/inspired/remixed from these libraries:
-
-- [Gif.js](https://jnordberg.github.io/gif.js/)
-- [gif-codec](https://github.com/potomak/gif-codec)
-- [PnnQuant.js](https://github.com/mcychan/PnnQuant.js)
-
-## License
-
-MIT, see [LICENSE.md](http://github.com/mattdesl/gifenc/blob/master/LICENSE.md) for details.
-</pre>
-          ]]></content:encoded>
-            <category>JavaScript</category>
-        </item>
-        <item>
-            <title><![CDATA[DefiLlama/DefiLlama-Adapters]]></title>
-            <link>https://github.com/DefiLlama/DefiLlama-Adapters</link>
-            <guid>https://github.com/DefiLlama/DefiLlama-Adapters</guid>
-            <pubDate>Thu, 17 Dec 2026 00:02:49 GMT</pubDate>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/DefiLlama/DefiLlama-Adapters">DefiLlama/DefiLlama-Adapters</a></h1>
-            <p></p>
-            <p>Language: JavaScript</p>
-            <p>Stars: 1,286</p>
-            <p>Forks: 8,141</p>
-            <p>Stars today: 0 stars today</p>
-            <h2>README</h2><pre># Defillama Adapters
-
-Follow [this guide](https://docs.llama.fi/list-your-project/submit-a-project) to create an adapter and submit a PR with it.
-
-Also, don&#039;t hesitate to send a message on [our discord](https://discord.defillama.com/) if we&#039;re late to merge your PR.
-
-&gt; This repo is for **TVL** adapters.
-&gt; For other metrics such as `volume`, `fees`, `revenue`, `aggregators`, `open-interest`, `active-users`, etc. submit the PR to [DefiLlama/dimension-adapters](https://github.com/DefiLlama/dimension-adapters).
-
-1. PLEASE PLEASE **enable &quot;Allow edits by maintainers&quot; while putting up the PR.**
-2. Once your adapter has been merged, it takes time to show on the UI. No need to notify us on Discord.
-3. TVL must be computed from blockchain data (reason: https://github.com/DefiLlama/DefiLlama-Adapters/discussions/432), if you have trouble with creating the adapter, please hop onto our discord, we are happy to assist you.
-4. **For updating listing info** Please send a mail to metadata@defillama.com
-5. Do not edit/push `pnpm-lock.yaml` or `pnpm-workspace.yaml` files as part of your changes, that messes up our CI.
-6. No need to go to our discord and announce that you&#039;ve created a PR, we monitor all PRs and will review it asap
-
-## Getting listed
-
-Please send answers to questions there https://github.com/DefiLlama/DefiLlama-Adapters/blob/main/pull_request_template.md when creating a PR.
-
-## Agent skill
-
-This repo includes an agent skill at `skills/adapter-author/` for AI-assisted DefiLlama TVL adapter authoring. It helps coding agents validate whether a request belongs in `DefiLlama-Adapters`, choose existing adapter patterns, implement TVL adapters in repo style, run `node test.js`, and prepare PR metadata. See `skills/adapter-author/SKILL.md` for usage.
-
-## Work in progress
-
-This is a work in progress. DefiLlama aims to be transparent, accurate, and open source.
-
-If you have any suggestions, want to contribute or want to chat, please join [our discord](https://discord.defillama.com/) and drop a message.
-
-## Testing adapters
-```bash
-node test.js projects/pangolin/index.js
-# Add a timestamp at the end to run the adapter at a historical timestamp
-node test.js projects/aave/v3.js 1729080692
-# or using YYYY-MM-DD
-node test.js projects/aave/v3.js 2024-10-16
-# The projects/ prefix is optional
-node test.js pangolin
-# Add a chain name to only run that chain, it can be combined with a timestamp
-node test.js uniswap base
-node test.js uniswap base 2024-10-16
-```
-
-## Changing RPC providers
-If you want to change RPC providers because you need archive node access or because the default ones don&#039;t work well enough you can do so by creating an `.env` file and filling it with the env variables to overwrite:
-```
-ETHEREUM_RPC=&quot;...&quot;
-BSC_RPC=&quot;...&quot;
-POLYGON_RPC=&quot;...&quot;
-```
-
-The name of each rpc is `{CHAIN-NAME}_RPC`, and the name we use for each chain can be found [here](https://unpkg.com/@defillama/sdk@latest/build/providers.json). If you run into issues with a chain make sure to update the sdk with `npm update @defillama/sdk`.
-
-## Adapter rules
-- Never add extra npm packages, if you need a chain-level package for your chain, ask us, and we&#039;ll consider it, but we can&#039;t accept any npm package that is project-specific
-</pre>
+... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>JavaScript</category>
         </item>
