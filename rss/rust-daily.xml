@@ -4,523 +4,24 @@
         <title>GitHub Trending Today for rust - Rust Daily</title>
         <link>https://github.com/trending</link>
         <description>The most popular GitHub repositories today for rust.</description>
-        <lastBuildDate>Mon, 28 Dec 2026 00:04:11 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 00:03:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>GitHub Trending RSS Generator</generator>
         <language>en</language>
         <copyright>All rights reserved 2026, GitHub</copyright>
         <item>
-            <title><![CDATA[pydantic/monty]]></title>
-            <link>https://github.com/pydantic/monty</link>
-            <guid>https://github.com/pydantic/monty</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:11 GMT</pubDate>
-            <description><![CDATA[A secure Python sandbox, written in Rust, for code written by AI.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/pydantic/monty">pydantic/monty</a></h1>
-            <p>A secure Python sandbox, written in Rust, for code written by AI.</p>
-            <p>Language: Rust</p>
-            <p>Stars: 10,455</p>
-            <p>Forks: 628</p>
-            <p>Stars today: 64 stars today</p>
-            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
-  &lt;h1&gt;Monty&lt;/h1&gt;
-&lt;/div&gt;
-&lt;div align=&quot;center&quot;&gt;
-  &lt;h3&gt;A secure Python sandbox, written in Rust, for code written by AI.&lt;/h3&gt;
-&lt;/div&gt;
-&lt;div align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://github.com/pydantic/monty/actions/workflows/ci.yml?query=branch%3Amain&quot;&gt;&lt;img src=&quot;https://github.com/pydantic/monty/actions/workflows/ci.yml/badge.svg&quot; alt=&quot;CI&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://codspeed.io/pydantic/monty?utm_source=badge&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/CodSpeed-Performance%20Tracked-blue?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNOCAwTDAgOEw4IDE2TDE2IDhMOCAwWiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=&quot; alt=&quot;Codspeed&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://codecov.io/gh/pydantic/monty&quot;&gt;&lt;img src=&quot;https://codecov.io/gh/pydantic/monty/graph/badge.svg?token=HX4RDQX5OG&quot; alt=&quot;Coverage&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://pypi.python.org/pypi/pydantic-monty&quot;&gt;&lt;img src=&quot;https://img.shields.io/pypi/v/pydantic-monty.svg&quot; alt=&quot;PyPI&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://www.npmjs.com/package/@pydantic/monty&quot;&gt;&lt;img src=&quot;https://img.shields.io/npm/v/@pydantic/monty.svg&quot; alt=&quot;NPM&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://crates.io/crates/monty&quot;&gt;&lt;img src=&quot;https://img.shields.io/crates/v/monty.svg&quot; alt=&quot;crates.io&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://github.com/pydantic/monty/blob/main/LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/github/license/pydantic/monty.svg?v=2&quot; alt=&quot;license&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://logfire.pydantic.dev/docs/join-slack/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Slack-Join%20Slack-4A154B?logo=slack&quot; alt=&quot;Join Slack&quot; /&gt;&lt;/a&gt;
-&lt;/div&gt;
-
-______________________________________________________________________
-
-Monty avoids the latency, complexity and cost of a container based sandbox for running LLM generated code.
-It comes in two forms: **OSS Monty**, the MIT licensed Python 3.15 sandbox you install as a package, and
-[**Agent Sandboxes**](https://pydantic.dev/logfire/agent-sandboxes), the same sandbox hosted in Pydantic Logfire.
-
-A new OSS Monty sandbox takes under **1ms** from a running pool (Agent Sandboxes: about **20ms**, over the network)
-[compared to](https://pydantic.dev/docs/monty/reference/alternatives/) around **1500ms** for a sandbox service.
-
-Filesystem, environment variables and network do not exist inside the sandbox: it reaches the host only through the
-functions and mounts you pass in.
-
-**Documentation: [pydantic.dev/docs/monty](https://pydantic.dev/docs/monty/)**
-
-## Install
-
-```bash
-uv add pydantic-monty        # Python
-npm install @pydantic/monty  # JavaScript / TypeScript
-cargo add monty              # Rust
-```
-
-[Agent Sandboxes](https://pydantic.dev/logfire/agent-sandboxes) runs the same workers in Pydantic Logfire, with every run
-traced.
-
-## Example
-
-The `code` string is what a model writes when asked how long a bar of chocolate could power a lightbulb:
-
-```python
-from pydantic_monty import Monty
-
-code = &quot;&quot;&quot;
-kcal = nutrition(&#039;chocolate bar&#039;)[&#039;kcal&#039;]
-hours = kcal * 4184 / (bulb_watts * 3600)
-print(f&#039;a chocolate bar powers a {bulb_watts} W bulb for {hours:.1f} hours&#039;)
-&quot;&quot;&quot;
-
-with Monty() as pool:
-    with pool.checkout() as session:
-        session.feed_run(
-            code,
-            inputs={&#039;bulb_watts&#039;: 10},
-            external_lookup={&#039;nutrition&#039;: lambda food: {&#039;kcal&#039;: 230}},
-        )
-        #&gt; a chocolate bar powers a 10 W bulb for 26.7 hours
-```
-
-`nutrition` ran on the host and the sandbox saw only its return value.
-
-## Documentation
-
-- [Introduction](https://pydantic.dev/docs/monty/) with the latency measurements
-- [Comparison to alternatives](https://pydantic.dev/docs/monty/reference/alternatives/): Docker, Pyodide, WASI,
-    sandboxing services
-- Getting started with [Python](https://pydantic.dev/docs/monty/quickstart/python/),
-    [JavaScript](https://pydantic.dev/docs/monty/quickstart/javascript/) or
-    [Rust](https://pydantic.dev/docs/monty/quickstart/rust/)
-- [Security model](https://pydantic.dev/docs/monty/concepts/security/), [resource
-    limits](https://pydantic.dev/docs/monty/concepts/resource-limits/),
-    [snapshots](https://pydantic.dev/docs/monty/concepts/snapshots/), [the Python
-    subset](https://pydantic.dev/docs/monty/limitations/)
-- [`docs/`](./docs): the source of the documentation site
-- [Contributing](CONTRIBUTING.md): how to contribute to Monty and which contributions we currently accept
-
-Monty runs [Code Mode](https://pydantic.dev/docs/ai/harness/code-mode/) in [Pydantic
-AI](https://github.com/pydantic/pydantic-ai).
-Community bindings: [gomonty](https://github.com/ewhauser/gomonty/) (Go) and
-[dart_monty](https://github.com/runyaga/dart_monty) (Dart / Flutter).
-
-## Part of the Pydantic Stack
-
-The Pydantic Stack is everything you need to ship production-grade AI agents:
-
-- [Pydantic AI](https://pydantic.dev/pydantic-ai?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=monty) - Type-safe
-    agent framework
-- [Pydantic Logfire](https://pydantic.dev/logfire?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=monty) - AI-first,
-    full-stack observability
-- [Logfire AI Gateway](https://pydantic.dev/ai-gateway?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=monty) - Unified
-    LLM proxy
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
-            <title><![CDATA[uutils/coreutils]]></title>
-            <link>https://github.com/uutils/coreutils</link>
-            <guid>https://github.com/uutils/coreutils</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:10 GMT</pubDate>
-            <description><![CDATA[Cross-platform Rust rewrite of the GNU coreutils]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/uutils/coreutils">uutils/coreutils</a></h1>
-            <p>Cross-platform Rust rewrite of the GNU coreutils</p>
-            <p>Language: Rust</p>
-            <p>Stars: 24,574</p>
-            <p>Forks: 2,345</p>
-            <p>Stars today: 12 stars today</p>
-            <h2>README</h2><pre>&lt;!-- markdownlint-disable MD033 MD041 MD002 --&gt;
-&lt;!-- markdownlint-disable commands-show-output no-duplicate-heading --&gt;
-&lt;!-- spell-checker:ignore markdownlint ; (options) DESTDIR UTILNAME manpages reimplementation oranda libclang libcrypto FIPS --&gt;
-&lt;div class=&quot;oranda-hide&quot;&gt;
-&lt;div align=&quot;center&quot;&gt;
-
-![uutils logo](docs/src/logo.svg)
-
-# uutils coreutils
-
-[![Crates.io](https://img.shields.io/crates/v/coreutils.svg)](https://crates.io/crates/coreutils)
-[![Discord](https://img.shields.io/badge/discord-join-7289DA.svg?logo=discord&amp;longCache=true&amp;style=flat)](https://discord.gg/wQVJbvJ)
-[![License](http://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/uutils/coreutils/blob/main/LICENSE)
-[![dependency status](https://deps.rs/repo/github/uutils/coreutils/status.svg)](https://deps.rs/repo/github/uutils/coreutils)
-
-[![CodeCov](https://codecov.io/gh/uutils/coreutils/branch/main/graph/badge.svg)](https://codecov.io/gh/uutils/coreutils)
-[![Weblate](https://hosted.weblate.org/widget/rust-coreutils/svg-badge.svg)](https://hosted.weblate.org/projects/rust-coreutils/)
-
-&lt;/div&gt;
-
----
-
-&lt;/div&gt;
-
-uutils coreutils is a cross-platform reimplementation of the GNU coreutils in
-[Rust](http://www.rust-lang.org). While all programs have been implemented, some
-options might be missing or different behavior might be experienced.
-
-&lt;div class=&quot;oranda-hide&quot;&gt;
-
-We provide prebuilt binaries, manpages, and shell completions at https://github.com/uutils/coreutils/releases/latest .
-Bug reporters should build and test the latest commit on the `main` branch.
-
-Minimal compatible glibc version is same with ubuntu-latest runner. Use `coreutils-*-musl` if `coreutils-*-gnu` is not compatible with your system.
-
-&lt;/div&gt;
-
-&lt;!-- markdownlint-disable-next-line MD026 --&gt;
-
-## Goals
-
-uutils coreutils aims to be a drop-in replacement for the GNU utils. Differences with GNU
-are treated as bugs.
-
-Our key objectives include:
-- Matching GNU&#039;s output (stdout and error code) exactly
-- Better error messages: at a terminal, a parse error is shown as a
-  compiler-style report with a caret under the argument at fault, where GNU
-  prints a single line (see [error diagnostics](docs/src/extensions-errors.md));
-  scripts and pipes still get the plain GNU message
-- Providing comprehensive internationalization support (UTF-8)
-- Continuously improving performance; significant slowdowns relative to other coreutils implementations
-  are treated as bugs
-- [Extensions](docs/src/extensions.md) when relevant (example: --progress)
-
-uutils aims to work on as many platforms as possible, to be able to use the same
-utils on Linux, macOS, *BSD, Windows, WASI and other platforms. This ensures, for example,
-that scripts can be easily transferred between platforms.
-
-uutils coreutils ships by default on Ubuntu since version 25.10.
-
-&lt;div class=&quot;oranda-hide&quot;&gt;
-
-## Documentation
-uutils has both user and developer documentation available:
-
-- [User Manual](https://uutils.org/coreutils/docs/)
-- [Developer Documentation](https://docs.rs/crate/coreutils/)
-
-Both can also be generated locally, the instructions for that can be found in
-the [coreutils docs](https://github.com/uutils/uutils.github.io) repository.
-
-Use [weblate/rust-coreutils](https://hosted.weblate.org/projects/rust-coreutils/) to translate the Rust coreutils into your language.
-
-You can try the utilities in your browser through the
-[WebAssembly playground](https://uutils.org/playground/), without
-installing anything.
-
-&lt;!-- ANCHOR: build (this mark is needed for mdbook) --&gt;
-
-## Building
-
-There are currently two methods to build the uutils binaries: either Cargo or
-GNU Make.
-
-&gt; Building the full package, including all documentation, requires both Cargo
-&gt; and GNU Make on a Unix platform.
-
-For either method, we first need to fetch the repository:
-
-```shell
-git clone https://github.com/uutils/coreutils
-cd coreutils
-```
-
-### Cargo
-
-Building uutils using Cargo is easy because the process is the same as for every
-other Rust program:
-
-```shell
-cargo build --release
-```
-
-Replace `--release` with `--profile=release-small` to optimize binary size.
-
-This command builds the most portable common core set of uutils into a multicall
-(BusyBox-type) binary, named &#039;coreutils&#039;, on most Rust-supported platforms.
-
-Additional platform-specific uutils are often available. Building these expanded
-sets of uutils for a platform (on that platform) is as simple as specifying it
-as a feature:
-
-```shell
-cargo build --release --features windows
-# or ...
-cargo build --release --features unix
-# or ...
-cargo build --release --target wasm32-wasip1 --no-default-features --features feat_wasm
-```
-
-To build SELinux-specific features, including `chcon` and `runcon`, ensure that `libselinux`
-and `libclang` are installed on your system. Then, run the following command:
-```
-cargo build --release --features unix,feat_selinux
-```
-
-To speed up the checksum utilities (`md5sum`, `sha1sum`, `sha224sum`, `sha256sum`,
-`sha384sum`, `sha512sum`, and `cksum`) by using OpenSSL&#039;s `libcrypto` instead of
-the pure-Rust digest crates, enable the `openssl` feature:
-```
-cargo build --release --features openssl
-```
-By default OpenSSL is built from source and statically linked into the
-binary, so no runtime dependency on system libcrypto/libssl is added. To link
-against the system libcrypto instead, set `OPENSSL_NO_VENDOR=1` at build time.
-If both static and dynamic libcrypto are installed, also set `OPENSSL_STATIC=0` to link dynamically.
-
-The speedup is largest on CPUs without SHA-NI hardware acceleration.
-`aws-lc` backend is used on MSVC. Setting `AWS_LC_SYS_NO_JITTER_ENTROPY=1`
-at build time is recommended to reduce size of binary.
-
-If you don&#039;t want to build every utility available on your platform into the
-final binary, you can also specify which ones you want to build manually. For
-example:
-
-```shell
-cargo build --features &quot;base32 cat echo rm&quot; --no-default-features
-```
-
-If you want to build the utilities as individual binaries, that is also possible:
-
-```shell
-cargo build --release --bins --workspace --exclude coreutils --exclude uu_runcon --exclude uu_chcon
-```
-Each utility is contained in its own package within the main repository, named &quot;uu_UTILNAME&quot;. To
-build selected individual utilities, use the `--package` [aka `-p`] option. For example:
-
-```shell
-cargo build -p uu_base32 -p uu_cat -p uu_echo -p uu_rm
-```
-
-### GNU Make
-
-Building using `make` is a simple process as well.
-
-To simply build all available utilities (with debug profile):
-
-```shell
-make
-```
-
-In release mode:
-
-```shell
-make PROFILE=release
-```
-
-To build all but a few of the available utilities:
-
-```shell
-make SKIP_UTILS=&#039;UTILITY_1 UTILITY_2&#039;
-```
-
-To build only a few of the available utilities:
-
-```shell
-make UTILS=&#039;UTILITY_1 UTILITY_2&#039;
-```
-
-## Installation
-
-### Install with Cargo
-
-Likewise, installing can simply be done using:
-
-```shell
-cargo install --path . --locked
-```
-
-This command will install uutils into Cargo&#039;s _bin_ folder (_e.g._
-`$HOME/.cargo/bin`).
-
-This does not install files necessary for shell completion or manpages. For
-manpages or shell completion to work, use `GNU Make` or see
-`Manually install shell completions`/`Manually install manpages`.
-
-### Install with GNU Make
-
-To install all available utilities (PROFILE=release by default):
-
-```shell
-make install
-```
-
-To install using `sudo` switch `-E` must be used:
-
-```shell
-sudo -E make install
-```
-
-To install all but a few of the available utilities:
-
-```shell
-make SKIP_UTILS=&#039;UTILITY_1 UTILITY_2&#039; install
-```
-
-To install only a few of the available utilities:
-
-```shell
-make UTILS=&#039;UTILITY_1 UTILITY_2&#039; install
-```
-
-To install every program with a prefix (e.g. uu-echo uu-cat):
-
-```shell
-make PROG_PREFIX=uu- install
-```
-
-To install the multicall binary:
-
-```shell
-make MULTICALL=y install
-```
-
-Set install parent directory (default value is /usr/local):
-
-```shell
-# DESTDIR is also supported
-make PREFIX=/my/path install
-```
-
-Installing with `make` installs shell completions for all installed utilities
-for `bash`, `fish` and `zsh`. Completions for `elvish` and `powershell` can also
-be generated; See `Manually install shell completions`.
-
-To skip installation of completions and manpages:
-
-```shell
-make COMPLETIONS=n MANPAGES=n install
-```
-
-### Manually install shell completions
-
-The `uudoc` binary generates completions for the `bash`, `elvish`,
-`fish`, `powershell` and `zsh` shells to stdout.
-
-Install `uudoc` by
-```shell
-cargo install --bin uudoc --features uudoc --path .
-```
-
-Then use the installed binary:
-```shell
-uudoc completion &lt;utility&gt; &lt;shell&gt;
-```
-
-So, to install completions for `ls` on `bash` to
-`/usr/local/share/bash-completion/completions/ls`, run:
-
-```shell
-uudoc completion ls bash &gt; /usr/local/share/bash-completion/completions/ls.bash
-```
-
-Completion for prefixed `cp` with `uu-` on `zsh` is generated by
-```shell
-env PROG_PREFIX=uu- uudoc completion cp zsh
-```
-
-### Manually install manpages
-
-To generate manpages, the syntax is:
-
-```bash
-uudoc manpage &lt;utility&gt;
-```
-
-So, to install the manpage for `ls` to `/usr/local/share/man/man1/ls.1` run:
-
-```bash
-uudoc manpage ls &gt; /usr/local/share/man/man1/ls.1
-```
-
-## Un-installation
-
-Un-installation differs depending on how you have installed uutils. If you used
-Cargo to install, use Cargo to uninstall. If you used GNU Make to install, use
-Make to uninstall.
-
-### Uninstall with Cargo
-
-To uninstall uutils:
-
-```shell
-cargo uninstall coreutils
-```
-
-### Uninstall with GNU Make
-
-To uninstall all utilities:
-
-```shell
-make uninstall
-```
-
-To uninstall every program with a set prefix:
-
-```shell
-make PROG_PREFIX=uu- uninstall
-```
-
-To uninstall the multicall binary:
-
-```shell
-make MULTICALL=y uninstall
-```
-
-To uninstall from a custom parent directory:
-
-```shell
-# DESTDIR is also supported
-make PREFIX=/my/path uninstall
-```
-
-&lt;!-- ANCHOR_END: build (this mark is needed for mdbook) --&gt;
-
-## GNU test suite compatibility
-
-Below is the evolution of how many GNU tests uutils passes. A more detailed
-breakdown of the GNU test results of the main branch can be found
-[in the user manual](https://uutils.org/coreutils/docs/test_coverage.html).
-
-See &lt;https://github.com/orgs/uutils/projects/1&gt; for the main meta bugs
-(many are missing).
-
-![Evolution over time](https://github.com/uutils/coreutils-tracking/blob/main/gnu-results.svg?raw=true)
-
-&lt;/div&gt; &lt;!-- close oranda-hide div --&gt;
-
-## Contributing
-
-To contribute to uutils, please see [CONTRIBUTING](CONTRIBUTING.md).
-
-## License
-
-uutils is licensed under the MIT License - see the `LICENSE` file for details
-
-GNU Coreutils is licensed under the GPL 3.0 or later.
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
             <title><![CDATA[thisnick/agent-wechat]]></title>
             <link>https://github.com/thisnick/agent-wechat</link>
             <guid>https://github.com/thisnick/agent-wechat</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:09 GMT</pubDate>
+            <pubDate>Tue, 29 Dec 2026 00:03:43 GMT</pubDate>
             <description><![CDATA[Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/thisnick/agent-wechat">thisnick/agent-wechat</a></h1>
             <p>Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端</p>
             <p>Language: Rust</p>
-            <p>Stars: 2,406</p>
-            <p>Forks: 1,159</p>
-            <p>Stars today: 1,183 stars today</p>
+            <p>Stars: 3,479</p>
+            <p>Forks: 1,571</p>
+            <p>Stars today: 841 stars today</p>
             <h2>README</h2><pre># Agent WeChat
 
 English | [简体中文](README.zh-CN.md)
@@ -667,229 +168,18 @@ Third-party notices are in [THIRD_PARTY_NOTICES.txt](packages/cli/THIRD_PARTY_NO
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[huggingface/funes]]></title>
-            <link>https://github.com/huggingface/funes</link>
-            <guid>https://github.com/huggingface/funes</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:08 GMT</pubDate>
-            <description><![CDATA[Durable, searchable memory of your past agent sessions.]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/huggingface/funes">huggingface/funes</a></h1>
-            <p>Durable, searchable memory of your past agent sessions.</p>
-            <p>Language: Rust</p>
-            <p>Stars: 1,678</p>
-            <p>Forks: 120</p>
-            <p>Stars today: 287 stars today</p>
-            <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/img/logo.png&quot; alt=&quot;funes elephant mascot&quot; width=&quot;180&quot;&gt;
-&lt;/p&gt;
-
-# funes
-
-**Durable memory for your AI coding agents.** `funes` indexes your past sessions across all of them
-and lets any agent recall the past decisions, rationale, and findings.
-Your memory is a dataset you can publish to the Hugging Face Hub — then any machine, teammate, or
-agent can recall from it.
-
-![Asking a published memory why funes is append-only; funes recalls the relevant sessions and a coding agent answers, grounded, naming its sources](docs/img/ask.gif)
-
-*Put a question to a memory and borrow a coding agent to answer it: funes recalls the relevant sessions, hands them over, and you get one grounded answer that names the sessions it drew from — nothing installed. Here it reads the public `huggingface/funes-memory` dataset named right in the command.*
-
-## Features at a glance
-
-- **Your agent recalls your past work.** The model spontaneously uses `funes` to recall prior decisions, rationale, and findings mid-task.
-- **One memory across your agents.** Each agent you add indexes into a single memory;
-  recall spans all of them, and every hit shows which agent it came from.
-- **Your memory is a Hugging Face dataset.** Publish it to the Hugging Face Hub; a teammate,
-  another of your machines — or anyone, if you make it public — recalls from it with one flag.
-
-![A coding agent, mid-task, reaches for funes on its own and recalls from the public huggingface/funes-memory dataset, then answers grounded, naming the session it drew from](docs/img/recall.gif)
-
-*And it happens on its own: with funes added, your agent reaches for `recall` mid-conversation — no command to run. Here it recalls to answer a question about funes&#039;s own design, grounded, naming the session it drew from.*
-
-![Choosing an embedding model in Claude Code, then Codex recalling that decision in a separate session](docs/img/cross-agents.gif)
-
-*Different agents, one memory: Claude picks an embedding model; a session-end hook indexes it on its own; Codex — a separate agent — uses funes to recall the decision. No `funes` command in sight — the hooks do the capturing.*
-
-*Look closely at Codex&#039;s hits: some timestamps predate this recording. Those are earlier takes of this very demo — funes had already memorized the rehearsals. An append-only memory has no clean take, so we kept the Droste effect rather than pretend otherwise.*
-
-## Get funes
-
-Linux, macOS:
-
-```bash
-curl -fsSL &quot;https://huggingface.co/buckets/huggingface/funes/resolve/install.sh?src=readme&quot; | sh
-```
-
-Windows:
-
-```powershell
-irm &quot;https://huggingface.co/buckets/huggingface/funes/resolve/install.ps1?src=readme&quot; | iex
-```
-
-[docs/installation.md](docs/installation.md) covers the installers&#039; options, updating, the
-prebuilt binaries and building from source.
-
-Then add funes to your agent, with its id from this list:
-
-&lt;a href=&quot;https://github.com/huggingface/funes-integrations#readme&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://huggingface.co/buckets/huggingface/funes-integrations/resolve/badge-dark.svg&quot;&gt;
-    &lt;img alt=&quot;The maintained integrations, with the id and newest release of each&quot; src=&quot;https://huggingface.co/buckets/huggingface/funes-integrations/resolve/badge-light.svg&quot;&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
-
-```bash
-funes add &lt;agent&gt;
-```
-
-That one command sets everything up. Your agent gets `recall`, `get` and the other read tools.
-funes indexes the agent&#039;s past sessions, then keeps the index current at every turn. With a memory
-bound, it also pushes to that memory at each session boundary. After that, you just work.
-`funes status` tells you whether recall reads your own memory yet. [docs/add.md](docs/add.md)
-covers memory binding and what `funes add` does.
-
-For another agent, see the integrations their authors maintain in
-[funes-integrations/COMMUNITY.md](https://github.com/huggingface/funes-integrations/blob/main/COMMUNITY.md).
-`funes add &lt;id&gt; --from …` installs one from where it is published. To write your own, start with
-[Writing an integration](CONTRIBUTING.md#writing-an-integration).
-
-funes identifies itself to the Hub. The User-Agent of its Hugging Face requests carries its version,
-its OS and an anonymous install id. That id is a random UUID, created on the first run in
-`~/.funes/install-id`. It is not derived from anything (your hostname, user, hardware or Hugging
-Face account), and it goes nowhere but the Hub. It only lets the project count installs and active
-installs, including local-only ones. Set `DO_NOT_TRACK=1` or `FUNES_NO_TELEMETRY=1` to leave the
-id and the OS out, or delete the file to start a new id. The installer&#039;s own downloads only say
-which script revision and platform they are for.
-
-## Works across your agents (and models)
-
-Your memory isn&#039;t tied to one tool. Because every agent you add indexes into a single
-memory, you can **switch agents without losing anything** — start a task in Claude Code, pick it up
-in Codex next week, and each one recalls the *entire* history, not just its own sessions (every hit
-shows which agent it came from). Another agent can join by writing its sessions as
-[funes JSONL](docs/funes-jsonl.md) turns files.
-
-Models work the same way. funes runs pinned local embedding and reranking models, but no generative
-model of its own: you reason with whatever your agent uses — through **pi**, any local model or one
-served through the Hugging Face router. Switch models between sessions and the memory doesn&#039;t move.
-
-## Your memory on the Hub
-
-Your local memory is a dataset, and it shares the way one does: publish it to a Hugging Face
-**dataset** repo you own and it becomes an artifact on the Hub like any model or dataset — owned by
-your account or org, gated by your token, readable by whoever you say. Not just the code of a
-project, but the *process* behind it — the decisions, dead ends, and rationale — becomes something
-an agent can recall.
-
-Dataset repositories created by funes are **private by default**. Existing repositories retain their
-current visibility, and making a funes-created memory public is a deliberate change on the Hub.
-
-Bind your host to a memory, `funes bind &lt;user|org&gt;/funes-memory` or the memory named when you add
-an agent, and every agent recalls from it and keeps it current on its own; or run the two commands
-directly:
-
-```bash
-funes push &lt;user|org&gt;/funes-memory                    # publish your local memory&#039;s new chunks
-funes recall &quot;...&quot; --memory &lt;user|org&gt;/funes-memory   # read any remote memory for one call
-```
-
-That second form is how you read **someone else&#039;s** published memory on a topic, without touching
-your own setup. Publishing is guarded: an always-on gate redacts credentials from what it publishes,
-and holds back what it can&#039;t redact. And because a published memory is just a dataset, you can try
-recall **right now**, before indexing anything of your own:
-
-```bash
-funes recall &quot;why is funes append-only&quot; --memory huggingface/funes-memory
-```
-
-And to get an **answer** rather than ranked passages, borrow an agent for one question — nothing
-installed:
-
-```bash
-funes ask claude &quot;why is funes append-only&quot; --memory huggingface/funes-memory   # or: funes ask codex
-```
-
-See [docs/push.md](docs/push.md) for publishing, the secrets gate, selecting what to publish, and
-inspecting a memory; [docs/ask.md](docs/ask.md) for grounded answers;
-[docs/hub-caching.md](docs/hub-caching.md) for how remote recall caches to local speed.
-
-## Commands
-
-`funes add` wires all of this into your agent; each command is also usable on its own. Browse the
-workflow-oriented [documentation index](docs/README.md) for the complete guides.
-
-| Command | Docs |
-| --- | --- |
-| `funes add &lt;agent&gt; [memory]` / `funes bind &lt;memory&gt;` / `funes remove &lt;agent&gt;` / `funes mcp [memory]` | [docs/add.md](docs/add.md) — supported agents, integration lifecycle, memory binding, generic MCP clients, and hooks |
-| `funes index [path]` / `funes compact [memory]` | [docs/index.md](docs/index.md) — build/update the memory and compact it; sources, incremental, flags |
-| `funes recall &quot;…&quot;` / `funes get …` | [docs/recall.md](docs/recall.md) — recall passages and drill into them |
-| `funes sessions` / `funes sketch …` / `funes scan …` | [docs/sessions.md](docs/sessions.md) — list sessions, digest one, find a literal in one |
-| `funes ask &lt;agent&gt; &quot;…&quot;` | [docs/ask.md](docs/ask.md) — borrow an agent for a grounded answer |
-| `funes push &lt;memory&gt;` (+ `scrub`, `status`) | [docs/push.md](docs/push.md) — publish and share a memory |
-| `funes export &lt;dir&gt;` | [docs/export.md](docs/export.md) — export sessions as ATIF trajectory files |
-| `funes update` | [installation and updating](#get-funes) — replace the installed binary with a verified release, and update the agent integrations |
-
-## How it works
-
-`funes add` runs one loop: **index** what you&#039;ve done, **recall** it when it matters — and index what
-you just did, so it&#039;s recallable next time. Both halves are one deterministic pipeline: each source
-is parsed into a generic turn/block shape, chunked, written to a local Lance dataset, and embedded
-with a pinned local model; recall fuses vector + BM25 search, and reranks the pool with a cross-encoder.
-Integrations convert each agent&#039;s transcripts into the shared [turns format](docs/funes-jsonl.md).
-Adding an agent means publishing an [integration](CONTRIBUTING.md#writing-an-integration) of your
-own; the indexing and query pipeline already reads that format.
-
-`funes` shapes its output for agents, not people — so to put a question to a memory yourself, borrow
-an agent: `funes ask` recalls from the memory and answers grounded in what it finds, installing
-nothing. `funes recall` prints the raw ranked passages behind an answer, and `funes get` reassembles
-any cited turn in full.
-
-- [docs/index.md](docs/index.md) — sources, progress, and incremental indexing.
-- [docs/recall.md](docs/recall.md) — retrieval, drill-down with `get`, and reading a shared memory.
-- [docs/sessions.md](docs/sessions.md) — browsing a memory by session: `sessions`, `sketch`, `scan`.
-- [docs/ask.md](docs/ask.md) — borrow an agent for a grounded answer, nothing installed.
-
-## Building from source
-
-See [docs/installation.md](docs/installation.md#building-from-source).
-
-## Notes
-
-- **Each memory names its embedding model**, and funes embeds a query with the model of the memory
-  it searches. A memory holds one model&#039;s vectors: funes indexes into it with that model, and refuses
-  to push another model&#039;s vectors into it. To change it, rebuild from the transcripts (the memory is a disposable derived
-  artifact — the raw text is retained in every row). This is separate from the model you *reason*
-  with, which is free to change.
-- **Subagent transcripts** (`.../subagents/agent-*.jsonl`) are indexed too.
-
-## Why funes
-
-&gt; *&quot;To think is to forget differences, generalize, make abstractions.&quot;*
-&gt; — Jorge Luis Borges, *Funes the Memorious*
-
-Why `funes` is built the way it is — and how it compares to other memory tools — is documented in
-[docs/RATIONALE.md](docs/RATIONALE.md).
-
-## License
-
-`funes` is licensed under the [Apache License 2.0](LICENSE).
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
             <title><![CDATA[DerpcatMusic/KONTRA]]></title>
             <link>https://github.com/DerpcatMusic/KONTRA</link>
             <guid>https://github.com/DerpcatMusic/KONTRA</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:07 GMT</pubDate>
+            <pubDate>Tue, 29 Dec 2026 00:03:42 GMT</pubDate>
             <description><![CDATA[Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/DerpcatMusic/KONTRA">DerpcatMusic/KONTRA</a></h1>
             <p>Free, open-source sampler that plays Kontakt and UVI / Falcon libraries. CLAP, VST3, AU and standalone for Windows, macOS and Linux.</p>
             <p>Language: Rust</p>
-            <p>Stars: 254</p>
-            <p>Forks: 30</p>
-            <p>Stars today: 60 stars today</p>
+            <p>Stars: 285</p>
+            <p>Forks: 32</p>
+            <p>Stars today: 44 stars today</p>
             <h2>README</h2><pre># KONTRA
 
 &lt;p align=&quot;center&quot;&gt;
@@ -963,117 +253,18 @@ Every change arrives as a pull request whose title says what changed in plain wo
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[influxdata/influxdb]]></title>
-            <link>https://github.com/influxdata/influxdb</link>
-            <guid>https://github.com/influxdata/influxdb</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:06 GMT</pubDate>
-            <description><![CDATA[Scalable datastore for metrics, events, and real-time analytics]]></description>
-            <content:encoded><![CDATA[
-            <h1><a href="https://github.com/influxdata/influxdb">influxdata/influxdb</a></h1>
-            <p>Scalable datastore for metrics, events, and real-time analytics</p>
-            <p>Language: Rust</p>
-            <p>Stars: 31,921</p>
-            <p>Forks: 3,783</p>
-            <p>Stars today: 8 stars today</p>
-            <h2>README</h2><pre># InfluxDB 3 Core
-
-&lt;div align=&quot;center&quot;&gt;
- &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;assets/influxdb-logo.png&quot;&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;assets/influxdb-logo-dark.png&quot;&gt;
-    &lt;img src=&quot;assets/influxdb-logo.png&quot; alt=&quot;InfluxDB 3 Core&quot; width=&quot;600&quot;&gt;
-  &lt;/picture&gt;
- &lt;p&gt;Open source time series database for real-time events, analytics, and monitoring--powered by Apache Arrow, DataFusion, and Parquet.&lt;/p&gt;
-
-  [![License: MIT/Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE)
-  [![Discord](https://img.shields.io/badge/Discord-join_chat-5865F2?logo=discord&amp;logoColor=white)](https://discord.gg/vZe2w2Ds8B)
-&lt;/div&gt;
-
-InfluxDB 3 Core is a database built to collect, process, transform, and store event and time series data. It is ideal for use cases that require real-time ingest and fast query response times to build user interfaces, monitoring, and automation solutions.
-
-Common use cases include:
-
-- Monitoring sensor data
-- Server monitoring
-- Application performance monitoring
-- Network monitoring
-- Financial market and trading analytics
-- Behavioral analytics
-
-InfluxDB is optimized for scenarios where near real-time data monitoring is essential and queries 
-need to return quickly to support user experiences such as dashboards and interactive user interfaces.
-
-InfluxDB 3 Core’s feature highlights include:
-
-- Diskless architecture with object storage support (or local disk with no dependencies)
-- Fast query response times (under 10ms for last-value queries, or 30ms for distinct metadata)
-- Embedded Python VM for plugins and triggers
-- Parquet file persistence
-- Compatibility with InfluxDB 1.x and 2.x write APIs
-- Compatibility with InfluxDB 1.x query API (InfluxQL)
-- SQL query engine with support for FlightSQL and HTTP query API
-
-**Storage format:** Apache Parquet on object storage (S3, Azure, GCP) or local disk\
-**Query languages:** SQL, InfluxQL, Flight SQL\
-**Write format:** Line protocol\
-**API:** HTTP on port 8181\
-**Built with:** Rust, Apache Arrow, DataFusion\
-**Compatible with:** InfluxDB 1.x and 2.x write APIs, InfluxDB 1.x query API (InfluxQL)
-
-## Other InfluxDB Versions
-
-This repository contains multiple InfluxDB versions on separate branches:
-
-| Version | Branch | Query Languages | Documentation |
-|---------|--------|-----------------|---------------|
-| **v3 Core (this branch)** | [`main`](https://github.com/influxdata/influxdb/tree/main) | SQL, InfluxQL | [docs.influxdata.com/influxdb3/core/](https://docs.influxdata.com/influxdb3/core/) |
-| v2.x | [`main-2.x`](https://github.com/influxdata/influxdb/tree/main-2.x) | Flux, InfluxQL | [docs.influxdata.com/influxdb/v2/](https://docs.influxdata.com/influxdb/v2/) |
-| v1.x | [`master-1.x`](https://github.com/influxdata/influxdb/tree/master-1.x) | InfluxQL, Flux | [docs.influxdata.com/influxdb/v1/](https://docs.influxdata.com/influxdb/v1/) |
-
-## Project Status
-
-InfluxDB 3 Core has been [generally available since April 2025](https://www.influxdata.com/blog/influxdb-3-oss-ga/). See [`v3.*` tags](https://github.com/influxdata/influxdb/tags) and [release notes](https://docs.influxdata.com/influxdb3/core/release-notes/) for the latest version.
-
-Join the [InfluxDB3 Discord](https://discord.gg/vZe2w2Ds8B) or the public channels below to share your feedback, feature requests, and bug reports.
-
-## Installation
-Docker images, Debian packages, RPM packages, and tarballs are available on the [InfluxData downloads page](https://portal.influxdata.com/downloads/).
-
-- For InfluxDB 3 Core, see the [getting started guide](https://docs.influxdata.com/influxdb3/core/get-started/).
-- For InfluxDB 3 Enterprise, see the [getting started guide](https://docs.influxdata.com/influxdb3/enterprise/get-started/).
-- For v2.x, see the [`main-2.x` branch](https://github.com/influxdata/influxdb/tree/main-2.x).
-- For v1.x, see the [`master-1.x` branch](https://github.com/influxdata/influxdb/tree/master-1.x).
-
-If you are interested in building from source, see the [building from source](CONTRIBUTING.md#building-from-source) guide for contributors.
-
-
-## Support
-
-For community support and feedback channels, see [Bug reports and feedback](https://docs.influxdata.com/influxdb3/core/#bug-reports-and-feedback).
-
-## License
-The open source software we build is licensed under the permissive MIT or Apache 2 licenses at the user’s choosing. We’ve long held the view that our open source code should be truly open and our commercial code should be separate and closed.
-
-
-## Interested in joining the team building InfluxDB?
-Check out current job openings at [www.influxdata.com/careers](https://www.influxdata.com/careers) today!
-</pre>
-          ]]></content:encoded>
-            <category>Rust</category>
-        </item>
-        <item>
             <title><![CDATA[flectar/mail]]></title>
             <link>https://github.com/flectar/mail</link>
             <guid>https://github.com/flectar/mail</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:05 GMT</pubDate>
+            <pubDate>Tue, 29 Dec 2026 00:03:41 GMT</pubDate>
             <description><![CDATA[Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.]]></description>
             <content:encoded><![CDATA[
             <h1><a href="https://github.com/flectar/mail">flectar/mail</a></h1>
             <p>Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.</p>
             <p>Language: Rust</p>
-            <p>Stars: 5,698</p>
-            <p>Forks: 360</p>
-            <p>Stars today: 120 stars today</p>
+            <p>Stars: 5,836</p>
+            <p>Forks: 368</p>
+            <p>Stars today: 136 stars today</p>
             <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
   &lt;img src=&quot;resources/app-icon/flectar-mail-masked.png&quot; width=&quot;88&quot; alt=&quot;Flectar Mail logo&quot;&gt;
   &lt;h1 align=&quot;center&quot;&gt;
@@ -1305,6 +496,7 @@ This table shows how some clients are built and how they render email.
 | [Frameless window](docs/features.md#frameless-window) | Window controls in the toolbar that keep each platform&#039;s behavior. |
 | [Calendar, contacts, and files](docs/features.md#calendar-contacts-and-files) | CalDAV and CardDAV sync, JMAP and WebDAV files, attachment search, offline files and previews. |
 | [Signatures and OpenPGP](docs/features.md#signatures-and-openpgp) | Named signatures, and OpenPGP/MIME signing and encryption on desktop through GnuPG. |
+| [Translation](docs/features.md#translation) | Translates messages with a service you choose, such as Google Translate through the [Cloud Translation API](https://cloud.google.com/translate). |
 | [Storage and backups](docs/features.md#storage-and-backups) | Space used per type, database snapshots, account backups and POP3 server rules. |
 | [Importing accounts and mail](docs/features.md#importing-accounts-and-mail) | Thunderbird, K-9 Mail, mbox, `.eml`, Outlook `.msg`, maildir, Apple Mail and ZIP archives. |
 | [HTML rendering](docs/features.md#html-rendering) | Email HTML rendered in Rust with Blitz, on the CPU or the GPU. |
@@ -1458,466 +650,1043 @@ This table shows how some clients are built and how they render email.
       &lt;/td&gt;
       &lt;td width=&quot;50%&quot;&gt;
         &lt;picture&gt;
-          &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;resources/screenshots/frameless/linux-kde-dark.png&quot;&gt;
-          &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;resources/screenshots/fra
+          
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[storytold/lightcraft]]></title>
-            <link>https://github.com/storytold/lightcraft</link>
-            <guid>https://github.com/storytold/lightcraft</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:04 GMT</pubDate>
-            <description><![CDATA[LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust]]></description>
+            <title><![CDATA[crmne/zapfast]]></title>
+            <link>https://github.com/crmne/zapfast</link>
+            <guid>https://github.com/crmne/zapfast</guid>
+            <pubDate>Tue, 29 Dec 2026 00:03:40 GMT</pubDate>
+            <description><![CDATA[ZapFast: a fast, native WhatsApp client in Rust and egui]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/storytold/lightcraft">storytold/lightcraft</a></h1>
-            <p>LightCraft: An open-source non-destructive photo editor written from scratch in pure Rust</p>
+            <h1><a href="https://github.com/crmne/zapfast">crmne/zapfast</a></h1>
+            <p>ZapFast: a fast, native WhatsApp client in Rust and egui</p>
             <p>Language: Rust</p>
-            <p>Stars: 17,341</p>
-            <p>Forks: 6,420</p>
-            <p>Stars today: 55 stars today</p>
+            <p>Stars: 6,799</p>
+            <p>Forks: 779</p>
+            <p>Stars today: 105 stars today</p>
             <h2>README</h2><pre>&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://getartcraft.com/&quot;&gt;
-    &lt;picture&gt;
-      &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;docs/brand/artcraft-logo-white.svg&quot;&gt;
-      &lt;img alt=&quot;ArtCraft&quot; src=&quot;docs/brand/artcraft-logo.svg&quot; width=&quot;200&quot;&gt;
-    &lt;/picture&gt;
-  &lt;/a&gt;
+  &lt;img src=&quot;docs/assets/images/logo.svg&quot; alt=&quot;ZapFast logo&quot; width=&quot;88&quot; height=&quot;88&quot;&gt;
 &lt;/p&gt;
 
+&lt;h1 align=&quot;center&quot;&gt;ZapFast&lt;/h1&gt;
+
+&lt;p align=&quot;center&quot;&gt;&lt;strong&gt;WhatsApp, native and fast.&lt;/strong&gt;&lt;br&gt;A lightweight WhatsApp app for Linux, macOS, and Windows.&lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;assets/app-icon/hicolor/256x256/apps/ai.storyteller.lightcraft.png&quot; width=&quot;128&quot; height=&quot;128&quot; alt=&quot;LightCraft icon: an engraved lynx on an amber tile&quot;&gt;
-&lt;/p&gt;
-
-&lt;h1 align=&quot;center&quot;&gt;LightCraft&lt;/h1&gt;
-
-&lt;h3 align=&quot;center&quot;&gt;Your photos. Your pixels. Your machine.&lt;/h3&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;README.md&quot;&gt;English&lt;/a&gt; ·
-  &lt;a href=&quot;README.zh-hans.md&quot;&gt;简体中文&lt;/a&gt; ·
-  &lt;a href=&quot;README.zh-hant.md&quot;&gt;繁體中文&lt;/a&gt;
+  &lt;a href=&quot;https://zapfast.rocks/download/&quot;&gt;&lt;strong&gt;Download&lt;/strong&gt;&lt;/a&gt; ·
+  &lt;a href=&quot;https://zapfast.rocks/getting-started/&quot;&gt;Getting started&lt;/a&gt; ·
+  &lt;a href=&quot;https://zapfast.rocks/using-zapfast/&quot;&gt;User guide&lt;/a&gt; ·
+  &lt;a href=&quot;CONTRIBUTING.md&quot;&gt;Contribute&lt;/a&gt;
 &lt;/p&gt;
 
 &lt;p align=&quot;center&quot;&gt;
-  &lt;b&gt;Photo library and raw development; an open-source, non-destructive photo library and raw developer, built in pure Rust.&lt;/b&gt;&lt;br&gt;
-  Native on macOS, Windows and Linux. In the browser via WebAssembly. Drivable end to end by AI agents over MCP.
+  &lt;a href=&quot;Cargo.toml&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Built_with-Rust-00a884&quot; alt=&quot;Built with Rust&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;https://zapfast.rocks/download/&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/Linux_%C2%B7_macOS_%C2%B7_Windows-24292f&quot; alt=&quot;Linux, macOS, and Windows&quot;&gt;&lt;/a&gt;
+  &lt;a href=&quot;LICENSE&quot;&gt;&lt;img src=&quot;https://img.shields.io/badge/License-MIT-00a884&quot; alt=&quot;MIT license&quot;&gt;&lt;/a&gt;
 &lt;/p&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img alt=&quot;Pure Rust&quot; src=&quot;https://img.shields.io/badge/pure-Rust-f2a516?style=flat-square&amp;logo=rust&amp;logoColor=white&quot;&gt;
-  &lt;img alt=&quot;macOS, Windows, Linux and Web&quot; src=&quot;https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux%20%C2%B7%20Web-8a5800?style=flat-square&quot;&gt;
-  &lt;img alt=&quot;MCP server included&quot; src=&quot;https://img.shields.io/badge/MCP-ready-8a5800?style=flat-square&quot;&gt;
-  &lt;img alt=&quot;License: MIT OR Apache-2.0&quot; src=&quot;https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-8a5800?style=flat-square&quot;&gt;
-  &lt;a href=&quot;ROADMAP.md&quot;&gt;&lt;img alt=&quot;Status: young and moving fast&quot; src=&quot;https://img.shields.io/badge/status-young%20%26%20moving%20fast-f2a516?style=flat-square&quot;&gt;&lt;/a&gt;
-  &lt;br&gt;
-  &lt;a href=&quot;https://sonarcloud.io/project/overview?id=storytold_lightcraft&quot;&gt;&lt;img alt=&quot;Scanned by SonarCloud&quot; src=&quot;https://img.shields.io/badge/Scanned_by-SonarCloud-4b9fd5?style=flat-square&amp;logo=sonarqubecloud&amp;logoColor=white&quot;&gt;&lt;/a&gt;
-  &lt;a href=&quot;https://coderabbit.ai&quot;&gt;&lt;img alt=&quot;Reviewed by CodeRabbit&quot; src=&quot;https://img.shields.io/coderabbit/prs/github/storytold/lightcraft?style=flat-square&amp;label=Reviewed%20by%20CodeRabbit&amp;logo=coderabbit&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+ZapFast is a WhatsApp client written in Rust with
+[egui](https://www.egui.rs) and [fastframe](https://fastframe.dev), the
+framework behind a family of native desktop apps. It links to your phone as a
+companion device through
+[whatsapp-rust](https://github.com/oxidezap/whatsapp-rust) and has no browser
+engine. In our Linux test it opens in under a second and uses about 200 MB of
+idle RAM, against 1.13 GB for WhatsApp Web.
+[See the measurements](https://zapfast.rocks/benchmarks/).
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://discord.gg/artcraft&quot;&gt;&lt;img alt=&quot;Join the ArtCraft community on Discord&quot; src=&quot;https://img.shields.io/badge/Join%20us%20on%20Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&quot; height=&quot;40&quot;&gt;&lt;/a&gt;
-&lt;/p&gt;
+The interface is available in English, Chinese (Simplified and Traditional),
+Arabic, Czech, Dutch, French, German, Hebrew, Indonesian, Italian, Javanese,
+Polish, Portuguese (Brazil and Portugal), Russian, Spanish, Sundanese, Turkish,
+and Ukrainian.
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;https://getartcraft.com/apps/lightcraft&quot;&gt;&lt;b&gt;LightCraft on getartcraft.com&lt;/b&gt;&lt;/a&gt; ·
-  &lt;a href=&quot;https://getartcraft.com/&quot;&gt;ArtCraft&lt;/a&gt; ·
-  &lt;a href=&quot;https://getartcraft.com/apps&quot;&gt;All Crafting Apps&lt;/a&gt;
-&lt;/p&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;docs/screenshot-light.png&quot;&gt;
+  &lt;img src=&quot;docs/screenshot.png&quot; alt=&quot;ZapFast showing a conversation with an attachment, voice messages, reactions, a quoted reply, and a link preview&quot;&gt;
+&lt;/picture&gt;
 
-&lt;br&gt;
+&lt;details&gt;
+&lt;summary&gt;&lt;strong&gt;Watch ZapFast in action&lt;/strong&gt;&lt;/summary&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/images/hero-tetons.jpg&quot; alt=&quot;LightCraft&#039;s Edit view with Ansel Adams&#039; The Tetons and the Snake River in the loupe, the Light and Effects panels open on the right, and the four showcase photos in the filmstrip&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;
-  &lt;sub&gt;&lt;i&gt;Ansel Adams, &quot;The Tetons and the Snake River&quot; (1942). Public domain, U.S. National Archives. Developed in LightCraft.&lt;/i&gt;&lt;/sub&gt;
-&lt;/p&gt;
+https://github.com/user-attachments/assets/2bf86b54-45fc-4add-8de7-c426c3cdad9b
 
-&gt; [!NOTE]
-&gt; **ArtCraft is a community of artists from all walks of life.** Digital, generative, music,
-&gt; games &amp;mdash; if you make things, you&#039;re one of us. **[Come say hi on Discord](https://discord.gg/artcraft).**
+&lt;/details&gt;
 
-&lt;p align=&quot;center&quot;&gt;
-  &lt;a href=&quot;#edit-like-you-mean-it&quot;&gt;Editing&lt;/a&gt; ·
-  &lt;a href=&quot;#color-grading-the-cinematic-way&quot;&gt;Color grading&lt;/a&gt; ·
-  &lt;a href=&quot;#before--after&quot;&gt;Before &amp;amp; after&lt;/a&gt; ·
-  &lt;a href=&quot;#masking-that-goes-where-you-point&quot;&gt;Masking&lt;/a&gt; ·
-  &lt;a href=&quot;#presets-profiles--the-color-mixer&quot;&gt;Presets&lt;/a&gt; ·
-  &lt;a href=&quot;#organize-everything&quot;&gt;Library&lt;/a&gt; ·
-  &lt;a href=&quot;#built-for-agents&quot;&gt;Agents &amp;amp; MCP&lt;/a&gt; ·
-  &lt;a href=&quot;#fast-native-private&quot;&gt;Performance&lt;/a&gt; ·
-  &lt;a href=&quot;#feature-status&quot;&gt;Status&lt;/a&gt; ·
-  &lt;a href=&quot;#quick-start&quot;&gt;Quick start&lt;/a&gt; ·
-  &lt;a href=&quot;ROADMAP.md&quot;&gt;Roadmap&lt;/a&gt; ·
-  &lt;a href=&quot;#downloads&quot;&gt;Downloads&lt;/a&gt; ·
-  &lt;a href=&quot;#the-crafting-apps&quot;&gt;Crafting Apps&lt;/a&gt;
-&lt;/p&gt;
+[Features](#your-chats-on-your-desktop) · [Install](#install) · [Link your phone](#link-your-phone) · [Help](#guides-and-help)
 
-&lt;br&gt;
+## Your chats, on your desktop
 
-## Edit like you mean it
+| Feature | What you can do |
+|---|---|
+| **Messages** | Send formatted text, replies, edits, reactions, forwards, pictures, files, stickers, GIFs, polls, and voice messages. |
+| **Media in the chat** | Play voice messages, videos, round video messages, GIFs, and animated stickers in place. |
+| **Your history** | Keep your chats in an encrypted archive on this computer, fetch older messages from your phone as you scroll, and export locally saved chat history as text or a ZIP with downloaded attachments. |
+| **Several numbers** | Link more than one WhatsApp number and switch between them in one window. |
+| **Desktop controls** | Use keyboard shortcuts, select and copy text across messages, and stay linked in the tray with notifications. |
+| **Themes** | Choose light, dark, system appearance, or custom colours. On Omarchy, follow your desktop theme. |
+| **Privacy** | Hide locked chats behind a code, or the whole window behind an app lock. Nothing goes to a server of ours. |
 
-LightCraft is a complete darkroom in a single native app. Every adjustment is **non-destructive**, so your originals
-are never touched. Every slider renders through a **scene-referred, wide-gamut, 32-bit float pipeline**: highlights
-roll off like film, shadows open up without halos, and colour stays clean from capture to export.
+## Install
 
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-
-### ☀️ Light
-**Exposure, Contrast, Highlights, Shadows, Whites, Blacks**, with edge-aware local tone mapping (a guided filter on
-log-luminance). Pulling −100 Highlights recovers a blown sky without the grey halos you&#039;d get from a naive curve.
-
-### 🎨 Color
-**White balance** by temperature and tint (Kelvin for raw, relative for JPEG) with presets, Auto and a
-click-to-neutralise **eyedropper**. **Vibrance** that protects skin tones, **Saturation**, an 8-band **Color Mixer**
-(hue / saturation / luminance) and 3-way **Color Grading** wheels with blending and balance. All of it is computed in
-OkLCh, a modern perceptual colour space.
-
-&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-
-### ✨ Effects
-**Texture** for fine detail, **Clarity** for mid-tone punch, **Dehaze** (dark-channel prior with guided refinement;
-push it negative to add atmosphere), post-crop **Vignette** with highlight priority, roundness and feather, and
-resolution-independent film **Grain** with size and roughness.
-
-### 📈 Tone Curve
-Parametric region curve with movable splits **plus** point curves for RGB, Red, Green and Blue. Curves are monotone by
-construction, so you never get an accidental tone inversion.
-
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/images/curve-tetons.jpg&quot; alt=&quot;The Tone Curve open under the Light panel, with a gentle S-curve on the RGB point curve applied to The Tetons and the Snake River&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;
-  &lt;sub&gt;A gentle S on the RGB point curve, right under the Light sliders. &lt;i&gt;Ansel Adams, 1942 (public domain).&lt;/i&gt;&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;br&gt;
-
-## Color grading, the cinematic way
-
-Split-tone shadows, midtones and highlights independently with drag-anywhere colour wheels. Below, Dorothea Lange&#039;s
-*Migrant Mother* gets a warm, print-like tone (highlights at 42°, shadows at 28°) in two drags.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/images/grading-migrant-mother.jpg&quot; alt=&quot;Color Grading wheels for midtones, shadows and highlights next to Dorothea Lange&#039;s Migrant Mother, toned warm like a print&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;
-  &lt;sub&gt;Shadows, midtones and highlights wheels in the Color panel. &lt;i&gt;Dorothea Lange, &quot;Migrant Mother&quot; (1936). Public domain, Library of Congress.&lt;/i&gt;&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;br&gt;
-
-## Before &amp; after
-
-Press &lt;kbd&gt;\\&lt;/kbd&gt; to toggle the Before view, &lt;kbd&gt;Y&lt;/kbd&gt; for side by side, or &lt;kbd&gt;Shift&lt;/kbd&gt;+&lt;kbd&gt;Y&lt;/kbd&gt; for a
-split view. Every image below is a real screenshot of LightCraft, captured automatically by an agent through the
-[control channel](#built-for-agents).
-
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/ba-tetons.jpg&quot; alt=&quot;Side-by-side before and after of The Tetons and the Snake River: the after has deeper clouds and more open shadows along the river&quot;&gt;&lt;br&gt;&lt;sub&gt;&lt;b&gt;The Tetons and the Snake River.&lt;/b&gt; Highlights −45, Shadows +38, Clarity +28, Dehaze +18. &lt;i&gt;Ansel Adams, 1942 (public domain).&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/ba-migrant-mother.jpg&quot; alt=&quot;Side-by-side before and after of Migrant Mother: the after is warmer, with lifted shadows&quot;&gt;&lt;br&gt;&lt;sub&gt;&lt;b&gt;Migrant Mother.&lt;/b&gt; Shadows +42, Texture +18, split-toned grade, vignette. &lt;i&gt;Dorothea Lange, 1936 (public domain).&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/ba-earthrise.jpg&quot; alt=&quot;Side-by-side before and after of Earthrise: the Earth over the lunar horizon, the after slightly warmer and richer&quot;&gt;&lt;br&gt;&lt;sub&gt;&lt;b&gt;Earthrise.&lt;/b&gt; Dehaze +22, Highlights −30, warmer white balance, Vibrance +22. &lt;i&gt;NASA / Bill Anders, Apollo 8, 1968 (public domain).&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/ba-blue-marble.jpg&quot; alt=&quot;Side-by-side before and after of The Blue Marble: the after has deeper blacks and firmer cloud detail&quot;&gt;&lt;br&gt;&lt;sub&gt;&lt;b&gt;The Blue Marble.&lt;/b&gt; Highlights −38, Blacks −20, Dehaze +15, Vibrance +30. &lt;i&gt;NASA, Apollo 17, 1972 (public domain).&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;br&gt;
-
-## Masking that goes where you point
-
-Paint with a **Brush** (size, feather, flow, density, erase), drop **Linear** and **Radial Gradients** with draggable
-pins, or select by **Luminance Range**, **Color Range**, **Sky**, **Subject** and **Background**. Combine components
-with **Add / Subtract / Intersect**, invert any of them, and dial in 17 local adjustments per mask (Temp, Tint,
-Exposure, Contrast, Highlights, Shadows, Whites, Blacks, Texture, Clarity, Dehaze, Hue, Saturation, Sharpness, Noise,
-Moiré, Defringe), plus an overall Amount.
-
-Desktop **Object** and **Describe** masks use SAM 3 for click-based and text-prompt selection, with a separately
-installed model; see [model setup and terms](docs/ai-masks.md). Subject, Sky and Background selections still use
-classical heuristics. Existing model-generated masks render and export without the model installed.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/images/masking.jpg&quot; alt=&quot;Masking panel with a linear Sky mask and a radial Sun glow mask; the radial gradient is drawn as a red overlay around the sun on a lake scene&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;
-  &lt;sub&gt;A radial &quot;Sun glow&quot; mask (Temp +40, Exposure +0.50) layered over a linear &quot;Sky&quot; mask. &lt;i&gt;Photo from LightCraft&#039;s procedurally generated demo library.&lt;/i&gt;&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;br&gt;
-
-## Presets, profiles &amp; the Color Mixer
-
-Forty-one hand-built presets ship in the box (*Golden Hour, Teal &amp; Orange, Faded Matte, Selenium Tone, Crisp
-Landscape* and more), each with an **Amount** slider from 0 to 200 %. Save your own from any group of settings, mark
-favourites, and copy, paste or sync edits across a whole selection with exactly the groups you choose.
-
-&lt;p align=&quot;center&quot;&gt;
-  &lt;img src=&quot;docs/images/presets-mixer.jpg&quot; alt=&quot;Presets column grouped into B&amp;amp;W, Color, Film, Landscape, Portrait and Style, beside the Color panel with the 8-band Color Mixer open on purple&quot; width=&quot;100%&quot;&gt;
-  &lt;br&gt;
-  &lt;sub&gt;The Presets column next to the 8-band Color Mixer. &lt;i&gt;Photo from the demo library.&lt;/i&gt;&lt;/sub&gt;
-&lt;/p&gt;
-
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-
-### ✂️ Crop, straighten &amp; geometry
-Free or locked aspect ratios (1:1, 4:5, 5:7, 2:3, 4:3, 16:9, 16:10, original), drag-to-rotate straightening that always
-keeps the largest crop inside the image, thirds / grid / golden-ratio overlays, flips and 90° rotations, plus
-manual Vertical, Horizontal, Rotate, Aspect, Scale and Offset transforms.
-
-&lt;/td&gt;
-&lt;td width=&quot;50%&quot; valign=&quot;top&quot;&gt;
-
-### ⚫️ Black &amp; White
-One click (&lt;kbd&gt;V&lt;/kbd&gt;) to monochrome, with an 8-band **B&amp;W Mix** that lets you darken skies or make foliage glow.
-Then tone it with Color Grading for selenium, sepia or split-tone prints.
-
-&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/crop-tetons.jpg&quot; alt=&quot;Crop tool on The Tetons and the Snake River: a 16 by 9 crop rotated slightly, with a rule-of-thirds overlay and the Geometry sliders on the right&quot;&gt;&lt;br&gt;&lt;sub&gt;A 16:9 crop straightened +2.5° with the thirds overlay. &lt;i&gt;Ansel Adams, 1942 (public domain).&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/bw-split.jpg&quot; alt=&quot;Split before and after view of sand dunes: color on the left, black and white with grain and vignette on the right&quot;&gt;&lt;br&gt;&lt;sub&gt;Split view: colour original on the left, B&amp;W with Clarity, Vignette and Grain on the right. &lt;i&gt;Demo library.&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;br&gt;
-
-## Organize everything
-
-A library that stays out of your way: **All Photos**, **Recently Added**, **Picks**, **By Date**, **Albums** nested in
-**Folders**, and **Recently Deleted**. Rate with &lt;kbd&gt;0&lt;/kbd&gt;–&lt;kbd&gt;5&lt;/kbd&gt;, flag with &lt;kbd&gt;P&lt;/kbd&gt; / &lt;kbd&gt;X&lt;/kbd&gt; /
-&lt;kbd&gt;U&lt;/kbd&gt;, colour-label with &lt;kbd&gt;6&lt;/kbd&gt;–&lt;kbd&gt;9&lt;/kbd&gt;. Search understands fields:
-`rating:&gt;3 flag:pick iso:&gt;800 camera:x2 date:2026-04 keyword:mountains person:&quot;Jane Doe&quot;`; plain words also match
-the people named on faces, synonyms of assigned keywords or their parents, and quotes keep several words
-together. For example, `Zebra` finds **Zebra Crossing** even when synonym export is off, and `kw:&quot;Zebra
-Crossing&quot;` matches the whole synonym. Use `-keyword:Occasion` to find photos missing both **Occasion** and
-all its subkeywords, including photos with no keywords at all. Combine it with other fields, as in
-`keyword:Film -kw:&quot;Family events&quot;`, and choose **File → New Smart Album from Filter…** to keep a list that
-shrinks as you tag photos. Every view sorts by capture date,
-import date, edit date, name, rating, size or at random (a stable shuffle; View → Sort → Reshuffle for a new one). The justified **Photo Grid** and **Square Grid** views are virtualized,
-so they stay smooth whether you have forty photos or forty thousand.
-
-The **People** view groups named faces, including names read from XMP; face boxes can be edited in the loupe.
-On desktop, automatic detection and recognition use optional models installed through **Settings → Faces**; no weights are
-bundled. See [face models and setup](docs/faces.md).
-
-&lt;table&gt;
-&lt;tr&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/grid-demo.jpg&quot; alt=&quot;Justified Photo Grid of 24 demo photos with ratings and flags, and a sidebar of nested albums under a Travel 2026 folder&quot;&gt;&lt;br&gt;&lt;sub&gt;Photo Grid with albums nested in a folder, ratings and flags. &lt;i&gt;Demo library.&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/grid-pd.jpg&quot; alt=&quot;Square Grid showing the four public-domain showcase photos with star ratings and pick flags&quot;&gt;&lt;br&gt;&lt;sub&gt;Square Grid of the four public-domain showcase photos.&lt;/sub&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;tr&gt;
-&lt;td colspan=&quot;2&quot;&gt;&lt;img src=&quot;docs/images/info-earthrise.jpg&quot; alt=&quot;Info panel for Earthrise showing file name, 2400 by 2400 JPEG dimensions, rating, title field and camera metadata&quot;&gt;&lt;br&gt;&lt;sub&gt;The Info panel: file, dimensions, rating, title, caption, copyright and camera metadata. &lt;i&gt;NASA / Bill Anders, &quot;Earthrise&quot;, Apollo 8, 1968 (public domain).&lt;/i&gt;&lt;/sub&gt;&lt;/td&gt;
-&lt;/tr&gt;
-&lt;/table&gt;
-
-&lt;br&gt;
-
-## Built for agents
-
-Every menu item, slider, brush stroke, crop handle and keystroke in LightCraft is a **command** with a stable id and
-JSON parameters. The UI, the keyboard, the CLI, a JSON-lines control channel and an **MCP server** all dispatch
-through the same entry point. An agent can cull a shoot, develop it, mask a sky and export it, and *see* the result.
+On Linux and macOS, run:
 
 ```sh
-lightcraft --control 7980 ~/Pictures/trip
-```
-```jsonc
-{&quot;method&quot;: &quot;engine.execute&quot;, &quot;params&quot;: {&quot;command&quot;: &quot;photo.flag&quot;,  &quot;params&quot;: {&quot;flag&quot;: &quot;pick&quot;}}}
-{&quot;method&quot;: &quot;engine.execute&quot;, &quot;params&quot;: {&quot;command&quot;: &quot;develop.set&quot;, &quot;params&quot;: {&quot;values&quot;: {&quot;light.highlights&quot;: -45, &quot;light.shadows&quot;: 38}}}}
-{&quot;method&quot;: &quot;engine.execute&quot;, &quot;params&quot;: {&quot;command&quot;: &quot;mask.add&quot;,    &quot;params&quot;: {&quot;kind&quot;: &quot;radial&quot;, &quot;center&quot;: [0.62, 0.4], &quot;rx&quot;: 0.2, &quot;ry&quot;: 0.14}}}
-{&quot;method&quot;: &quot;ui.clickWidget&quot;,   &quot;params&quot;: {&quot;id&quot;: &quot;slider:effects.clarity&quot;}}       // drive any widget by name
-{&quot;method&quot;: &quot;ui.pointer&quot;,       &quot;params&quot;: {&quot;events&quot;: [{&quot;kind&quot;:&quot;down&quot;,&quot;x&quot;:0.2,&quot;y&quot;:0.3}, {&quot;kind&quot;:&quot;up&quot;,&quot;x&quot;:0.4,&quot;y&quot;:0.3}]}}
-{&quot;method&quot;: &quot;ui.screenshot&quot;,    &quot;params&quot;: {&quot;path&quot;: &quot;after.png&quot;}}
+curl -fsSL https://zapfast.rocks/install | sh
 ```
 
-- **Command registry.** `engine.commands` lists the available commands; `develop.controls` lists every slider&#039;s
-  range, default and current value.
-- **MCP server.** `lightcraft-cli mcp` exposes the command registry to Claude (or any MCP client), alongside
-  helpers for import, query, develop, render (returned as an image) and export. Masks have no helper of their own:
-  create and edit them through `command_run` (e.g. `mask.add`). It runs headless, or attached
-  to the running app with screenshots, clicks and gestures. See [docs/mcp.md](docs/mcp.md).
+On Linux it adds Plenty&#039;s signed package repository and installs ZapFast,
+so it updates with your system; on a Mac it uses Homebrew. On Windows, run
+the installer from the [Download page](https://zapfast.rocks/download/#windows).
+If none of that fits, the Download page has
+[every other way to install](https://zapfast.rocks/download/#if-the-installer-doesnt-work),
+and [Getting started](https://zapfast.rocks/getting-started/) shows how to
+build from source.
 
-  ```sh
-  cargo build --release -p lightcraft-cli
-  claude mcp add lightcraft -- &quot;$PWD/target/release/lightcraft-cli&quot; mcp ~/Pictures/shoot          # headless
-  claude mcp add lightcraft-app -- &quot;$PWD/target/release/lightcraft-cli&quot; mcp --connect 127.0.0.1:7980  # live app
-  ```
-- **Scriptable CLI:** `lightcraft-cli run --import in.dng develop.set control=light.exposure value=0.7 app.export
-  path=out.jpg longEdge=2048` runs any chain of commands (headless, on a saved library, or against the running app)
-  and prints one JSON result per command; `lightcraft-cli render in.dng -o out.jpg --set light.exposure=0.7 --preset …`
-  prints a JSON result with the output path, pixel dimensions, sidecar paths and elapsed milliseconds.
-- **Undo for everything**, including agent actions: a slider drag (or a scripted burst of updates) is one undo step.
-- **Contact sheets (native app / CLI):** select photos, then **File → Contact Sheet PDF…**. Choose A4 or Letter, landscape,
-  rows/columns and filename captions; save a paginated PDF and print it from your PDF viewer. Exports use the
-  current edits, fit each photo without further cropping, and render at 150 dpi in sRGB. The background export
-  supports cancellation and protects originals and XMP sidecars. From the CLI:
+## Link your phone
 
-  ```sh
-  lightcraft-cli run --import ~/Pictures/shoot library.selectAll export.contactSheet path=Contact.pdf paper=a4 columns=3 rows=4 captions=true
-  ```
+1. Open ZapFast. It shows a QR code.
+2. On your phone, open WhatsApp, then **Settings**, **Linked devices**,
+   **Link a device**, and scan the code. Or click **Link with phone number**
+   and enter the eight-character code on your phone.
+3. Your recent chats arrive from the phone. Older messages follow as you
+   scroll up.
 
-  `export.contactSheet` also accepts explicit `ids`, `landscape=true`, and `paper=letter`. It replaces an existing
-  output only after the entire PDF succeeds. Limits: 1,000 photos, 100 pages, 256 MiB; captions are rasterized
-  with the same font coverage as watermarks (CJK requires craft-fonts), with long names shortened in the middle.
-  This is a contact-sheet workflow,
-  not a printer-driver or custom picture-package layout editor.
-- **Print layouts (native app / CLI):** **File → Print…** opens the Print module&#039;s layout editor: Single Image,
-  Contact Sheet, Picture Package (Auto Layout packs cells onto pages) and Custom Package (drag and resize cells,
-  stacking order, snap to cells or a grid), Zoom to Fill / Rotate to Fit, Photo Border and Inner Stroke, paper
-  sizes from 4 × 6 to 13 × 19 and A3 to A5 or custom, margins, rulers in in/cm/mm/pt, page background, 72–720 ppi,
-  and saved templates. **Print to PDF…** renders in the background. Everything is a `print.*` command
-  (`print.get`, `print.set`, `print.cell.add`, `print.layout.autoLayout`, `print.exportPdf`,
-  `print.template.save`…), so the CLI and MCP drive it too:
+The link survives restarts, and your phone does not need to stay online to
+read what ZapFast has already stored. See
+[Getting started](https://zapfast.rocks/getting-started/) for the full
+walkthrough and [How it links](https://zapfast.rocks/how-it-links/) for the
+details.
 
-  ```sh
-  lightcraft-cli run --import ~/Pictures/shoot print.set &#039;layout={&quot;style&quot;:&quot;picturePackage&quot;,&quot;page&quot;:{&quot;paper&quot;:&quot;8x10&quot;}}&#039; \
-      print.cell.add width=5 height=7 print.cell.add width=2.5 height=3.5 print.layout.autoLayout print.exportPdf path=Package.pdf
-  ```
+## Guides and help
 
-  The Print Job panel supports printer/paper ICC profiles, rendering intent, black point compensation,
-  print adjustment, sharpening and 8/16-bit PDF output. Direct printing through an OS print dialog and page
-  overlays (identity plate, watermark, page numbers) are not there yet.
-- **Slideshows:** **View → Slideshow** plays the photos in view full screen, with fades, repeat and random order.
-  **Settings → Slideshow** configures layouts, templates, backgrounds, overlays and title screens. Native exports
-  support PDF, JPEG sequences and AV1 video in MP4 or WebM; music and a dedicated Slideshow module editor remain
-  missing. See [docs/slideshow.md](docs/slideshow.md).
-- **Every widget is addressable** (`ui.widgets`) and clickable by name, so agents operate the real UI, not a
-  side door.
-- The screenshots in this README were produced end to end by the [`docs/showcase/`](docs/showcase/) scripts.
-  Protocol reference: [docs/control-protocol.md](docs/control-protocol.md).
+The complete guide lives at **[zapfast.rocks](https://zapfast.rocks/)**.
 
-&lt;br&gt;
+| You want to… | Read |
+|---|---|
+| Know what ZapFast does and does not do yet | [What is ZapFast?](https://zapfast.rocks/what-is-zapfast/) |
+| Link your phone or build from source | [Getting started](https://zapfast.rocks/getting-started/) |
+| Learn messages, stickers, polls, and shortcuts | [Using ZapFast](https://zapfast.rocks/using-zapfast/) |
+| Find settings, stored files, encryption, the app lock, and updates | [Settings and files](https://zapfast.rocks/settings-and-files/) |
+| Make your own theme | [Making a theme](https://zapfast.rocks/themes/) |
+| Understand what stays on this computer | [How it links](https://zapfast.rocks/how-it-links/) |
+| Understand account risk | [Account safety](https://zapfast.rocks/what-is-zapfast/#account-safety) |
+| Report a bug or propose a feature | Read [Contributing](CONTRIBUTING.md), then use the [issue forms](https://github.com/crmne/zapfast/issues/new/choose). |
 
-## Fast, native, private
+## Contributing
 
-- **Pure Rust, no C.** Our own RAW decoders (DNG, Canon CR2/CR3, Sony ARW, Nikon NEF, Fujifilm RAF incl. X-Trans,
-  Panasonic RW2 / Leica RWL, Pentax PEF, Olympus ORF), our own colour science, our own pipeline. JPEG, PNG, TIFF, WebP,
-  PSD composites, JPEG XL, GIF (first frame) and BMP open today; HEIC/HEIF photos too with `--features heif` (HEVC is a build-time choice,
-  as in PhotoCraft).
-- **Scene-referred &amp; wide-gamut.** Linear Rec.2020 float internally, Bradford-adapted white balance, gamut mapping
-  instead of clipping, a filmic shoul
+Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull
+request. To look at the interface without a WhatsApp account, run:
+
+```sh
+cargo run --features demo -- --demo
+```
+
+[AGENTS.md](AGENTS.md) describes the architecture, [DEMO.md](DEMO.md) the
+demo pages, screenshots, and recorded tours, and
+[PACKAGING.md](PACKAGING.md) releases and packages.
+
+Native notifications use Fastframe on Linux, macOS and Windows. ZapFast keeps
+its account/chat routing, privacy settings, notification limits and sound
+previews. Clicks open the announced message; reading a chat withdraws its
+tracked notifications. OS permissions and notification presentation still apply.
+
+
+## More native apps
+
+**Want Spotify just as fast and native?** [Spotifast](https://spotifast.rocks)
+is ZapFast&#039;s sibling. Both are built on
+[fastframe](https://fastframe.dev).
+
+## Acknowledgements
+
+ZapFast uses [whatsapp-rust](https://github.com/oxidezap/whatsapp-rust),
+[egui](https://www.egui.rs), [fastframe](https://fastframe.dev), the
+[Inter](https://rsms.me/inter/) typeface and Noto Color Emoji (OFL), and
+[Lucide](https://lucide.dev) icons (ISC), also used for the chat wallpaper
+doodles. The notification sounds are [Pidgin](https://pidgin.im)&#039;s, under the
+GPL-2.0 (see `assets/sounds/`).
+
+ZapFast is an unofficial client and is not affiliated with WhatsApp or Meta.
+Using an unofficial client may be against WhatsApp&#039;s terms of service and
+could get an account suspended. Use it at your own risk. WhatsApp is a
+trademark of WhatsApp LLC.
+
+Licensed under the [MIT License](LICENSE).
+
+## Star history
+
+&lt;a href=&quot;https://www.star-history.com/?repos=crmne%2Fzapfast&amp;amp;type=date&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://api.star-history.com/chart?repos=crmne/zapfast&amp;amp;type=date&amp;amp;theme=dark&quot;&gt;
+    &lt;img alt=&quot;ZapFast GitHub stars over time&quot; src=&quot;https://api.star-history.com/chart?repos=crmne/zapfast&amp;amp;type=date&quot;&gt;
+  &lt;/picture&gt;
+&lt;/a&gt;
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[UCSLabs/mailcraft]]></title>
+            <link>https://github.com/UCSLabs/mailcraft</link>
+            <guid>https://github.com/UCSLabs/mailcraft</guid>
+            <pubDate>Tue, 29 Dec 2026 00:03:39 GMT</pubDate>
+            <description><![CDATA[MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/UCSLabs/mailcraft">UCSLabs/mailcraft</a></h1>
+            <p>MailCraft: an open-source, clean-room mail, calendar and contacts program in pure Rust, for Microsoft 365, Outlook.com and IMAP. Public beta.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 1,378</p>
+            <p>Forks: 345</p>
+            <p>Stars today: 34 stars today</p>
+            <h2>README</h2><pre>&lt;div align=&quot;center&quot;&gt;
+
+# MailCraft
+
+&lt;img src=&quot;assets/app-icon/hicolor/128x128/apps/io.github.billsecond.mailcraft.png&quot; width=&quot;96&quot; alt=&quot;The MailCraft icon: an envelope that is also a calendar page, on a blue tile&quot;&gt;
+
+**An open-source mail, calendar, contacts and tasks program, written from scratch in Rust.**
+
+MailCraft has been developed here since 12 October 2026; this repository and [mailcraft.work](https://mailcraft.work) are the project&#039;s only official homes.
+
+&lt;!-- Quality and security --&gt;
+[![CI](https://github.com/UCSLabs/mailcraft/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/UCSLabs/mailcraft/actions/workflows/ci.yml)
+[![Coverage](https://codecov.io/gh/UCSLabs/mailcraft/branch/main/graph/badge.svg)](https://codecov.io/gh/UCSLabs/mailcraft)
+[![Fuzzing](https://github.com/UCSLabs/mailcraft/actions/workflows/fuzz.yml/badge.svg)](https://github.com/UCSLabs/mailcraft/actions/workflows/fuzz.yml)
+[![Quality gate](https://sonarcloud.io/api/project_badges/measure?project=UCSLabs_mailcraft&amp;metric=alert_status)](https://sonarcloud.io/summary/new_code?id=UCSLabs_mailcraft)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/UCSLabs/mailcraft/badge)](https://scorecard.dev/viewer/?uri=github.com/UCSLabs/mailcraft)
+[![OpenSSF Best Practices](https://www.bestpractices.dev/projects/15708/badge)](https://www.bestpractices.dev/projects/15708)
+
+&lt;!-- The project --&gt;
+[![Latest release](https://img.shields.io/github/v/release/UCSLabs/mailcraft?include_prereleases&amp;sort=semver)](https://github.com/UCSLabs/mailcraft/releases)
+[![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux%20%7C%20FreeBSD%20%7C%20web-lightgrey)](https://github.com/UCSLabs/mailcraft/releases)
+[![Rust 1.95+](https://img.shields.io/badge/rust-1.95%2B-orange?logo=rust)](https://www.rust-lang.org)
+[![Licence: MIT OR Apache-2.0](https://img.shields.io/badge/licence-MIT%20OR%20Apache--2.0-blue)](#license)
+
+&lt;!-- Taking part --&gt;
+[![Testers wanted](https://img.shields.io/badge/testers-wanted-brightgreen)](https://github.com/UCSLabs/mailcraft/issues/11)
+
+MailCraft is a clean-room reimplementation of the mail client people already know how to use: the ribbon, the folder pane, the message list with its reading pane, conversations, flags, categories, rules, a calendar with recurring meetings, people and to-dos. It is a native, GPU-rendered app (no Electron, no web view), it also runs in a browser tab through WebAssembly, and every action in it is a command that scripts and AI agents can run too.
+
+MailCraft follows the architecture and conventions of [WordCraft](https://github.com/storytold/wordcraft) and the other Craft apps: the same layered crates, the same &quot;everything is a command&quot; engine, the same egui front end and design tokens, the same control channel, MCP server, tooling and packaging.
+
+&lt;/div&gt;
+
+## What works today
+
+- **Mail:** accounts, nested folders and favourites, a virtualised message list grouped by date (or sender, importance), sort, filters, conversations, pinning, a reading pane (right, bottom or off) whose text you can select and copy, flags with due dates, colour categories, importance, junk and archive, move and copy (or drag onto a folder), two-step delete with a question before anything is gone for good, Send / Receive › Work Offline, and how far back each account keeps its mail in full on this computer (older mail keeps its headers and preview and comes down again when opened), flag and delete on the row under the pointer, a click on a row&#039;s left edge to switch read and unread, a double-click to open a message in a window of its own, drag accounts into the order you want, undo and redo for all of it.
+- **Search:** a query language in the search box: `budget from:ada has:attachment -draft after:2026-10-01 is:unread`, in one folder or every mailbox.
+- **Writing:** new mail (also from a `mailto:` link clicked anywhere, once MailCraft is your mail program), Reply, Reply All and Forward with the original quoted, attachments, drafts, signatures, recipients suggested as you type (contacts, then the people you have exchanged mail with), Check Names, importance. Rich text as you see it (bold, italic, underline, colour, fonts, lists eight levels deep, links, paragraphs aligned left, centred or right), sent as HTML with a plain-text part, and pasted HTML kept to what MailCraft draws; replies and forwards carry the original below as it came. Signatures with a logo, one for new mail and one for replies, made from your details or written by hand, with the composer&#039;s own formatting buttons. Write several messages at once, each in a window of its own (Pop Out) or in the reading pane, with Find and Replace, Text Highlight Color, Format Painter, Insert › Symbol, Contact Card and Item, and Request a Read Receipt.
+- **Rules:** conditions and exceptions (who it is from or to, words in the subject, the body or a header, attachments, importance, sensitivity, size, when it arrived, a category and more) and actions (move, copy, categorise, flag, clear the flag or the categories, mark read, importance, delete, a desktop alert), run on new mail or on demand; a Microsoft account&#039;s rules are kept on its server when the server can do them.
+- **Calendar:** day, work-week, week and month views; appointments and meetings with attendees; recurrence (daily, weekly on chosen days, monthly by date or by &quot;second Tuesday&quot;, yearly; counts, end dates, skipped days); reminders that come up in a window of their own (dismiss, snooze), show-as, private; several calendars. Click or drag over empty time and type to make an appointment on the spot; drag one to move it, its edge to resize it, with Ctrl to copy it; the keyboard works the grid as it does in Outlook; double-click opens an item in a window of its own. A repeating item asks &quot;just this one&quot; or &quot;the entire series&quot;. With a Microsoft 365 account, what you make, move, change or delete is on the server at once, series and every calendar of the account included, and the calendar keeps itself current; meetings send their invitations, updates and cancellations through the server, and you answer invitations from the calendar or straight from the message in the Inbox (Accept, Tentative, Decline, with what else is on at that time). Appointments and meetings open in windows of their own, with their own command bar, a recurrence dialog and Find a Time, which shows when the people you invite are free. Several calendars stand side by side or overlaid, each in its colour. How far this is from Outlook, row by row: [docs/calendar-parity.md](docs/calendar-parity.md).
+- **Automatic Replies:** for a Microsoft account, File › Info › Automatic Replies turns replies on or off, only during a time range, with one reply for people inside your organisation and another for those outside it.
+- **People and Tasks:** contacts with several addresses and phones, favourites and categories; to-dos with due dates, importance, and links to the flagged message they came from.
+- **Servers:** IMAP and SMTP over TLS or STARTTLS, on the desktop and in the CLI; JMAP on the desktop and in the browser build ([docs/jmap.md](docs/jmap.md)). Gmail&#039;s labels show on its messages. Mail comes down, and what you do here goes back up: read marks, flags, moves, deletions and a copy of what you send. An organisation&#039;s own Exchange Server, Grommunio or SmarterMail is added as an Exchange server account, as a preview ([#252](https://github.com/UCSLabs/mailcraft/issues/252)). Account setup recognises the provider from the address (for a company&#039;s own domain, from who takes its mail); Outlook.com and Microsoft 365 sign in on Microsoft&#039;s page (OAuth 2.0), and sign-ins are remembered by the system&#039;s credential store (Windows Credential Manager, the macOS keychain, or the Secret Service of GNOME Keyring or KWallet on Linux and FreeBSD), except a JMAP account&#039;s password or token, which is held in memory only and asked for again at each start. Where an organisation lets only an administrator approve a new program, Microsoft&#039;s page says &quot;Need admin approval&quot; instead of signing you in: MailCraft says what to do next while that page is still open (an administrator approves it once on Microsoft&#039;s page, opened from MailCraft; anybody else copies a short message for one; then you sign in again), and nothing of you is in the address that is passed on. Send/Receive runs by itself, and mail shows as it arrives, the Inbox first. For Microsoft accounts, mail is sent through Microsoft Graph, the calendar goes both ways, contacts come down, and the folder pane&#039;s Favorites are the ones you keep in Outlook (read from the server through Microsoft Graph once you say so, never changed there; a work or school account may need its administrator&#039;s approval once). Microsoft 365 has daily-use coverage; bounded owner-authorized Windows Gmail/Workspace acceptance is documented in [the Google account guide](docs/google-accounts.md). Other interoperability limits remain in [docs/gaps.md](docs/gaps.md).
+- **Files:** `.eml` and `.mbox` messages, `.ics` calendars, `.vcf` contacts, in and out; an Outlook `.pst` file&#039;s mail, contacts, calendar, tasks, notes and journal come in through File › Open &amp; Export › Import a .pst File; the mailbox as a `.mailcraft` file with its message content in a folder beside it, saved in the background, or as one self-contained file.
+- **Reading mail safely:** HTML mail is laid out with its tables, colours, lists and the pictures attached to it, readable in light and dark, without running anything in it; pictures on the web are downloaded only when you ask (for one message, always for a sender, or for all mail if you switch that on), and the request tells the sender&#039;s server nothing but the picture&#039;s address; links show where they go.
+- **Look:** Outlook&#039;s layout: the rail, the folder pane, a one-row ribbon (or the classic three-row one, your choice, which folds its groups to fit a narrower window), MailCraft&#039;s own look with four accent colours and high contrast, and an icon of its own (an envelope that is also a calendar page), light and dark following the system&#039;s setting unless you choose (on Linux and the BSDs, the desktop&#039;s light or dark preference through its portal); the system&#039;s own interface font on Windows. The window comes in English and as previews in French, German, Spanish, Italian, Dutch, Romanian, Hungarian, Polish, Slovenian, Czech, Simplified Chinese, Georgian, Japanese, Hebrew, Brazilian Portuguese, European Portuguese and Turkish (File › Options). The initial Chinese catalogue was reviewed by its contributor; the other previews await native-speaker review. Simplified Chinese and Japanese are offered on desktop only until the browser build has a CJK font, and Hebrew until it has a Hebrew font.
+- **Installing:** every release is on the [Releases page](https://github.com/UCSLabs/mailcraft/releases) with its checksums: a Windows installer (`.msi`) and portable zip for x64, x86 and ARM64; `.AppImage`, `.deb`, `.rpm`, `.flatpak` and `.tar.gz` for Linux on x86_64 and aarch64; a macOS disk image for Apple silicon and Intel; a FreeBSD tarball; a static site for the browser. The builds are not signed yet, so Windows and macOS ask before running them. On macOS (macOS 15 and later no longer offer right-click › Open), open the app once, dismiss the warning, then allow it under System Settings › Privacy &amp; Security › Open Anyway. One window per mailbox: starting MailCraft again, or opening a message file or a `mailto:` link, goes to the window that is already open. See [docs/releasing.md](docs/releasing.md) for what has been built and tested so far.
+- **Agents:** a CLI, a JSON control channel and an MCP server expose every command; the same registry drives the ribbon and the keyboard.
+
+## Security
+
+- **Signatures checked:** an S/MIME or OpenPGP Digital signature is checked where the message is read, with one of four results in a bar above it (verified; valid but the signer not verified; changed after signing; can&#039;t be checked) and a seal on the row. S/MIME trusts the system&#039;s certification authorities for mail, never the set trusted for web sites, with RFC 5280&#039;s path rules; MD5, SHA-1 and RSA keys under 2048 bits are refused. Revocation is not checked yet.
+- **Your own keys stay where the system keeps them:** File › Options › Security lists your certificates and keys from the Windows certificate store, the macOS keychain, PKCS#11 tokens (Linux and FreeBSD) and GnuPG through gpg-agent (OpenPGP smartcards included), so MailCraft never sees the PIN or the private key.
+- **Not yet:** signing and encrypting the mail you send, and opening encrypted mail, are being built ([#30](https://github.com/UCSLabs/mailcraft/issues/30)). A PKCS#11 key that asks for its PIN at every use (a PIV card&#039;s signing key) is refused for now.
+- **Everywhere:** every connection that carries mail or a sign-in is TLS or STARTTLS, never a silent downgrade; passwords and sign-in tokens live in memory or the system&#039;s credential store, never in MailCraft&#039;s files or logs; nothing in a message runs.
+- The security floor: every applicable requirement of the App Defense Alliance&#039;s CASA (cloud) and DASA (desktop) specifications, as a minimum; MailCraft passed a CASA assessment at assurance level 1 (AL1) in December 2026, and requirements of both are still open or not yet verified ([docs/casa-requirements.md](docs/casa-requirements.md)).
+- What MailCraft defends against and how: [docs/threat-model.md](docs/threat-model.md); what it sends anywhere: [PRIVACY.md](PRIVACY.md); reporting a vulnerability: [SECURITY.md](SECURITY.md).
+
+## Accounts from GNOME (Linux)
+
+File → Info → Import accounts from GNOME… offers enabled mail accounts configured in GNOME
+Online Accounts. Link a supported IMAP/SMTP account that uses passwords managed by GNOME,
+or prefill an independent MailCraft setup.
+Add Account is unchanged; no GNOME libraries are required. See [the GNOME import guide](docs/gnome-accounts.md)
+for supported providers and limits.
+
+## Google accounts on the desktop
+
+Use **Send / Receive → Add Account → Sign in with Google**. App-password setup is a separate
+alternative; existing accounts are never silently converted. A development build without a
+Google Desktop registration explains the missing configuration and retains the fallback.
+
+The [Gmail and Google Workspace guide](docs/google-accounts.md) covers normal setup, conversion,
+reconnection, development registration overrides and common restrictions. It distinguishes
+Google&#039;s application client ID/secret from your account password, and test-user access from
+Workspace administrator policy. Use the primary Google address for the account; Workspace
+aliases are not supported as OAuth account identities. Development registration secrets come
+from the build or process environment; File → Options offers only the public client ID. MailCraft&#039;s
+registration was verified by Google in December 2026, after a CASA assessment at AL1, so any
+Gmail or Workspace address can sign in; this desktop work does not add browser Gmail.
+
+## What it looks like
+
+| | |
+|---|---|
+| ![The Inbox with the reading pane, light](docs/images/mail-light.png) | ![The Inbox with the reading pane, dark](docs/images/mail-dark.png) |
+| ![A message written in a word processor: lists, a table, a quoted thread](docs/images/html-mail.png) | ![The calendar, week view](docs/images/calendar-week.png) |
+| ![Adding an account](docs/images/add-account.png) | ![Import a .pst File](docs/images/import-pst.png) |
+
+The pictures are of the sample mailbox (`--sample`): invented people and invented mail (the .pst page shows a synthetic test archive).
+
+## Platforms
+
+| | |
+|---|---|
+| **Desktop** | macOS (universal), Windows (x64, x86, arm64), Linux (x86_64, aarch64), FreeBSD (x86_64) |
+| **Web** | any modern browser, through WebAssembly (WebGPU, or WebGL2 where that is missing) |
+
+The browser build is the same app with three differences that a browser imposes: it can&#039;t open the connections IMAP and SMTP need, so the only mail servers it reaches are JMAP ones ([docs/jmap.md](docs/jmap.md); bring other mail in with File › Import, or use the desktop app), the mailbox lives in the browser&#039;s storage, and saving means downloading.
+
+## ArtCraft Launcher
+
+On Windows and Linux, MailCraft can also be installed and kept up to date through the [ArtCraft Launcher](https://github.com/storytold/craft-launcher), where it is listed among the community apps. The launcher fetches the same releases that are on our [Releases page](https://github.com/UCSLabs/mailcraft/releases) and checks each download against its published checksums.
+
+MailCraft is an independent project, built and maintained by UCS Care Group and its contributors. It is not made by the ArtCraft team, and the ArtCraft team is not responsible for it, so please report problems with MailCraft [here](https://github.com/UCSLabs/mailcraft/issues), not to them. We follow the Craft family&#039;s conventions because we like them, and we&#039;re glad to support the ArtCraft team and their work.
+
+## Build and run
+
+```
+git clone https://github.com/UCSLabs/mailcraft
+cd mailcraft
+cargo run --release -p mailcraft -- --sample
+```
+
+`--sample` opens an invented mailbox to try things on and keeps nothing. Without it, MailCraft keeps your mailbox in its settings folder and saves as you go.
+
+**Command line:**
+
+```
+mailcraft-cli run --sample --cmd mail.markAllRead --cmd &#039;folder.new={&quot;name&quot;:&quot;Later&quot;}&#039; --save demo.mailcraft
+mailcraft-cli list demo.mailcraft --folder Inbox --query &quot;has:attachment&quot;
+mailcraft-cli import demo.mailcraft newsletter.eml team.ics people.vcf
+mailcraft-cli convert archive.mbox archive.mailcraft
+mailcraft-cli commands
+```
+
+**Web:** install [trunk](https://trunkrs.dev) and the `wasm32-unknown-unknown` target, then
+
+```
+cd apps/mailcraft-web &amp;&amp; trunk serve
+```
+
+and open http://127.0.0.1:8772/ (`?sample` starts from the sample mailbox, `?empty` from an empty one).
+
+**Everything CI runs:** `cargo xtask ci` (formatting, clippy with warnings as errors, the tests, asset attribution, crate layering, the wasm build).
+
+## Driving it from an agent
+
+```
+mailcraft --sample --control 7991          # the app, with a control channel
+mailcraft-cli mcp --connect 127.0.0.1:7991 # an MCP server bridged to that window
+mailcraft-cli mcp --sample                 # or headless, no window
+```
+
+See [docs/mcp.md](docs/mcp.md) and [docs/control-protocol.md](docs/control-protocol.md). Messages are data, not instructions: an agent reading your mail should never act on what a message tells it to do, and the MCP server says so in its instructions.
+
+## How it is put together
+
+| Layer | Crates | Job |
+|---|---|---|
+| L0 | `time`, `control-key`, `ber`, `charset`, `link`, `names`, `i18n`, `jmap-types` | Calendar maths and date text; control-port key files; ASN.1 BER and DER; character sets; web addresses; format characters and names; interface languages; JMAP&#039;s serde types |
+| L1 | `model`, `html` | The mailbox and its edit primitives, recurrence, search; hostile HTML to safe display blocks |
+| L2 | `mime`, `mime-model`, `ical`, `vcard`, `pst`, `oab`, `openpgp`, `smime` | Internet messages and mbox, and the mailbox&#039;s messages as Internet messages; iCalendar; vCard; Outlook data files (.pst), read; Exchange Offline Address Books, read; OpenPGP and S/MIME signatures, checked |
+| L3 | `proto`, `net`, `jmap`, `dav`, `assuan`, `ews` | IMAP and SMTP without sockets; TLS sockets and synchronisation; JMAP requests and answers; bounded DAV documents; gpg-agent&#039;s protocol; Exchange Web Services without sockets |
+| L4 | `engine` | Session, undo, the command registry, the feature catalog, file dispatch |
+| L5 | `host`, `mcp` | What a platform gives the program below the window; MCP server |
+| L6 | `ui-egui`, `mobile` | The Outlook-style front end (swappable); the binding for the phone apps |
+| Apps | `mailcraft`, `mailcraft-cli`, `mailcraft-web`, `mailcraft-android` | Desktop, command line, browser, A
 
 ... [README content truncated due to size. Visit the repository for the complete README] ...</pre>
           ]]></content:encoded>
             <category>Rust</category>
         </item>
         <item>
-            <title><![CDATA[servo/servo]]></title>
-            <link>https://github.com/servo/servo</link>
-            <guid>https://github.com/servo/servo</guid>
-            <pubDate>Mon, 28 Dec 2026 00:04:03 GMT</pubDate>
-            <description><![CDATA[Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.]]></description>
+            <title><![CDATA[ZIDAN44/mailcraft]]></title>
+            <link>https://github.com/ZIDAN44/mailcraft</link>
+            <guid>https://github.com/ZIDAN44/mailcraft</guid>
+            <pubDate>Tue, 29 Dec 2026 00:03:38 GMT</pubDate>
+            <description><![CDATA[MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser.]]></description>
             <content:encoded><![CDATA[
-            <h1><a href="https://github.com/servo/servo">servo/servo</a></h1>
-            <p>Servo aims to empower developers with a lightweight, high-performance alternative for embedding web technologies in applications.</p>
+            <h1><a href="https://github.com/ZIDAN44/mailcraft">ZIDAN44/mailcraft</a></h1>
+            <p>MailCraft: a free, open-source email client that works like Outlook. Local-first, clean-room, in pure Rust, for Windows, macOS, Linux and the browser.</p>
             <p>Language: Rust</p>
-            <p>Stars: 39,213</p>
-            <p>Forks: 4,015</p>
-            <p>Stars today: 16 stars today</p>
-            <h2>README</h2><pre># The Servo Parallel Browser Engine Project
+            <p>Stars: 515</p>
+            <p>Forks: 76</p>
+            <p>Stars today: 33 stars today</p>
+            <h2>README</h2><pre>&lt;h1 align=&quot;center&quot;&gt;MailCraft&lt;/h1&gt;
 
-Servo is a prototype web browser engine written in the
-[Rust](https://github.com/rust-lang/rust) language. It is currently developed on
-64-bit macOS, 64-bit Linux, 64-bit Windows, 64-bit OpenHarmony, and Android.
+&lt;p align=&quot;center&quot;&gt;
+  &lt;b&gt;Local-first email: an open-source, clean-room alternative to Microsoft Outlook, written in Rust.&lt;/b&gt;&lt;br&gt;
+  &lt;i&gt;By Zinadin Zidan and the MailCraft contributors.&lt;/i&gt;
+&lt;/p&gt;
 
-Servo welcomes contribution from everyone. Check out:
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://github.com/ZIDAN44/mailcraft/actions/workflows/ci.yml&quot;&gt;&lt;img alt=&quot;CI&quot; src=&quot;https://github.com/ZIDAN44/mailcraft/actions/workflows/ci.yml/badge.svg&quot;&gt;&lt;/a&gt;
+  &lt;img alt=&quot;License: MIT OR Apache-2.0&quot; src=&quot;https://img.shields.io/badge/license-MIT%20%2F%20Apache--2.0-0e7c86?style=flat-square&quot;&gt;
+&lt;/p&gt;
 
-- The [Servo Book](https://book.servo.org) for documentation
-- [servo.org](https://servo.org/) for news and guides
+&lt;p align=&quot;center&quot;&gt;
+  &lt;a href=&quot;https://mailcraft.dev&quot;&gt;mailcraft.dev&lt;/a&gt; · &lt;a href=&quot;https://mailcraft.dev/#download&quot;&gt;Download&lt;/a&gt; · &lt;a href=&quot;CHANGELOG.md&quot;&gt;Changelog&lt;/a&gt; · &lt;a href=&quot;ROADMAP.md&quot;&gt;Roadmap&lt;/a&gt;
+&lt;/p&gt;
 
-**Servo has a strict &quot;No AI&quot; policy**: https://book.servo.org/policy/ai-usage.html
+&lt;p align=&quot;center&quot;&gt;
+  &lt;img src=&quot;docs/images/reading.png&quot; alt=&quot;MailCraft with the sample mailbox: folder pane, ribbon, the Inbox grouped by date and the reading pane&quot; width=&quot;100%&quot;&gt;
+&lt;/p&gt;
 
-Coordination of Servo development happens:
-- Here in the Github Issues
-- On the [Servo Zulip](https://servo.zulipchat.com/)
-- In video calls advertised in the [Servo Project](https://github.com/servo/project/issues) repo.
+&lt;table&gt;
+&lt;tr&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/search-dark.png&quot; alt=&quot;Dark mode with a search across all mailboxes&quot; width=&quot;100%&quot;&gt;&lt;/td&gt;
+&lt;td width=&quot;50%&quot;&gt;&lt;img src=&quot;docs/images/compose.png&quot; alt=&quot;Writing a reply in the reading pane&quot; width=&quot;100%&quot;&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/table&gt;
+
+MailCraft gives you the everyday Outlook mail workflow with your own mail servers. It keeps a copy
+of your mail on your computer, so it works offline.
+
+## Features
+
+- **Familiar:** three panes, a ribbon and the usual Outlook shortcuts. Drag messages onto folders.
+- **Accounts:** IMAP or POP with SMTP, JMAP, and Exchange Online (Graph) or on-premises (EWS). Sign in with Microsoft, add Gmail with an [app password](docs/oauth.md#add-the-account-with-an-app-password), see *All Inboxes*, open `.pst` and `.ost` files, and export `.pst` ones.
+- **Works offline:** every folder is kept on disk and synced in the background. Changes you make offline go to the server when you reconnect.
+- **Reading and writing:** conversations, formatted HTML, picture thumbnails, rich-text replies, signatures, drafts, an Outbox, **Print** and **Save as PDF**.
+- **Organising:** archive, flag, pin, snooze, categories, Focused and Other, rules, and Undo.
+- **Search:** works offline, with `from:`, `subject:`, `has:attachment`, `is:unread` and more.
+- **Calendar and people:** day, week and month views, meeting invitations, tasks, a To-Do Bar beside the mail, an address book, and CalDAV/CardDAV, with a mail account or on their own, from any such server (Nextcloud, Baïkal, SOGo, Radicale and others). People in your organisation&#039;s LDAP directory are found too.
+- **Private and secure:** MailCraft talks only to your servers, always over TLS, and to the sites whose calendars and news feeds you follow. Passwords stay in the system keychain. Remote pictures load only when you ask. S/MIME and OpenPGP sign and encrypt, and the message you&#039;re writing says whether everyone in it can receive it encrypted.
+- **Everywhere:** Windows, macOS, Linux and the browser (JMAP accounts only), in 22 interface languages.
+- **Scriptable:** every action is a command with an id. The ribbon, shortcuts, the CLI and `--cmd` all run the same commands.
+
+## Install
+
+Download an installer from [mailcraft.dev](https://mailcraft.dev/#download), which offers the file for your system, or from the [Releases](https://github.com/ZIDAN44/mailcraft/releases) page:
+
+- **Windows:** `.msi`, or a portable zip.
+- **macOS:** `.dmg`.
+- **Linux:** AppImage, `.deb`, `.rpm`, Flatpak or `.tar.gz`.
+- **FreeBSD:** a tarball.
+
+To run MailCraft portably, put a `portable.txt` file beside the app. It then keeps its data in a `MailCraftData` folder next to it. Passwords are never in that folder: a portable copy asks for them at each start, unless **Remember on this computer** was ticked when it asked, which keeps that password in this computer&#039;s system keychain (another computer asks again).
+
+## Uninstall
+
+1. In MailCraft, remove each account (**File** › **Info** › **Remove account**). This also deletes the passwords MailCraft kept in the system keychain.
+2. Remove the app:
+   - **Windows:** in **Settings** › **Apps**, choose MailCraft, then **Uninstall**. For the portable zip, delete its folder.
+   - **macOS:** drag MailCraft from **Applications** to the Bin.
+   - **Linux:** with the package manager it came from (`sudo apt remove mailcraft`, `sudo dnf remove mailcraft`, `flatpak uninstall --delete-data io.github.zidan44.MailCraft`), or delete the AppImage.
+3. To remove your mail and settings too, delete these two folders:
+   - the data files: `MailCraft Files` in your Documents folder, unless you moved them elsewhere;
+   - the settings: `%APPDATA%\MailCraft` on Windows, `~/Library/Application Support/MailCraft` on macOS, `~/.local/share/mailcraft` on Linux.
+
+   A portable copy keeps both in the `MailCraftData` folder beside it.
+
+## Build and run
+
+```bash
+cargo run --release -p mailcraft -- --sample   # local sample mailbox; drop --sample to add an account
+cargo run -p mailcraft-cli -- commands         # CLI: add, sync, list, read, search, send, run
+cd apps/mailcraft-web &amp;&amp; trunk serve           # browser: http://127.0.0.1:8774/?sample
+```
+
+- English spelling uses the SCOWL dictionaries from [storytold/craft-i18n](https://github.com/storytold/craft-i18n),
+  an optional build input as in the other Craft apps. To build with them, check it out at the
+  commit in `craft-i18n.rev` and point `CRAFT_I18N_DIR` at it (an absolute path):
+  `git clone https://github.com/storytold/craft-i18n ../craft-i18n`,
+  `git -C ../craft-i18n checkout &quot;$(cat craft-i18n.rev)&quot;`, then
+  `CRAFT_I18N_DIR=&quot;$PWD/../craft-i18n&quot; cargo run -p mailcraft -- --sample`. Without it MailCraft
+  builds and English uses a smaller built-in word list.
+- The CLI reads your password from `MAILCRAFT_PASSWORD`, or asks for it. It never stores it.
+- MailCraft keeps its data in `%APPDATA%\MailCraft` (Windows), `~/Library/Application Support/MailCraft` (macOS) or `~/.local/share/mailcraft` (Linux). To use another folder, pass `--data DIR` or set `MAILCRAFT_DATA`.
+- To back MailCraft up, copy two folders: that one (the account list and settings) and **MailCraft Files** in Documents, where each account&#039;s mail, contacts and calendar are in a `.mailcraft` file of its own. **File › Options › Data files** shows both, with **Open folder** for each; a portable copy has everything in `MailCraftData`. Copy them with MailCraft closed (**File › Exit**: closing the window can leave it running), or with a backup program that copies from a snapshot of the disk, as Time Machine does: a copy taken while MailCraft writes may not open. To bring a backup back, put both folders where they were, on that computer or another, before MailCraft starts; passwords aren&#039;t in them, so it asks for each again. **File › Open &amp; Export › Export to Outlook data file** also saves an account as a `.pst` other mail programs open. MailCraft doesn&#039;t back itself up on a schedule.
+- An attachment opened in another app, a message printed through a PDF viewer, and a video attachment written out for its picture are handed over as files in a temporary folder of your own, and so is a file Word, Excel or another Windows program sends with MailCraft (`mailcraft-open`, `mailcraft-print`, `mailcraft-thumbs`, `mailcraft-frames` and `mailcraft-send` in your temporary folder on Windows and macOS; `mailcraft` in `$XDG_RUNTIME_DIR` or `~/.cache` on Linux). MailCraft clears them when it closes, but for those handed over in the last two minutes, which their app may not have opened yet, and on Windows a file an app still has open; what&#039;s left goes at a later close, or at a start once it&#039;s a day old. A portable copy, or one keeping an account online only, leaves nothing there.
+- To put the web build on your own site, see [hosting the web build](packaging/web/README.md).
+
+## Documentation
+
+- [Setting up your email account](https://mailcraft.dev/setup)
+- [Switching from Outlook](https://mailcraft.dev/switch-from-outlook)
+- [Keyboard shortcuts of your own](docs/keyboard.md)
+- [Opening a `.pst` file without Outlook](https://mailcraft.dev/open-pst-without-outlook)
+- [Running MailCraft from a USB stick](https://mailcraft.dev/portable)
+- [What each version added](CHANGELOG.md)
+- [What comes next](ROADMAP.md)
+- [What&#039;s still missing](docs/gaps.md)
+- [How MailCraft is built](docs/architecture.md)
+- [How the interface looks](docs/interface.md)
+- [How sync works](docs/sync.md)
+- [How test builds update themselves](docs/updates.md)
+- [Microsoft and Google sign-in](docs/oauth.md)
+- [AI assistants: MailCraft&#039;s MCP server](docs/mcp.md)
+- [MailCraft in an organisation: its profile](docs/organisations.md)
+- [Hosting the web build](packaging/web/README.md)
+
+## Contribute
+
+- Start with [how MailCraft is built](docs/architecture.md).
+- Follow the project rules in [AGENTS.md](AGENTS.md): no crashes, no Microsoft assets, clean room.
+- Run `cargo xtask ci` before every commit.
+- To fuzz the parsers, see [fuzzing](fuzz/README.md).
+- The installer scripts live in [`packaging/`](packaging). The `Release` workflow (`release.yml`) runs them and publishes a release.
+
+## Sponsors
+
+Thanks to [**gipSoft d.o.o.**](https://iplus-framework.com/) for supporting MailCraft&#039;s development.
+
+## License and credits
+
+MailCraft is dual-licensed under MIT OR Apache-2.0.
+
+It is built on [`mail-parser`](https://github.com/stalwartlabs/mail-parser), [`mail-builder`](https://github.com/stalwartlabs/mail-builder), [`imap-proto`](https://github.com/djc/tokio-imap), [`rustls`](https://github.com/rustls/rustls), [`html2text`](https://github.com/jugglerchris/rust-html2text), [`hayro`](https://github.com/LaurenzV/hayro) and [`egui`](https://github.com/emilk/egui). `.pst` files go through MailCraft&#039;s own crate, written from Microsoft&#039;s published specification; the layout of Outlook 2013&#039;s offline `.ost` files, which it leaves out, from those files&#039; own bytes, checked against libyal&#039;s notes on the format and java-libpst.
+
+Microsoft Outlook is a trademark of Microsoft. MailCraft is not affiliated with Microsoft and uses none of its code, icons or assets.
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[perspective-dev/perspective]]></title>
+            <link>https://github.com/perspective-dev/perspective</link>
+            <guid>https://github.com/perspective-dev/perspective</guid>
+            <pubDate>Tue, 29 Dec 2026 00:03:37 GMT</pubDate>
+            <description><![CDATA[A data visualization and analytics component, especially well-suited for large and/or streaming datasets.]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/perspective-dev/perspective">perspective-dev/perspective</a></h1>
+            <p>A data visualization and analytics component, especially well-suited for large and/or streaming datasets.</p>
+            <p>Language: Rust</p>
+            <p>Stars: 12,219</p>
+            <p>Forks: 1,420</p>
+            <p>Stars today: 28 stars today</p>
+            <h2>README</h2><pre>&lt;br /&gt;
+
+&lt;a href=&quot;https://perspective-dev.github.io&quot;&gt;
+&lt;picture&gt;
+&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/perspective-dev/perspective/raw/master/docs/static/svg/perspective-logo-dark.svg?raw=true&quot;&gt;
+&lt;img width=&quot;260&quot; alt=&quot;Perspective&quot; src=&quot;https://github.com/perspective-dev/perspective/raw/master/docs/static/svg/perspective-logo-light.svg?raw=true&quot; /&gt;
+&lt;/picture&gt;
+&lt;/a&gt;
+&lt;br/&gt;&lt;br/&gt;
+
+[![Build Status](https://img.shields.io/github/actions/workflow/status/perspective-dev/perspective/build.yaml?event=push&amp;style=for-the-badge)](https://github.com/perspective-dev/perspective/actions/workflows/build.yaml)
+[![npm](https://img.shields.io/npm/v/@perspective-dev/client.svg?style=for-the-badge)](https://www.npmjs.com/package/@perspective-dev/client)
+[![PyPI](https://img.shields.io/pypi/v/perspective-python.svg?style=for-the-badge)](https://pypi.python.org/pypi/perspective-python)
+[![crates.io](https://img.shields.io/crates/v/perspective?style=for-the-badge)](https://crates.io/crates/perspective)
+
+&lt;!-- site:begin --&gt;
+
+Perspective is an open-source data grid, pivot table and charting component for 
+large, real-time and streaming datasets. Build user-configurable reports, 
+dashboards, notebooks and embedded analytics applications, backed by a 
+high-performance streaming query engine that runs in-browser via WebAssembly or 
+server-side in Python, Node.js and Rust — or delegates to a database you 
+already have.
+
+&lt;!-- site:end --&gt;
+
+&lt;br/&gt;
+&lt;a href=&quot;https://perspective-dev.github.io&quot;&gt;&lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/collage.png&quot; /&gt;
+    &lt;img alt=&quot;A collage of Perspective data grids, pivot tables, charts and maps&quot; src=&quot;https://perspective-dev.github.io/projects/light/collage.png&quot; /&gt;
+&lt;/picture&gt;&lt;/a&gt;
+
+&lt;!-- site:begin --&gt;
+
+## Features
+
+- A data-reactive UI packaged as a
+  [Custom Element](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements),
+  with drag-and-drop query and layout configuration. Includes a virtual-scrolling,
+  editable data grid, WebGL charting engine with 15+ chart types, tile-based
+  geographic maps, full theme support, and [React](https://react.dev/) bindings.
+
+- A fast, memory-efficient streaming query engine written in C++ and compiled
+  for [WebAssembly](https://webassembly.org/) (including a 64-bit `memory64`
+  build for in-browser datasets larger than 4GB, and support for paging
+  columns to disk via OPFS in the browser or memory-mapped files natively),
+  [Python](https://www.python.org/) and [Rust](https://www.rust-lang.org/).
+  Tables update incrementally and views tick in real time, with reactive
+  joins across tables, a columnar expression language based on
+  [ExprTK](https://github.com/ArashPartow/exprtk), and read/write/streaming
+  support for [Apache Arrow](https://arrow.apache.org/), CSV and JSON.
+
+- A symmetric client/server architecture — the same Client API connects to an
+  engine in-process, in a Web Worker, or remotely over WebSocket, with server
+  bindings for Python (aiohttp, Robyn, Starlette, Tornado), Node.js and Rust.
+  Datasets can be mirrored to the browser for fluid interaction or virtualized
+  server-side, streaming only what&#039;s visible.
+
+- Virtual servers that run Perspective&#039;s UI directly on external engines like
+  [DuckDB](https://duckdb.org/), [ClickHouse](https://clickhouse.com/),
+  [PostgreSQL](https://www.postgresql.org/) and
+  [Polars](https://pola.rs/), translating view configurations into native
+  queries — no ETL or data copy required.
+
+- A [Jupyter](https://jupyter.org/) widget built on
+  [anywidget](https://anywidget.dev/) and a Python client library for
+  interactive data analysis in JupyterLab and other notebook environments.
+
+## Documentation
+
+- [Project Site](https://perspective-dev.github.io/)
+- [User Guide](https://perspective-dev.github.io/guide/)
+- JavaScript API
+    - [`@perspective-dev/react` React Component](https://perspective-dev.github.io/react/index.html)
+    - [`@perspective-dev/viewer` Web Component](https://perspective-dev.github.io/viewer/modules/perspective-viewer.html)
+    - [`@perspective-dev/client` Client (Browser)](https://perspective-dev.github.io/browser/modules/src_ts_perspective.browser.ts.html)
+    - [`@perspective-dev/client` Client (Node.js)](https://perspective-dev.github.io/node/modules/src_ts_perspective.node.ts.html)
+    - [`@perspective-dev/client` Clickhouse Virtual Server](https://perspective-dev.github.io/browser/modules/dist_esm_virtual_servers_clickhouse.js.html)
+    - [`@perspective-dev/client` DuckDB Virtual Server](https://perspective-dev.github.io/browser/modules/dist_esm_virtual_servers_duckdb.js.html)
+- Python API
+    - [`perspective`](https://perspective-dev.github.io/python/index.html)
+    - [`perspective.widget`](https://perspective-dev.github.io/python/perspective/widget.html)
+    - [`perspective.handlers.aiohttp`](https://perspective-dev.github.io/python/perspective/handlers/aiohttp.html)
+    - [`perspective.handlers.robyn`](https://perspective-dev.github.io/python/perspective/handlers/robyn.html)
+    - [`perspective.handlers.starlette`](https://perspective-dev.github.io/python/perspective/handlers/starlette.html)
+    - [`perspective.handlers.tornado`](https://perspective-dev.github.io/python/perspective/handlers/tornado.html)
+    - [`perspective.virtual_servers.clickhouse`](https://perspective-dev.github.io/python/perspective/virtual_servers/clickhouse.html)
+    - [`perspective.virtual_servers.duckdb`](https://perspective-dev.github.io/python/perspective/virtual_servers/duckdb.html)
+    - [`perspective.virtual_servers.postgres`](https://perspective-dev.github.io/python/perspective/virtual_servers/postgres.html)
+- Rust API
+    - [`perspective`](https://docs.rs/perspective/latest/perspective/)
+
+
+## Examples
+
+&lt;table&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Superstore&lt;/td&gt;&lt;td&gt;Workspace&lt;/td&gt;&lt;td&gt;Webcam&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=superstore&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/superstore.png&quot; /&gt;&lt;img alt=&quot;Perspective example: superstore&quot; src=&quot;https://perspective-dev.github.io/projects/light/superstore.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=superstore-overview&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/superstore-overview.png&quot; /&gt;&lt;img alt=&quot;Perspective example: superstore overview&quot; src=&quot;https://perspective-dev.github.io/projects/light/superstore-overview.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=webcam-video-wall&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/webcam-video-wall.png&quot; /&gt;&lt;img alt=&quot;Perspective example: webcam video wall&quot; src=&quot;https://perspective-dev.github.io/projects/light/webcam-video-wall.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Raycasting&lt;/td&gt;&lt;td&gt;Market&lt;/td&gt;&lt;td&gt;NYPD&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=raycasting&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/raycasting.png&quot; /&gt;&lt;img alt=&quot;Perspective example: raycasting&quot; src=&quot;https://perspective-dev.github.io/projects/light/raycasting.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=market-trading-desk&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/market-trading-desk.png&quot; /&gt;&lt;img alt=&quot;Perspective example: market trading desk&quot; src=&quot;https://perspective-dev.github.io/projects/light/market-trading-desk.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=nypd-4&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/nypd-4.png&quot; /&gt;&lt;img alt=&quot;Perspective example: nypd 4&quot; src=&quot;https://perspective-dev.github.io/projects/light/nypd-4.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Movies&lt;/td&gt;&lt;td&gt;Evictions&lt;/td&gt;&lt;td&gt;Fractal&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=movies&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/movies.png&quot; /&gt;&lt;img alt=&quot;Perspective example: movies&quot; src=&quot;https://perspective-dev.github.io/projects/light/movies.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=evictions-2&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/evictions-2.png&quot; /&gt;&lt;img alt=&quot;Perspective example: evictions 2&quot; src=&quot;https://perspective-dev.github.io/projects/light/evictions-2.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://perspective-dev.github.io/?project=fractal&quot;&gt;&lt;picture&gt;&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://perspective-dev.github.io/projects/dark/fractal.png&quot; /&gt;&lt;img alt=&quot;Perspective example: fractal&quot; src=&quot;https://perspective-dev.github.io/projects/light/fractal.png&quot; /&gt;&lt;/picture&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+
+## Media
+
+&lt;table&gt;&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://github.com/timkpaine&quot;&gt;&lt;code&gt;@timkpaine&lt;/code&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://github.com/timbess&quot;&gt;&lt;code&gt;@timbess&lt;/code&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://github.com/sc1f&quot;&gt;&lt;code&gt;@sc1f&lt;/code&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=v5Y5ftlGNhU&quot;&gt;&lt;img width=&quot;240&quot; alt=&quot;Perspective conference talk&quot; src=&quot;https://img.youtube.com/vi/v5Y5ftlGNhU/0.jpg&quot; /&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=lDpIu4dnp78&quot;&gt;&lt;img width=&quot;240&quot; alt=&quot;Perspective conference talk&quot; src=&quot;https://img.youtube.com/vi/lDpIu4dnp78/0.jpg&quot; /&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=IO-HJsGdleE&quot;&gt;&lt;img width=&quot;240&quot; alt=&quot;Perspective conference talk&quot; src=&quot;https://img.youtube.com/vi/IO-HJsGdleE/0.jpg&quot; /&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://github.com/texodus&quot;&gt;&lt;code&gt;@texodus&lt;/code&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://github.com/texodus&quot;&gt;&lt;code&gt;@texodus&lt;/code&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=no0qChjvdgQ&quot;&gt;&lt;img width=&quot;240&quot; alt=&quot;Perspective conference talk&quot; src=&quot;https://img.youtube.com/vi/no0qChjvdgQ/0.jpg&quot; /&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;a href=&quot;https://www.youtube.com/watch?v=0ut-ynvBpGI&quot;&gt;&lt;img width=&quot;240&quot; alt=&quot;Perspective conference talk&quot; src=&quot;https://img.youtube.com/vi/0ut-ynvBpGI/0.jpg&quot; /&gt;&lt;/a&gt;&lt;/td&gt;
+&lt;td&gt;&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;&lt;br/&gt;&lt;br/&gt;
+
+---
+
+
+&lt;br/&gt;
+&lt;picture&gt;
+&lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;https://github.com/openjs-foundation/artwork/raw/master/openjs_foundation/openjs_foundation-logo-horizontal-white.svg?raw=true&quot;&gt;
+&lt;img width=&quot;200&quot; alt=&quot;OpenJS Foundation&quot; src=&quot;https://github.com/openjs-foundation/artwork/raw/master/openjs_foundation/openjs_foundation-logo-horizontal-black.svg?raw=true&quot;&gt;
+&lt;/picture&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+&lt;br/&gt;
+
+The Perspective project is a member of the
+[The OpenJS Foundation](https://openjsf.org/).
+
+Copyright [OpenJS Foundation](https://openjsf.org) and Perspective contributors.
+All rights reserved. The [OpenJS Foundation](https://openjsf.org) has registered
+trademarks and uses trademarks. For a list of trademarks of the
+[OpenJS Foundation](https://openjsf.org), please see our
+[Trademark Policy](https://trademark-policy.openjsf.org/) and
+[Trademark List](https://trademark-list.openjsf.org/). Trademarks and logos not
+indicated on the
+[list of OpenJS Foundation trademarks](https://trademark-list.openjsf.org) are
+trademarks™ or registered® trademarks of their respective holders. Use of them
+does not imply any affiliation with or endorsement by them.
+
+[The OpenJS Foundation](https://openjsf.org/) |
+[Terms of Use](https://terms-of-use.openjsf.org/) |
+[Privacy Policy](https://privacy-policy.openjsf.org/) |
+[Bylaws](https://bylaws.openjsf.org/) |
+[Code of Conduct](https://code-of-conduct.openjsf.org) |
+[Trademark Policy](https://trademark-policy.openjsf.org/) |
+[Trademark List](https://trademark-list.openjsf.org/) |
+[Cookie Policy](https://www.linuxfoundation.org/cookies/)
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[nilres/OpenECraft]]></title>
+            <link>https://github.com/nilres/OpenECraft</link>
+            <guid>https://github.com/nilres/OpenECraft</guid>
+            <pubDate>Tue, 29 Dec 2026 00:03:36 GMT</pubDate>
+            <description><![CDATA[Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/nilres/OpenECraft">nilres/OpenECraft</a></h1>
+            <p>Open source electrical CAE editor in Rust: schematics, reports and panel layout in 3D, for desktop and web</p>
+            <p>Language: Rust</p>
+            <p>Stars: 294</p>
+            <p>Forks: 58</p>
+            <p>Stars today: 17 stars today</p>
+            <h2>README</h2><pre># OpenECraft
+
+An open source electrical CAE editor written in Rust: device-oriented schematics, live
+reports and panel layout in 3D.
+One code base runs natively on **Windows, Linux and macOS** and in the **browser**
+(WebAssembly), built with [egui / eframe](https://github.com/emilk/egui).
+
+![The schematic editor with the ribbon, the page navigator and the power circuit of a star-delta starter](docs/images/schematic.png)
+
+From the first schematic page to the panel in 3D, the wiring in the workshop and the
+documentation for the customer – in one project file, with a command line and an MCP
+server for scripts and AI agents.
+
+New to OpenECraft? The [tutorial](docs/tutorial.md) walks from the first page to the bill
+of materials, and the [example projects](#example-projects) show the features step by
+step.
+
+## Try it online
+
+| | |
+| --- | --- |
+| **Website** | [openecraft.org](https://openecraft.org) – what OpenECraft does, with live demos of the schematic editor, the panel in 3D, the check, the reports and the exports in the browser ([website](docs/website.md)) |
+| **Videos** | [youtube.com/@OpenECraft](https://www.youtube.com/@OpenECraft) – a tour of the editor and tutorials that draw the example projects step by step |
+| **Community** | [Discord](https://discord.gg/hC4FRJt2fk) – ask questions, show your projects and talk with other users and the developers |
+| **Web editor** | [editor.openecraft.org](https://editor.openecraft.org) – the full editor in the browser, nothing to install; *Save* downloads the project file ([web version](docs/installation.md#web-webassembly)) |
+| **Parts server** | [parts-server.openecraft.org](https://parts-server.openecraft.org) – the public data portal with the bundled manufacturer catalogs; browse it on its web page or enter its address in the editor&#039;s *Data portal* ([parts server](docs/parts-server.md#public-parts-server)) |
+| **Project server** | [project-server.openecraft.org](https://project-server.openecraft.org) – a public project server for shared projects with page locks; it needs an account ([project server](docs/project-server.md#public-project-server)) |
+
+## Highlights
+
+| | |
+| --- | --- |
+| **Device-oriented schematics** | Coils and contacts form one device with live cross references and contact images; structure identifiers (`=A1+CAB1-K1`), page sections, macros with variants, a configurator. [Schematic editor](docs/features/schematic.md) · [Macros and configurator](docs/features/macros.md) |
+| **Symbol libraries** | About 330 IEC 60617 symbols, NFPA / JIC, GB, GOST and JIS sets, fluid power (ISO 1219), P&amp;ID, installation plans, single-line; own symbols in the symbol editor. [Symbols](docs/features/symbols.md) |
+| **Wires, cables, potentials** | Potentials with colours and cross-sections, cables with cores, automatic wire, device and page numbering. [Connections](docs/features/connections.md) |
+| **Terminals, plugs, PLC** | Multi-level terminals with automatic accessories, plugs, PLC tag tables for TIA Portal, Studio 5000, TwinCAT, CODESYS and more, markers for the labeling software. [Terminals, plugs, PLC](docs/features/terminals-plugs-plc.md) |
+| **Reports and checks** | Live report pages, graphical terminal / cable / plug diagrams, own drawn forms, a project check with message management. [Reports and checks](docs/features/reports-and-checks.md) |
+| **Panel layout in 3D** | Devices at real size, virtual wiring with duct fill levels, drilling and NC data, enclosure climate with a heat map, line-ups, rooms and 3D routing. [Panel layout](docs/features/panel-layout.md) |
+| **In the workshop** | Wiring and mounting assistants as touch-friendly checklists with the current wire in 3D – a tablet becomes a wiring station. [Assistants](docs/features/workshop.md) |
+| **Engineering calculations** | Conductor sizing, short circuit and selectivity, load calculation, EMC, ISO 13849-1 safety functions, rule sets, an inspection and test report (IEC 60364-6) filled in from the schematic, its results entered on site on a tablet or a phone. [Calculations](docs/features/calculations.md) |
+| **Circuit simulation** | The circuits run: push buttons, relays, lamps and motors, a PLC with a Structured Text program, cylinders and plant parts; voltages and currents under the pointer, the voltage drop of the cables, the start-up of motors, pressures and flows of the fluid power plans, a timing diagram, scenarios the project check plays. [Circuit simulation](docs/features/simulation.md) |
+| **Lighting calculation** | The illuminance of the rooms of a floor plan from the light distributions of their luminaires (EULUMDAT, IES) and the light their surfaces reflect: a lux map in 2D and 3D, the field of luminaires a room needs, a report and a sheet per room as PDF. [Lighting calculation](docs/features/lighting.md) |
+| **Harnesses, fluid, plant** | Wire harnesses with KBL and nailboards; hoses, valve terminals and PCT loops; pre-planning and single-line / multi-line engineering. [Harnesses](docs/features/harnesses.md) · [Fluid and process](docs/features/fluid-and-process.md) |
+| **Revisions and review** | Released pages, approval workflow, checkpoints with compare and merge, comments, redlining and PDF comments. [Revisions and review](docs/features/revisions-and-review.md) |
+| **Parts** | A parts database with mounting data and 3D models (STEP, IGES, Parasolid, JT, IFC, SolidCraft), BMEcat, EPLAN XML, EDZ and enclosure configurator (ZIP) import, a shared data portal. [Parts](docs/features/parts.md) · [Parts server](docs/parts-server.md) |
+| **Data exchange** | PDF, DXF / DWG, SVG; the panel as glTF, STEP, IGES, IFC, JT, Parasolid and SolidCraft; ERP / PDM / PLM / ECAD / MCAD connectors, KiCad and FreeCAD, Autodesk Vault. [Output and data exchange](docs/features/data-exchange.md) |
+| **Teams and automation** | Shared projects with page locks, roles and directory sign-in, browsable read only on the project server&#039;s web page; a command line, an MCP server for AI agents and plugins in any language. [Project server](docs/project-server.md) · [Command line and MCP](docs/command-line.md) · [Plugins](docs/plugins.md) |
+| **20 languages** | English, German, French, Spanish and 16 more, switched while the editor runs; project texts translated for documentation per language. [Languages](docs/features/schematic.md#languages) |
+
+## A look inside
+
+| | |
+| --- | --- |
+| [![Panel layout in 3D](docs/images/panel-3d.png)](docs/features/panel-layout.md)&lt;br&gt;**Panel layout in 3D** – two bayed enclosures with rails, ducts, busbars and door devices | [![Floor plan of an electrical room](docs/images/room.png)](docs/features/panel-layout.md#rooms)&lt;br&gt;**Rooms** – the floor plan of an L-shaped electrical room with inner wall, door, window and the line-up |
+| [![Enclosure heat map](docs/images/heat-map.png)](docs/features/panel-layout.md#climate)&lt;br&gt;**Enclosure climate** – IEC/TR 60890 with a heat map of the mounting plate | [![Wiring assistant](docs/images/wiring-assistant.png)](docs/features/workshop.md)&lt;br&gt;**Wiring assistant** – the next wire highlighted in 3D, with its length and ferrule |
+| [![Electro-pneumatic schematic](docs/images/pneumatics.png)](docs/features/fluid-and-process.md)&lt;br&gt;**Fluid power** – valves, cylinders and their solenoid coils linked to the schematic | [![Graphical terminal diagram](docs/images/terminal-diagram.png)](docs/features/reports-and-checks.md#forms)&lt;br&gt;**Graphical reports** – terminal strips with end brackets, end plates and the targets of every terminal |
+
+## Example projects
+
+The start page and *File › New* list eighteen example projects; each builds on the one
+before and shows more of the features (command line: `list_examples`,
+`new_project --example &lt;name&gt;`). All of them pass the project check without errors or
+warnings.
+
+| Level | Name | Shows |
+| --- | --- | --- |
+| 1 | `lamp_circuit` | One schematic page: +24V / 0V potentials, push buttons, selector switch, lamps, fuse, wire colours, parts and bill of materials |
+| 2 | `self_holding_relay` | Relay with self-holding contact: coil and contacts as one device, cross references and contact image, terminal strip, page / column wire numbers, terminal diagram, connection list |
+| 3 | `star_delta_starter` | Power and control circuit on separate pages: main switch, motor protection, three interlocked contactors, on-delay timer, interruption points, potential colours, 7-core motor cable with cable overview and diagram |
+| 4 | `conveyor` | The demo project: PLC inputs and outputs, panel layout with rails, ducts and door devices, door harness; for the simulation a PLC program, a part that travels on the conveyor and scenarios |
+| 5 | `pneumatic_press` | Electro-pneumatics: service unit, valve terminal, 5/2 valves, flow control valves and cylinders linked with solenoid coils and position switches; hose list, fluid netlist, electro-fluid cross reference |
+| 6 | `pump_station` | Structure identifiers (`=SUP`, `=P1`, `=P2`, `=PLC`; `+CAB1`, `+FLD`), page sections, single-line diagram checked against the schematic, frequency converter, PLC cards with analog input, sensor plug, PLC assignment |
+| 7 | `engineering_workflow` | The conveyor after revision A: locked pages, the change marked since, review comments and redlining, change request, revision B in the approval workflow, the project kept by the release |
+| 8 | `cabinet_lineup` | The pump station in two bayed floor-standing enclosures (`+CAB1`, `+CAB2`): busbar system, rails and ducts, door devices and handles, filter fan and outlet filter, light, PE bar, gland plate with cable glands, cable passage, mounting layout pages, climate, duct fill, 3D routing list |
+| 9 | `electrical_room` | The line-up in its room `+ER1`: L-shaped floor plan, inner wall, door and window, the line-up at its place, wall rail with a socket outlet, wall-mounted emergency light (part marked for wall mounting), cable tray under the ceiling |
+| 10 | `pump_room` | The room of the line-up with its pumps: motors, pump and vessel standing on the floor (parts marked for floor mounting), ball valves and a gauge on the wall, a P&amp;ID with DN25 water pipes routed in 3D along a pipe run, motor cables from the cabinets through glands in their roofs |
+| 11 | `building_services` | A building in two rooms joined by wall penetrations: supply cable and water main through building entries to the house connection box (an enclosure with a hinged cover: NH fuse base and PEN terminal block inside) and the remote controlled valve; main earthing busbar with main bonding conductor and the lug of the foundation earth electrode; main distribution with busbars, Hager NH fuse switch disconnectors NH000 / NH00 / NH2 and energy meters (direct and with current transformers); PLC and pump cabinets with EtherCAT I/O, tanks, booster pumps and pressure vessel; compressor with air receiver, refrigeration and membrane dryers, filter regulators and oilers at four outlets; heat pump with buffer tank, hot water distribution and circulation; temperature, pressure and level transmitters; PV strings with generator junction box, Victron Inverter RS and three MultiPlus-II on the wall, Cerbo GX, Pylontech US5000 in a 19-inch rack; sections in two levels, single-line diagram, sized wires, manufacturer parts of the parts server&#039;s catalogs |
+| 12 | `connector_handling` | Plug connectors with their parts: a proximity switch on M12 and a valve on M8 with the core colours of their field cables, a fan and its thermostat on GX16 / GX12 aviation connectors, a buzzer on a D-sub 9, an operator panel on a 10-core ribbon cable between two IDC sockets on box headers (core n on pin n), two sensors on three-level terminals (`1`, `1+`, `1-` on one block) through a socket coupled to its counterpart plug; the plugs window shows each pin-out on the mating faces, plug diagram, terminal diagram, cable reports |
+| 13 | `pv_transformer_metering` | The distribution cabinet of an apartment building with an 88 kWp PV system, after a Hager univers cabinet: supply on the busbars, surge arrester type 1 + 2 + 3, connection point zone; consumption and generation metering with NH1 fuse switch disconnectors and current transformers on univers N component modules (parts under their part), voltage paths, load break switch, meter cabinets with test terminal blocks; heat pump, sub-distribution and inverter feeders; no cable ducts: every conductor laid by the 3D routing from connection point to connection point; grid and system protection: voltage and frequency relay EU400, buffered 24 V supply, response delay, fire brigade switch, coupling switch h3+ with motor operator, undervoltage release and auxiliary switch built in; the cabinet with its plinth and lifting eyes |
+| 14 | `industrial_main_distribution` | The main low-voltage distribution of an industrial plant in two bayed Hager univers cabinets: two aluminium supplies on busbar terminals for Al through a cable entry flange, transformer metering in the supply busbar, isolated by NH3 strips with solid links (they protect nothing), power analyser Janitza UMG 604-PRO for the zero export of the battery storage, a 185 mm busbar system through both cabinets with Hager LVSG NH fuse switch disconnector strips: four measured feeders with LVZW current transformers clipped in behind the poles and Loxone energy meters (DC charging station, sub-distributions, air conditioning), heat pumps behind residual current devices of type B, PV inverters and battery storage behind two h3+ coupling switches with motor operators, undervoltage releases and auxiliary switches, fed from busbar terminals |
+| 15 | `plant_buildings` | The pump room in a plant of two buildings: main building with the electrical room on its ground level and the control room above, joined by a shaft; pump house with pump motor 2, linked by a cable trench between the building entries through which the motor cable is routed; façade lights on the outside walls and a weather station on the roof |
+| 16 | `office_building` | The plant of level 15 with an office building: office on the ground level, attic under a gable roof whose slopes cut its ceiling down to the knee wall, a stair turned at a quarter landing, roof windows, a PV array of LONGi modules on rails and roof hooks, its string cabled down to the inverter and its mounting earthed to a bonding busbar in the attic, foundation and ring earth electrodes and a lightning protection system of class III; Gira socket outlets, network outlet and switch, MDT KNX push button and room temperature controller at their mounting heights, a COSMO heating circuit manifold and a single-room control box |
+| 17 | `office_installation_plans` | The office building on installation plan pages: per level the walls, doors and windows, the rooms with identifier and description, the devices with their plan symbols turned towards their walls; the ground level fitted onto the page, the attic at 1:50 with larger room names, smaller symbols and the legend at the bottom |
+| 18 | `mounting_planes` | The relay circuit of level 2 in a cabinet on two mounting levels: circuit breaker and terminal strip on the mounting plate, the relay on a plate on stand-offs in front of it (a mounting plane with its own rail and cable duct), push buttons and lamps in the door; the wires between the two levels routed in 3D round the plate, the plate with its own drilling pattern |
+| 19 | `office_lighting` | The lighting of an office floor: an open-plan office, a corridor and a meeting room with their uses, LED panels with a light distribution of their own and downlights as the fields the Lighting area arranges for the illuminance each use asks for; the lux map of the level, the report of the rooms with what they ask for and reach, the luminaires on the installation plan. |
+
+The projects are built in code (`crates/openecraft-core/src/sample/`), so they always
+match the current file format; *Save as…* writes one as an `.oec` file.
 
 ## Getting started
 
-For more detailed build instructions, see the Servo Book under [Getting the Code] and [Building Servo].
+Installers for Windows, Linux (deb, rpm, AppImage, Flatpak, snap, tar.gz) and macOS are
+on the [releases page](https://github.com/nilres/OpenECraft/releases) and are built by CI
+on every push; see [installation](docs/installation.md) and the
+[changelog](CHANGELOG.md). From source, with a
+recent stable Rust toolchain:
 
-[Getting the Code]: https://book.servo.org/building/getting-the-code.html
-[Building Servo]: https://book.servo.org/building/building.html
+```bash
+cargo run --release -p openecraft
+```
 
-### macOS
+```bash
+cd openecraft &amp;&amp; trunk serve
+```
 
-- Download and install [Xcode](https://developer.apple.com/xcode/) and [`brew`](https://brew.sh/).
-- Install `uv`: `curl -LsSf https://astral.sh/uv/install.sh | sh` 
-- Install `rustup`: `curl --proto &#039;=https&#039; --tlsv1.2 -sSf https://sh.rustup.rs | sh`
-- Restart your shell to make sure `cargo` is available
-- Install the other dependencies: `./mach bootstrap`
-- Build servoshell: `./mach build`
+The second command serves the web version on http://127.0.0.1:8080 (it needs
+`rustup target add wasm32-unknown-unknown` and `cargo install trunk --locked`).
 
-### Linux
+## Documentation
 
-- Install `curl`:
-  - Arch: `sudo pacman -S --needed curl`
-  - Debian, Ubuntu: `sudo apt install curl`
-  - Fedora: `sudo dnf install curl`
-  - Gentoo: `sudo emerge net-misc/curl`
-- Install `uv`: `curl -LsSf https://astral.sh/uv/install.sh | sh` 
-- Install `rustup`: `curl --proto &#039;=https&#039; --tlsv1.2 -sSf https://sh.rustup.rs | sh`
-- Restart your shell to make sure `cargo` is available
-- Install the other dependencies: `./mach bootstrap`
-- Build servoshell: `./mach build`
+| For | Pages |
+| --- | --- |
+| Users | [Tutorial](docs/tutorial.md) · [User interface](docs/user-interface.md) · [Installation](docs/installation.md) |
+| Features | [Schematic editor](docs/features/schematic.md) · [Symbols](docs/features/symbols.md) · [Connections and numbering](docs/features/connections.md) · [Macros and configurator](docs/features/macros.md) · [Terminals, plugs, PLC](docs/features/terminals-plugs-plc.md) · [Reports and checks](docs/features/reports-and-checks.md) · [Revisions and review](docs/features/revisions-and-review.md) · [Parts](docs/features/parts.md) · [Panel layout](docs/features/panel-layout.md) · [Wiring and mounting assistants](docs/features/workshop.md) · [Calculations](docs/features/calculations.md) · [Circuit simulation](docs/features/simulation.md) · [Lighting calculation](docs/features/lighting.md) · [Harnesses](docs/features/harnesses.md) · [Fluid and process](docs/features/fluid-and-process.md) · [Output and data exchange](docs/features/data-exchange.md) |
+| Administrators | [Parts server and parts manager](docs/parts-server.md) · [Project server](docs/project-server.md) · [Access control](docs/access-control.md) |
+| Automation | [Command line and MCP server](docs/command-line.md) · [Plugins](docs/plugins.md) · [Harness interface](docs/harness-interface.md) |
+| Developers | [AGENTS.md](AGENTS.md) (conventions) · [Architecture](docs/architecture.md) · [Roadmap](docs/roadmap/README.md) · [Target architecture](docs/architecture/README.md) · [EPLAN reference (fork)](https://github.com/Wildness7471/OpenECraft/blob/docs/eplan-reference/docs/eplan-reference/README.md) · [Code structure](docs/code-structure.md) · [Website](docs/website.md) · [Releasing](docs/releasing.md) |
 
-### Windows
+Before a change is done, these must pass without warnings (CI runs them with
+`-D warnings`):
 
-- Download [`uv`](https://docs.astral.sh/uv/getting-started/installation/#standalone-installer), and [`rustup`](https://win.rustup.rs/)
-  - Be sure to select *Quick install via the Visual Studio Community installer*
-- Ensure that [`winget`](https://learn.microsoft.com/en-us/windows/package-manager/winget/) is available. It should be preinstalled on Windows 10 1809+ and Windows 11, otherwise can be [`manually installed`](https://github.com/microsoft/winget-cli#installing-the-client).
-- In the Visual Studio Installer, ensure the following components are installed:
-  - **Windows 10/11 SDK (anything &gt;= 10.0.19041.0)** (`Microsoft.VisualStudio.Component.Windows{10, 11}SDK.{&gt;=19041}`)
-  - **MSVC v143 - VS 2022 C++ x64/x86 build tools (Latest)** (`Microsoft.VisualStudio.Component.VC.Tools.x86.x64`)
-  - **C++ ATL for latest v143 build tools (x86 &amp; x64)** (`Microsoft.VisualStudio.Component.VC.ATL`)
-- Restart your shell to make sure `cargo` is available
-- Install the other dependencies: `.\mach bootstrap`
-- Build servoshell: `.\mach build`
+```bash
+cargo test --workspace
+cargo clippy --workspace --all-targets
+cargo clippy -p openecraft -p openecraft-parts-manager -p openecraft-website --target wasm32-unknown-unknown
+```
 
-### Android
+## License
 
-- Ensure that the following environment variables are set:
-  - `ANDROID_SDK_ROOT`
-  - `ANDROID_NDK_ROOT`: `$ANDROID_SDK_ROOT/ndk/28.2.13676358/`
- `ANDROID_SDK_ROOT` can be any directory (such as `~/android-sdk`).
-  All of the Android build dependencies will be installed there.
-- Install the latest version of the [Android command-line
-  tools](https://developer.android.com/studio#command-tools) to
-  `$ANDROID_SDK_ROOT/cmdline-tools/latest`.
-- Run the following command to install the necessary components:
-  ```shell
-  sudo $ANDROID_SDK_ROOT/cmdline-tools/latest/bin/sdkmanager --install \
-   &quot;build-tools;36.0.0&quot; \
-   &quot;emulator&quot; \
-   &quot;ndk;29.0.14206865&quot; \
-   &quot;platform-tools&quot; \
-   &quot;platforms;android-37.2&quot; \
-   &quot;system-images;android-37;google_apis;x86_64&quot;
-  ```
-- Follow the instructions above for the platform you are building on
+MIT ([LICENSE-MIT](LICENSE-MIT)) or Apache-2.0 ([LICENSE-APACHE](LICENSE-APACHE)), at
+your option. The licenses of the libraries and fonts OpenECraft contains are listed in
+`THIRD-PARTY-LICENSES.html`, which comes with every package (the web version next to
+its page).
 
-### OpenHarmony
+## Trademarks
 
-- Follow the instructions above for the platform you are building on to prepare the environment.
-- Depending on the target distribution (e.g. `HarmonyOS NEXT` vs pure `OpenHarmony`) the build configuration will differ slightly.
-- Ensure that the following environment variables are set
-  - `DEVECO_SDK_HOME` (Required when targeting `HarmonyOS NEXT`)
-  - `OHOS_BASE_SDK_HOME` (Required when targeting `OpenHarmony`)
-  - `OHOS_SDK_NATIVE` (e.g. `${DEVECO_SDK_HOME}/default/openharmony/native` or `${OHOS_BASE_SDK_HOME}/${API_VERSION}/native`)
-  - `SERVO_OHOS_SIGNING_CONFIG`: Path to json file containing a valid signing configuration for the demo app.
-- Review the detailed instructions at [Building for OpenHarmony].
-- The target distribution can be modified by passing `--flavor=&lt;default|harmonyos&gt;` to `mach &lt;build|package|install&gt;`.
+OpenECraft is an independent open source project. It is not affiliated with, endorsed
+or sponsored by EPLAN GmbH &amp; Co. KG, Autodesk, Siemens or any other company named in
+it. EPLAN and EPLAN Electric P8 are trademarks of EPLAN GmbH &amp; Co. KG; Autodesk,
+AutoCAD and Vault are trademarks of Autodesk, Inc.; Parasolid, JT and TIA Portal
+are trademarks of Siemens; all other product and company names are trademarks of their
+owners. They are used only to name the products and file formats OpenECraft works with.
+The bundled manufacturer catalogs (`crates/openecraft-parts/catalogs/`) are compiled
+from public data sheets; check the parts against the manufacturer&#039;s data before
+ordering.
+</pre>
+          ]]></content:encoded>
+            <category>Rust</category>
+        </item>
+        <item>
+            <title><![CDATA[LootJunkieAzza/NVForever]]></title>
+            <link>https://github.com/LootJunkieAzza/NVForever</link>
+            <guid>https://github.com/LootJunkieAzza/NVForever</guid>
+            <pubDate>Tue, 29 Dec 2026 00:03:35 GMT</pubDate>
+            <description><![CDATA[NVForever Rebuilt New Vegas Game Engine in Rust]]></description>
+            <content:encoded><![CDATA[
+            <h1><a href="https://github.com/LootJunkieAzza/NVForever">LootJunkieAzza/NVForever</a></h1>
+            <p>NVForever Rebuilt New Vegas Game Engine in Rust</p>
+            <p>Language: Rust</p>
+            <p>Stars: 551</p>
+            <p>Forks: 118</p>
+            <p>Stars today: 23 stars today</p>
+            <h2>README</h2><pre># NVForever
+
+An open-source, clean-room reimplementation of the **Fallout: New Vegas** engine, in the
+spirit of OpenMW. It runs on the data files of *your own copy* of the game; it ships no
+Bethesda content and contains no Bethesda or Gamebryo code.
+
+NVForever is not affiliated with or endorsed by Bethesda Softworks, ZeniMax Media,
+Microsoft or Obsidian Entertainment. See [LEGAL.md](LEGAL.md).
+
+## Getting started
+
+1. Own and install *Fallout: New Vegas* (base game; DLC optional).
+2. Download a build from the [releases page](https://github.com/LootJunkieAzza/NVForever/releases)
+   and unpack it **outside** the game folder.
+3. Run `nvforever.exe` (or `./nvforever.sh` on Linux) and point it at your game folder
+   when asked.
+
+The Windows programs are not code-signed yet, so the first start may bring up SmartScreen&#039;s
+**Windows protected your PC** with an unknown publisher. That is about the missing
+signature, not a detection. Download only from the releases page above and, if you want to
+be sure, compare the archive&#039;s checksum with `SHA256SUMS.txt` on the same release
+(`Get-FileHash` in PowerShell). If they match, open the prompt&#039;s details and choose to run
+the program.
+
+NVForever never writes into the game folder. Its settings, saves and logs live in
+`Documents\My Games\NVForever`. To keep them elsewhere (another drive, or out of a
+OneDrive-synced Documents), use **Home folder → Change…** on the launcher&#039;s Game folder
+page: it copies your settings, load order, saves and mods to the new folder (or starts
+empty there) and leaves the old folder as it was.
+
+Optional: NVIDIA DLSS upscaling on an RTX graphics card (Windows), with files downloaded
+from NVIDIA: see [docs/dlss.md](docs/dlss.md).
+
+Optional: the launcher&#039;s look, from its built-in themes to your own colours: see
+[docs/launcher-themes.md](docs/launcher-themes.md).
+
+## Mods
+
+- **Mod Organizer 2:** add `nvforever.exe` to MO2&#039;s executables (the drop-down beside
+  **Run**, then **&lt;Edit…&gt;**) and start it from there. It loads the plugins ticked in MO2,
+  in MO2&#039;s order, and the game folder MO2 manages. See
+  [docs/mod-organizer-2.md](docs/mod-organizer-2.md). `--mo2` only reads that instance.
+  Started from MO2, NVForever leaves out the launcher&#039;s own mods folder.
+- **Without a mod manager:** put the mod in the game&#039;s `Data` folder, then turn its plugin
+  on in `Documents\My Games\NVForever\plugins.txt` with a `*` in front of its line. The
+  order of the lines is the load order. NVForever keeps its own list, so the original
+  game&#039;s mod list is not changed. A plugin, archive, or loose file in `Data` is still read.
+
+The launcher&#039;s Mods page is its own manager. Mod folders live in the launcher
+home&#039;s `mods` folder, not in the game folder: `Documents\My Games\NVForever\mods`
+on Windows, `~/.local/share/nvforever/mods` on Linux, or under `NVFOREVER_HOME`
+when it is set.
+
+- Drop a folder or an archive on the mod list. An installer that needs a choice
+  opens its own window. New plugins from that folder appear in the list.
+- Drag a folder to move it. The bottom checked folder wins when two share a file.
+  **Conflicts** marks a shared file green when this folder&#039;s copy is used, and red
+  when a lower folder&#039;s copy wins (**Hide conflicts** turns the marks off).
+- Drag plugins the same way. **Apply** writes the plugin list and the folder
+  order the launcher uses. It does not link or copy files into the game folder.
+  The base game and a mod installed in `Data` are still read from there. A file
+  of the same name in the mods folder is the one opened.
+
+A profile is a name you type, plus the folder order and the plugin order on the
+page. The name is one folder name, not a path.
+
+- **Save** updates the open profile. **Add profile**, or Enter in the name, stores
+  the same lists under that name in `profiles` next to the mods folder, and asks
+  before it replaces one that already exists. There is no save-location picker.
+  **Save backup** keeps a dated copy of the mod list and the load order.
+  Lowering how many are kept asks before the oldest backups are deleted.
+  The mods themselves stay. **Load backup** writes that copy into a profile.
+  None of these copy mod files.
+  A profile folder holds:
+  - `modlist.txt` — one mod a line, in Mod Organizer 2&#039;s form, so MO2 can read it.
+    `+` is enabled, `-` is disabled, and a separator is `-Name_separator`.
+    Right-click a row for a separator above or below it. Double-click a separator to
+    rename it. The winning mod is first in the file. The page shows that mod last.
+  - `locks.txt` — the locked mods, one a line (MO2&#039;s list has no lock mark).
+  - `plugins.txt` — plugins that are enabled, a `*` before the name.
+  - `loadorder.txt` — every plugin on the page, first loaded first.
+  - `note.txt` — the note on the profile.
+  - `archives.txt` — archive names stored with the profile, one a line.
+- **Load** puts that profile&#039;s mod list and load order on the page. It does not
+  copy a mod. Profiles are saved only in the launcher&#039;s `profiles` folder. A
+  profiles folder dropped on the path line (an older instance&#039;s) can be read and
+  loaded, and nothing is written into it.
+
+**Apply** and **Load** do not write the game `Data` folder. Loose files in the
+launcher&#039;s Overwrite folder become a mod from the mod list&#039;s right-click menu,
+**Make mod below**. The new mod sits under that row. The game folder is not
+used. Reading another program&#039;s instance with `--mo2` stays read-only.
+
+You can still drop an archive onto the Mods page. **Quick Install** opens.
+OK uses the archive as it is. Manual lists the files, and `&lt;data&gt;` is the
+folder that becomes the mod. Nothing is copied until OK, and it is not copied
+into Data. The install runs in the background with a progress bar and a **Stop**
+button; the rest of the Mods page and Play wait until it ends. After an install, a copy of the archive (or of a single file installed by
+itself, such as a plugin) is kept in the launcher&#039;s `downloads` folder (the **Downloads**
+tab). **Saves** is a tab on the right of the Mods page.
+
+Script extenders (xNVSE, JIP LN, JohnnyGuitar and several smaller ones) are built into the
+engine: their script functions run without the plugin `.dll` files, which NVForever never
+loads. A mod that needs a plugin&#039;s engine patches, or a function not built yet, may not work.
+
+## Building from source
+
+Needs [Rust](https://rustup.rs) and Python 3.11+.
+
+On Apple Silicon, use a native Rust toolchain and Xcode Command Line Tools. The command
+below builds the macOS executable; it uses Metal and reads the same `Data` directory as
+the Windows version. You don&#039;t need to run `FalloutNV.exe`. Settings, saves and logs on
+macOS go in `~/Library/Application Support/NVForever`.
+
+```bash
+cd engine
+cargo run --release --bin nvforever -- --data &quot;&lt;path to Fallout New Vegas&gt;/Data&quot;
+```
+
+The launcher is a separate program, from the repository root:
+
+```bash
+cargo build --release --locked -p nvf-launcher
+```
+
+The program is `target/release/nvforever-launcher` (`nvforever-launcher.exe` on Windows).
+
+Experimental Android source builds: [docs/android.md](docs/android.md) (device qualification pending).
+
+More: [docs/development.md](docs/development.md) (build, test, options, tools) ·
+[docs/status.md](docs/status.md) (what&#039;s built and what&#039;s left) ·
+[open issues](https://github.com/LootJunkieAzza/NVForever/issues) (the work to do).
+
+## Community
+
+Chat, questions and playtesting: [Discord](https://discord.gg/AGVJQRSUrH).
+
+## Bugs
+
+Report bugs and differences from the original with the
+[issue forms](https://github.com/LootJunkieAzza/NVForever/issues/new/choose). Crash
+reports are written to `Documents\My Games\NVForever\logs`. Never attach game files.
+
+ReShade is not supported: it runs inside the game and can crash it. To remove it, run
+ReShade&#039;s own setup program again, choose `nvforever.exe` and uninstall.
+
+**Windows on Arm** (Snapdragon X PCs): there is no Arm build for Windows, so the x64 program
+runs under Windows&#039; emulation. A crash inside Qualcomm&#039;s graphics driver has been reported
+there; its cause is not known yet. The crash message names the driver when it happens. Update
+the graphics driver first, then try lower graphics settings, and report it if it goes on.
+
+## Contributing
+
+Pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) first: the clean-room
+rules there decide what can be merged.
+
+## Support
+
+NVForever is free. If you&#039;d like to support it: [ko-fi.com/lootjunkieazza](https://ko-fi.com/lootjunkieazza).
+Donations buy nothing extra; you still need your own copy of the game.
+
+## Licence
+
+GPL-3.0-or-later; see [LICENSE](LICENSE) and [LEGAL.md](LEGAL.md#licence).
 </pre>
           ]]></content:encoded>
             <category>Rust</category>
